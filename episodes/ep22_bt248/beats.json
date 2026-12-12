@@ -1,0 +1,172 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 248, ở quận Cửu Chân, một người phụ nữ đứng lên chống quân Đông Ngô.",
+  "tts": "Năm hai trăm bốn mươi tám, ở quận Cửu Chân, một người phụ nữ đứng lên chống quân Đông Ngô.",
+  "words": 16
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Sử cũ ghi bà là Triệu Ẩu, người đời sau gọi là Bà Triệu.",
+  "tts": "Sử cũ ghi bà là Triệu Ẩu, người đời sau gọi là Bà Triệu.",
+  "words": 14
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Tương truyền, bà ra trận trên lưng voi.",
+  "tts": "Tương truyền, bà ra trận trên lưng voi.",
+  "words": 8
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là cuộc khởi nghĩa Bà Triệu.",
+  "tts": "Đây là cuộc khởi nghĩa Bà Triệu.",
+  "words": 7
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Thời ấy, vùng đất này thuộc Giao Châu, do nhà Đông Ngô cai quản.",
+  "tts": "Thời ấy, vùng đất này thuộc Giao Châu, do nhà Đông Ngô cai quản.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Bà sống cùng người anh trai là Triệu Quốc Đạt, ở quận Cửu Chân.",
+  "tts": "Bà sống cùng người anh trai là Triệu Quốc Đạt, ở quận Cửu Chân.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Bà kéo quân nổi dậy chống lại chính quyền Đông Ngô.",
+  "tts": "Bà kéo quân nổi dậy chống lại chính quyền Đông Ngô.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 0,
+  "para_end": true,
+  "text": "Phía nghĩa quân, Bà Triệu là người đứng đầu.",
+  "tts": "Phía nghĩa quân, Bà Triệu là người đứng đầu.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 1,
+  "para_end": true,
+  "text": "Phía Đông Ngô, vua cử Lục Dận làm thứ sử Giao Châu, mang quân sang dẹp loạn.",
+  "tts": "Phía Đông Ngô, vua cử Lục Dận làm thứ sử Giao Châu, mang quân sang dẹp loạn.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 2,
+  "para_end": true,
+  "text": "Lục Dận vừa đánh vừa dùng tiền của để chiêu dụ các thủ lĩnh.",
+  "tts": "Lục Dận vừa đánh vừa dùng tiền của để chiêu dụ các thủ lĩnh.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 0,
+  "para_end": true,
+  "text": "Hai bên giao tranh suốt nhiều tháng.",
+  "tts": "Hai bên giao tranh suốt nhiều tháng.",
+  "words": 7
+ },
+ {
+  "id": 12,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 1,
+  "para_end": true,
+  "text": "Tương truyền, Bà Triệu cưỡi voi, dẫn quân xông trận.",
+  "tts": "Tương truyền, Bà Triệu cưỡi voi, dẫn quân xông trận.",
+  "words": 10
+ },
+ {
+  "id": 13,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng nhiều thủ lĩnh bị mua chuộc và ra hàng.",
+  "tts": "Nhưng nhiều thủ lĩnh bị mua chuộc và ra hàng.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 3,
+  "para_end": true,
+  "text": "Nghĩa quân ngày càng yếu thế.",
+  "tts": "Nghĩa quân ngày càng yếu thế.",
+  "words": 6
+ },
+ {
+  "id": 15,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc khởi nghĩa thất bại, và theo sử sách, bà tự vẫn.",
+  "tts": "Cuộc khởi nghĩa thất bại, và theo sử sách, bà tự vẫn.",
+  "words": 12
+ },
+ {
+  "id": 16,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Dù vậy, hình ảnh người phụ nữ cưỡi voi ra trận vẫn được truyền lại qua nhiều đời.",
+  "tts": "Dù vậy, hình ảnh người phụ nữ cưỡi voi ra trận vẫn được truyền lại qua nhiều đời.",
+  "words": 18
+ },
+ {
+  "id": 17,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Khởi nghĩa Bà Triệu, ngọn lửa bùng lên từ Cửu Chân.",
+  "tts": "Khởi nghĩa Bà Triệu, ngọn lửa bùng lên từ Cửu Chân.",
+  "words": 11
+ }
+]

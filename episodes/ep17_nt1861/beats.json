@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 10 tháng 12 năm 1861.",
+  "tts": "Ngày mười tháng mười hai năm một nghìn tám trăm sáu mươi mốt.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên sông Nhật Tảo, vùng Vàm Cỏ ở Nam Kỳ, một chiếc tàu của Pháp neo giữa dòng.",
+  "tts": "Trên sông Nhật Tảo, vùng Vàm Cỏ ở Nam Kỳ, một chiếc tàu của Pháp neo giữa dòng.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Chẳng ai trên tàu nghĩ rằng nó sắp cháy.",
+  "tts": "Chẳng ai trên tàu nghĩ rằng nó sắp cháy.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người châm lửa là Nguyễn Trung Trực, một thủ lĩnh nghĩa quân xuất thân dân chài.",
+  "tts": "Người châm lửa là Nguyễn Trung Trực, một thủ lĩnh nghĩa quân xuất thân dân chài.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận đốt tàu Hy Vọng.",
+  "tts": "Đây là trận đốt tàu Hy Vọng.",
+  "words": 7
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 2 năm 1859, quân Pháp đánh chiếm thành Gia Định.",
+  "tts": "Tháng hai năm một nghìn tám trăm năm mươi chín, quân Pháp đánh chiếm thành Gia Định.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Tháng 2 năm 1861, đại đồn Chí Hòa cũng thất thủ.",
+  "tts": "Tháng hai năm một nghìn tám trăm sáu mươi mốt, đại đồn Chí Hòa cũng thất thủ.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong tay Pháp có tàu chiến chạy trên sông rạch, đi đến đâu cũng kiểm soát được đường nước.",
+  "tts": "Trong tay Pháp có tàu chiến chạy trên sông rạch, đi đến đâu cũng kiểm soát được đường nước.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng nhiều nơi ở Nam Kỳ, nghĩa quân vẫn nổi lên đánh giặc.",
+  "tts": "Nhưng nhiều nơi ở Nam Kỳ, nghĩa quân vẫn nổi lên đánh giặc.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Nguyễn Trung Trực cùng nghĩa quân nhắm vào chiếc tàu Hy Vọng, tức L'Espérance, đang neo ở vàm Nhật Tảo.",
+  "tts": "Nguyễn Trung Trực cùng nghĩa quân nhắm vào chiếc tàu Hy Vọng, tức Lê-xpê-ra-nxơ, đang neo ở vàm Nhật Tảo.",
+  "words": 20
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Tàu có súng, có lính, đánh từ xa thì khó thắng.",
+  "tts": "Tàu có súng, có lính, đánh từ xa thì khó thắng.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Vì thế, họ chọn cách cải trang, tiến lại thật gần, rồi bất ngờ xông lên.",
+  "tts": "Vì thế, họ chọn cách cải trang, tiến lại thật gần, rồi bất ngờ xông lên.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Lửa là thứ sẽ kết thúc trận này.",
+  "tts": "Lửa là thứ sẽ kết thúc trận này.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 10 tháng 12, thuyền của nghĩa quân áp sát mạn tàu.",
+  "tts": "Ngày mười tháng mười hai, thuyền của nghĩa quân áp sát mạn tàu.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên tàu chưa kịp đề phòng, thì nghĩa quân đã nhảy lên.",
+  "tts": "Trên tàu chưa kịp đề phòng, thì nghĩa quân đã nhảy lên.",
+  "words": 12
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai bên đánh giáp lá cà trên boong, dao kiếm chạm súng lưỡi lê.",
+  "tts": "Hai bên đánh giáp lá cà trên boong, dao kiếm chạm súng lưỡi lê.",
+  "words": 14
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Nghĩa quân hạ phần lớn thủy thủ trên tàu, rồi châm lửa.",
+  "tts": "Nghĩa quân hạ phần lớn thủy thủ trên tàu, rồi châm lửa.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": false,
+  "text": "Chiếc tàu bốc cháy giữa dòng sông.",
+  "tts": "Chiếc tàu bốc cháy giữa dòng sông.",
+  "words": 7
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Chỉ một số ít người trên tàu sống sót.",
+  "tts": "Chỉ một số ít người trên tàu sống sót.",
+  "words": 9
+ },
+ {
+  "id": 20,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": false,
+  "text": "Tin tàu Hy Vọng bị đốt lan khắp Nam Kỳ.",
+  "tts": "Tin tàu Hy Vọng bị đốt lan khắp Nam Kỳ.",
+  "words": 10
+ },
+ {
+  "id": 21,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều đình cũng ghi nhận chiến công này.",
+  "tts": "Triều đình cũng ghi nhận chiến công này.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": false,
+  "text": "Năm 1862, triều đình ký hòa ước với Pháp, nhượng ba tỉnh miền Đông là Gia Định, Định Tường và Biên Hòa.",
+  "tts": "Năm một nghìn tám trăm sáu mươi hai, triều đình ký hòa ước với Pháp, nhượng ba tỉnh miền Đông là Gia Định, Định Tường và Biên Hòa.",
+  "words": 22
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nguyễn Trung Trực vẫn tiếp tục kháng chiến.",
+  "tts": "Nguyễn Trung Trực vẫn tiếp tục kháng chiến.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 1868, ông bị Pháp bắt và xử tử ở Rạch Giá.",
+  "tts": "Năm một nghìn tám trăm sáu mươi tám, ông bị Pháp bắt và xử tử ở Rạch Giá.",
+  "words": 12
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Tương truyền, ông nói: bao giờ Tây nhổ hết cỏ nước Nam, thì mới hết người Nam đánh Tây.",
+  "tts": "Tương truyền, ông nói: bao giờ Tây nhổ hết cỏ nước Nam, thì mới hết người Nam đánh Tây.",
+  "words": 19
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhật Tảo 1861, ngọn lửa trên sông thắp sáng ý chí đánh giặc của người Nam Kỳ.",
+  "tts": "Nhật Tảo một nghìn tám trăm sáu mươi mốt, ngọn lửa trên sông thắp sáng ý chí đánh giặc của người Nam Kỳ.",
+  "words": 17
+ }
+]

@@ -176,6 +176,51 @@ const HATS = {
     <path d="M200 74 Q196 58 200 46" stroke="${OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>
     <circle cx="200" cy="42" r="10" fill="#d8b45e" stroke="${OUT}" stroke-width="4"/>
     <path d="M200 74 L168 124 M200 74 L232 124 M200 74 L200 128 M200 74 L184 128 M200 74 L216 128" stroke="#c8312b" stroke-width="5" stroke-linecap="round"/>`,
+  // --- Nhật Tảo 1861: khăn rằn (ô vuông) quấn đầu của nghĩa quân Nam Bộ; mũ lính thủy Pháp (nền phẳng, quả bông đỏ) ---
+  khanran: c => `
+    <path d="M108 152 Q104 84 200 66 Q296 84 292 152 Q200 128 108 152Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M118 128 Q200 100 282 128 M114 108 Q200 80 286 108 M150 78 V140 M200 68 V132 M250 78 V140" fill="none" stroke="#1a1a1a" stroke-width="4" opacity=".55"/>
+    <path d="M104 144 Q200 120 296 144 L296 164 Q200 140 104 164Z" fill="#f0ead8" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M280 140 Q320 150 322 214 Q296 176 270 158Z" fill="${c}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  sailorcap: c => `
+    <path d="M112 152 Q110 100 200 92 Q290 100 288 152 Q200 132 112 152Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M106 150 Q200 128 294 150 L294 170 Q200 148 106 170Z" fill="#14172b" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="90" r="20" fill="#d4202b" stroke="${OUT}" stroke-width="5"/>`,
+  // --- Biên giới 1950: mũ tai bèo của bộ đội (vành rộng, mềm, sao vàng trên nền đỏ) ---
+  taibeo: c => `
+    <path d="M118 150 Q114 84 200 72 Q286 84 282 150Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M70 160 Q130 128 200 134 Q270 128 330 160 Q316 190 200 178 Q84 190 70 160Z" fill="${shade(c, 0.1)}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M118 140 H282" stroke="${shade(c, -0.35)}" stroke-width="4"/>
+    <circle cx="200" cy="106" r="17" fill="#c8312b" stroke="${OUT}" stroke-width="4"/>
+    <path d="M200 92 l4 9 l10 1 l-7 6 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -6 l10 -1Z" fill="#ffde3a" stroke="${OUT}" stroke-width="2.5" stroke-linejoin="round"/>`,
+  // --- Hà Nội 1972: mũ lính tên lửa (mũ vải kaki + tai nghe), mũ bay phi công Mỹ (nón trắng, kính chắn) ---
+  headset: c => `
+    <path d="M112 150 Q108 78 200 66 Q292 78 288 150 Q200 128 112 150Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M112 160 Q104 112 150 110 M288 160 Q296 112 250 110" fill="none" stroke="#14141a" stroke-width="14" stroke-linecap="round"/><circle cx="108" cy="172" r="20" fill="#2a2a32" stroke="${OUT}" stroke-width="5"/><circle cx="292" cy="172" r="20" fill="#2a2a32" stroke="${OUT}" stroke-width="5"/>
+    <path d="M200 92 l4 9 l10 1 l-7 6 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -6 l10 -1Z" fill="#ffde3a" stroke="${OUT}" stroke-width="2.5" stroke-linejoin="round"/>`,
+  pilothelm: c => `
+    <path d="M108 170 Q100 70 200 56 Q300 70 292 170 Q200 148 108 170Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M124 168 Q200 150 276 168 L270 196 Q200 178 130 196Z" fill="#14172b" stroke="${OUT}" stroke-width="5" stroke-linejoin="round" opacity=".85"/>
+    <path d="M150 90 Q170 72 200 70" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".5"/>`,
+  // --- Sài Gòn 1975: mũ lính xe tăng (mũ vải dày, kính bay trên trán); mũ sắt lính Sài Gòn ---
+  tankcap: c => `
+    <path d="M108 160 Q100 78 200 62 Q300 78 292 160 Q200 140 108 160Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M126 150 Q200 128 274 150 L270 174 Q200 156 130 174Z" fill="#14100e" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="166" cy="140" r="16" fill="rgba(190,225,255,.5)" stroke="${OUT}" stroke-width="5"/><circle cx="234" cy="140" r="16" fill="rgba(190,225,255,.5)" stroke="${OUT}" stroke-width="5"/>
+    <path d="M200 84 l4 9 l10 1 l-7 6 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -6 l10 -1Z" fill="#ffde3a" stroke="${OUT}" stroke-width="2.5" stroke-linejoin="round"/>`,
+  ironhat: c => `
+    <path d="M104 168 Q96 70 200 58 Q304 70 296 168 Q200 146 104 168Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M96 166 Q200 144 304 166 L300 184 Q200 162 100 184Z" fill="${shade(c, -0.25)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M150 96 Q170 76 204 72" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>`,
+  // --- Việt Bắc 1947: nón lá (du kích), mũ nồi lính dù Pháp ---
+  nonla: c => `
+    <path d="M70 160 Q200 20 330 160 Q200 140 70 160Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M110 140 Q200 70 290 140 M150 120 Q200 84 250 120" fill="none" stroke="${shade(c, -0.3)}" stroke-width="3.5" opacity=".7"/>
+    <path d="M140 160 Q130 200 150 224 M260 160 Q270 200 250 224" fill="none" stroke="#a0302a" stroke-width="5" stroke-linecap="round"/>`,
+  beret: c => `
+    <path d="M104 150 Q100 80 190 74 Q300 74 296 130 Q290 156 200 150 Q150 148 104 150Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <circle cx="204" cy="72" r="9" fill="${shade(c, -0.3)}" stroke="${OUT}" stroke-width="4"/>
+    <path d="M110 148 Q200 132 290 146" fill="none" stroke="#14100e" stroke-width="6" stroke-linecap="round"/>`,
   none: () => '',
 };
 

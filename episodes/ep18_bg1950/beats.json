@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 16 tháng 9 năm 1950.",
+  "tts": "Ngày mười sáu tháng chín năm một nghìn chín trăm năm mươi.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Ở vùng núi biên giới phía Bắc, tiếng súng nổ quanh cứ điểm Đông Khê.",
+  "tts": "Ở vùng núi biên giới phía Bắc, tiếng súng nổ quanh cứ điểm Đông Khê.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Pháp tin rằng dãy đồn dọc Đường số 4 sẽ giữ chặt cửa ngõ biên giới.",
+  "tts": "Quân Pháp tin rằng dãy đồn dọc Đường số bốn sẽ giữ chặt cửa ngõ biên giới.",
+  "words": 17
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ không ngờ chỉ vài tuần sau, cả tuyến đường ấy sẽ sụp đổ.",
+  "tts": "Họ không ngờ chỉ vài tuần sau, cả tuyến đường ấy sẽ sụp đổ.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là chiến dịch Biên giới thu đông năm 1950.",
+  "tts": "Đây là chiến dịch Biên giới thu đông năm một nghìn chín trăm năm mươi.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ Cao Bằng, qua Thất Khê, Đông Khê, đến Lạng Sơn, quân Pháp dựng một chuỗi cứ điểm dọc Đường số 4.",
+  "tts": "Từ Cao Bằng, qua Thất Khê, Đông Khê, đến Lạng Sơn, quân Pháp dựng một chuỗi cứ điểm dọc Đường số bốn.",
+  "words": 22
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Chuỗi đồn ấy chặn con đường nối căn cứ địa Việt Bắc với biên giới Việt Trung.",
+  "tts": "Chuỗi đồn ấy chặn con đường nối căn cứ địa Việt Bắc với biên giới Việt Trung.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Căn cứ địa Việt Bắc bị cô lập.",
+  "tts": "Căn cứ địa Việt Bắc bị cô lập.",
+  "words": 8
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân đội nhân dân Việt Nam muốn phá thế bao vây này.",
+  "tts": "Quân đội nhân dân Việt Nam muốn phá thế bao vây này.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch, Hoàng Văn Thái làm tham mưu trưởng.",
+  "tts": "Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch, Hoàng Văn Thái làm tham mưu trưởng.",
+  "words": 16
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Mục tiêu đầu tiên là cứ điểm Đông Khê, nằm giữa tuyến đường.",
+  "tts": "Mục tiêu đầu tiên là cứ điểm Đông Khê, nằm giữa tuyến đường.",
+  "words": 13
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau đó, quân ta sẽ tiến lên Thất Khê, rồi Cao Bằng, và quấy rối đoạn đường từ Thất Khê đến Lạng Sơn.",
+  "tts": "Sau đó, quân ta sẽ tiến lên Thất Khê, rồi Cao Bằng, và quấy rối đoạn đường từ Thất Khê đến Lạng Sơn.",
+  "words": 23
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo tính toán của bộ chỉ huy, trận Đông Khê cần giải quyết thật nhanh.",
+  "tts": "Theo tính toán của bộ chỉ huy, trận Đông Khê cần giải quyết thật nhanh.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 16 tháng 9, quân ta nổ súng tiến công Đông Khê.",
+  "tts": "Ngày mười sáu tháng chín, quân ta nổ súng tiến công Đông Khê.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau năm mươi bốn giờ chiến đấu, đến ngày 18 tháng 9, cứ điểm này thất thủ.",
+  "tts": "Sau năm mươi bốn giờ chiến đấu, đến ngày mười tám tháng chín, cứ điểm này thất thủ.",
+  "words": 17
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Pháp quyết định rút khỏi Cao Bằng, và đưa hai đạo quân ra ứng cứu.",
+  "tts": "Pháp quyết định rút khỏi Cao Bằng, và đưa hai đạo quân ra ứng cứu.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Một đạo từ Cao Bằng đi xuống, một đạo từ Thất Khê tiến lên, hẹn gặp nhau ở Đông Khê.",
+  "tts": "Một đạo từ Cao Bằng đi xuống, một đạo từ Thất Khê tiến lên, hẹn gặp nhau ở Đông Khê.",
+  "words": 20
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Đầu tháng 10, hai đạo quân ấy bị chặn đánh giữa núi rừng, và tan rã.",
+  "tts": "Đầu tháng mười, hai đạo quân ấy bị chặn đánh giữa núi rừng, và tan rã.",
+  "words": 16
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Giữa tháng 10, Pháp bỏ Lạng Sơn, rút khỏi Đường số 4.",
+  "tts": "Giữa tháng mười, Pháp bỏ Lạng Sơn, rút khỏi Đường số bốn.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến dịch phá vỡ thế bao vây Việt Bắc, khai thông biên giới Việt Trung.",
+  "tts": "Chiến dịch phá vỡ thế bao vây Việt Bắc, khai thông biên giới Việt Trung.",
+  "words": 15
+ },
+ {
+  "id": 21,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Đây là thắng lợi chiến lược của quân đội nhân dân Việt Nam.",
+  "tts": "Đây là thắng lợi chiến lược của quân đội nhân dân Việt Nam.",
+  "words": 13
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Pháp mất cả tuyến Đường số 4 chỉ trong vài tuần.",
+  "tts": "Quân Pháp mất cả tuyến Đường số bốn chỉ trong vài tuần.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Biên giới 1950, một tuyến đường bị cắt, thế trận đảo chiều.",
+  "tts": "Biên giới một nghìn chín trăm năm mươi, một tuyến đường bị cắt, thế trận đảo chiều.",
+  "words": 12
+ }
+]

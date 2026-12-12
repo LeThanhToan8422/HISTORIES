@@ -1,0 +1,162 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ ngày 28 tháng 6 đến ngày 16 tháng 9 năm 1972.",
+  "tts": "Từ ngày hai mươi tám tháng sáu đến ngày mười sáu tháng chín năm một nghìn chín trăm bảy mươi hai.",
+  "words": 12
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Suốt 81 ngày đêm, Thành cổ Quảng Trị chìm trong bom đạn.",
+  "tts": "Suốt tám mươi mốt ngày đêm, Thành cổ Quảng Trị chìm trong bom đạn.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Bên dưới là dòng sông Thạch Hãn.",
+  "tts": "Bên dưới là dòng sông Thạch Hãn.",
+  "words": 7
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là trận Thành cổ Quảng Trị.",
+  "tts": "Đây là trận Thành cổ Quảng Trị.",
+  "words": 7
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa xuân hè năm 1972, quân đội Việt Nam Dân chủ Cộng hòa mở chiến dịch lớn ở Trị Thiên.",
+  "tts": "Mùa xuân hè năm một nghìn chín trăm bảy mươi hai, quân đội Việt Nam Dân chủ Cộng hòa mở chiến dịch lớn ở Trị Thiên.",
+  "words": 20
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau đó, mỗi bên giữ một nửa tỉnh Quảng Trị.",
+  "tts": "Sau đó, mỗi bên giữ một nửa tỉnh Quảng Trị.",
+  "words": 10
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 28 tháng 6, quân Sài Gòn mở cuộc phản công để lấy lại tỉnh này.",
+  "tts": "Ngày hai mươi tám tháng sáu, quân Sài Gòn mở cuộc phản công để lấy lại tỉnh này.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 0,
+  "para_end": true,
+  "text": "Phía Sài Gòn có Sư đoàn Thủy quân lục chiến, được không quân và hải quân Mỹ yểm trợ.",
+  "tts": "Phía Sài Gòn có Sư đoàn Thủy quân lục chiến, được không quân và hải quân Mỹ yểm trợ.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 1,
+  "para_end": true,
+  "text": "Không quân Mỹ còn dùng cả máy bay B-52.",
+  "tts": "Không quân Mỹ còn dùng cả máy bay B năm mươi hai.",
+  "words": 9
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Hai phe",
+  "para": 2,
+  "para_end": true,
+  "text": "Phía ta, các đơn vị bộ đội chủ lực bám giữ Thành cổ.",
+  "tts": "Phía ta, các đơn vị bộ đội chủ lực bám giữ Thành cổ.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 0,
+  "para_end": true,
+  "text": "Bom và pháo dội xuống Thành cổ ngày đêm.",
+  "tts": "Bom và pháo dội xuống Thành cổ ngày đêm.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 1,
+  "para_end": true,
+  "text": "Sông Thạch Hãn trở thành tuyến lửa.",
+  "tts": "Sông Thạch Hãn trở thành tuyến lửa.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 4,
+  "part_title": "Diễn biến",
+  "para": 2,
+  "para_end": true,
+  "text": "Bộ đội vẫn bám trụ trong thành, giữa mưa bom bão đạn.",
+  "tts": "Bộ đội vẫn bám trụ trong thành, giữa mưa bom bão đạn.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 16 tháng 9, quân Sài Gòn tái chiếm Thành cổ.",
+  "tts": "Ngày mười sáu tháng chín, quân Sài Gòn tái chiếm Thành cổ.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Cái giá của 81 ngày đêm ấy rất nặng nề.",
+  "tts": "Cái giá của tám mươi mốt ngày đêm ấy rất nặng nề.",
+  "words": 10
+ },
+ {
+  "id": 16,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Tên Thành cổ Quảng Trị gắn liền với những ngày đó.",
+  "tts": "Tên Thành cổ Quảng Trị gắn liền với những ngày đó.",
+  "words": 11
+ }
+]

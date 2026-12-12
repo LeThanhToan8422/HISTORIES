@@ -1255,3 +1255,294 @@ SCENES_WAR.nhdd_city = function (c, p) {
   for (let i = 0; i < 7; i++) s += soldier({ x: lerp(-200 - i * 70, 120 + i * 130, adv), y: GY + 100 + (i % 2) * 40, s: 1.05, side: 'v', t, walk: adv < 0.98 ? 1 : 0.2, weapon: i % 2 ? 'sword' : 'spear', seed: i + 60, raise: adv > 0.98 && Math.sin(t * 5 + i) > 0.2 ? 1 : 0 });
   return s + vign(0.4) + labels(c, p);
 };
+
+// ============ Nhật Tảo 1861 (tiền tố nt_) ============
+// tàu buồm nhỏ kiểu lorcha của Pháp: thân gỗ sẫm, hai cột buồm lều, cờ tam tài ở đuôi. burn 0..1 lửa, sink 0..1 nghiêng chìm
+const ntShip = ({ x = 0, y = 0, s = 1, t = 0, burn = 0, sink = 0 } = {}) => {
+  const hull = `<path d="M-190 -40 Q-178 40 -110 52 H120 Q190 40 214 -52 L196 -40Z" fill="#3a2a22" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-190 -40 H196 L214 -52 H-200Z" fill="#e9e2cc" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-150 -14 H170" stroke="${ink}" stroke-width="3" opacity=".5"/>${[-120, -60, 0, 60, 120].map(px => `<circle cx="${px}" cy="-22" r="6" fill="#14100e" stroke="${ink}" stroke-width="3"/>`).join('')}`;
+  const masts = `<path d="M-70 -52 V-250 M60 -52 V-224" stroke="${ink}" stroke-width="12" stroke-linecap="round"/><path d="M-70 -52 V-250 M60 -52 V-224" stroke="${H.wood}" stroke-width="6" stroke-linecap="round"/>`;
+  const sl = (x0, top, w, h) => `<path d="M${x0} ${top} L${x0 + w} ${top + 12} L${x0 + w - 8} ${top + h} L${x0} ${top + h - 6}Z" fill="#e7dfc6" stroke="${ink}" stroke-width="4.5" stroke-linejoin="round"/>${[1, 2, 3, 4].map(i => `<path d="M${x0} ${top + (h * i) / 5} L${x0 + w - 4} ${top + (h * i) / 5 + 6}" stroke="${ink}" stroke-width="2.5" opacity=".5"/>`).join('')}${burn > 0 ? `<path d="M${x0} ${top + h * (1 - burn)} L${x0 + w} ${top + h * (1 - burn) + 12} L${x0 + w - 8} ${top + h} L${x0} ${top + h - 6}Z" fill="#1a1210" opacity=".85"/>` : ''}`;
+  const sails = sl(-66, -240, 100, 150) + sl(64, -214, 84, 124);
+  const cab = `<path d="M110 -52 V-92 H190 V-52Z" fill="#6a4a30" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M102 -92 H198 L150 -118Z" fill="#8a2b24" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/>`;
+  let fx = '';
+  if (burn > 0) { for (let i = 0; i < 6; i++) fx += flame(-130 + i * 52, -56 - (i % 3) * 56 - 50 * burn, 0.5 + 0.7 * burn, t, i); fx += smoke(-20, -220, t, 5, 0.9 + burn * 0.7); }
+  return `<g transform="translate(${x} ${y}) rotate(${sink * 14} 0 40) scale(${s})" opacity="${1 - sink * 0.15}">${masts}${sails}${cab}${hull}${fx}</g>`;
+};
+// thuyền nhỏ của nghĩa quân (nón lá, khăn rằn), hướng phải (flip = trái)
+const ntSampan = ({ x = 0, y = 0, s = 1, t = 0, flip = false, seed = 0, op = 1, fire = 0 } = {}) => `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})" opacity="${op}"><path d="M-80 -14 Q-74 18 -40 22 H40 Q76 18 96 -22 L80 -14Z" fill="${H.wood}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-80 -14 H80 L96 -22 H-86Z" fill="#a9772f" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>${[-30, 20].map((px, i) => cgMan({ x: px, y: -14, s: 1.0, kind: 'vn', t, seed: seed + i, aim: 0 })).join('')}${fire > 0 ? flame(60, -22, 0.5 * fire, t, seed) : ''}</g>`;
+// ph: 0–1.2 hai thuyền nghĩa quân áp sát tàu; 1.2–2.6 xông lên boong, đánh giáp lá cà; 2.6–4 tàu bốc cháy; 4+ tàu cháy rực, nghiêng dần
+SCENES_WAR.nt_river = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), WY = 560;
+  let s = sky('sknt', '#7fa6a8', '#efd9a0', 0, WY) + `<circle cx="820" cy="170" r="58" fill="#fff3c8" opacity=".75"/>` + cloud(240, 120, 1.1, '#8aa9aa', 0.7) + hills(WY - 30, '#3f6a4a', 36, 5);
+  // sông
+  s += `<defs><linearGradient id="ntw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f7f8a"/><stop offset="1" stop-color="#16394a"/></linearGradient></defs><rect y="${WY}" width="1080" height="${1000 - WY}" fill="url(#ntw)"/><path d="M0 ${WY} H1080" stroke="${ink}" stroke-width="5"/>`;
+  for (let i = 0; i < 7; i++) s += `<path d="M${(i * 173 + t * 14) % 1200 - 60} ${WY + 60 + i * 56} q30 -10 60 0 t60 0" fill="none" stroke="#9fd0d4" stroke-width="4" opacity=".4" stroke-linecap="round"/>`;
+  // bờ dừa nước hai bên
+  s += `<path d="M-20 ${WY + 8} Q140 ${WY - 20} 260 ${WY + 10} V${WY + 40} H-20Z" fill="#35553a" stroke="${ink}" stroke-width="5"/><path d="M820 ${WY + 10} Q960 ${WY - 24} 1100 ${WY + 4} V${WY + 44} H820Z" fill="#35553a" stroke="${ink}" stroke-width="5"/>`;
+  for (const [x, k] of [[60, 1.1], [170, 0.8], [900, 0.9], [1010, 1.15]]) s += tree(x, WY + 24, k, 'palm');
+  const burn = clamp((f - 2.6) / 1.6), sink = clamp((f - 4.2) / 1.4);
+  const SX = 540, SY = WY + 130;
+  s += ntShip({ x: SX, y: SY, s: 1.5, t, burn, sink });
+  s += cgTri(SX + 190 * 1.5 - 20, SY - 56 * 1.5 + 6, t, { w: 90, h: 58, pole: 150, op: 1 - burn * 0.6 });
+  // thuyền nghĩa quân áp sát
+  const ap = eio(clamp(f / 1.2));
+  s += ntSampan({ x: lerp(-150, 250, ap), y: SY + 118 + Math.sin(t * 2) * 3, s: 1.6, t, seed: 1 });
+  s += ntSampan({ x: lerp(1230, 830, ap), y: SY + 130 + Math.sin(t * 2 + 1) * 3, s: 1.6, t, flip: true, seed: 4 });
+  // trận giáp lá cà trên boong (nghĩa quân nón chóp, thủy thủ mũ thủy thủ)
+  const bd = clamp((f - 1.2) / 0.5), fall = clamp((f - 2.0) / 1.0);
+  if (bd > 0 && burn < 0.95) {
+    for (let i = 0; i < 4; i++) { const x = SX - 190 + i * 120, y = SY - 56 * 1.5 + 6 + (i % 2) * 10; s += cgMan({ x, y, s: 1.5, kind: 'fr', t, aim: 0.5, flip: i % 2 === 0, seed: i + 7, fall: (i === 1 || i === 3) ? fall : 0, op: 1 - burn * 0.6 }); }
+    for (let i = 0; i < 4; i++) { const x = SX - 150 + i * 105, y = SY - 56 * 1.5 + 18 - (i % 2) * 8 + (1 - bd) * 40; s += cgMan({ x, y, s: 1.5, kind: 'vn', t, aim: 0.8, flip: i % 2 === 1, seed: i + 11, op: bd * (1 - burn * 0.5) }); }
+  }
+  return s + vign(0.5) + labels(c, p);
+};
+
+// ============ Biên giới 1950 (tiền tố bg_) ============
+const BG_PT = { CB: [200, 270], DK: [420, 420], TK: [610, 600], LS: [820, 840] };
+const bgTerrain = (t, d = 0) => sky('skbg', '#4b6b6a', '#d9cfa0', 0, 1000) + [[140, 120, 1.6], [420, 90, 1.2], [760, 130, 1.5], [940, 300, 1.2], [90, 560, 1.3], [300, 760, 1.4], [980, 620, 1.3]].map(([x, y, k], i) => `<path d="M${x - 90 * k} ${y + 90 * k} L${x - 20 * k} ${y - 40 * k} L${x + 10 * k} ${y - 10 * k} L${x + 44 * k} ${y - 60 * k} L${x + 100 * k} ${y + 90 * k}Z" fill="${i % 2 ? '#3f5a48' : '#4a6a52'}" stroke="${ink}" stroke-width="5" stroke-linejoin="round" opacity=".85"/>`).join('');
+// bản đồ Đường số 4. ph: 0–1 đường hiện ra; 1–2.4 các cứ điểm Pháp (Cao Bằng, Đông Khê, Thất Khê, Lạng Sơn); 2.5–3.4 mũi tiến công vào Đông Khê, 3.4 Đông Khê đổi chủ; 4–5.6 hai đạo quân Pháp ra ứng cứu, gặp nhau; 5.6–6.4 bị chặn đánh (dấu X); 6.8+ các cứ điểm còn lại bỏ trống, đường đổi màu
+SCENES_WAR.bg_road = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0);
+  let s = bgTerrain(t);
+  const pts = ['CB', 'DK', 'TK', 'LS'].map(k => BG_PT[k]);
+  const road = pts.map((q, i) => `${i ? 'L' : 'M'}${q[0]} ${q[1]}`).join(' ');
+  const cut = clamp((f - 6.8) / 1.2);
+  const rl = clamp(f / 1.0);
+  s += `<path d="${road}" fill="none" stroke="${ink}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="${1400 * (1 - rl)}"/><path d="${road}" fill="none" stroke="${cut > 0.5 ? '#c8312b' : '#e6d6a0'}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="${1400 * (1 - rl)}"/>`;
+  s += TX(260, 600, 'ĐƯỜNG SỐ 4', { size: 38, fill: H.gold, sw: 9 });
+  const take = { CB: 6.0, DK: 3.4, TK: 6.8, LS: 7.4 }, nm = { CB: 'CAO BẰNG', DK: 'ĐÔNG KHÊ', TK: 'THẤT KHÊ', LS: 'LẠNG SƠN' }, ap = { CB: 1.0, DK: 1.4, TK: 1.8, LS: 2.2 };
+  for (const k of ['CB', 'DK', 'TK', 'LS']) {
+    const u = clamp((f - ap[k]) / 0.5); if (u <= 0) continue;
+    const tk = f >= take[k] ? 1 : 0, [x, y] = BG_PT[k];
+    s += `<g opacity="${u}">${dbpFort(x, y, t + k.length, tk, null, 2.0)}${TX(x + (k === 'LS' ? -110 : 110), y + 10, nm[k], { size: 30, fill: C.ivory, sw: 9 })}</g>`;
+  }
+  // mũi tiến công của quân ta vào Đông Khê
+  const at = clamp((f - 2.5) / 0.9);
+  if (at > 0 && at < 1) { const [x, y] = BG_PT.DK; s += `<path d="M${x + 280} ${y - 80} Q${x + 150} ${y - 50} ${x + 60} ${y - 6}" fill="none" stroke="${ink}" stroke-width="22" stroke-linecap="round"/><path d="M${x + 280} ${y - 80} Q${x + 150} ${y - 50} ${x + 60} ${y - 6}" fill="none" stroke="#d4202b" stroke-width="12" stroke-linecap="round" stroke-dasharray="${300 * at} 400"/>`; }
+  // hai đạo quân Pháp: từ Cao Bằng đi xuống, từ Thất Khê đi lên, gặp nhau gần Đông Khê rồi tan
+  const mv = eio(clamp((f - 4.0) / 1.6)), boom = clamp((f - 5.6) / 0.8);
+  if (f > 4.0) {
+    const A = [lerp(200, 370, mv), lerp(270, 390, mv)], B = [lerp(610, 470, mv), lerp(600, 450, mv)];
+    for (const [q, col] of [[A, 0], [B, 1]]) for (let i = 0; i < 5; i++) s += `<circle cx="${q[0] + (i - 2) * 14 * (col ? 1 : -1)}" cy="${q[1] + (i - 2) * 12}" r="${9 * (1 - boom * 0.8)}" fill="#4a6a98" stroke="${ink}" stroke-width="4" opacity="${1 - boom * 0.6}"/>`;
+    if (boom > 0) for (const q of [[A[0], A[1]], [B[0], B[1]]]) s += `<path d="M${q[0] - 28} ${q[1] - 28} L${q[0] + 28} ${q[1] + 28} M${q[0] + 28} ${q[1] - 28} L${q[0] - 28} ${q[1] + 28}" stroke="${ink}" stroke-width="16" stroke-linecap="round"/><path d="M${q[0] - 28} ${q[1] - 28} L${q[0] + 28} ${q[1] + 28} M${q[0] + 28} ${q[1] - 28} L${q[0] - 28} ${q[1] + 28}" stroke="#d4202b" stroke-width="8" stroke-linecap="round"/>`;
+  }
+  return s + vign(0.5) + labels(c, p);
+};
+// cứ điểm trên đồi (Đông Khê). ph: 0 đồi núi, cứ điểm Pháp; 0.5–2 bộ đội tiến lên; 2–3 pháo/đạn nổ; 3.2+ cờ đỏ sao vàng thay cờ tam tài
+SCENES_WAR.bg_hill = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), GY = 780;
+  let s = sky('skbh', '#2a3250', '#c98a58', 0, 620) + hills(560, '#2f4a3c', 70, 3) + hills(640, '#233a30', 50, 6);
+  s += `<rect y="${GY - 120}" width="1080" height="${1000 - GY + 120}" fill="#5a4a30"/><path d="M0 ${GY - 120} Q300 ${GY - 160} 540 ${GY - 130} T1080 ${GY - 140}" fill="none" stroke="${ink}" stroke-width="5"/>`;
+  // cứ điểm: tường đất + lô cốt + cờ
+  const taken = f > 3.2;
+  s += `<path d="M300 ${GY - 120} L340 ${GY - 250} H740 L780 ${GY - 120}Z" fill="#6a5a3a" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/>`;
+  s += `<rect x="420" y="${GY - 330}" width="240" height="90" fill="#7a6a48" stroke="${ink}" stroke-width="6"/><rect x="450" y="${GY - 300}" width="180" height="22" fill="#1a1510" stroke="${ink}" stroke-width="4"/>`;
+  s += taken ? dbpFlag(540, GY - 400, t, { w: 140, h: 90, pole: 150 }) : dbpFlag(540, GY - 400, t, { w: 140, h: 90, pole: 150, bands: DBP_FR });
+  for (let i = 0; i < 8; i++) s += `<path d="M${200 + i * 90} ${GY - 40 + (i % 2) * 40} h40" stroke="#3a2a14" stroke-width="5" opacity=".5"/>`;
+  // bộ đội tiến lên
+  const adv = clamp((f - 0.4) / 1.8);
+  if (adv > 0) for (let i = 0; i < 7; i++) s += dbpTroop({ x: 90 + i * 150 + (1 - eio(adv)) * (i % 2 ? -140 : 140) * 0 + eio(adv) * (i < 4 ? 190 : -120), y: GY + 20 + (i % 3) * 36, s: 1.7, t, walk: adv < 1 ? 1 : 0, seed: i, flip: i >= 4, lean: -4, raise: taken && i % 2 ? 1 : 0, op: clamp(adv * 3) });
+  // nổ
+  if (f > 2 && f < 3.4) for (let i = 0; i < 5; i++) { const u = (f * 2 + i * 0.37) % 1, bx = 360 + i * 90; s += `<circle cx="${bx}" cy="${GY - 200 - 20 * Math.sin(i)}" r="${20 + u * 60}" fill="${i % 2 ? H.fire2 : H.fire}" stroke="${ink}" stroke-width="5" opacity="${1 - u}"/>`; }
+  return s + vign(0.5) + labels(c, p);
+};
+
+// ============ Hà Nội 1972 (tiền tố hn_) ============
+const hnB52 = ({ x = 0, y = 0, s = 1, hit = 0, t = 0, op = 1 } = {}) => `<g transform="translate(${x} ${y}) rotate(${hit * 38}) scale(${s})" opacity="${op}"><path d="M-170 -4 L-20 -14 L-8 -44 L10 -44 L14 -14 L150 -4 L150 8 L14 6 L-20 6 Z" fill="#2a2e38" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-30 -10 L-170 -28 L-176 -18 L-30 4Z M30 -10 L170 -28 L176 -18 L30 4Z" fill="#3a404c" stroke="${ink}" stroke-width="4" stroke-linejoin="round" opacity="0"/><path d="M-12 -4 L-150 -52 L-160 -40 L-12 14Z M18 -4 L156 -52 L166 -40 L18 14Z" fill="#3a404c" stroke="${ink}" stroke-width="5" stroke-linejoin="round" transform="translate(-3 0)"/>${[-100, -76, 70, 94].map(px => `<rect x="${px}" y="${-24 + Math.abs(px) * 0.28 - 20}" width="18" height="10" rx="4" fill="#1a1c24" stroke="${ink}" stroke-width="3"/>`).join('')}<path d="M138 -6 L170 -52 L160 -56 L130 -8Z" fill="#3a404c" stroke="${ink}" stroke-width="4"/>${hit > 0 ? flame(-20, -10, 0.9 * hit, t, 3) + flame(40, -6, 0.7 * hit, t, 5) + smoke(-20, -20, t, 4, 0.9) : ''}</g>`;
+const hnSam = ({ x = 0, y = 0, k = 0, t = 0 } = {}) => {
+  const len = 360 * clamp(k), tx = x + len * 0.12, ty = y - len;
+  const trail = k > 0 ? `<path d="M${x} ${y} L${tx} ${ty}" stroke="#fff6d0" stroke-width="12" stroke-linecap="round" opacity="${0.8 * (1 - clamp((k - 0.8) / 0.4))}"/><path d="M${x} ${y} L${tx} ${ty}" stroke="${H.fire2}" stroke-width="5" stroke-linecap="round"/><circle cx="${tx}" cy="${ty}" r="9" fill="${H.fire}" stroke="${ink}" stroke-width="3"/>` : '';
+  return `${trail}<g transform="translate(${x} ${y})"><rect x="-30" y="-8" width="60" height="22" fill="#4a5232" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-6 -8 L${k > 0.02 ? 8 : 34} ${k > 0.02 ? -40 : -54}" stroke="${ink}" stroke-width="12" stroke-linecap="round"/><path d="M-6 -8 L${k > 0.02 ? 8 : 34} ${k > 0.02 ? -40 : -54}" stroke="#d9d9de" stroke-width="6" stroke-linecap="round"/></g>`;
+};
+// ph: 0 các tốp B-52 bay tới, đèn pha quét; 1.5–3 tên lửa SA-2 phóng lên; 3–4 B-52 trúng đạn, rơi; 4–5.5 bom rơi, thành phố cháy; 5.5+ rạng đông, thành phố còn đứng vững
+SCENES_WAR.hn_sky = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), GY = 780;
+  const dawn = clamp((f - 5.5) / 1.2);
+  let s = sky('skhn', lerp(0, 1, 0) ? '#000' : '#0b1030', dawn > 0 ? '#e8a46a' : '#1b2450', 0, 800) + (dawn < 1 ? `<g opacity="${1 - dawn}">${Array.from({ length: 60 }, (_, i) => `<circle cx="${(i * 173) % 1080}" cy="${(i * 79) % 560}" r="${1 + (i % 3) * 0.7}" fill="#fff" opacity="${0.35 + 0.4 * Math.abs(Math.sin(t + i))}"/>`).join('')}</g>` : '');
+  // đèn pha
+  if (dawn < 0.8) for (let i = 0; i < 4; i++) { const bx = 160 + i * 250, a = Math.sin(t * 0.8 + i * 1.7) * 0.28 + (i % 2 ? 0.12 : -0.12); s += `<path d="M${bx} ${GY} L${bx + Math.tan(a) * 800 - 50} 0 L${bx + Math.tan(a) * 800 + 50} 0Z" fill="#dfe8ff" opacity="${0.12 * (1 - dawn)}"/>`; }
+  // thành phố: mái nhà, tháp
+  s += `<rect y="${GY}" width="1080" height="${1000 - GY}" fill="#0f1220" stroke="${ink}" stroke-width="5"/>`;
+  for (let i = 0; i < 14; i++) { const x = i * 80 + 10, h = 50 + (i * 37) % 70; s += `<rect x="${x}" y="${GY - h}" width="66" height="${h}" fill="#1a1e33" stroke="${ink}" stroke-width="4"/><path d="M${x - 6} ${GY - h} L${x + 33} ${GY - h - 26} L${x + 72} ${GY - h}Z" fill="#2a1f2a" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>`; }
+  const hits = clamp((f - 4) / 1.2);
+  if (hits > 0) for (let i = 0; i < 5; i++) s += flame(90 + i * 220, GY - 20, (0.5 + 0.7 * hits) * (1 - dawn * 0.8), t, i) + (dawn > 0 ? '' : '');
+  // B-52 theo tốp
+  const fly = clamp(f / 2.2);
+  const fall = clamp((f - 3) / 1.4);
+  for (let i = 0; i < 3; i++) {
+    const bx = lerp(-260 - i * 230, 300 + i * 260, eio(fly)) + (f > 2.2 ? (f - 2.2) * 24 : 0), by = 200 + i * 90 + (i === 1 ? fall * 380 : 0), hit = i === 1 ? clamp((f - 3) / 0.4) : 0;
+    s += hnB52({ x: bx, y: by + Math.sin(t * 1.5 + i) * 4, s: 1.1 - i * 0.12, hit, t, op: i === 1 && fall > 0.95 ? 0 : 1 });
+  }
+  // tên lửa SA-2 từ bệ phóng
+  for (let i = 0; i < 3; i++) { const k = (f - 1.5 - i * 0.35) / 1.3; s += hnSam({ x: 220 + i * 280, y: GY - 6, k: k < 0 ? 0 : Math.min(k, 1.3), t }); }
+  // vụ nổ trúng B-52
+  if (f > 2.9 && f < 3.9) { const u = (f - 2.9) / 1.0; s += `<circle cx="${lerp(300, 420, u) + 260}" cy="${290}" r="${30 + u * 90}" fill="${H.fire2}" stroke="${H.fire}" stroke-width="9" opacity="${1 - u}"/>`; }
+  return s + vign(0.55) + labels(c, p);
+};
+
+// ============ Sài Gòn 1975 (tiền tố hcm_) ============
+// bản đồ: năm cánh quân hội tụ vào Sài Gòn. ph: 0–1 thành phố + vòng cứ điểm; 1–3.2 năm mũi tên tiến vào lần lượt; 3.4+ thành phố đổi màu, cờ đỏ sao vàng
+SCENES_WAR.hcm_map = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), CX = 540, CY = 600;
+  let s = sky('skhc', '#2a3a4a', '#9bb08a', 0, 1000);
+  s += `<path d="M0 760 Q200 700 330 760 T620 740 T1080 780 V1000 H0Z" fill="#4a7a8a" opacity=".6"/>`;
+  for (let i = 0; i < 8; i++) s += `<path d="M${40 + i * 140} ${340 + (i % 3) * 120} q30 -30 60 0 q30 30 60 0" fill="none" stroke="#3f5a48" stroke-width="5" opacity=".5"/>`;
+  const taken = clamp((f - 3.4) / 0.6);
+  // vòng cứ điểm vòng ngoài
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2, x = CX + Math.cos(a) * 230, y = CY + Math.sin(a) * 200; s += dbpFort(x, y, t + i, f > 2.6 + (i % 5) * 0.12 ? 1 : 0, null, 0.9); }
+  // thành phố
+  s += `<circle cx="${CX}" cy="${CY}" r="${110 + Math.sin(t * 2) * 3}" fill="${taken > 0.5 ? '#7a2a28' : '#3a4a68'}" stroke="${ink}" stroke-width="7"/><circle cx="${CX}" cy="${CY}" r="70" fill="none" stroke="${ink}" stroke-width="4" opacity=".4"/>`;
+  s += TX(CX, CY + 14, 'SÀI GÒN', { size: 42, fill: C.ivory, sw: 10 });
+  if (taken > 0) s += dbpFlag(CX - 6, CY - 120, t, { w: 110, h: 70, pole: 150, op: taken });
+  // năm mũi tiến công
+  const SRC = [[100, 300], [540, 180], [960, 300], [990, 760], [100, 780]];
+  SRC.forEach(([x, y], i) => {
+    const u = clamp((f - 1.0 - i * 0.4) / 1.0); if (u <= 0) return;
+    const ang = Math.atan2(CY - y, CX - x), ex = CX - Math.cos(ang) * 125, ey = CY - Math.sin(ang) * 125, px = lerp(x, ex, u), py = lerp(y, ey, u);
+    s += `<path d="M${x} ${y} L${px} ${py}" stroke="${ink}" stroke-width="30" stroke-linecap="round"/><path d="M${x} ${y} L${px} ${py}" stroke="#d4202b" stroke-width="18" stroke-linecap="round"/><g transform="translate(${px} ${py}) rotate(${ang * 180 / Math.PI})"><path d="M0 -30 L44 0 L0 30Z" fill="#d4202b" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/></g>`;
+  });
+  return s + vign(0.5) + labels(c, p);
+};
+// Dinh Độc Lập: cổng sắt, xe tăng húc đổ cổng (ph 0.8–2), cờ lên nóc dinh (ph 3+)
+SCENES_WAR.hcm_gate = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), GY = 760;
+  let s = sky('skhg', '#5a7a98', '#f0d9a8', 0, 620) + `<circle cx="780" cy="170" r="60" fill="#fff3c8" opacity=".8"/>` + cloud(240, 130, 1.1, '#9ab0c0', 0.7);
+  for (const x of [80, 1000]) s += tree(x, GY - 40, 1.1, 'palm');
+  s += `<rect y="${GY}" width="1080" height="240" fill="#8a8a7a" stroke="${ink}" stroke-width="5"/><path d="M0 ${GY + 60} H1080" stroke="#6a6a5a" stroke-width="3" opacity=".6"/>`;
+  // dinh
+  s += `<rect x="200" y="${GY - 330}" width="680" height="330" fill="#e8e0cc" stroke="${ink}" stroke-width="7"/><rect x="240" y="${GY - 390}" width="600" height="64" fill="#d9d0b8" stroke="${ink}" stroke-width="6"/><rect x="320" y="${GY - 440}" width="440" height="54" fill="#d9d0b8" stroke="${ink}" stroke-width="6"/>`;
+  for (let i = 0; i < 9; i++) s += `<rect x="${230 + i * 72}" y="${GY - 300}" width="40" height="290" fill="#cfc6ae" stroke="${ink}" stroke-width="4"/>`;
+  s += `<rect x="460" y="${GY - 190}" width="160" height="190" fill="#3a2a22" stroke="${ink}" stroke-width="5"/>`;
+  const fl = clamp((f - 3) / 0.8);
+  s += dbpFlag(540, GY - 440, t, { w: 150, h: 96, pole: 190 + (1 - fl) * 130, op: clamp(fl * 3) });
+  // cổng sắt
+  const crash = clamp((f - 1.4) / 0.6);
+  s += `<g transform="translate(${420 - crash * 60} ${GY}) rotate(${-crash * 26})" opacity="${1 - crash * 0.2}"><rect x="0" y="-170" width="120" height="170" fill="none" stroke="${ink}" stroke-width="12"/>${[20, 50, 80].map(x => `<path d="M${x} -170 V0" stroke="${ink}" stroke-width="8"/>`).join('')}</g><g transform="translate(${540 + crash * 60} ${GY}) rotate(${crash * 26})" opacity="${1 - crash * 0.2}"><rect x="0" y="-170" width="120" height="170" fill="none" stroke="${ink}" stroke-width="12"/>${[20, 50, 80].map(x => `<path d="M${x} -170 V0" stroke="${ink}" stroke-width="8"/>`).join('')}</g>`;
+  // xe tăng (từ trái, dừng sau khi húc)
+  const mv = eio(clamp((f - 0.2) / 1.6)), tx = lerp(-260, 420, mv) + (f > 2 ? (f - 2) * 16 : 0), ty = GY + 90;
+  s += `<g transform="translate(${tx} ${ty}) scale(1.5)"><path d="M-120 -8 H120 L108 -52 H-100Z" fill="#5a6a44" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><rect x="-130" y="-8" width="260" height="36" rx="18" fill="#2a2a24" stroke="${ink}" stroke-width="6"/>${[-90, -45, 0, 45, 90].map(x => `<circle cx="${x}" cy="10" r="13" fill="#4a4a3a" stroke="${ink}" stroke-width="4"/>`).join('')}<path d="M-50 -52 H60 L44 -96 H-34Z" fill="#6a7a50" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M50 -74 H190" stroke="${ink}" stroke-width="18" stroke-linecap="round"/><path d="M50 -74 H190" stroke="#5a6a44" stroke-width="9" stroke-linecap="round"/>${dbpStar(0, -72, 17, '#ffde3a', 3)}</g>`;
+  if (f > 1.4 && f < 2.6) for (let i = 0; i < 6; i++) { const u = ((f - 1.4) * 1.2 + i * 0.17) % 1; s += `<circle cx="${440 + i * 40}" cy="${GY - 20 - u * 80}" r="${14 + u * 34}" fill="#d8d0c0" opacity="${0.6 * (1 - u)}"/>`; }
+  return s + vign(0.45) + labels(c, p);
+};
+
+// ============ Việt Bắc 1947 (tiền tố vb_) ============
+const vbChute = (x, y, s = 1, t = 0, seed = 0) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-60 0 Q-60 -70 0 -76 Q60 -70 60 0 Q30 -12 0 0 Q-30 -12 -60 0Z" fill="#f4f1e8" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-60 0 L-6 70 M60 0 L6 70 M0 0 L0 70" stroke="${ink}" stroke-width="3"/><g transform="translate(0 70) rotate(${Math.sin(t * 2 + seed) * 6})"><circle cx="0" cy="-8" r="10" fill="#fff" stroke="${ink}" stroke-width="4"/><path d="M-10 0 Q0 -4 10 0 L8 30 H-8Z" fill="#6a7a50" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/></g></g>`;
+// núi rừng Việt Bắc, lính dù rơi xuống (ph 0–2.5), rồi thị xã Bắc Kạn nhỏ phía dưới
+SCENES_WAR.vb_drop = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), GY = 800;
+  let s = sky('skvb', '#6a8aa0', '#e6d9a8', 0, 700) + cloud(200, 130, 1.1, '#b8c8d0', 0.8) + cloud(820, 220, 0.9, '#b8c8d0', 0.7);
+  s += hills(560, '#3f6a4a', 100, 2) + hills(640, '#2f5a3a', 80, 5) + hills(720, '#244a30', 50, 9);
+  s += `<rect y="${GY}" width="1080" height="240" fill="#3a5a30" stroke="${ink}" stroke-width="5"/>`;
+  for (const [x, k] of [[90, 1.0], [220, 0.8], [880, 0.9], [1000, 1.1]]) s += tree(x, GY + 20, k, 'bamboo');
+  // thị xã: vài mái nhà
+  for (let i = 0; i < 5; i++) s += `<g transform="translate(${400 + i * 70} ${GY + 20})"><rect x="-28" y="-40" width="56" height="40" fill="#cdb67f" stroke="${ink}" stroke-width="4"/><path d="M-36 -40 L0 -66 L36 -40Z" fill="#8a3a2a" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/></g>`;
+  for (let i = 0; i < 9; i++) { const u = clamp((f - i * 0.2) / 2.2), x = 120 + i * 110 + Math.sin(i * 2) * 30; if (u <= 0) continue; s += vbChute(x, lerp(-120, 520 + (i % 3) * 50, eio(u)), 0.9 + (i % 3) * 0.1, t, i); }
+  return s + vign(0.45) + labels(c, p);
+};
+// bản đồ gọng kìm ba mũi. ph: 0–1 địa danh; 1–2.2 mũi dù xuống Bắc Kạn; 2.4–4 mũi Đường số 4 (Lạng Sơn → Cao Bằng → Bắc Kạn); 4.2–5.6 mũi đường sông (Hà Nội → Tuyên Quang); 6+ các mũi khựng lại (X), thị xã Bắc Kạn nguyên vẹn cờ ta
+SCENES_WAR.vb_map = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0);
+  const PT = { BK: [500, 470], CB: [560, 190], LS: [850, 330], TQ: [250, 560], HN: [520, 860] };
+  let s = bgTerrain(t);
+  s += `<ellipse cx="480" cy="440" rx="330" ry="260" fill="#2a6a3a" opacity=".22" stroke="#7fd08a" stroke-width="4" stroke-dasharray="14 10"/>` + TX(480, 220, 'VIỆT BẮC', { size: 40, fill: '#bff0c0', sw: 9, op: 0.9 });
+  const lines = (pts, col, u) => { let d = pts.map((q, i) => `${i ? 'L' : 'M'}${q[0]} ${q[1]}`).join(' '); return `<path d="${d}" fill="none" stroke="${ink}" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1600" stroke-dashoffset="${1600 * (1 - clamp(u))}"/><path d="${d}" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1600" stroke-dashoffset="${1600 * (1 - clamp(u))}"/>`; };
+  s += lines([PT.LS, PT.CB, PT.BK], '#4a6a98', (f - 2.4) / 1.6) + lines([PT.HN, PT.TQ, PT.BK], '#4a6a98', (f - 4.2) / 1.4);
+  const du = clamp((f - 1) / 1.1);
+  if (du > 0) s += vbChute(PT.BK[0] + 30, lerp(-60, PT.BK[1] - 150, eio(du)), 0.8, t, 1);
+  const stop = clamp((f - 6) / 0.6);
+  for (const k of ['CB', 'LS', 'TQ', 'HN', 'BK']) {
+    const [x, y] = PT[k], nm = { CB: 'CAO BẰNG', LS: 'LẠNG SƠN', TQ: 'TUYÊN QUANG', HN: 'HÀ NỘI', BK: 'BẮC KẠN' }[k];
+    s += `<g opacity="${clamp(f / 0.6)}"><circle cx="${x}" cy="${y}" r="20" fill="${k === 'HN' || k === 'LS' ? '#4a6a98' : '#c8312b'}" stroke="${ink}" stroke-width="6"/>${TX(x + (k === 'TQ' ? -110 : 100), y + 10, nm, { size: 30, fill: C.ivory, sw: 9 })}</g>`;
+  }
+  if (stop > 0) for (const q of [[PT.BK[0] + 130, PT.BK[1] - 40], [PT.TQ[0] + 80, PT.TQ[1] - 40]]) s += `<path d="M${q[0] - 26} ${q[1] - 26} L${q[0] + 26} ${q[1] + 26} M${q[0] + 26} ${q[1] - 26} L${q[0] - 26} ${q[1] + 26}" stroke="${ink}" stroke-width="18" stroke-linecap="round" opacity="${stop}"/><path d="M${q[0] - 26} ${q[1] - 26} L${q[0] + 26} ${q[1] + 26} M${q[0] + 26} ${q[1] - 26} L${q[0] - 26} ${q[1] + 26}" stroke="#d4202b" stroke-width="9" stroke-linecap="round" opacity="${stop}"/>`;
+  return s + vign(0.5) + labels(c, p);
+};
+
+// ============ Bà Triệu 248 (tiền tố bt_) ============
+const btMan = (x, y, s, kind, t, seed, o = {}) => cgMan({ x, y, s, kind, t, seed, walk: o.walk ?? 0.5, flip: !!o.flip, fall: o.fall || 0, op: o.op ?? 1, aim: o.aim || 0 });
+// rừng Cửu Chân lúc bình minh; ph 0–1 nghĩa quân + voi tiến vào; 1–2.6 quân Ngô kéo tới; 2.6–4 giao tranh; 4+ cờ nghĩa quân nghiêng, tối dần
+SCENES_WAR.bt_field = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), GY = 800;
+  let s = sky('skbt', '#6a5a88', '#f2c88a', 0, 700) + `<circle cx="760" cy="230" r="70" fill="#fff0c0" opacity=".85"/>` + cloud(220, 150, 1.0, '#e8c8a8', 0.7);
+  s += hills(560, '#3a5a44', 110, 3) + hills(650, '#2c4a38', 80, 7);
+  s += `<rect y="${GY}" width="1080" height="240" fill="#4a6a34" stroke="${ink}" stroke-width="5"/>`;
+  for (const [x, k] of [[60, 1.1], [200, 0.8], [900, 0.9], [1020, 1.2]]) s += tree(x, GY + 24, k, 'palm');
+  const mv = eio(clamp(f / 1.2)), ex = lerp(-240, 330, mv), clash = clamp((f - 2.6) / 0.8), fall = clamp((f - 4) / 1.0);
+  const ux = lerp(1320, 800 - clash * 60, eio(clamp((f - 1) / 1.6)));
+  for (let i = 0; i < 4; i++) s += btMan(ex - 150 - i * 62, GY + 30 + (i % 2) * 14, 1.5, 'vn', t, i, { walk: f < 1.3 ? 0.6 : 0.1, op: 1 - fall * 0.5 });
+  s += nhddElephant({ x: ex, y: GY + 60, s: 1.15, t, seed: 1, run: f < 1.3 ? 1 : 0.25, op: 1 - fall * 0.3 });
+  for (let i = 0; i < 5; i++) s += btMan(ux + i * 64, GY + 34 + (i % 2) * 14, 1.6, 'cd', t, i + 7, { flip: true, walk: f < 2.6 ? 0.6 : 0.1, aim: clash });
+  s += dbpFlag(ux + 180, GY - 130, t, { w: 120, h: 76, pole: 200, bands: [[0, 1, '#2a2a46']], star: false });
+  if (f > 2.6 && f < 4.2) for (let i = 0; i < 7; i++) { const u = ((f - 2.6) * 1.4 + i * 0.15) % 1; s += `<circle cx="${560 + Math.sin(i * 3) * 50}" cy="${GY - 10 - u * 40}" r="${12 + u * 30}" fill="#d8cfb4" opacity="${0.55 * (1 - u)}"/>`; }
+  if (fall > 0) s += `<rect width="1080" height="1000" fill="#0a0814" opacity="${0.4 * fall}"/>`;
+  return s + vign(0.5) + labels(c, p);
+};
+
+// ============ Dạ Trạch (tiền tố dt_) ============
+const dtCanoe = (x, y, s, t, seed, flip = false) => `<g transform="translate(${x} ${y + Math.sin(t * 2 + seed) * 3}) scale(${flip ? -s : s} ${s})"><path d="M-70 -6 Q-60 18 -30 20 H34 Q66 18 80 -14 L60 -8Z" fill="#7a5a32" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M60 -8 L80 -14" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>${cgMan({ x: 0, y: -4, s: 0.95, kind: 'vn', t, seed, aim: 0 })}<path d="M20 -30 L58 24" stroke="${ink}" stroke-width="5" stroke-linecap="round"/></g>`;
+// đầm lầy; f: 0–1 ban ngày yên ắng, 1–2.5 chuyển đêm, 2.5+ thuyền độc mộc ra đánh doanh trại bên phải, cháy lều (4+)
+SCENES_WAR.dt_marsh = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), WY = 640;
+  const n = clamp((f - 0.8) / 1.2), atk = clamp((f - 2.4) / 1.6), burn = clamp((f - 3.6) / 0.8);
+  let s = sky('skdt1', '#8ab0c0', '#e8dcb0', 0, 700) + `<g opacity="${n}">${sky('skdt2', '#0a1030', '#2a3a58', 0, 700)}${nhddStars(t, 40)}<circle cx="820" cy="150" r="44" fill="#f4f0d0" opacity=".9"/></g>`;
+  s += hills(520, n > 0.5 ? '#1c2c30' : '#4a6a52', 70, 4);
+  s += `<rect y="${WY}" width="1080" height="400" fill="${n > 0.5 ? '#16263a' : '#3a6a78'}" stroke="${ink}" stroke-width="5"/>`;
+  for (let i = 0; i < 14; i++) { const x = 40 + i * 78; s += `<path d="M${x} ${WY + 120 + (i % 4) * 70} q-6 -70 4 -110 M${x + 10} ${WY + 120 + (i % 4) * 70} q8 -60 -2 -90" stroke="#3a5a2a" stroke-width="5" fill="none" stroke-linecap="round"/>`; }
+  // nền đất cao giữa đầm (bên trái): lều ẩn dưới cây, không khói ban ngày
+  s += `<path d="M30 ${WY + 20} Q200 ${WY - 70} 420 ${WY + 20} Z" fill="#4a3a22" stroke="${ink}" stroke-width="6"/>` + tree(120, WY + 6, 1.1, 'bamboo') + tree(330, WY + 6, 0.9, 'bamboo');
+  if (n > 0.6) s += `<circle cx="220" cy="${WY - 18}" r="${20 + Math.sin(t * 6) * 3}" fill="${H.fire2}" opacity="${0.4 * n}"/>`;
+  // doanh trại bên phải
+  for (let i = 0; i < 3; i++) { const x = 700 + i * 120, y = WY - 10 + (i % 2) * 20; s += `<g transform="translate(${x} ${y})"><path d="M-50 0 L0 -70 L50 0Z" fill="#cdbf9a" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M0 -70 V-110" stroke="${ink}" stroke-width="5"/><path d="M0 -108 L34 -98 L0 -86Z" fill="#2a2a46" stroke="${ink}" stroke-width="3"/>${burn > 0 ? flame(0, -30, 1.1 * burn, t, i + 3) + smoke(0, -60, t + i, 4, 1.2) : ''}</g>`; }
+  s += `<rect x="620" y="${WY - 8}" width="460" height="30" fill="#4a4a34" stroke="${ink}" stroke-width="5"/>`;
+  for (let i = 0; i < 3; i++) s += btMan(740 + i * 120, WY + 18, 1.4, 'cd', t, i, { flip: true, walk: 0, aim: atk });
+  // thuyền độc mộc lướt từ trái sang
+  for (let i = 0; i < 3; i++) { const u = clamp((atk - i * 0.14) / 0.9); if (u > 0) s += dtCanoe(lerp(260, 620, eio(u)) - i * 40, WY + 60 + i * 55, 1.1, t, i); }
+  if (atk > 0.5) for (let i = 0; i < 5; i++) { const u = ((t * 2 + i * 0.2) % 1); s += `<circle cx="${640 + i * 20}" cy="${WY + 40 - u * 30}" r="${6 + u * 16}" fill="#ffd27a" opacity="${0.5 * (1 - u)}"/>`; }
+  return s + vign(0.55) + labels(c, p);
+};
+
+// ============ Ấp Bắc 1963 (tiền tố ab_) ============
+const abHeli = (x, y, s, t, hit = 0, flip = false, seed = 0) => `<g transform="translate(${x} ${y}) rotate(${hit * 24}) scale(${flip ? -s : s} ${s})"><path d="M-60 -10 Q-70 -40 -30 -42 H30 Q60 -42 66 -14 Q50 14 0 16 Q-40 16 -60 -10Z" fill="#6a7a4a" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-60 -14 L-130 -24 L-124 -34 L-52 -30Z" fill="#5a6a3a" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><circle cx="30" cy="-18" r="12" fill="#bfe2ff" stroke="${ink}" stroke-width="4"/><path d="M${-70 + Math.sin(t * 40 + seed) * 8} -52 H${70 + Math.sin(t * 40 + seed) * 8}" stroke="${ink}" stroke-width="6" stroke-linecap="round"/><path d="M0 -42 V-52" stroke="${ink}" stroke-width="5"/>${hit > 0 ? flame(-20, -30, 0.7 * hit, t, seed) + smoke(-20, -40, t + seed, 4, 1.1 * hit) : ''}</g>`;
+const abApc = (x, y, s, t, stuck = 0, seed = 0) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-80 -8 H80 L66 -50 H-62Z" fill="#7a8460" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><rect x="-86" y="-8" width="172" height="28" rx="14" fill="#2a2a24" stroke="${ink}" stroke-width="6"/>${[-54, -18, 18, 54].map(px => `<circle cx="${px}" cy="6" r="10" fill="#4a4a3a" stroke="${ink}" stroke-width="3"/>`).join('')}<rect x="-18" y="-72" width="40" height="22" fill="#6a7450" stroke="${ink}" stroke-width="5"/><path d="M22 -62 H58" stroke="${ink}" stroke-width="8" stroke-linecap="round"/>${stuck > 0 ? smoke(-30, -50, t + seed, 4, 1.0 * stuck) : ''}</g>`;
+// đồng lúa Ấp Bắc; f: 0–1 yên ắng, 1–2.3 trực thăng hạ cánh, 2.3–4 hàng cây nổ súng + trực thăng trúng đạn, 4+ xe M113 khựng giữa đồng
+SCENES_WAR.ab_field = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), HY = 560;
+  const land = clamp((f - 1) / 1.3), shoot = clamp((f - 2.3) / 0.5), hit = clamp((f - 2.9) / 1.0), apc = clamp((f - 3.2) / 1.4);
+  let s = sky('skab', '#5a8ab8', '#f0e0b0', 0, 560) + cloud(240, 130, 1.1, '#fff', 0.85) + cloud(820, 200, 0.9, '#fff', 0.8);
+  // hàng cây xa (bên trái) và đồng lúa
+  s += `<rect y="${HY}" width="1080" height="500" fill="#8ab040" stroke="${ink}" stroke-width="5"/>`;
+  for (let i = 0; i < 7; i++) s += `<path d="M0 ${HY + 60 + i * 56} H1080" stroke="#6a9030" stroke-width="3" opacity=".6"/>`;
+  for (let i = 0; i < 9; i++) s += tree(30 + i * 52, HY + 14, 0.8 + (i % 3) * 0.15, i % 2 ? 'palm' : 'bamboo');
+  // Quân Giải phóng ẩn sau hàng cây
+  for (let i = 0; i < 3; i++) { s += btMan(100 + i * 110, HY + 80, 1.2, 'vn', t, i, { walk: 0, aim: shoot }); if (shoot > 0 && Math.sin(t * 14 + i) > 0.2) s += `<circle cx="${178 + i * 110}" cy="${HY + 8}" r="14" fill="${H.fire2}" stroke="${H.fire}" stroke-width="4"/>`; }
+  // trực thăng
+  for (let i = 0; i < 3; i++) { const u = eio(land), x = [620, 800, 940][i], y = lerp(-80, 220 + i * 60, u) + Math.sin(t * 3 + i) * 4; s += abHeli(x, y + hit * i * 90, 1.0, t, i === 1 ? hit : (i === 0 ? hit * 0.6 : 0), true, i); }
+  // xe M113 từ phải
+  s += abApc(lerp(1280, 760, eio(apc)), 900, 1.5, t, apc, 3);
+  if (hit > 0.5) s += `<circle cx="820" cy="${HY + 110}" r="${30 + hit * 30}" fill="${H.fire2}" opacity="${0.5 * (1 - hit * 0.5)}"/>`;
+  return s + vign(0.45) + labels(c, p);
+};
+
+// ============ Thành cổ Quảng Trị 1972 (tiền tố qt_) ============
+// thành cổ + sông Thạch Hãn; f: 0–1 sáng yên, 1–4 bom pháo, 4+ cờ vàng ba sọc đỏ trên mặt thành
+SCENES_WAR.qt_citadel = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), WY = 620, bomb = clamp((f - 0.8) / 0.6), end = clamp((f - 4) / 0.8);
+  let s = sky('skqt', '#6a7a90', '#e8c890', 0, 600) + cloud(240, 140, 1.1, '#a8a8b0', 0.8) + cloud(840, 200, 1.0, '#a8a8b0', 0.8);
+  s += `<rect y="${WY - 40}" width="1080" height="${420 + 60}" fill="#7a8a50" stroke="${ink}" stroke-width="5"/>`;
+  // tường thành (trước), có chỗ sụp
+  s += `<path d="M60 ${WY + 160} L120 ${WY - 150} H960 L1020 ${WY + 160}Z" fill="#a89a78" stroke="${ink}" stroke-width="7" stroke-linejoin="round"/>`;
+  for (let i = 0; i < 11; i++) s += `<rect x="${130 + i * 76}" y="${WY - 186}" width="46" height="40" fill="#a89a78" stroke="${ink}" stroke-width="5"/>`;
+  s += `<path d="M130 ${WY - 100} H950 M110 ${WY - 20} H970 M90 ${WY + 60} H990" stroke="${ink}" stroke-width="3" opacity=".4"/>`;
+  s += `<path d="M440 ${WY + 160} V${WY + 20} Q540 ${WY - 40} 640 ${WY + 20} V${WY + 160}Z" fill="#2a2018" stroke="${ink}" stroke-width="6"/>`;
+  // vết nứt và hố bom khi bị bắn phá
+  if (bomb > 0) s += `<path d="M300 ${WY - 150} l30 60 l-24 40 l28 60" stroke="${ink}" stroke-width="6" fill="none" stroke-linecap="round" opacity="${bomb}"/><ellipse cx="800" cy="${WY + 90}" rx="${60 * bomb}" ry="${22 * bomb}" fill="#3a2a1a" stroke="${ink}" stroke-width="4"/>`;
+  // bom pháo nổ xen kẽ
+  if (f > 0.8 && f < 4.2) for (let i = 0; i < 6; i++) { const u = ((t * 1.4 + i * 0.37) % 1), x = 160 + ((i * 197) % 780), y = WY - 100 + (i * 53) % 220; if (u < 0.5) s += `<circle cx="${x}" cy="${y}" r="${20 + u * 120}" fill="${H.fire2}" stroke="${H.fire}" stroke-width="8" opacity="${0.9 - u * 1.6}"/><circle cx="${x}" cy="${y - u * 60}" r="${14 + u * 50}" fill="#1a1620" opacity="${0.5 - u * 0.6}"/>`; }
+  if (bomb > 0) s += smoke(240, WY - 150, t, 4, 1.4 * bomb) + smoke(860, WY - 150, t + 1, 4, 1.4 * bomb);
+  // bộ đội trong thành
+  if (end < 0.1) for (let i = 0; i < 3; i++) s += dbpTroop({ x: 350 + i * 190, y: WY + 150, s: 1.6, t, seed: i, rifle: true });
+  // sông Thạch Hãn phía dưới
+  s += `<rect y="${WY + 200}" width="1080" height="400" fill="#3a6a88" stroke="${ink}" stroke-width="5"/>` + waves(WY + 200, t);
+  if (end > 0) s += dbpFlag(540, WY - 280, t, { w: 150, h: 96, pole: 220 + (1 - end) * 150, bands: [[0, 0.3, '#f2c01e'], [0.3, 0.38, '#d4202b'], [0.38, 0.46, '#f2c01e'], [0.46, 0.54, '#d4202b'], [0.54, 0.62, '#f2c01e'], [0.62, 0.7, '#d4202b'], [0.7, 1, '#f2c01e']], star: false, op: clamp(end * 3) });
+  return s + vign(0.5) + labels(c, p);
+};

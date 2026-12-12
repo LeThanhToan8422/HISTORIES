@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 7 tháng 10 năm 1947.",
+  "tts": "Ngày bảy tháng mười năm một nghìn chín trăm bốn mươi bảy.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên bầu trời thị xã Bắc Kạn, những chiếc dù của quân Pháp bung ra.",
+  "tts": "Trên bầu trời thị xã Bắc Kạn, những chiếc dù của quân Pháp bung ra.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ nhắm vào đầu não kháng chiến của Việt Nam.",
+  "tts": "Họ nhắm vào đầu não kháng chiến của Việt Nam.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Chiến dịch ấy mang tên Léa, và thất bại ngay trong mục tiêu chính.",
+  "tts": "Chiến dịch ấy mang tên Lê-a, và thất bại ngay trong mục tiêu chính.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là chiến dịch Việt Bắc thu đông năm 1947.",
+  "tts": "Đây là chiến dịch Việt Bắc thu đông năm một nghìn chín trăm bốn mươi bảy.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ cuối năm 1946, cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ.",
+  "tts": "Từ cuối năm một nghìn chín trăm bốn mươi sáu, cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Cơ quan lãnh đạo của Việt Nam đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
+  "tts": "Cơ quan lãnh đạo của Việt Nam đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Pháp Valluy lên kế hoạch tiến công vào chính nơi này.",
+  "tts": "Tướng Pháp Va-luy lên kế hoạch tiến công vào chính nơi này.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Kế hoạch của Pháp là một gọng kìm ba mũi.",
+  "tts": "Kế hoạch của Pháp là một gọng kìm ba mũi.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Một mũi nhảy dù xuống Bắc Kạn.",
+  "tts": "Một mũi nhảy dù xuống Bắc Kạn.",
+  "words": 7
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Một mũi bộ binh đi theo Đường số bốn lên Cao Bằng, rồi xuống Đường số ba.",
+  "tts": "Một mũi bộ binh đi theo Đường số bốn lên Cao Bằng, rồi xuống Đường số ba.",
+  "words": 17
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Một mũi đi theo đường sông, ngược dòng lên vùng thượng du.",
+  "tts": "Một mũi đi theo đường sông, ngược dòng lên vùng thượng du.",
+  "words": 12
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 4,
+  "para_end": true,
+  "text": "Phía ta, Võ Nguyên Giáp chỉ huy chiến dịch.",
+  "tts": "Phía ta, Võ Nguyên Giáp chỉ huy chiến dịch.",
+  "words": 9
+ },
+ {
+  "id": 14,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 7 tháng 10, lính dù Pháp đổ xuống Bắc Kạn.",
+  "tts": "Ngày bảy tháng mười, lính dù Pháp đổ xuống Bắc Kạn.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ không bắt được cơ quan đầu não của ta.",
+  "tts": "Họ không bắt được cơ quan đầu não của ta.",
+  "words": 10
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Các mũi tiến công của Pháp bị đánh trả ở nhiều nơi.",
+  "tts": "Các mũi tiến công của Pháp bị đánh trả ở nhiều nơi.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Pháp chiếm được một số vùng, nhưng không tiêu diệt được cơ quan lãnh đạo và chủ lực của ta.",
+  "tts": "Pháp chiếm được một số vùng, nhưng không tiêu diệt được cơ quan lãnh đạo và chủ lực của ta.",
+  "words": 20
+ },
+ {
+  "id": 18,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Chiến dịch Léa thất bại về mặt chiến lược.",
+  "tts": "Chiến dịch Lê-a thất bại về mặt chiến lược.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuộc kháng chiến của Việt Nam tiếp tục.",
+  "tts": "Cuộc kháng chiến của Việt Nam tiếp tục.",
+  "words": 8
+ },
+ {
+  "id": 20,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Việt Bắc 1947, một mũi nhảy dù không bắt được người cần bắt.",
+  "tts": "Việt Bắc một nghìn chín trăm bốn mươi bảy, một mũi nhảy dù không bắt được người cần bắt.",
+  "words": 13
+ }
+]

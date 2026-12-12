@@ -23,6 +23,15 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 14 | Cầu Giấy lần thứ nhất | 1873 | Hoàng Tá Viêm · Francis Garnier | `episodes/ep14_cg1873/` | `output/ep14_cg1873/ep14_cau_giay_1873.mp4` | 2:08 | xong, đã đăng (https://youtu.be/ftew8CrCyTg) |
 | 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `episodes/ep15_dbp1954/` | `output/ep15_dbp1954/ep15_dien_bien_phu_1954.mp4` | 2:06 | xong, đã đăng (https://youtu.be/Paf_zfRkvO4) |
 | 16 | Vân Đồn | 1288 | Trần Khánh Dư · Trương Văn Hổ | `episodes/ep16_vd1288/` | `output/ep16_vd1288/ep16_van_don_1288.mp4` | 2:08 | xong, đã đăng (https://youtu.be/os5ixGgjO4M), cảnh 3D low-poly |
+| 17 | Nhật Tảo (Nguyễn Trung Trực đốt tàu Hy Vọng) | 1861 | Nguyễn Trung Trực · thủy thủ tàu Hy Vọng (Pháp) | `episodes/ep17_nt1861/` | `output/ep17_nt1861/ep17_nhat_tao_1861.mp4` | 1:50 | xong, chưa đăng |
+| 18 | Chiến dịch Biên giới thu đông (Đông Khê – Đường số 4) | 1950 | bộ đội Việt Nam · Charton (đạo quân Pháp) | `episodes/ep18_bg1950/` | `output/ep18_bg1950/ep18_bien_gioi_1950.mp4` | 1:45 | xong, chưa đăng |
+| 19 | Hà Nội – Điện Biên Phủ trên không (Linebacker II) | 1972 | bộ đội tên lửa SA-2 · phi công B-52 (Mỹ) | `episodes/ep19_hn1972/` | `output/ep19_hn1972/ep19_ha_noi_1972.mp4` | 1:32 | xong, chưa đăng |
+| 20 | Chiến dịch Hồ Chí Minh (giải phóng Sài Gòn) | 1975 | bộ đội xe tăng · quân Sài Gòn | `episodes/ep20_hcm1975/` | `output/ep20_hcm1975/ep20_hcm_1975.mp4` | 1:21 | xong, chưa đăng |
+| 21 | Chiến dịch Việt Bắc thu đông (Pháp nhảy dù Bắc Kạn, chiến dịch Léa) | 1947 | du kích Việt Bắc · lính dù Pháp | `episodes/ep21_vb1947/` | `output/ep21_vb1947/ep21_viet_bac_1947.mp4` | 1:22 | xong, chưa đăng |
+| 22 | Khởi nghĩa Bà Triệu (chống Đông Ngô) | 248 | Bà Triệu `batrieu` · Lục Dận `lucdan` | `episodes/ep22_bt248/` | `output/ep22_bt248/ep22_ba_trieu_248.mp4` | 1:10 | xong, chưa đăng (nguồn toàn Wikipedia, cần xem lại) |
+| 23 | Dạ Trạch (Triệu Quang Phục chống quân Lương) | thế kỷ 6 | Triệu Quang Phục `trieuquangphuc` · Trần Bá Tiên `tranbatien` | `episodes/ep23_dt550/` | `output/ep23_dt550/ep23_da_trach.mp4` | 1:10 | xong, chưa đăng (bỏ hết năm lệch nhau, chỉ nói thế kỷ 6 và 571) |
+| 24 | Trận Ấp Bắc | 1963 | Quân Giải phóng `qgpnambo` · cố vấn Mỹ `covanmy` | `episodes/ep24_ab1963/` | `output/ep24_ab1963/ep24_ap_bac_1963.mp4` | 1:10 | xong, chưa đăng (nguồn mỏng: chỉ 2 wiki cùng trích một sách) |
+| 25 | Thành cổ Quảng Trị (81 ngày đêm) | 1972 | bộ đội Thành cổ `bodoiqt` · Thủy quân lục chiến Sài Gòn `tqlcsg` | `episodes/ep25_qt1972/` | `output/ep25_qt1972/ep25_thanh_co_quang_tri_1972.mp4` | 1:10 | xong, chưa đăng (nguồn mỏng, trang vi có biển tranh chấp trung lập) |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)
@@ -44,7 +53,8 @@ Thứ tự theo "mùa": mùa 1 (tập 01–05) đã xong (Nguyên Mông, Tống,
 | 14 | Trận Cầu Giấy (Hà Nội) | 1873 | Nguyễn Tri Phương / Hoàng Tá Viêm · Francis Garnier | Ngày 21/12/1873; nguồn tiếng Pháp và tiếng Việt cần đối chiếu. |
 | 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | Nhiều giai đoạn (13/3–7/5/1954); chỉ nêu mốc chắc chắn; số liệu quân bỏ; trận lớn → có thể cần video nhịp nhiều hơn (nhưng vẫn < 3 phút). |
 
-Ứng viên dự phòng (đưa vào bảng khi người dùng muốn): Bà Triệu (248), Lý Nam Đế – Triệu Quang Phục (thế kỷ 6), Phùng Hưng (791), Dương Đình Nghệ – giành quyền tự chủ (931), Vạn Kiếp (1285–1288) — **không** trùng nội dung tập 01/05, Đông Bộ Đầu → đã có tập 09.
+Đã xét và LOẠI (12/2026): Tây Kết 1285 (không đọc được nguồn, dễ trùng tập 05); Phùng Hưng 791 (các nguồn lệch năm khởi nghĩa 785/791/Đại Lịch, thời gian cầm quyền 7 hay 11 năm, người cố vấn Đỗ Anh Hàn/Đỗ Anh Luân → không đủ chuẩn kiểm chứng); Dương Đình Nghệ 931 (hậu quả 937 trùng bối cảnh tập 02); Cầu Giấy 1883 (trùng địa danh/đề tài tập 14).
+Ứng viên dự phòng (đưa vào bảng khi người dùng muốn): Vạn Kiếp (1285–1288), Ba Đình 1886–87, Chí Hòa 1861, Vạn Tường 1965, Đường 9 Nam Lào, Mậu Thân 1968 (chưa kiểm chứng). Bà Triệu, Dạ Trạch, Ấp Bắc, Thành cổ Quảng Trị đã làm (tập 22–25) — **không** trùng nội dung tập 01/05, Đông Bộ Đầu → đã có tập 09.
 
 ## 2. Các bước (theo thứ tự)
 
