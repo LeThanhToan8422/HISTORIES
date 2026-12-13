@@ -5,9 +5,9 @@
   "part_title": "Mở đầu",
   "para": 0,
   "para_end": true,
-  "text": "Trưa ngày 30 tháng 4 năm 1975.",
-  "tts": "Trưa ngày ba mươi tháng bốn năm một nghìn chín trăm bảy mươi lăm.",
-  "words": 7
+  "text": "Năm 1974, Bộ Chính trị đặt kế hoạch giải phóng miền Nam trong hai năm, 1975 và 1976.",
+  "tts": "Năm một nghìn chín trăm bảy mươi bốn, Bộ Chính trị đặt kế hoạch giải phóng miền Nam trong hai năm, một nghìn chín trăm bảy mươi lăm và một nghìn chín trăm bảy mươi sáu.",
+  "words": 18
  },
  {
   "id": 2,
@@ -15,9 +15,9 @@
   "part_title": "Mở đầu",
   "para": 1,
   "para_end": true,
-  "text": "Những chiếc xe tăng húc đổ cổng Dinh Độc Lập, giữa trung tâm Sài Gòn.",
-  "tts": "Những chiếc xe tăng húc đổ cổng Dinh Độc Lập, giữa trung tâm Sài Gòn.",
-  "words": 15
+  "text": "Nhưng chỉ vài tháng sau, thời cuộc chuyển nhanh hơn mọi dự tính.",
+  "tts": "Nhưng chỉ vài tháng sau, thời cuộc chuyển nhanh hơn mọi dự tính.",
+  "words": 13
  },
  {
   "id": 3,
@@ -25,9 +25,9 @@
   "part_title": "Mở đầu",
   "para": 2,
   "para_end": true,
-  "text": "Lá cờ giải phóng được kéo lên nóc dinh.",
-  "tts": "Lá cờ giải phóng được kéo lên nóc dinh.",
-  "words": 9
+  "text": "Một loạt trận đánh liên tiếp đã đẩy cuộc chiến vào giai đoạn cuối.",
+  "tts": "Một loạt trận đánh liên tiếp đã đẩy cuộc chiến vào giai đoạn cuối.",
+  "words": 14
  },
  {
   "id": 4,
@@ -35,158 +35,328 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Đây là đòn kết thúc của chiến dịch Hồ Chí Minh.",
-  "tts": "Đây là đòn kết thúc của chiến dịch Hồ Chí Minh.",
-  "words": 11
+  "text": "Mục tiêu cuối cùng là Sài Gòn.",
+  "tts": "Mục tiêu cuối cùng là Sài Gòn.",
+  "words": 7
  },
  {
   "id": 5,
-  "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 0,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
   "para_end": true,
-  "text": "Đầu năm 1975, quân giải phóng mở cuộc tiến công chiến lược trên toàn miền Nam.",
-  "tts": "Đầu năm một nghìn chín trăm bảy mươi lăm, quân giải phóng mở cuộc tiến công chiến lược trên toàn miền Nam.",
-  "words": 16
+  "text": "Chiến dịch cuối cùng ấy mang tên Chủ tịch Hồ Chí Minh.",
+  "tts": "Chiến dịch cuối cùng ấy mang tên Chủ tịch Hồ Chí Minh.",
+  "words": 12
  },
  {
   "id": 6,
-  "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
   "para_end": true,
-  "text": "Ngày 10 tháng 3, trận Buôn Ma Thuột mở màn chiến dịch Tây Nguyên.",
-  "tts": "Ngày mười tháng ba, trận Buôn Ma Thuột mở màn chiến dịch Tây Nguyên.",
-  "words": 14
+  "text": "Đây là phần một: con đường đến Sài Gòn.",
+  "tts": "Đây là phần một: con đường đến Sài Gòn.",
+  "words": 9
  },
  {
   "id": 7,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 0,
   "para_end": true,
-  "text": "Cuối tháng 3, Huế và Đà Nẵng lần lượt được giải phóng.",
-  "tts": "Cuối tháng ba, Huế và Đà Nẵng lần lượt được giải phóng.",
-  "words": 12
+  "text": "Bộ Chính trị họp từ ngày 30 tháng 9 đến ngày 8 tháng 10 năm 1974, thông qua phương án giải phóng miền Nam trong hai năm 1975 và 1976.",
+  "tts": "Bộ Chính trị họp từ ngày ba mươi tháng chín đến ngày tám tháng mười năm một nghìn chín trăm bảy mươi bốn, thông qua phương án giải phóng miền Nam trong hai năm một nghìn chín trăm bảy mươi lăm và một nghìn chín trăm bảy mươi sáu.",
+  "words": 30
  },
  {
   "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 3,
+  "part_title": "Kế hoạch hai năm",
+  "para": 1,
   "para_end": true,
-  "text": "Ngày 14 tháng 4, trận quyết định cuối cùng được đặt tên là chiến dịch Hồ Chí Minh.",
-  "tts": "Ngày mười bốn tháng bốn, trận quyết định cuối cùng được đặt tên là chiến dịch Hồ Chí Minh.",
-  "words": 18
+  "text": "Năm 1975 là bước một: tranh thủ bất ngờ, tiến công lớn và rộng khắp.",
+  "tts": "Năm một nghìn chín trăm bảy mươi lăm là bước một: tranh thủ bất ngờ, tiến công lớn và rộng khắp.",
+  "words": 15
  },
  {
   "id": 9,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
+  "part": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 2,
   "para_end": true,
-  "text": "Đại tướng Văn Tiến Dũng chỉ huy chiến dịch.",
-  "tts": "Đại tướng Văn Tiến Dũng chỉ huy chiến dịch.",
-  "words": 9
+  "text": "Năm 1976 là bước hai: tổng công kích, tổng khởi nghĩa.",
+  "tts": "Năm một nghìn chín trăm bảy mươi sáu là bước hai: tổng công kích, tổng khởi nghĩa.",
+  "words": 11
  },
  {
   "id": 10,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 1,
+  "part": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 3,
   "para_end": true,
-  "text": "Mục tiêu là Sài Gòn, thủ phủ của chính quyền miền Nam.",
-  "tts": "Mục tiêu là Sài Gòn, thủ phủ của chính quyền miền Nam.",
+  "text": "Nếu thời cơ đến sớm, sẽ giải phóng ngay trong năm 1975.",
+  "tts": "Nếu thời cơ đến sớm, sẽ giải phóng ngay trong năm một nghìn chín trăm bảy mươi lăm.",
   "words": 12
  },
  {
   "id": 11,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
+  "part": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 4,
   "para_end": true,
-  "text": "Quân ta chia thành năm cánh quân, tiến vào Sài Gòn từ nhiều hướng.",
-  "tts": "Quân ta chia thành năm cánh quân, tiến vào Sài Gòn từ nhiều hướng.",
-  "words": 14
+  "text": "Ngày 6 tháng 1 năm 1975, tỉnh Phước Long được giải phóng.",
+  "tts": "Ngày sáu tháng một năm một nghìn chín trăm bảy mươi lăm, tỉnh Phước Long được giải phóng.",
+  "words": 12
  },
  {
   "id": 12,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 0,
+  "part": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 5,
   "para_end": true,
-  "text": "Ngày 26 tháng 4, chiến dịch Hồ Chí Minh mở màn.",
-  "tts": "Ngày hai mươi sáu tháng bốn, chiến dịch Hồ Chí Minh mở màn.",
+  "text": "Đó là tỉnh đầu tiên ở miền Nam được giải phóng.",
+  "tts": "Đó là tỉnh đầu tiên ở miền Nam được giải phóng.",
   "words": 11
  },
  {
   "id": 13,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 1,
+  "part": 2,
+  "part_title": "Kế hoạch hai năm",
+  "para": 6,
   "para_end": true,
-  "text": "Các cánh quân đồng loạt đánh vào những cứ điểm vòng ngoài Sài Gòn.",
-  "tts": "Các cánh quân đồng loạt đánh vào những cứ điểm vòng ngoài Sài Gòn.",
-  "words": 14
+  "text": "Trận này được xem như một phép thử, trước khi mở những đòn lớn hơn.",
+  "tts": "Trận này được xem như một phép thử, trước khi mở những đòn lớn hơn.",
+  "words": 15
  },
  {
   "id": 14,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 2,
+  "part": 3,
+  "part_title": "Buôn Ma Thuột",
+  "para": 0,
   "para_end": true,
-  "text": "Sau đó, các mũi tiến công thọc sâu vào nội đô.",
-  "tts": "Sau đó, các mũi tiến công thọc sâu vào nội đô.",
-  "words": 11
+  "text": "Ngày 10 tháng 3 năm 1975, bộ đội ta tiến công thị xã Buôn Ma Thuột, ở Tây Nguyên.",
+  "tts": "Ngày mười tháng ba năm một nghìn chín trăm bảy mươi lăm, bộ đội ta tiến công thị xã Buôn Ma Thuột, ở Tây Nguyên.",
+  "words": 19
  },
  {
   "id": 15,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 3,
+  "part": 3,
+  "part_title": "Buôn Ma Thuột",
+  "para": 1,
   "para_end": true,
-  "text": "Trưa ngày 30 tháng 4, xe tăng của lữ đoàn hai không ba, thuộc Quân đoàn hai, tiến vào Dinh Độc Lập.",
-  "tts": "Trưa ngày ba mươi tháng bốn, xe tăng của lữ đoàn hai không ba, thuộc Quân đoàn hai, tiến vào Dinh Độc Lập.",
-  "words": 22
- },
- {
-  "id": 16,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 4,
-  "para_end": true,
-  "text": "Tổng thống Dương Văn Minh tuyên bố đầu hàng.",
-  "tts": "Tổng thống Dương Văn Minh tuyên bố đầu hàng.",
+  "text": "Sau hơn ba mươi giờ, thị xã bị chiếm.",
+  "tts": "Sau hơn ba mươi giờ, thị xã bị chiếm.",
   "words": 9
  },
  {
-  "id": 17,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 0,
+  "id": 16,
+  "part": 3,
+  "part_title": "Buôn Ma Thuột",
+  "para": 2,
   "para_end": true,
-  "text": "Sài Gòn được giải phóng.",
-  "tts": "Sài Gòn được giải phóng.",
-  "words": 5
+  "text": "Đòn mở màn này làm cả hệ thống phòng thủ ở Tây Nguyên rung chuyển.",
+  "tts": "Đòn mở màn này làm cả hệ thống phòng thủ ở Tây Nguyên rung chuyển.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Buôn Ma Thuột",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Sài Gòn bắt đầu rút lui.",
+  "tts": "Quân Sài Gòn bắt đầu rút lui.",
+  "words": 7
  },
  {
   "id": 18,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 1,
+  "part": 4,
+  "part_title": "Huế, Đà Nẵng",
+  "para": 0,
   "para_end": true,
-  "text": "Cuộc chiến tranh kéo dài nhiều năm trên đất nước đã đi đến hồi kết.",
-  "tts": "Cuộc chiến tranh kéo dài nhiều năm trên đất nước đã đi đến hồi kết.",
+  "text": "Sáng ngày 26 tháng 3, bộ đội ta tiến vào Huế, qua cửa Ngọ Môn.",
+  "tts": "Sáng ngày hai mươi sáu tháng ba, bộ đội ta tiến vào Huế, qua cửa Ngọ Môn.",
   "words": 15
  },
  {
   "id": 19,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Huế, Đà Nẵng",
+  "para": 1,
+  "para_end": true,
+  "text": "Đến chiều ngày 29 tháng 3, toàn bộ căn cứ Đà Nẵng cũng thuộc về ta.",
+  "tts": "Đến chiều ngày hai mươi chín tháng ba, toàn bộ căn cứ Đà Nẵng cũng thuộc về ta.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Huế, Đà Nẵng",
   "para": 2,
   "para_end": true,
-  "text": "Chiến dịch Hồ Chí Minh, năm cánh quân và một mục tiêu cuối cùng.",
-  "tts": "Chiến dịch Hồ Chí Minh, năm cánh quân và một mục tiêu cuối cùng.",
+  "text": "Quân Sài Gòn không còn giữ được tuyến phòng thủ phía bắc.",
+  "tts": "Quân Sài Gòn không còn giữ được tuyến phòng thủ phía bắc.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Huế, Đà Nẵng",
+  "para": 3,
+  "para_end": true,
+  "text": "Con đường tiến về Sài Gòn mở ra.",
+  "tts": "Con đường tiến về Sài Gòn mở ra.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 0,
+  "para_end": true,
+  "text": "Các bức điện của Bộ Chính trị và Bộ chỉ huy lúc này đều nhấn mạnh một điều: thời gian.",
+  "tts": "Các bức điện của Bộ Chính trị và Bộ chỉ huy lúc này đều nhấn mạnh một điều: thời gian.",
+  "words": 20
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 1 tháng 4, một bức điện viết: Tốt hơn cả là bắt đầu và kết thúc trong tháng 4 năm nay.",
+  "tts": "Ngày một tháng bốn, một bức điện viết: Tốt hơn cả là bắt đầu và kết thúc trong tháng bốn năm nay.",
+  "words": 22
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 2,
+  "para_end": true,
+  "text": "Như vậy, kế hoạch hai năm đã được rút lại còn vài tuần.",
+  "tts": "Như vậy, kế hoạch hai năm đã được rút lại còn vài tuần.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 7 tháng 4, điện của tướng Võ Nguyên Giáp ghi: Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa.",
+  "tts": "Ngày bảy tháng bốn, điện của tướng Võ Nguyên Giáp ghi: Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa.",
+  "words": 23
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 4,
+  "para_end": true,
+  "text": "Cũng trong những ngày đầu tháng 4, Bộ chỉ huy chiến dịch được lập ra.",
+  "tts": "Cũng trong những ngày đầu tháng bốn, Bộ chỉ huy chiến dịch được lập ra.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 5,
+  "para_end": true,
+  "text": "Tướng Văn Tiến Dũng là tư lệnh, ông Phạm Hùng là chính ủy.",
+  "tts": "Tướng Văn Tiến Dũng là tư lệnh, ông Phạm Hùng là chính ủy.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Mệnh lệnh thần tốc",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngày 9 tháng 4, một bức điện khác nhắc lại: thần tốc, táo bạo, bất ngờ.",
+  "tts": "Ngày chín tháng bốn, một bức điện khác nhắc lại: thần tốc, táo bạo, bất ngờ.",
+  "words": 16
+ },
+ {
+  "id": 29,
+  "part": 6,
+  "part_title": "Xuân Lộc",
+  "para": 0,
+  "para_end": true,
+  "text": "Cũng ngày 9 tháng 4, một trận đánh ác liệt nổ ra ở Xuân Lộc, cửa ngõ phía đông Sài Gòn.",
+  "tts": "Cũng ngày chín tháng bốn, một trận đánh ác liệt nổ ra ở Xuân Lộc, cửa ngõ phía đông Sài Gòn.",
+  "words": 21
+ },
+ {
+  "id": 30,
+  "part": 6,
+  "part_title": "Xuân Lộc",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Sài Gòn giữ được Xuân Lộc đến ngày 21 tháng 4, rồi phải bỏ thị xã.",
+  "tts": "Quân Sài Gòn giữ được Xuân Lộc đến ngày hai mươi mốt tháng bốn, rồi phải bỏ thị xã.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 6,
+  "part_title": "Xuân Lộc",
+  "para": 2,
+  "para_end": true,
+  "text": "Cũng ngày 21 tháng 4, Tổng thống Nguyễn Văn Thiệu từ chức.",
+  "tts": "Cũng ngày hai mươi mốt tháng bốn, Tổng thống Nguyễn Văn Thiệu từ chức.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 7,
+  "part_title": "Đặt tên chiến dịch",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 14 tháng 4, Bộ Chính trị đồng ý đặt tên chiến dịch giải phóng Sài Gòn là Chiến dịch Hồ Chí Minh.",
+  "tts": "Ngày mười bốn tháng bốn, Bộ Chính trị đồng ý đặt tên chiến dịch giải phóng Sài Gòn là Chiến dịch Hồ Chí Minh.",
+  "words": 23
+ },
+ {
+  "id": 33,
+  "part": 7,
+  "part_title": "Đặt tên chiến dịch",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm cánh quân được giao nhiệm vụ tiến về thành phố từ nhiều hướng.",
+  "tts": "Năm cánh quân được giao nhiệm vụ tiến về thành phố từ nhiều hướng.",
   "words": 14
+ },
+ {
+  "id": 34,
+  "part": 7,
+  "part_title": "Đặt tên chiến dịch",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ gồm Quân đoàn 1, Quân đoàn 2, Quân đoàn 3, Quân đoàn 4 và Đoàn 232.",
+  "tts": "Họ gồm Quân đoàn một, Quân đoàn hai, Quân đoàn ba, Quân đoàn bốn và Đoàn hai trăm ba mươi hai.",
+  "words": 17
+ },
+ {
+  "id": 35,
+  "part": 7,
+  "part_title": "Đặt tên chiến dịch",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 24 tháng 4, các đơn vị đã vào vị trí tập kết.",
+  "tts": "Ngày hai mươi bốn tháng bốn, các đơn vị đã vào vị trí tập kết.",
+  "words": 13
+ },
+ {
+  "id": 36,
+  "part": 7,
+  "part_title": "Đặt tên chiến dịch",
+  "para": 4,
+  "para_end": true,
+  "text": "Ở phần sau, chiều ngày 26 tháng 4, tiếng pháo mở màn chiến dịch sẽ vang lên.",
+  "tts": "Ở phần sau, chiều ngày hai mươi sáu tháng bốn, tiếng pháo mở màn chiến dịch sẽ vang lên.",
+  "words": 17
  }
 ]

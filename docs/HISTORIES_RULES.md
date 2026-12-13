@@ -3,6 +3,14 @@
 Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Việt Nam" · mỗi trận **một video reel 9:16 hoàn chỉnh, tổng < 3 phút** (intro + thân + outro), không cắt shorts.
 Đọc kèm `docs/VIDEO_PLAYBOOK.md` (mục "Nhánh histories" trong nhật ký) và `CLAUDE.md` (luật Kaggle). **Sau mỗi trận: cập nhật bảng "Các trận đã làm" bên dưới + nhật ký playbook.**
 
+## 0. QUY TẮC ĐỘ DÀI (BẮT BUỘC, người dùng đặt 12/2026)
+
+- Mỗi video **không được quá ngắn** (người xem sẽ không hiểu) và **không được quá 3 phút**: tổng (intro + thân + outro) **khoảng 2:30–2:55, tối thiểu 2:15**, luôn < 3:00. Thân phim khoảng 500–560 từ (~40–50 beat) ứng với ~2:15–2:40.
+- Nếu nội dung trận nhiều hơn một video: **chia thành nhiều phần** ("Phần 1/2", "Phần 2/2"...), mỗi phần là một video hoàn chỉnh dài 2:30–2:55, có tiêu đề riêng và ghi rõ trong ledger. Không nhồi nhét, không cắt cụt.
+- Độ dài đến từ **chi tiết đã kiểm chứng** (bối cảnh, diễn biến theo mốc, hệ quả, ý nghĩa), không kéo dài bằng lặp ý. Nguồn mỏng thì tìm thêm nguồn (báo QĐND, Nhân Dân, Britannica, sử liệu gốc), vẫn tuân thủ luật ≥2 nguồn.
+
+- **Mặc định là chia phần (người dùng nhắc 12/2026):** gần như trận nào cũng đủ nội dung cho nhiều video; chỉ làm 1 video khi đã khai thác hết chi tiết đã kiểm chứng mà vẫn đạt 2:30–2:55. Khi lên kế hoạch một trận, liệt kê các phần (bối cảnh/nguyên nhân, diễn biến, hệ quả/nhân vật) và làm từng phần như một video hoàn chỉnh, đánh số 'Phần n/N'.
+
 ## 1. Các trận đã làm (KHÔNG làm lại; muốn làm lại phải được người dùng yêu cầu rõ)
 
 | # | Trận | Năm | Hai phe (người dẫn) | Mã tập | Video | Độ dài | Trạng thái |
@@ -23,15 +31,15 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 14 | Cầu Giấy lần thứ nhất | 1873 | Hoàng Tá Viêm · Francis Garnier | `episodes/ep14_cg1873/` | `output/ep14_cg1873/ep14_cau_giay_1873.mp4` | 2:08 | xong, đã đăng (https://youtu.be/ftew8CrCyTg) |
 | 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `episodes/ep15_dbp1954/` | `output/ep15_dbp1954/ep15_dien_bien_phu_1954.mp4` | 2:06 | xong, đã đăng (https://youtu.be/Paf_zfRkvO4) |
 | 16 | Vân Đồn | 1288 | Trần Khánh Dư · Trương Văn Hổ | `episodes/ep16_vd1288/` | `output/ep16_vd1288/ep16_van_don_1288.mp4` | 2:08 | xong, đã đăng (https://youtu.be/os5ixGgjO4M), cảnh 3D low-poly |
-| 17 | Nhật Tảo (Nguyễn Trung Trực đốt tàu Hy Vọng) | 1861 | Nguyễn Trung Trực · thủy thủ tàu Hy Vọng (Pháp) | `episodes/ep17_nt1861/` | `output/ep17_nt1861/ep17_nhat_tao_1861.mp4` | 1:50 | xong, chưa đăng |
-| 18 | Chiến dịch Biên giới thu đông (Đông Khê – Đường số 4) | 1950 | bộ đội Việt Nam · Charton (đạo quân Pháp) | `episodes/ep18_bg1950/` | `output/ep18_bg1950/ep18_bien_gioi_1950.mp4` | 1:45 | xong, chưa đăng |
-| 19 | Hà Nội – Điện Biên Phủ trên không (Linebacker II) | 1972 | bộ đội tên lửa SA-2 · phi công B-52 (Mỹ) | `episodes/ep19_hn1972/` | `output/ep19_hn1972/ep19_ha_noi_1972.mp4` | 1:32 | xong, chưa đăng |
-| 20 | Chiến dịch Hồ Chí Minh (giải phóng Sài Gòn) | 1975 | bộ đội xe tăng · quân Sài Gòn | `episodes/ep20_hcm1975/` | `output/ep20_hcm1975/ep20_hcm_1975.mp4` | 1:21 | xong, chưa đăng |
-| 21 | Chiến dịch Việt Bắc thu đông (Pháp nhảy dù Bắc Kạn, chiến dịch Léa) | 1947 | du kích Việt Bắc · lính dù Pháp | `episodes/ep21_vb1947/` | `output/ep21_vb1947/ep21_viet_bac_1947.mp4` | 1:22 | xong, chưa đăng |
-| 22 | Khởi nghĩa Bà Triệu (chống Đông Ngô) | 248 | Bà Triệu `batrieu` · Lục Dận `lucdan` | `episodes/ep22_bt248/` | `output/ep22_bt248/ep22_ba_trieu_248.mp4` | 1:10 | xong, chưa đăng (nguồn toàn Wikipedia, cần xem lại) |
-| 23 | Dạ Trạch (Triệu Quang Phục chống quân Lương) | thế kỷ 6 | Triệu Quang Phục `trieuquangphuc` · Trần Bá Tiên `tranbatien` | `episodes/ep23_dt550/` | `output/ep23_dt550/ep23_da_trach.mp4` | 1:10 | xong, chưa đăng (bỏ hết năm lệch nhau, chỉ nói thế kỷ 6 và 571) |
-| 24 | Trận Ấp Bắc | 1963 | Quân Giải phóng `qgpnambo` · cố vấn Mỹ `covanmy` | `episodes/ep24_ab1963/` | `output/ep24_ab1963/ep24_ap_bac_1963.mp4` | 1:10 | xong, chưa đăng (nguồn mỏng: chỉ 2 wiki cùng trích một sách) |
-| 25 | Thành cổ Quảng Trị (81 ngày đêm) | 1972 | bộ đội Thành cổ `bodoiqt` · Thủy quân lục chiến Sài Gòn `tqlcsg` | `episodes/ep25_qt1972/` | `output/ep25_qt1972/ep25_thanh_co_quang_tri_1972.mp4` | 1:10 | xong, chưa đăng (nguồn mỏng, trang vi có biển tranh chấp trung lập) |
+| 17 | Nhật Tảo 1861 — 3 phần: P1 Nhật Tảo · P2 Hòa ước 1862 (ep17b) · P3 Rạch Giá 1868 (ep17c) | Nguyễn Trung Trực · thủy thủ Pháp | `episodes/ep17_nt1861/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep17 2:51 · ep17b 2:35 · ep17c 2:44 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 18 | Biên giới thu đông 1950 — 3 phần: P1 quyết định mở đường · P2 Đông Khê (ep18b) · P3 Cốc Xá, Đường số 4 (ep18c) | bộ đội Việt Nam · Charton | `episodes/ep18_bg1950/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep18 2:40 · ep18b 2:30 · ep18c 2:40 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 19 | Hà Nội 1972 (Linebacker II) — 2 phần: P1 12 ngày đêm · P2 những đêm cuối, Hiệp định Paris (ep19b) | bộ đội tên lửa SA-2 · phi công B-52 | `episodes/ep19_hn1972/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep19 2:45 · ep19b 2:44 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. Lưu ý: câu Vũ Xuân Thiều chỉ có nguồn Việt Nam. |
+| 20 | Chiến dịch Hồ Chí Minh 1975 — 3 phần: P1 Buôn Ma Thuột→HCM · P2 vòng vây (ep20c) · P3 Sài Gòn 30/4 (ep20b) | bộ đội xe tăng · quân Sài Gòn | `episodes/ep20_hcm1975/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep20 2:42 · ep20c 2:34 · ep20b 2:34 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 21 | Việt Bắc thu đông 1947 — 3 phần: P1 nhảy dù Bắc Kạn · P2 kế hoạch→sông Lô (ep21b) · P3 Đường số 4, Pháp rút (ep21c) | du kích Việt Bắc · lính dù Pháp | `episodes/ep21_vb1947/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep21 2:40 · ep21b 2:22 · ep21c 2:36 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 22 | Khởi nghĩa Bà Triệu 248 — 1 phần: 1 video (nguồn mỏng: chủ yếu Wikipedia + Toàn thư/Cương mục) | Bà Triệu · Lục Dận | `episodes/ep22_bt248/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep22 2:46 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 23 | Dạ Trạch (thế kỷ 6) — 2 phần: P1 Dạ Trạch · P2 sau chiến thắng (ep23b) | Triệu Quang Phục · Trần Bá Tiên | `episodes/ep23_dt550/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep23 2:41 · ep23b 2:40 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 24 | Ấp Bắc 1963 — 3 phần: P1 trước ngày nổ súng (ep24b) · P2 trận đánh (ep24) · P3 một trận hai cách kể (ep24c) | Quân Giải phóng · cố vấn Mỹ (nguồn mỏng: Wikipedia + blog + virtualwall) | `episodes/ep24b_ab1963/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep24b 2:46 · ep24 2:37 · ep24c 2:48 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
+| 25 | Quảng Trị 1972 — 3 phần: P1 mùa xuân tiến công (ep25b) · P2 phản công Lam Sơn 72 (ep25c) · P3 Thành cổ 81 ngày đêm (ep25) | bộ đội Thành cổ · TQLC Sài Gòn | `episodes/ep25b_qt1972/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep25b 2:42 · ep25c 2:42 · ep25 2:50 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)

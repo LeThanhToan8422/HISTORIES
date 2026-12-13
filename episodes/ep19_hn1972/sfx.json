@@ -1,16 +1,53 @@
 {
  "_doc": "cues in beat ids",
  "cues": [
-  {"type": "bed", "from": 1, "to": 21, "chord": "dark", "gain": 0.5},
-  {"type": "bed", "from": 18, "to": 21, "chord": "hero", "gain": 0.8, "ramp": 1.5},
-  {"type": "horn", "beat": 2, "t": 0.0, "dur": 2.5},
-  {"type": "drum", "from": 10, "to": 12, "every": 1.3, "gain": 0.5},
-  {"type": "drum", "from": 13, "to": 15, "every": 0.8, "gain": 0.75},
-  {"type": "boom", "beat": 14, "t": 0.6},
-  {"type": "crash", "beat": 14, "t": 1.6},
-  {"type": "boom", "beat": 15, "t": 0.4},
-  {"type": "boom", "beat": 16, "t": 0.2},
-  {"type": "swell", "beat": 18, "t": 0.0},
-  {"type": "swell", "beat": 21, "t": 0.0}
+  {
+   "type": "bed",
+   "from": 1,
+   "to": 37,
+   "chord": "dark",
+   "gain": 0.5
+  },
+  {
+   "type": "bed",
+   "from": 34,
+   "to": 37,
+   "chord": "hero",
+   "gain": 0.8,
+   "ramp": 1.5
+  },
+  {
+   "type": "horn",
+   "beat": 14,
+   "t": 0.0,
+   "dur": 2.0
+  },
+  {
+   "type": "drum",
+   "from": 14,
+   "to": 34,
+   "every": 0.9,
+   "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "beat": 24,
+   "t": 0.4
+  },
+  {
+   "type": "boom",
+   "beat": 32,
+   "t": 0.4
+  },
+  {
+   "type": "crash",
+   "beat": 34,
+   "t": 0.4
+  },
+  {
+   "type": "swell",
+   "beat": 37,
+   "t": 0.0
+  }
  ]
 }

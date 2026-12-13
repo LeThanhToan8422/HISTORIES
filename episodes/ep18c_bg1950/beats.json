@@ -1,0 +1,372 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Đông Khê thất thủ và Pháp phải bỏ Cao Bằng.",
+  "tts": "Ở phần trước, Đông Khê thất thủ và Pháp phải bỏ Cao Bằng.",
+  "words": 13
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Đạo quân của Le Page bị chặn lại, còn đạo quân của Charton vẫn đang tìm đường xuống.",
+  "tts": "Đạo quân của Lơ Pa-giơ bị chặn lại, còn đạo quân của Sác-tông vẫn đang tìm đường xuống.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai đạo quân định gặp nhau ở Đông Khê, nhưng rốt cuộc chỉ gặp nhau ở vùng Cốc Xá, nơi kết thúc cuộc rút lui.",
+  "tts": "Hai đạo quân định gặp nhau ở Đông Khê, nhưng rốt cuộc chỉ gặp nhau ở vùng Cốc Xá, nơi kết thúc cuộc rút lui.",
+  "words": 25
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau trận đánh ngày 2 tháng 10, đạo quân của Le Page lui về vùng Cốc Xá.",
+  "tts": "Sau trận đánh ngày hai tháng mười, đạo quân của Lơ Pa-giơ lui về vùng Cốc Xá.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ chờ đạo quân của Charton đi xuống từ Cao Bằng.",
+  "tts": "Họ chờ đạo quân của Sác-tông đi xuống từ Cao Bằng.",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 2,
+  "para_end": true,
+  "text": "Trên đường, đoàn quân của Charton liên tục bị chặn đánh.",
+  "tts": "Trên đường, đoàn quân của Sác-tông liên tục bị chặn đánh.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 3,
+  "para_end": true,
+  "text": "Đoàn xe và pháo nặng khiến họ đi rất chậm trên con đường hẹp.",
+  "tts": "Đoàn xe và pháo nặng khiến họ đi rất chậm trên con đường hẹp.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuối cùng, Charton phải phá bỏ xe và pháo, rồi tìm đường đi qua vùng núi.",
+  "tts": "Cuối cùng, Sác-tông phải phá bỏ xe và pháo, rồi tìm đường đi qua vùng núi.",
+  "words": 16
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 5,
+  "para_end": true,
+  "text": "Trong những ngày từ 5 đến 7 tháng 10, đạo quân của Charton đến được vùng Cốc Xá.",
+  "tts": "Trong những ngày từ năm đến bảy tháng mười, đạo quân của Sác-tông đến được vùng Cốc Xá.",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ bắt liên lạc được với Le Page.",
+  "tts": "Họ bắt liên lạc được với Lơ Pa-giơ.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng Đại đoàn 308 của ta đã bao vây Cốc Xá và điểm cao 477.",
+  "tts": "Nhưng Đại đoàn ba trăm linh tám của ta đã bao vây Cốc Xá và điểm cao bốn trăm bảy mươi bảy.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 8,
+  "para_end": true,
+  "text": "Cả hai đạo quân Pháp giờ bị nhốt trong một vòng vây.",
+  "tts": "Cả hai đạo quân Pháp giờ bị nhốt trong một vòng vây.",
+  "words": 12
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 9,
+  "para_end": true,
+  "text": "Quân ta liên tiếp tiến công, và đạo quân của Le Page gần như bị xóa sổ.",
+  "tts": "Quân ta liên tiếp tiến công, và đạo quân của Lơ Pa-giơ gần như bị xóa sổ.",
+  "words": 17
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 10,
+  "para_end": true,
+  "text": "Theo sử liệu phương Tây, một tiểu đoàn dù lê dương cố mở đường máu qua hẻm núi Cốc Xá.",
+  "tts": "Theo sử liệu phương Tây, một tiểu đoàn dù lê dương cố mở đường máu qua hẻm núi Cốc Xá.",
+  "words": 20
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 11,
+  "para_end": true,
+  "text": "Sáng ngày 7 tháng 10, chỉ còn khoảng một trăm ba mươi người sống sót trong số năm trăm.",
+  "tts": "Sáng ngày bảy tháng mười, chỉ còn khoảng một trăm ba mươi người sống sót trong số năm trăm.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Cốc Xá",
+  "para": 12,
+  "para_end": true,
+  "text": "Đến ngày 8 tháng 10, cả Charton và Le Page đều đã thành tù binh.",
+  "tts": "Đến ngày tám tháng mười, cả Sác-tông và Lơ Pa-giơ đều đã thành tù binh.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 0,
+  "para_end": true,
+  "text": "Khoảng ngày 8 tháng 10, Pháp thả thêm quân dù xuống Thất Khê.",
+  "tts": "Khoảng ngày tám tháng mười, Pháp thả thêm quân dù xuống Thất Khê.",
+  "words": 13
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng lực lượng này cũng bị tiêu diệt trong những ngày sau.",
+  "tts": "Nhưng lực lượng này cũng bị tiêu diệt trong những ngày sau.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 2,
+  "para_end": true,
+  "text": "Trước nguy cơ Thất Khê chịu chung số phận Đông Khê, quân Pháp vội vã bỏ đồn, vào khoảng ngày 10 tháng 10.",
+  "tts": "Trước nguy cơ Thất Khê chịu chung số phận Đông Khê, quân Pháp vội vã bỏ đồn, vào khoảng ngày mười tháng mười.",
+  "words": 23
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân ta truy kích theo đường số 4.",
+  "tts": "Quân ta truy kích theo đường số bốn.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 4,
+  "para_end": true,
+  "text": "Sau đó, Pháp bỏ nốt các vị trí còn lại và rút khỏi Lạng Sơn.",
+  "tts": "Sau đó, Pháp bỏ nốt các vị trí còn lại và rút khỏi Lạng Sơn.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở Lạng Sơn, họ để lại vũ khí và quân trang nhiều đến mức đủ trang bị cho cả một đại đoàn.",
+  "tts": "Ở Lạng Sơn, họ để lại vũ khí và quân trang nhiều đến mức đủ trang bị cho cả một đại đoàn.",
+  "words": 22
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo thống kê của Việt Nam, hơn tám nghìn lính Pháp bị loại khỏi vòng chiến.",
+  "tts": "Theo thống kê của Việt Nam, hơn tám nghìn lính Pháp bị loại khỏi vòng chiến.",
+  "words": 16
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 7,
+  "para_end": true,
+  "text": "Quân ta còn thu hơn ba nghìn tấn vũ khí và phương tiện chiến tranh.",
+  "tts": "Quân ta còn thu hơn ba nghìn tấn vũ khí và phương tiện chiến tranh.",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Sụp đổ",
+  "para": 8,
+  "para_end": true,
+  "text": "Khoảng ba mươi lăm vạn dân vùng biên giới từ Cao Bằng đến Đình Lập được giải phóng.",
+  "tts": "Khoảng ba mươi lăm vạn dân vùng biên giới từ Cao Bằng đến Đình Lập được giải phóng.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở Hà Nội, tin dữ làm người Pháp lo ngại.",
+  "tts": "Ở Hà Nội, tin dữ làm người Pháp lo ngại.",
+  "words": 10
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 1,
+  "para_end": true,
+  "text": "Từ Paris, một phái đoàn có tướng Juin sang xem xét tình hình.",
+  "tts": "Từ Paris, một phái đoàn có tướng Giuyên sang xem xét tình hình.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Carpentier, tổng chỉ huy ở Đông Dương, mất chức.",
+  "tts": "Tướng Cạc-păng-chê, tổng chỉ huy ở Đông Dương, mất chức.",
+  "words": 10
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuối năm 1950, tướng De Lattre de Tassigny sang thay và chấn chỉnh quân đội.",
+  "tts": "Cuối năm một nghìn chín trăm năm mươi, tướng Đơ Lát-tơ đơ Ta-xi-nhi sang thay và chấn chỉnh quân đội.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 4,
+  "para_end": true,
+  "text": "Với Việt Nam, chiến dịch là bước ngoặt của cuộc kháng chiến.",
+  "tts": "Với Việt Nam, chiến dịch là bước ngoặt của cuộc kháng chiến.",
+  "words": 12
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 5,
+  "para_end": true,
+  "text": "Sử liệu Việt Nam gọi đây là chiến dịch tiến công quy mô lớn đầu tiên của quân đội ta.",
+  "tts": "Sử liệu Việt Nam gọi đây là chiến dịch tiến công quy mô lớn đầu tiên của quân đội ta.",
+  "words": 20
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 6,
+  "para_end": true,
+  "text": "Biên giới được khai thông, nối Việt Bắc với Trung Quốc và các nước bạn.",
+  "tts": "Biên giới được khai thông, nối Việt Bắc với Trung Quốc và các nước bạn.",
+  "words": 15
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 7,
+  "para_end": true,
+  "text": "Ta bắt đầu giành quyền chủ động chiến lược ở chiến trường Bắc Bộ.",
+  "tts": "Ta bắt đầu giành quyền chủ động chiến lược ở chiến trường Bắc Bộ.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Hệ quả",
+  "para": 8,
+  "para_end": true,
+  "text": "Còn Pháp phải chuyển sang thế phòng ngự bị động.",
+  "tts": "Còn Pháp phải chuyển sang thế phòng ngự bị động.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ Đông Khê đến Cốc Xá, Đường số 4 đã đổi chủ.",
+  "tts": "Từ Đông Khê đến Cốc Xá, Đường số bốn đã đổi chủ.",
+  "words": 12
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 1,
+  "para_end": true,
+  "text": "Bốn năm sau là Điện Biên Phủ.",
+  "tts": "Bốn năm sau là Điện Biên Phủ.",
+  "words": 7
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 2,
+  "para_end": true,
+  "text": "Biên giới 1950, bước ngoặt của cuộc kháng chiến.",
+  "tts": "Biên giới một nghìn chín trăm năm mươi, bước ngoặt của cuộc kháng chiến.",
+  "words": 9
+ }
+]

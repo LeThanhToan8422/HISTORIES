@@ -1,0 +1,392 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, nghĩa quân của Nguyễn Trung Trực đã đốt cháy tàu Hy Vọng trên sông Vàm Cỏ Đông.",
+  "tts": "Ở phần trước, nghĩa quân của Nguyễn Trung Trực đã đốt cháy tàu Hy Vọng trên sông Vàm Cỏ Đông.",
+  "words": 20
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng chiến công ấy không làm quân Pháp rời khỏi Nam Kỳ.",
+  "tts": "Nhưng chiến công ấy không làm quân Pháp rời khỏi Nam Kỳ.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Chỉ vài tháng sau, một bản hòa ước đã đổi thay cục diện.",
+  "tts": "Chỉ vài tháng sau, một bản hòa ước đã đổi thay cục diện.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là câu chuyện về những năm sau Nhật Tảo.",
+  "tts": "Đây là câu chuyện về những năm sau Nhật Tảo.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 5 tháng 6 năm 1862, hòa ước được ký ở Sài Gòn.",
+  "tts": "Ngày năm tháng sáu năm một nghìn tám trăm sáu mươi hai, hòa ước được ký ở Sài Gòn.",
+  "words": 13
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 1,
+  "para_end": true,
+  "text": "Phan Thanh Giản đại diện triều đình của vua Tự Đức.",
+  "tts": "Phan Thanh Giản đại diện triều đình của vua Tự Đức.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 2,
+  "para_end": true,
+  "text": "Triều đình nhượng cho Pháp ba tỉnh Biên Hòa, Gia Định và Định Tường, cùng đảo Côn Lôn.",
+  "tts": "Triều đình nhượng cho Pháp ba tỉnh Biên Hòa, Gia Định và Định Tường, cùng đảo Côn Lôn.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 3,
+  "para_end": true,
+  "text": "Ba cảng Đà Nẵng, Quảng Yên và Ba Lạt phải mở cửa cho buôn bán.",
+  "tts": "Ba cảng Đà Nẵng, Quảng Yên và Ba Lạt phải mở cửa cho buôn bán.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 4,
+  "para_end": true,
+  "text": "Người Pháp được đi lại và buôn bán trên sông Mê Kông.",
+  "tts": "Người Pháp được đi lại và buôn bán trên sông Mê Kông.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Hòa ước Nhâm Tuất",
+  "para": 5,
+  "para_end": true,
+  "text": "Đạo Công giáo cũng được tự do truyền bá trên đất Đại Nam.",
+  "tts": "Đạo Công giáo cũng được tự do truyền bá trên đất Đại Nam.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều đình ra lệnh cho các toán nghĩa quân giải tán.",
+  "tts": "Triều đình ra lệnh cho các toán nghĩa quân giải tán.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 1,
+  "para_end": true,
+  "text": "Trương Định được điều đi nhận chức ở nơi khác, nhưng ông không đi.",
+  "tts": "Trương Định được điều đi nhận chức ở nơi khác, nhưng ông không đi.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 2,
+  "para_end": true,
+  "text": "Vì trái lệnh, ông bị cách chức.",
+  "tts": "Vì trái lệnh, ông bị cách chức.",
+  "words": 7
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông ở lại Gò Công, mang danh hiệu Bình Tây, nghĩa là dẹp giặc phương Tây.",
+  "tts": "Ông ở lại Gò Công, mang danh hiệu Bình Tây, nghĩa là dẹp giặc phương Tây.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 4,
+  "para_end": true,
+  "text": "Tháng 12 năm 1862, các cuộc nổi dậy bùng lên khắp ba tỉnh miền Đông.",
+  "tts": "Tháng mười hai năm một nghìn tám trăm sáu mươi hai, các cuộc nổi dậy bùng lên khắp ba tỉnh miền Đông.",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Trương Định không buông súng",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Pháp liên tiếp tấn công các căn cứ của Trương Định trong những năm sau đó.",
+  "tts": "Quân Pháp liên tiếp tấn công các căn cứ của Trương Định trong những năm sau đó.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 19 tháng 8 năm 1864, Trương Định bị một người từng theo mình phản bội.",
+  "tts": "Đêm mười chín tháng tám năm một nghìn tám trăm sáu mươi bốn, Trương Định bị một người từng theo mình phản bội.",
+  "words": 16
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 1,
+  "para_end": true,
+  "text": "Người ấy tên là Huỳnh Công Tấn, đã dẫn quân Pháp đánh úp doanh trại của ông.",
+  "tts": "Người ấy tên là Huỳnh Công Tấn, đã dẫn quân Pháp đánh úp doanh trại của ông.",
+  "words": 17
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông bị thương nặng.",
+  "tts": "Ông bị thương nặng.",
+  "words": 4
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần lớn các nguồn cho rằng ông tự vẫn để khỏi rơi vào tay giặc.",
+  "tts": "Phần lớn các nguồn cho rằng ông tự vẫn để khỏi rơi vào tay giặc.",
+  "words": 15
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 4,
+  "para_end": true,
+  "text": "Khi ấy ông mới hơn bốn mươi tuổi.",
+  "tts": "Khi ấy ông mới hơn bốn mươi tuổi.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhà thơ Nguyễn Đình Chiểu làm thơ điếu ông.",
+  "tts": "Nhà thơ Nguyễn Đình Chiểu làm thơ điếu ông.",
+  "words": 9
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 6,
+  "para_end": true,
+  "text": "Trong thơ, ông viết rằng Trương Định tuy trái lệnh vua, nhưng không phải kẻ bất trung.",
+  "tts": "Trong thơ, ông viết rằng Trương Định tuy trái lệnh vua, nhưng không phải kẻ bất trung.",
+  "words": 17
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 7,
+  "para_end": true,
+  "text": "Trương Định mất, nhưng kháng chiến ở Nam Kỳ chưa chấm dứt.",
+  "tts": "Trương Định mất, nhưng kháng chiến ở Nam Kỳ chưa chấm dứt.",
+  "words": 12
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Ngày 19 tháng 8 năm 1864",
+  "para": 8,
+  "para_end": true,
+  "text": "Nguyễn Trung Trực rời miền Đông, đem quân về miền Tây.",
+  "tts": "Nguyễn Trung Trực rời miền Đông, đem quân về miền Tây.",
+  "words": 11
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1867, quân Pháp tiến sang ba tỉnh còn lại ở miền Tây.",
+  "tts": "Năm một nghìn tám trăm sáu mươi bảy, quân Pháp tiến sang ba tỉnh còn lại ở miền Tây.",
+  "words": 13
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 1,
+  "para_end": true,
+  "text": "Tháng 6, họ chiếm Vĩnh Long.",
+  "tts": "Tháng sáu, họ chiếm Vĩnh Long.",
+  "words": 6
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo yêu cầu của Pháp, Phan Thanh Giản gửi thư khuyên thủ thành An Giang và Hà Tiên buông súng.",
+  "tts": "Theo yêu cầu của Pháp, Phan Thanh Giản gửi thư khuyên thủ thành An Giang và Hà Tiên buông súng.",
+  "words": 20
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 3,
+  "para_end": true,
+  "text": "Đầu tháng 8, Phan Thanh Giản qua đời.",
+  "tts": "Đầu tháng tám, Phan Thanh Giản qua đời.",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 4,
+  "para_end": true,
+  "text": "Từ đây, cả sáu tỉnh Nam Kỳ nằm dưới quyền Pháp.",
+  "tts": "Từ đây, cả sáu tỉnh Nam Kỳ nằm dưới quyền Pháp.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 5,
+  "para_end": true,
+  "text": "Cũng trong năm 1867, triều đình giao cho Nguyễn Trung Trực chức Hà Tiên thành thủ úy.",
+  "tts": "Cũng trong năm một nghìn tám trăm sáu mươi bảy, triều đình giao cho Nguyễn Trung Trực chức Hà Tiên thành thủ úy.",
+  "words": 17
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng ông chưa đến nơi thì thành Hà Tiên đã rơi vào tay Pháp.",
+  "tts": "Nhưng ông chưa đến nơi thì thành Hà Tiên đã rơi vào tay Pháp.",
+  "words": 14
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 7,
+  "para_end": true,
+  "text": "Ông không quay về, mà đưa nghĩa quân đến Hòn Chông, vùng ven biển phía tây.",
+  "tts": "Ông không quay về, mà đưa nghĩa quân đến Hòn Chông, vùng ven biển phía tây.",
+  "words": 16
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Miền Tây năm 1867",
+  "para": 8,
+  "para_end": true,
+  "text": "Ở Tà Niên, gần Rạch Giá, dân làng che chở cho nghĩa quân.",
+  "tts": "Ở Tà Niên, gần Rạch Giá, dân làng che chở cho nghĩa quân.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Kết",
+  "para": 0,
+  "para_end": true,
+  "text": "Nam Kỳ mất đất, mất thành, nhưng nghĩa quân vẫn còn.",
+  "tts": "Nam Kỳ mất đất, mất thành, nhưng nghĩa quân vẫn còn.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Kết",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngọn lửa Nhật Tảo vẫn chưa tắt.",
+  "tts": "Ngọn lửa Nhật Tảo vẫn chưa tắt.",
+  "words": 7
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Kết",
+  "para": 2,
+  "para_end": true,
+  "text": "Trương Định ngã xuống ở Gò Công, còn Nguyễn Trung Trực giữ lửa ở miền Tây.",
+  "tts": "Trương Định ngã xuống ở Gò Công, còn Nguyễn Trung Trực giữ lửa ở miền Tây.",
+  "words": 16
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Kết",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở phần sau, ông sẽ đánh vào đồn Kiên Giang ở Rạch Giá, rồi bước tới chặng cuối của cuộc đời mình.",
+  "tts": "Ở phần sau, ông sẽ đánh vào đồn Kiên Giang ở Rạch Giá, rồi bước tới chặng cuối của cuộc đời mình.",
+  "words": 22
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Kết",
+  "para": 4,
+  "para_end": true,
+  "text": "Sau Nhật Tảo, những người giữ lửa.",
+  "tts": "Sau Nhật Tảo, những người giữ lửa.",
+  "words": 7
+ }
+]

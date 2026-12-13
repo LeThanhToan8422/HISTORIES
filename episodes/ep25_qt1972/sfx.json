@@ -4,56 +4,54 @@
   {
    "type": "bed",
    "from": 1,
-   "to": 16,
+   "to": 37,
    "chord": "dark",
    "gain": 0.5
   },
   {
    "type": "bed",
-   "from": 13,
-   "to": 16,
+   "from": 34,
+   "to": 37,
    "chord": "hero",
    "gain": 0.8,
    "ramp": 1.5
   },
   {
    "type": "horn",
-   "beat": 2,
+   "beat": 7,
    "t": 0.0,
    "dur": 2.0
   },
   {
    "type": "drum",
    "from": 7,
-   "to": 10,
-   "every": 1.1,
-   "gain": 0.5
-  },
-  {
-   "type": "drum",
-   "from": 11,
-   "to": 13,
-   "every": 0.7,
-   "gain": 0.8
+   "to": 37,
+   "every": 0.9,
+   "gain": 0.6
   },
   {
    "type": "boom",
-   "beat": 11,
-   "t": 0.3
+   "beat": 9,
+   "t": 0.4
   },
   {
    "type": "boom",
-   "beat": 12,
-   "t": 0.3
+   "beat": 21,
+   "t": 0.4
+  },
+  {
+   "type": "boom",
+   "beat": 37,
+   "t": 0.4
   },
   {
    "type": "crash",
-   "beat": 14,
+   "beat": 37,
    "t": 0.4
   },
   {
    "type": "swell",
-   "beat": 16,
+   "beat": 37,
    "t": 0.0
   }
  ]

@@ -218,3 +218,12 @@ Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không com
 - Tiện ích: `build/fsheet.py <ep> <bước>` ghép khung hình để duyệt nhanh.
 - Điểm yếu còn lại: titlecard ep23 hiển thị năm "VI"; cảnh còn đơn giản (quân Ngô/quân Sài Gòn chỉ vài hình).
 
+
+### Tập 17–25 làm lại thành chuỗi phần liên kết (2026-12-13)
+- Quy tắc mới: mỗi video 2:15–3:00 (thực tế 2:22–2:50), trận dài thì chia nhiều phần. **Các phần phải là một chuỗi nối liền theo thứ tự thời gian** (phần 1 không được kể hết cả trận rồi phần sau kể lại). Lần đầu tôi làm sai (phần 1 tóm cả trận); phải viết lại cả 9 trận: 22 phần (ep22 giữ 1 video vì nguồn mỏng).
+- Quy trình mỗi phần: viết lại script chuỗi → ≥2 nguồn → `build/specs/<code>.py` → `gen_plans.py` → voice Kaggle (key 3) → `go_h.sh`. Sau đó **rà soát độc lập** bằng agent khác (liên kết giữa phần, sự kiện, chữ, độ dài).
+- Lỗi rà soát tìm ra: Dương **Sàn** (không phải Sân); Hầu Cảnh chiếm Đài Thành năm 549; Trần Bá Tiên bị triệu hồi 550; Lã Hưng giết Tôn Tư mùa hè 263; Quảng Trị "gần như cả tỉnh" (trừ Hải Lăng); Việt Bắc ba bài học theo đúng Tạp chí QPTD; Nhật Tảo: giờ đánh/số người/"chở lúa" còn tranh cãi nên nói chung chung.
+- Kỹ thuật: ước lượng 14 s + 0,28 s/từ; 500–545 từ cho ~2:30–2:50. Thứ tự phần ≠ mã thư mục (ep20: P1=ep20, P2=ep20c, P3=ep20b; ep24: P1=ep24b; ep25: P1=ep25b).
+- **Ổ đĩa**: frames JPG mỗi tập ~0,8 GB, 23 tập làm đầy ổ D (lỗi "No space left", mp4 hỏng ngắn 15–90 s). `qrender2.sh` nay xoá `frames` sau mỗi tập; luôn kiểm DURATION hợp lý (≥135 s).
+- Thumbnail theo phần: bảng `T` trong `thumb_h.html`, dòng 1 "PHẦN n".
+- Điểm yếu: nhiều tập chỉ có 1 cảnh riêng nên nhiều khung là banner; nguồn mỏng ở ep22, ep24.

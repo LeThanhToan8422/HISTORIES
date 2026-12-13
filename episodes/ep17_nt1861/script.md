@@ -1,57 +1,97 @@
-# NHẬT TẢO 1861: NGỌN LỬA TRÊN SÔNG
+# NHẬT TẢO 1861: NGỌN LỬA TRÊN SÔNG VÀM CỎ
 
 ## PHẦN 1 | Mở đầu
 
-Ngày 10 tháng 12 năm 1861.
+Ngày 10 tháng 12 năm 1861, trên sông Vàm Cỏ Đông, tại cửa sông Nhật Tảo.
 
-Trên sông Nhật Tảo, vùng Vàm Cỏ ở Nam Kỳ, một chiếc tàu của Pháp neo giữa dòng.
+Một chiếc tàu chiến nhỏ của Pháp đang neo giữ cửa sông.
 
-Chẳng ai trên tàu nghĩ rằng nó sắp cháy.
+Nó mang tên Hy Vọng, tiếng Pháp là L'Espérance.
 
-Người châm lửa là Nguyễn Trung Trực, một thủ lĩnh nghĩa quân xuất thân dân chài.
+Trong ngày hôm ấy, con tàu chìm trong biển lửa.
 
-Đây là trận đốt tàu Hy Vọng.
+Đứng sau ngọn lửa ấy là Nguyễn Trung Trực.
+
+Đây là trận Nhật Tảo, chương đầu trong câu chuyện của người dân chài ấy.
 
 ## PHẦN 2 | Bối cảnh
 
 Tháng 2 năm 1859, quân Pháp đánh chiếm thành Gia Định.
 
-Tháng 2 năm 1861, đại đồn Chí Hòa cũng thất thủ.
+Ngày 25 tháng 2 năm 1861, đại đồn Chí Hòa, thành lũy lớn bảo vệ Gia Định, thất thủ.
 
-Trong tay Pháp có tàu chiến chạy trên sông rạch, đi đến đâu cũng kiểm soát được đường nước.
+Tháng 4 năm 1861, Mỹ Tho cũng rơi vào tay Pháp.
 
-Nhưng nhiều nơi ở Nam Kỳ, nghĩa quân vẫn nổi lên đánh giặc.
+Nhiều nơi ở Nam Kỳ lần lượt nằm dưới quyền kiểm soát của quân Pháp.
 
-## PHẦN 3 | Kế hoạch
+Nhưng không phải ai cũng chịu khuất phục.
 
-Nguyễn Trung Trực cùng nghĩa quân nhắm vào chiếc tàu Hy Vọng, tức L'Espérance, đang neo ở vàm Nhật Tảo.
+Ở các vùng sông nước, nhiều toán nghĩa binh vẫn kiên trì chống lại quân xâm lược.
 
-Tàu có súng, có lính, đánh từ xa thì khó thắng.
+## PHẦN 3 | Trương Định
 
-Vì thế, họ chọn cách cải trang, tiến lại thật gần, rồi bất ngờ xông lên.
+Người đứng đầu các toán nghĩa binh ở vùng Gò Công là Trương Định.
 
-Lửa là thứ sẽ kết thúc trận này.
+Khi đại đồn Chí Hòa thất thủ, ông lui về Gò Công.
 
-## PHẦN 4 | Diễn biến trận đánh
+Năm 1861, lực lượng của ông lên tới khoảng 6000 người.
 
-Ngày 10 tháng 12, thuyền của nghĩa quân áp sát mạn tàu.
+Triều đình Huế phong cho ông chức quan để tiếp tục kháng chiến.
 
-Trên tàu chưa kịp đề phòng, thì nghĩa quân đã nhảy lên.
+Ngày 22 tháng 6 năm 1861, nghĩa quân tấn công đồn Pháp ở Gò Công, nhưng không thành.
 
-Hai bên đánh giáp lá cà trên boong, dao kiếm chạm súng lưỡi lê.
+Dù vậy, họ vẫn không chịu buông cờ.
 
-Nghĩa quân hạ phần lớn thủy thủ trên tàu, rồi châm lửa.
+Dưới ngọn cờ ấy có một người trẻ tuổi tên là Nguyễn Trung Trực.
 
-Chiếc tàu bốc cháy giữa dòng sông. Chỉ một số ít người trên tàu sống sót.
+## PHẦN 4 | Hai phe
 
-## PHẦN 5 | Kết quả và dấu ấn
+Nguyễn Trung Trực sinh năm 1838, trong một gia đình làm nghề chài lưới.
 
-Tin tàu Hy Vọng bị đốt lan khắp Nam Kỳ. Triều đình cũng ghi nhận chiến công này.
+Theo nhiều tài liệu, tổ tiên ông gốc Bình Định, nhưng ông lớn lên ở vùng Tân An.
 
-Năm 1862, triều đình ký hòa ước với Pháp, nhượng ba tỉnh miền Đông là Gia Định, Định Tường và Biên Hòa. Nguyễn Trung Trực vẫn tiếp tục kháng chiến.
+Tên thật của ông là Nguyễn Văn Lịch, người ta còn gọi ông là Quản Lịch.
 
-Năm 1868, ông bị Pháp bắt và xử tử ở Rạch Giá.
+Ông tham gia nghĩa binh chống Pháp, dưới quyền Trương Định.
 
-Tương truyền, ông nói: bao giờ Tây nhổ hết cỏ nước Nam, thì mới hết người Nam đánh Tây.
+Phía bên kia là tàu Hy Vọng, một chiếc tàu nhỏ chạy bằng hơi nước và có trang bị pháo.
 
-Nhật Tảo 1861, ngọn lửa trên sông thắp sáng ý chí đánh giặc của người Nam Kỳ.
+Quân Pháp dùng nó để chốt giữ cửa sông Nhật Tảo.
+
+Nghĩa quân chỉ có gươm, giáo và đuốc.
+
+Muốn thắng một con tàu như thế, họ cần một cách đánh thật bất ngờ.
+
+## PHẦN 5 | Diễn biến
+
+Nguyễn Trung Trực chọn cách đánh từ bên trong, thay vì đối đầu từ xa.
+
+Ông chuẩn bị một nhóm nghĩa quân, cùng những thanh gươm, ngọn giáo và đuốc.
+
+Một số người cải trang thành dân thường, chèo thuyền từ từ tiến lại gần tàu giặc.
+
+Số còn lại mai phục sẵn trên bờ.
+
+Khi thuyền áp sát, nghĩa quân bất ngờ nhảy lên tàu.
+
+Họ giáp chiến với lính trên tàu bằng gươm và giáo.
+
+Viên chỉ huy tàu là Parfait lúc đó không có mặt.
+
+Rồi nghĩa quân châm lửa.
+
+Tàu Hy Vọng bốc cháy dữ dội và chìm xuống dòng sông.
+
+Phần lớn thủy thủ đoàn bị tiêu diệt.
+
+## PHẦN 6 | Kết quả
+
+Sau trận đánh, Parfait mang quân đến trả đũa, đốt nhà dân ở làng Nhật Tảo.
+
+Dù vậy, chiến công trên sông Vàm Cỏ vang dội khắp Nam Kỳ.
+
+Nhưng quân Pháp vẫn chưa rời Nam Kỳ.
+
+Ở phần sau, một bản hòa ước sẽ đổi thay vận mệnh ba tỉnh miền Đông, và buộc Trương Định phải chọn con đường của mình.
+
+Nhật Tảo 1861, ngọn lửa trên sông Vàm Cỏ.

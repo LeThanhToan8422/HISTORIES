@@ -35,9 +35,9 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Chiến dịch ấy mang tên Léa, và thất bại ngay trong mục tiêu chính.",
-  "tts": "Chiến dịch ấy mang tên Lê-a, và thất bại ngay trong mục tiêu chính.",
-  "words": 14
+  "text": "Chiến dịch ấy mang tên Léa.",
+  "tts": "Chiến dịch ấy mang tên Lê-a.",
+  "words": 6
  },
  {
   "id": 5,
@@ -45,14 +45,34 @@
   "part_title": "Mở đầu",
   "para": 4,
   "para_end": true,
-  "text": "Đây là chiến dịch Việt Bắc thu đông năm 1947.",
-  "tts": "Đây là chiến dịch Việt Bắc thu đông năm một nghìn chín trăm bốn mươi bảy.",
-  "words": 10
+  "text": "Quân Pháp muốn đánh nhanh, thắng nhanh.",
+  "tts": "Quân Pháp muốn đánh nhanh, thắng nhanh.",
+  "words": 7
  },
  {
   "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì sao họ tin mình sẽ thắng?",
+  "tts": "Vì sao họ tin mình sẽ thắng?",
+  "words": 7
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Đây là chiến dịch Việt Bắc thu đông năm 1947, phần đầu tiên.",
+  "tts": "Đây là chiến dịch Việt Bắc thu đông năm một nghìn chín trăm bốn mươi bảy, phần đầu tiên.",
+  "words": 13
+ },
+ {
+  "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Căn cứ Việt Bắc",
   "para": 0,
   "para_end": true,
   "text": "Từ cuối năm 1946, cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ.",
@@ -60,143 +80,333 @@
   "words": 15
  },
  {
-  "id": 7,
-  "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 1,
-  "para_end": true,
-  "text": "Cơ quan lãnh đạo của Việt Nam đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
-  "tts": "Cơ quan lãnh đạo của Việt Nam đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
-  "words": 18
- },
- {
-  "id": 8,
-  "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 2,
-  "para_end": true,
-  "text": "Tướng Pháp Valluy lên kế hoạch tiến công vào chính nơi này.",
-  "tts": "Tướng Pháp Va-luy lên kế hoạch tiến công vào chính nơi này.",
-  "words": 12
- },
- {
   "id": 9,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
-  "para_end": true,
-  "text": "Kế hoạch của Pháp là một gọng kìm ba mũi.",
-  "tts": "Kế hoạch của Pháp là một gọng kìm ba mũi.",
-  "words": 10
- },
- {
-  "id": 10,
-  "part": 3,
-  "part_title": "Kế hoạch",
+  "part": 2,
+  "part_title": "Căn cứ Việt Bắc",
   "para": 1,
   "para_end": true,
-  "text": "Một mũi nhảy dù xuống Bắc Kạn.",
-  "tts": "Một mũi nhảy dù xuống Bắc Kạn.",
-  "words": 7
- },
- {
-  "id": 11,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
-  "para_end": true,
-  "text": "Một mũi bộ binh đi theo Đường số bốn lên Cao Bằng, rồi xuống Đường số ba.",
-  "tts": "Một mũi bộ binh đi theo Đường số bốn lên Cao Bằng, rồi xuống Đường số ba.",
+  "text": "Cơ quan lãnh đạo kháng chiến đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
+  "tts": "Cơ quan lãnh đạo kháng chiến đặt ở căn cứ Việt Bắc, giữa núi rừng phía bắc.",
   "words": 17
  },
  {
-  "id": 12,
-  "part": 3,
-  "part_title": "Kế hoạch",
+  "id": 10,
+  "part": 2,
+  "part_title": "Căn cứ Việt Bắc",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông Nguyễn Lương Bằng được giao tìm địa điểm cho các cơ quan của Đảng và Chính phủ.",
+  "tts": "Ông Nguyễn Lương Bằng được giao tìm địa điểm cho các cơ quan của Đảng và Chính phủ.",
+  "words": 18
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Căn cứ Việt Bắc",
   "para": 3,
   "para_end": true,
-  "text": "Một mũi đi theo đường sông, ngược dòng lên vùng thượng du.",
-  "tts": "Một mũi đi theo đường sông, ngược dòng lên vùng thượng du.",
-  "words": 12
+  "text": "Các huyện Định Hóa, Đại Từ, Chợ Đồn, Sơn Dương và Chiêm Hóa được chọn làm an toàn khu.",
+  "tts": "Các huyện Định Hóa, Đại Từ, Chợ Đồn, Sơn Dương và Chiêm Hóa được chọn làm an toàn khu.",
+  "words": 19
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Căn cứ Việt Bắc",
+  "para": 4,
+  "para_end": true,
+  "text": "Còn phía Pháp thì sao?",
+  "tts": "Còn phía Pháp thì sao?",
+  "words": 5
  },
  {
   "id": 13,
   "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 4,
-  "para_end": true,
-  "text": "Phía ta, Võ Nguyên Giáp chỉ huy chiến dịch.",
-  "tts": "Phía ta, Võ Nguyên Giáp chỉ huy chiến dịch.",
-  "words": 9
- },
- {
-  "id": 14,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part_title": "Vì sao Pháp quyết đánh",
   "para": 0,
   "para_end": true,
-  "text": "Ngày 7 tháng 10, lính dù Pháp đổ xuống Bắc Kạn.",
-  "tts": "Ngày bảy tháng mười, lính dù Pháp đổ xuống Bắc Kạn.",
-  "words": 11
- },
- {
-  "id": 15,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 1,
-  "para_end": true,
-  "text": "Họ không bắt được cơ quan đầu não của ta.",
-  "tts": "Họ không bắt được cơ quan đầu não của ta.",
-  "words": 10
- },
- {
-  "id": 16,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 2,
-  "para_end": true,
-  "text": "Các mũi tiến công của Pháp bị đánh trả ở nhiều nơi.",
-  "tts": "Các mũi tiến công của Pháp bị đánh trả ở nhiều nơi.",
-  "words": 12
- },
- {
-  "id": 17,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 0,
-  "para_end": true,
-  "text": "Pháp chiếm được một số vùng, nhưng không tiêu diệt được cơ quan lãnh đạo và chủ lực của ta.",
-  "tts": "Pháp chiếm được một số vùng, nhưng không tiêu diệt được cơ quan lãnh đạo và chủ lực của ta.",
+  "text": "Đầu năm 1947, giải pháp chính trị của Pháp, nhằm lập một chính phủ thân Pháp, rơi vào bế tắc.",
+  "tts": "Đầu năm một nghìn chín trăm bốn mươi bảy, giải pháp chính trị của Pháp, nhằm lập một chính phủ thân Pháp, rơi vào bế tắc.",
   "words": 20
  },
  {
-  "id": 18,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "id": 14,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
   "para": 1,
   "para_end": true,
-  "text": "Chiến dịch Léa thất bại về mặt chiến lược.",
-  "tts": "Chiến dịch Lê-a thất bại về mặt chiến lược.",
-  "words": 9
+  "text": "Họ chuyển sang giải pháp quân sự.",
+  "tts": "Họ chuyển sang giải pháp quân sự.",
+  "words": 7
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Valluy, người chỉ huy cao nhất của quân Pháp ở Đông Dương, giao tướng Salan soạn kế hoạch tiến công Việt Bắc.",
+  "tts": "Tướng Va-luy, người chỉ huy cao nhất của quân Pháp ở Đông Dương, giao tướng Sa-lăng soạn kế hoạch tiến công Việt Bắc.",
+  "words": 23
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Diệt và bắt cơ quan đầu não của kháng chiến.",
+  "tts": "Diệt và bắt cơ quan đầu não của kháng chiến.",
+  "words": 10
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Tìm diệt chủ lực của ta.",
+  "tts": "Tìm diệt chủ lực của ta.",
+  "words": 6
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Phá tan căn cứ địa Việt Bắc.",
+  "tts": "Phá tan căn cứ địa Việt Bắc.",
+  "words": 7
  },
  {
   "id": 19,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 2,
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 6,
   "para_end": true,
-  "text": "Cuộc kháng chiến của Việt Nam tiếp tục.",
-  "tts": "Cuộc kháng chiến của Việt Nam tiếp tục.",
-  "words": 8
+  "text": "Kế hoạch này nằm trong chủ trương đánh nhanh thắng nhanh.",
+  "tts": "Kế hoạch này nằm trong chủ trương đánh nhanh thắng nhanh.",
+  "words": 11
  },
  {
   "id": 20,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 3,
+  "part_title": "Vì sao Pháp quyết đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Trong những tháng trước đó, Pháp được tăng viện lực lượng ở miền Bắc.",
+  "tts": "Trong những tháng trước đó, Pháp được tăng viện lực lượng ở miền Bắc.",
+  "words": 14
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Pháp huy động hơn mười nghìn người.",
+  "tts": "Quân Pháp huy động hơn mười nghìn người.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 1,
+  "para_end": true,
+  "text": "Bước đầu của kế hoạch mang tên Léa.",
+  "tts": "Bước đầu của kế hoạch mang tên Lê-a.",
+  "words": 8
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 2,
+  "para_end": true,
+  "text": "Mục tiêu là vùng tam giác Bắc Kạn, Chợ Đồn, Chợ Mới.",
+  "tts": "Mục tiêu là vùng tam giác Bắc Kạn, Chợ Đồn, Chợ Mới.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
   "para": 3,
   "para_end": true,
-  "text": "Việt Bắc 1947, một mũi nhảy dù không bắt được người cần bắt.",
-  "tts": "Việt Bắc một nghìn chín trăm bốn mươi bảy, một mũi nhảy dù không bắt được người cần bắt.",
+  "text": "Pháp bố trí hai gọng kìm.",
+  "tts": "Pháp bố trí hai gọng kìm.",
+  "words": 6
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 4,
+  "para_end": true,
+  "text": "Gọng kìm thứ nhất là quân dù, nhảy xuống Bắc Kạn, Chợ Mới và Chợ Đồn.",
+  "tts": "Gọng kìm thứ nhất là quân dù, nhảy xuống Bắc Kạn, Chợ Mới và Chợ Đồn.",
+  "words": 16
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 5,
+  "para_end": true,
+  "text": "Cùng lúc, bộ binh đi theo Đường số bốn từ Lạng Sơn lên Cao Bằng, rồi tiến xuống theo Đường số ba.",
+  "tts": "Cùng lúc, bộ binh đi theo Đường số bốn từ Lạng Sơn lên Cao Bằng, rồi tiến xuống theo Đường số ba.",
+  "words": 22
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 6,
+  "para_end": true,
+  "text": "Gọng kìm thứ hai đi bằng đường sông.",
+  "tts": "Gọng kìm thứ hai đi bằng đường sông.",
+  "words": 8
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 7,
+  "para_end": true,
+  "text": "Các tàu của Pháp ngược sông Lô và sông Gâm, hướng về Tuyên Quang và Chiêm Hóa.",
+  "tts": "Các tàu của Pháp ngược sông Lô và sông Gâm, hướng về Tuyên Quang và Chiêm Hóa.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Gọng kìm hai bước",
+  "para": 8,
+  "para_end": true,
+  "text": "Hai gọng kìm phải khép lại ngay trên vùng đất đầu não của ta.",
+  "tts": "Hai gọng kìm phải khép lại ngay trên vùng đất đầu não của ta.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Thế trận của ta",
+  "para": 0,
+  "para_end": true,
+  "text": "Võ Nguyên Giáp chỉ huy chiến dịch.",
+  "tts": "Võ Nguyên Giáp chỉ huy chiến dịch.",
+  "words": 7
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Thế trận của ta",
+  "para": 1,
+  "para_end": true,
+  "text": "Ta đã nhận định Pháp có thể đánh lên Việt Bắc vào mùa thu đông.",
+  "tts": "Ta đã nhận định Pháp có thể đánh lên Việt Bắc vào mùa thu đông.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Thế trận của ta",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuối tháng 9, Hội nghị quân sự toàn quốc xác định phải giữ vững chủ lực, tiêu diệt từng bộ phận địch và bảo vệ căn cứ.",
+  "tts": "Cuối tháng chín, Hội nghị quân sự toàn quốc xác định phải giữ vững chủ lực, tiêu diệt từng bộ phận địch và bảo vệ căn cứ.",
+  "words": 27
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Thế trận của ta",
+  "para": 3,
+  "para_end": true,
+  "text": "Trên địa bàn chiến dịch, ta có bảy trung đoàn bộ binh, cùng các đại đội độc lập và dân quân du kích địa phương.",
+  "tts": "Trên địa bàn chiến dịch, ta có bảy trung đoàn bộ binh, cùng các đại đội độc lập và dân quân du kích địa phương.",
+  "words": 25
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Thế trận của ta",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng hướng tiến công cụ thể của Pháp vẫn chưa được xác định rõ.",
+  "tts": "Nhưng hướng tiến công cụ thể của Pháp vẫn chưa được xác định rõ.",
+  "words": 14
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 7 tháng 10 năm 1947, lính dù Pháp đổ xuống Bắc Kạn.",
+  "tts": "Ngày bảy tháng mười năm một nghìn chín trăm bốn mươi bảy, lính dù Pháp đổ xuống Bắc Kạn.",
   "words": 13
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Pháp muốn bắt gọn cơ quan đầu não ngay từ cú đánh đầu.",
+  "tts": "Quân Pháp muốn bắt gọn cơ quan đầu não ngay từ cú đánh đầu.",
+  "words": 14
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng cơ quan đầu não của ta không nằm trong tay họ.",
+  "tts": "Nhưng cơ quan đầu não của ta không nằm trong tay họ.",
+  "words": 12
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo đánh giá của phía ta, ta đã đoán chưa đúng hướng tiến công của Pháp.",
+  "tts": "Theo đánh giá của phía ta, ta đã đoán chưa đúng hướng tiến công của Pháp.",
+  "words": 16
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 4,
+  "para_end": true,
+  "text": "Vì thế trong thời gian đầu, ta bị bất ngờ.",
+  "tts": "Vì thế trong thời gian đầu, ta bị bất ngờ.",
+  "words": 10
+ },
+ {
+  "id": 40,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 5,
+  "para_end": true,
+  "text": "Bộ binh và đường sông vẫn đang tiến tới.",
+  "tts": "Bộ binh và đường sông vẫn đang tiến tới.",
+  "words": 9
+ },
+ {
+  "id": 41,
+  "part": 6,
+  "part_title": "Ngày 7 tháng 10",
+  "para": 6,
+  "para_end": true,
+  "text": "Ở phần sau, một chiếc máy bay Pháp bị bắn rơi, và bản kế hoạch trên máy bay làm thay đổi cục diện.",
+  "tts": "Ở phần sau, một chiếc máy bay Pháp bị bắn rơi, và bản kế hoạch trên máy bay làm thay đổi cục diện.",
+  "words": 23
  }
 ]

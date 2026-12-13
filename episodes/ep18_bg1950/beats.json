@@ -5,9 +5,9 @@
   "part_title": "Mở đầu",
   "para": 0,
   "para_end": true,
-  "text": "Ngày 16 tháng 9 năm 1950.",
-  "tts": "Ngày mười sáu tháng chín năm một nghìn chín trăm năm mươi.",
-  "words": 6
+  "text": "Mùa thu năm 1950, trên vùng biên giới phía bắc, một con đường đang bóp nghẹt cả một căn cứ kháng chiến.",
+  "tts": "Mùa thu năm một nghìn chín trăm năm mươi, trên vùng biên giới phía bắc, một con đường đang bóp nghẹt cả một căn cứ kháng chiến.",
+  "words": 22
  },
  {
   "id": 2,
@@ -15,9 +15,9 @@
   "part_title": "Mở đầu",
   "para": 1,
   "para_end": true,
-  "text": "Ở vùng núi biên giới phía Bắc, tiếng súng nổ quanh cứ điểm Đông Khê.",
-  "tts": "Ở vùng núi biên giới phía Bắc, tiếng súng nổ quanh cứ điểm Đông Khê.",
-  "words": 15
+  "text": "Đó là Đường số 4, nơi quân Pháp dựng chuỗi đồn bốt để chặn các lối ra biên giới.",
+  "tts": "Đó là Đường số bốn, nơi quân Pháp dựng chuỗi đồn bốt để chặn các lối ra biên giới.",
+  "words": 19
  },
  {
   "id": 3,
@@ -25,9 +25,9 @@
   "part_title": "Mở đầu",
   "para": 2,
   "para_end": true,
-  "text": "Quân Pháp tin rằng dãy đồn dọc Đường số 4 sẽ giữ chặt cửa ngõ biên giới.",
-  "tts": "Quân Pháp tin rằng dãy đồn dọc Đường số bốn sẽ giữ chặt cửa ngõ biên giới.",
-  "words": 17
+  "text": "Muốn phá thế bị vây, quân ta phải đánh vỡ chính con đường ấy.",
+  "tts": "Muốn phá thế bị vây, quân ta phải đánh vỡ chính con đường ấy.",
+  "words": 14
  },
  {
   "id": 4,
@@ -35,9 +35,9 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Họ không ngờ chỉ vài tuần sau, cả tuyến đường ấy sẽ sụp đổ.",
-  "tts": "Họ không ngờ chỉ vài tuần sau, cả tuyến đường ấy sẽ sụp đổ.",
-  "words": 14
+  "text": "Nhưng quyết định đó không đến trong một ngày.",
+  "tts": "Nhưng quyết định đó không đến trong một ngày.",
+  "words": 9
  },
  {
   "id": 5,
@@ -45,188 +45,348 @@
   "part_title": "Mở đầu",
   "para": 4,
   "para_end": true,
-  "text": "Đây là chiến dịch Biên giới thu đông năm 1950.",
-  "tts": "Đây là chiến dịch Biên giới thu đông năm một nghìn chín trăm năm mươi.",
-  "words": 10
+  "text": "Nó bắt đầu từ những biến động ở rất xa Việt Nam.",
+  "tts": "Nó bắt đầu từ những biến động ở rất xa Việt Nam.",
+  "words": 12
  },
  {
   "id": 6,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Con đường bị khóa",
   "para": 0,
   "para_end": true,
-  "text": "Từ Cao Bằng, qua Thất Khê, Đông Khê, đến Lạng Sơn, quân Pháp dựng một chuỗi cứ điểm dọc Đường số 4.",
-  "tts": "Từ Cao Bằng, qua Thất Khê, Đông Khê, đến Lạng Sơn, quân Pháp dựng một chuỗi cứ điểm dọc Đường số bốn.",
-  "words": 22
+  "text": "Đường số 4 chạy từ Lạng Sơn lên Cao Bằng, dọc theo biên giới với Trung Quốc.",
+  "tts": "Đường số bốn chạy từ Lạng Sơn lên Cao Bằng, dọc theo biên giới với Trung Quốc.",
+  "words": 17
  },
  {
   "id": 7,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Con đường bị khóa",
   "para": 1,
   "para_end": true,
-  "text": "Chuỗi đồn ấy chặn con đường nối căn cứ địa Việt Bắc với biên giới Việt Trung.",
-  "tts": "Chuỗi đồn ấy chặn con đường nối căn cứ địa Việt Bắc với biên giới Việt Trung.",
-  "words": 17
+  "text": "Con đường hẹp, một bên là rừng rậm, một bên là những dãy núi đá vôi.",
+  "tts": "Con đường hẹp, một bên là rừng rậm, một bên là những dãy núi đá vôi.",
+  "words": 16
  },
  {
   "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Con đường bị khóa",
   "para": 2,
   "para_end": true,
-  "text": "Căn cứ địa Việt Bắc bị cô lập.",
-  "tts": "Căn cứ địa Việt Bắc bị cô lập.",
-  "words": 8
+  "text": "Dọc đường, quân Pháp dựng nhiều đồn bốt để giữ các điểm xung yếu.",
+  "tts": "Dọc đường, quân Pháp dựng nhiều đồn bốt để giữ các điểm xung yếu.",
+  "words": 14
  },
  {
   "id": 9,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Con đường bị khóa",
   "para": 3,
   "para_end": true,
-  "text": "Quân đội nhân dân Việt Nam muốn phá thế bao vây này.",
-  "tts": "Quân đội nhân dân Việt Nam muốn phá thế bao vây này.",
+  "text": "Họ giữ con đường này để cô lập căn cứ Việt Bắc.",
+  "tts": "Họ giữ con đường này để cô lập căn cứ Việt Bắc.",
   "words": 12
  },
  {
   "id": 10,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
+  "part": 2,
+  "part_title": "Con đường bị khóa",
+  "para": 4,
   "para_end": true,
-  "text": "Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch, Hoàng Văn Thái làm tham mưu trưởng.",
-  "tts": "Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch, Hoàng Văn Thái làm tham mưu trưởng.",
-  "words": 16
+  "text": "Giữa năm 1949, tướng Georges Revers, tham mưu trưởng lục quân Pháp, sang Đông Dương khảo sát.",
+  "tts": "Giữa năm một nghìn chín trăm bốn mươi chín, tướng Gioóc Rơ-vẹc, tham mưu trưởng lục quân Pháp, sang Đông Dương khảo sát.",
+  "words": 17
  },
  {
   "id": 11,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 1,
+  "part": 2,
+  "part_title": "Con đường bị khóa",
+  "para": 5,
   "para_end": true,
-  "text": "Mục tiêu đầu tiên là cứ điểm Đông Khê, nằm giữa tuyến đường.",
-  "tts": "Mục tiêu đầu tiên là cứ điểm Đông Khê, nằm giữa tuyến đường.",
-  "words": 13
+  "text": "Báo cáo của ông nhận xét rằng các đồn bốt của Pháp nằm rải rác, rất dễ bị tấn công.",
+  "tts": "Báo cáo của ông nhận xét rằng các đồn bốt của Pháp nằm rải rác, rất dễ bị tấn công.",
+  "words": 20
  },
  {
   "id": 12,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
+  "part": 2,
+  "part_title": "Con đường bị khóa",
+  "para": 6,
   "para_end": true,
-  "text": "Sau đó, quân ta sẽ tiến lên Thất Khê, rồi Cao Bằng, và quấy rối đoạn đường từ Thất Khê đến Lạng Sơn.",
-  "tts": "Sau đó, quân ta sẽ tiến lên Thất Khê, rồi Cao Bằng, và quấy rối đoạn đường từ Thất Khê đến Lạng Sơn.",
-  "words": 23
+  "text": "Tháng 8 năm 1949, một phần báo cáo ấy bị đài phát thanh của phía Việt Minh đọc lên.",
+  "tts": "Tháng tám năm một nghìn chín trăm bốn mươi chín, một phần báo cáo ấy bị đài phát thanh của phía Việt Minh đọc lên.",
+  "words": 19
  },
  {
   "id": 13,
   "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 3,
+  "part_title": "Thế cờ đổi thay",
+  "para": 0,
   "para_end": true,
-  "text": "Theo tính toán của bộ chỉ huy, trận Đông Khê cần giải quyết thật nhanh.",
-  "tts": "Theo tính toán của bộ chỉ huy, trận Đông Khê cần giải quyết thật nhanh.",
+  "text": "Ngày 1 tháng 10 năm 1949, nước Cộng hòa Nhân dân Trung Hoa ra đời.",
+  "tts": "Ngày một tháng mười năm một nghìn chín trăm bốn mươi chín, nước Cộng hòa Nhân dân Trung Hoa ra đời.",
   "words": 15
  },
  {
   "id": 14,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 0,
-  "para_end": true,
-  "text": "Ngày 16 tháng 9, quân ta nổ súng tiến công Đông Khê.",
-  "tts": "Ngày mười sáu tháng chín, quân ta nổ súng tiến công Đông Khê.",
-  "words": 12
- },
- {
-  "id": 15,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
   "para": 1,
   "para_end": true,
-  "text": "Sau năm mươi bốn giờ chiến đấu, đến ngày 18 tháng 9, cứ điểm này thất thủ.",
-  "tts": "Sau năm mươi bốn giờ chiến đấu, đến ngày mười tám tháng chín, cứ điểm này thất thủ.",
+  "text": "Đầu năm 1950, Trung Quốc và Liên Xô công nhận nước Việt Nam Dân chủ Cộng hòa.",
+  "tts": "Đầu năm một nghìn chín trăm năm mươi, Trung Quốc và Liên Xô công nhận nước Việt Nam Dân chủ Cộng hòa.",
   "words": 17
  },
  {
-  "id": 16,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "id": 15,
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
   "para": 2,
   "para_end": true,
-  "text": "Pháp quyết định rút khỏi Cao Bằng, và đưa hai đạo quân ra ứng cứu.",
-  "tts": "Pháp quyết định rút khỏi Cao Bằng, và đưa hai đạo quân ra ứng cứu.",
+  "text": "Mở được đường biên giới là cơ hội để nhận viện trợ từ bên ngoài.",
+  "tts": "Mở được đường biên giới là cơ hội để nhận viện trợ từ bên ngoài.",
   "words": 15
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Pháp hiểu rất rõ điều đó, nên tìm cách khóa chặt biên giới.",
+  "tts": "Quân Pháp hiểu rất rõ điều đó, nên tìm cách khóa chặt biên giới.",
+  "words": 14
  },
  {
   "id": 17,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 3,
-  "para_end": true,
-  "text": "Một đạo từ Cao Bằng đi xuống, một đạo từ Thất Khê tiến lên, hẹn gặp nhau ở Đông Khê.",
-  "tts": "Một đạo từ Cao Bằng đi xuống, một đạo từ Thất Khê tiến lên, hẹn gặp nhau ở Đông Khê.",
-  "words": 20
- },
- {
-  "id": 18,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
   "para": 4,
   "para_end": true,
-  "text": "Đầu tháng 10, hai đạo quân ấy bị chặn đánh giữa núi rừng, và tan rã.",
-  "tts": "Đầu tháng mười, hai đạo quân ấy bị chặn đánh giữa núi rừng, và tan rã.",
-  "words": 16
- },
- {
-  "id": 19,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 5,
-  "para_end": true,
-  "text": "Giữa tháng 10, Pháp bỏ Lạng Sơn, rút khỏi Đường số 4.",
-  "tts": "Giữa tháng mười, Pháp bỏ Lạng Sơn, rút khỏi Đường số bốn.",
-  "words": 12
- },
- {
-  "id": 20,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 0,
-  "para_end": true,
-  "text": "Chiến dịch phá vỡ thế bao vây Việt Bắc, khai thông biên giới Việt Trung.",
-  "tts": "Chiến dịch phá vỡ thế bao vây Việt Bắc, khai thông biên giới Việt Trung.",
+  "text": "Cuối tháng 5 năm 1950, quân ta đã đánh vào chính Đông Khê một lần.",
+  "tts": "Cuối tháng năm năm một nghìn chín trăm năm mươi, quân ta đã đánh vào chính Đông Khê một lần.",
   "words": 15
  },
  {
-  "id": 21,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 1,
+  "id": 18,
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
+  "para": 5,
   "para_end": true,
-  "text": "Đây là thắng lợi chiến lược của quân đội nhân dân Việt Nam.",
-  "tts": "Đây là thắng lợi chiến lược của quân đội nhân dân Việt Nam.",
+  "text": "Nhưng quân Pháp nhảy dù xuống phản kích và chiếm lại cứ điểm.",
+  "tts": "Nhưng quân Pháp nhảy dù xuống phản kích và chiếm lại cứ điểm.",
   "words": 13
  },
  {
+  "id": 19,
+  "part": 3,
+  "part_title": "Thế cờ đổi thay",
+  "para": 6,
+  "para_end": true,
+  "text": "Cuộc chạm trán ấy chỉ là lời báo trước cho trận đánh lớn.",
+  "tts": "Cuộc chạm trán ấy chỉ là lời báo trước cho trận đánh lớn.",
+  "words": 13
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Quyết định",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 6 năm 1950, Thường vụ Trung ương Đảng quyết định mở một chiến dịch lớn ở biên giới.",
+  "tts": "Tháng sáu năm một nghìn chín trăm năm mươi, Thường vụ Trung ương Đảng quyết định mở một chiến dịch lớn ở biên giới.",
+  "words": 19
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Quyết định",
+  "para": 1,
+  "para_end": true,
+  "text": "Mục tiêu là khai thông đường biên giới, phá thế cô lập của Việt Bắc.",
+  "tts": "Mục tiêu là khai thông đường biên giới, phá thế cô lập của Việt Bắc.",
+  "words": 15
+ },
+ {
   "id": 22,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Quyết định",
   "para": 2,
   "para_end": true,
-  "text": "Quân Pháp mất cả tuyến Đường số 4 chỉ trong vài tuần.",
-  "tts": "Quân Pháp mất cả tuyến Đường số bốn chỉ trong vài tuần.",
-  "words": 12
+  "text": "Tháng 7, hướng Đông Bắc, vùng Cao Bằng và Lạng Sơn, được chọn.",
+  "tts": "Tháng bảy, hướng Đông Bắc, vùng Cao Bằng và Lạng Sơn, được chọn.",
+  "words": 13
  },
  {
   "id": 23,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Quyết định",
   "para": 3,
   "para_end": true,
-  "text": "Biên giới 1950, một tuyến đường bị cắt, thế trận đảo chiều.",
-  "tts": "Biên giới một nghìn chín trăm năm mươi, một tuyến đường bị cắt, thế trận đảo chiều.",
+  "text": "Chiến dịch có mật danh Lê Hồng Phong hai.",
+  "tts": "Chiến dịch có mật danh Lê Hồng Phong hai.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Quyết định",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngày 25 tháng 7, bộ chỉ huy chiến dịch được thành lập.",
+  "tts": "Ngày hai mươi lăm tháng bảy, bộ chỉ huy chiến dịch được thành lập.",
   "words": 12
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Quyết định",
+  "para": 5,
+  "para_end": true,
+  "text": "Tướng Võ Nguyên Giáp là chỉ huy, kiêm chính ủy.",
+  "tts": "Tướng Võ Nguyên Giáp là chỉ huy, kiêm chính ủy.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Quyết định",
+  "para": 6,
+  "para_end": true,
+  "text": "Chủ tịch Hồ Chí Minh cũng ra mặt trận để chỉ đạo chiến dịch.",
+  "tts": "Chủ tịch Hồ Chí Minh cũng ra mặt trận để chỉ đạo chiến dịch.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 0,
+  "para_end": true,
+  "text": "Ban đầu, kế hoạch là đánh thẳng vào Cao Bằng.",
+  "tts": "Ban đầu, kế hoạch là đánh thẳng vào Cao Bằng.",
+  "words": 10
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 1,
+  "para_end": true,
+  "text": "Từ đầu tháng 8, bộ chỉ huy trinh sát khu vực này.",
+  "tts": "Từ đầu tháng tám, bộ chỉ huy trinh sát khu vực này.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử liệu Việt Nam, sau khi trinh sát, tướng Giáp đề nghị đổi hướng sang Đông Khê.",
+  "tts": "Theo sử liệu Việt Nam, sau khi trinh sát, tướng Giáp đề nghị đổi hướng sang Đông Khê.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 3,
+  "para_end": true,
+  "text": "Chủ tịch Hồ Chí Minh đồng ý với đề nghị ấy.",
+  "tts": "Chủ tịch Hồ Chí Minh đồng ý với đề nghị ấy.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 4,
+  "para_end": true,
+  "text": "Đông Khê nằm giữa Cao Bằng và Thất Khê.",
+  "tts": "Đông Khê nằm giữa Cao Bằng và Thất Khê.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 5,
+  "para_end": true,
+  "text": "Đánh được Đông Khê là chia cắt hai nơi ấy.",
+  "tts": "Đánh được Đông Khê là chia cắt hai nơi ấy.",
+  "words": 10
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 6,
+  "para_end": true,
+  "text": "Nguyên tắc của chiến dịch là đánh điểm, diệt viện.",
+  "tts": "Nguyên tắc của chiến dịch là đánh điểm, diệt viện.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 7,
+  "para_end": true,
+  "text": "Nghĩa là đánh một cứ điểm trước, rồi tiêu diệt quân đến cứu.",
+  "tts": "Nghĩa là đánh một cứ điểm trước, rồi tiêu diệt quân đến cứu.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 8,
+  "para_end": true,
+  "text": "Sau Đông Khê mới đến Thất Khê, và cuối cùng là Cao Bằng.",
+  "tts": "Sau Đông Khê mới đến Thất Khê, và cuối cùng là Cao Bằng.",
+  "words": 13
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Chuẩn bị",
+  "para": 9,
+  "para_end": true,
+  "text": "Đến giữa tháng 9, mọi việc chuẩn bị hoàn tất.",
+  "tts": "Đến giữa tháng chín, mọi việc chuẩn bị hoàn tất.",
+  "words": 10
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Dẫn sang phần sau",
+  "para": 0,
+  "para_end": true,
+  "text": "Mọi thứ đã sẵn sàng, nhưng Đông Khê vẫn là một cứ điểm có lô cốt và lính lê dương.",
+  "tts": "Mọi thứ đã sẵn sàng, nhưng Đông Khê vẫn là một cứ điểm có lô cốt và lính lê dương.",
+  "words": 20
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Dẫn sang phần sau",
+  "para": 1,
+  "para_end": true,
+  "text": "Liệu quân ta có phá được nó?",
+  "tts": "Liệu quân ta có phá được nó?",
+  "words": 7
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Dẫn sang phần sau",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở phần sau, ta sẽ đến với trận Đông Khê.",
+  "tts": "Ở phần sau, ta sẽ đến với trận Đông Khê.",
+  "words": 10
  }
 ]

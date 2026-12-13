@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Nguyễn Trung Trực đã rút về Hòn Chông sau khi Hà Tiên thất thủ.",
+  "tts": "Ở phần trước, Nguyễn Trung Trực đã rút về Hòn Chông sau khi Hà Tiên thất thủ.",
+  "words": 17
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Mùa hè năm 1868, tại Rạch Giá, quân Pháp vẫn đóng ở đồn Kiên Giang.",
+  "tts": "Mùa hè năm một nghìn tám trăm sáu mươi tám, tại Rạch Giá, quân Pháp vẫn đóng ở đồn Kiên Giang.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Gần một năm sau khi Hà Tiên thất thủ, ông chuẩn bị đánh thẳng vào đồn ấy.",
+  "tts": "Gần một năm sau khi Hà Tiên thất thủ, ông chuẩn bị đánh thẳng vào đồn ấy.",
+  "words": 17
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là chặng cuối trong cuộc đời của ông.",
+  "tts": "Đây là chặng cuối trong cuộc đời của ông.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Chuẩn bị ở Tà Niên",
+  "para": 0,
+  "para_end": true,
+  "text": "Căn cứ của nghĩa quân đặt ở Tà Niên, cách trung tâm Rạch Giá khoảng 10 ki lô mét.",
+  "tts": "Căn cứ của nghĩa quân đặt ở Tà Niên, cách trung tâm Rạch Giá khoảng mười ki lô mét.",
+  "words": 19
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Chuẩn bị ở Tà Niên",
+  "para": 1,
+  "para_end": true,
+  "text": "Dân làng Tà Niên nổi tiếng với nghề dệt chiếu.",
+  "tts": "Dân làng Tà Niên nổi tiếng với nghề dệt chiếu.",
+  "words": 10
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Chuẩn bị ở Tà Niên",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo tài liệu lưu trữ, ông cho người vào Rạch Giá nắm tình hình quân Pháp.",
+  "tts": "Theo tài liệu lưu trữ, ông cho người vào Rạch Giá nắm tình hình quân Pháp.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 16 tháng 6 năm 1868, nghĩa quân men theo bờ biển.",
+  "tts": "Đêm mười sáu tháng sáu năm một nghìn tám trăm sáu mươi tám, nghĩa quân men theo bờ biển.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ đổ bộ gần rạch Lăng Ông.",
+  "tts": "Họ đổ bộ gần rạch Lăng Ông.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 2,
+  "para_end": true,
+  "text": "Gần sáng, họ tiến vào đồn.",
+  "tts": "Gần sáng, họ tiến vào đồn.",
+  "words": 6
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 3,
+  "para_end": true,
+  "text": "Nghĩa quân hạ lính gác, trèo tường, rồi phá cổng khi quân Pháp đang ngủ.",
+  "tts": "Nghĩa quân hạ lính gác, trèo tường, rồi phá cổng khi quân Pháp đang ngủ.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 4,
+  "para_end": true,
+  "text": "Viên chỉ huy đồn và viên chủ tỉnh người Pháp đều bị giết.",
+  "tts": "Viên chỉ huy đồn và viên chủ tỉnh người Pháp đều bị giết.",
+  "words": 13
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo một tài liệu địa phương, có 5 sĩ quan và 67 lính Pháp thiệt mạng.",
+  "tts": "Theo một tài liệu địa phương, có năm sĩ quan và sáu mươi bảy lính Pháp thiệt mạng.",
+  "words": 16
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 6,
+  "para_end": true,
+  "text": "Nghĩa quân thu hơn 100 khẩu súng, cùng một kho đạn.",
+  "tts": "Nghĩa quân thu hơn một trăm khẩu súng, cùng một kho đạn.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Đêm 16 tháng 6",
+  "para": 7,
+  "para_end": true,
+  "text": "Một tác giả Pháp sau này gọi đó là một sự kiện bi thảm.",
+  "tts": "Một tác giả Pháp sau này gọi đó là một sự kiện bi thảm.",
+  "words": 14
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 0,
+  "para_end": true,
+  "text": "Đến ngày 18 tháng 6, tin tức mới tới bộ chỉ huy Pháp ở Mỹ Tho.",
+  "tts": "Đến ngày mười tám tháng sáu, tin tức mới tới bộ chỉ huy Pháp ở Mỹ Tho.",
+  "words": 16
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân cứu viện từ Vĩnh Long kéo sang, do một sĩ quan tên là Ansart chỉ huy.",
+  "tts": "Quân cứu viện từ Vĩnh Long kéo sang, do một sĩ quan tên là An-xa chỉ huy.",
+  "words": 17
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 2,
+  "para_end": true,
+  "text": "Đi cùng có Trần Bá Lộc, một viên quan người Việt phục vụ cho Pháp.",
+  "tts": "Đi cùng có Trần Bá Lộc, một viên quan người Việt phục vụ cho Pháp.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 21 tháng 6, họ tiến theo kênh Thoại Hà và chiếm lại đồn.",
+  "tts": "Ngày hai mươi mốt tháng sáu, họ tiến theo kênh Thoại Hà và chiếm lại đồn.",
+  "words": 14
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 4,
+  "para_end": true,
+  "text": "Nghĩa quân rút về Hòn Chông, rồi ra đảo Phú Quốc.",
+  "tts": "Nghĩa quân rút về Hòn Chông, rồi ra đảo Phú Quốc.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Pháp phản công",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ lập chiến khu ở vùng Cửa Cạn.",
+  "tts": "Họ lập chiến khu ở vùng Cửa Cạn.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 9 năm 1868, quân Pháp đưa người ra đảo truy bắt ông.",
+  "tts": "Tháng chín năm một nghìn tám trăm sáu mươi tám, quân Pháp đưa người ra đảo truy bắt ông.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 1,
+  "para_end": true,
+  "text": "Dẫn đầu là Huỳnh Công Tấn, người từng theo Trương Định, nay đã làm việc cho Pháp.",
+  "tts": "Dẫn đầu là Huỳnh Công Tấn, người từng theo Trương Định, nay đã làm việc cho Pháp.",
+  "words": 17
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 2,
+  "para_end": true,
+  "text": "Nghĩa quân bị vây trên đảo, thiếu lương thực.",
+  "tts": "Nghĩa quân bị vây trên đảo, thiếu lương thực.",
+  "words": 9
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 19 tháng 9 năm 1868, Nguyễn Trung Trực rơi vào tay Pháp.",
+  "tts": "Ngày mười chín tháng chín năm một nghìn tám trăm sáu mươi tám, Nguyễn Trung Trực rơi vào tay Pháp.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 4,
+  "para_end": true,
+  "text": "Sử liệu kể khác nhau về chuyện này.",
+  "tts": "Sử liệu kể khác nhau về chuyện này.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 5,
+  "para_end": true,
+  "text": "Có nguồn nói ông ra hàng để cứu nghĩa quân và dân đảo.",
+  "tts": "Có nguồn nói ông ra hàng để cứu nghĩa quân và dân đảo.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 6,
+  "para_end": true,
+  "text": "Có nguồn nói Pháp đã bắt mẹ ông để ép ông.",
+  "tts": "Có nguồn nói Pháp đã bắt mẹ ông để ép ông.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 7,
+  "para_end": true,
+  "text": "Ông bị giam ở Khám Lớn Sài Gòn và bị hỏi cung.",
+  "tts": "Ông bị giam ở Khám Lớn Sài Gòn và bị hỏi cung.",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngày 27 tháng 10 năm 1868, Pháp đưa ông ra chợ Rạch Giá để hành quyết.",
+  "tts": "Ngày hai mươi bảy tháng mười năm một nghìn tám trăm sáu mươi tám, Pháp đưa ông ra chợ Rạch Giá để hành quyết.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 9,
+  "para_end": true,
+  "text": "Khi ấy ông mới khoảng ba mươi tuổi.",
+  "tts": "Khi ấy ông mới khoảng ba mươi tuổi.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Phú Quốc và ngày cuối",
+  "para": 10,
+  "para_end": true,
+  "text": "Tương truyền, dân Tà Niên dệt những chiếc chiếu hoa có chữ Thọ để trải trên đường ông đi.",
+  "tts": "Tương truyền, dân Tà Niên dệt những chiếc chiếu hoa có chữ Thọ để trải trên đường ông đi.",
+  "words": 19
+ },
+ {
+  "id": 33,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau khi ông mất, nhân dân Rạch Giá lập đền thờ ông.",
+  "tts": "Sau khi ông mất, nhân dân Rạch Giá lập đền thờ ông.",
+  "words": 12
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Mấy năm sau, Viện Cơ mật của triều Tự Đức mới tâu xin tìm hiểu sự trạng của ông.",
+  "tts": "Mấy năm sau, Viện Cơ mật của triều Tự Đức mới tâu xin tìm hiểu sự trạng của ông.",
+  "words": 19
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Hằng năm, từ ngày 26 đến ngày 28 tháng 8 âm lịch, Rạch Giá mở lễ hội tưởng nhớ ông.",
+  "tts": "Hằng năm, từ ngày hai mươi sáu đến ngày hai mươi tám tháng tám âm lịch, Rạch Giá mở lễ hội tưởng nhớ ông.",
+  "words": 20
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Lễ hội đình thần Nguyễn Trung Trực nay là di sản văn hóa phi vật thể quốc gia.",
+  "tts": "Lễ hội đình thần Nguyễn Trung Trực nay là di sản văn hóa phi vật thể quốc gia.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 7,
+  "part_title": "Kết",
+  "para": 0,
+  "para_end": true,
+  "text": "Tương truyền, ông từng nói: Bao giờ người Tây nhổ hết cỏ nước Nam, thì mới hết người Nam đánh Tây.",
+  "tts": "Tương truyền, ông từng nói: Bao giờ người Tây nhổ hết cỏ nước Nam, thì mới hết người Nam đánh Tây.",
+  "words": 21
+ },
+ {
+  "id": 38,
+  "part": 7,
+  "part_title": "Kết",
+  "para": 1,
+  "para_end": true,
+  "text": "Một người dân chài, một con tàu, một đồn Kiên Giang.",
+  "tts": "Một người dân chài, một con tàu, một đồn Kiên Giang.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 7,
+  "part_title": "Kết",
+  "para": 2,
+  "para_end": true,
+  "text": "Hơn một trăm năm sau, tên ông vẫn được nhắc đến mỗi mùa lễ hội.",
+  "tts": "Hơn một trăm năm sau, tên ông vẫn được nhắc đến mỗi mùa lễ hội.",
+  "words": 15
+ },
+ {
+  "id": 40,
+  "part": 7,
+  "part_title": "Kết",
+  "para": 3,
+  "para_end": true,
+  "text": "Rạch Giá 1868, ngày cuối của Nguyễn Trung Trực.",
+  "tts": "Rạch Giá một nghìn tám trăm sáu mươi tám, ngày cuối của Nguyễn Trung Trực.",
+  "words": 9
+ }
+]

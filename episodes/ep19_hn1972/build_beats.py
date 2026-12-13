@@ -52,7 +52,7 @@ def tok(m):
         a, b = s.split(','); return num(int(a)) + ' phẩy ' + ' '.join(D[int(c)] for c in b)
     if len(s) > 1 and s[0] == '0': return ' '.join(D[int(c)] for c in s)
     return num(int(s))
-PRON = [('Linebacker', 'Lai-bách-cơ'), ('SA-2','sa hai')]
+PRON = [('Linebacker', 'Lai-bách-cơ'), ('Andersen','An-đơ-sần'), ('U-Tapao','U-ta-pao'), ('Guam','Goam'), ('SA-2','sa hai'), ('B-52','B năm mươi hai'), ('MiG-21','Mích hai mươi mốt'), ('Nixon','Níc-xơn'), ('Kissinger','Ki-xinh-giơ'), ('Richard','Ri-chớt')]
 def tts_text(s):
     for a, b in PRON: s = s.replace(a, b)
     s = s.replace('"', '').replace('…', '.').replace('...', '.').replace(' – ', ', ').replace('–', ',')

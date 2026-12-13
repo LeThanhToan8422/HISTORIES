@@ -1,57 +1,91 @@
-# BIÊN GIỚI 1950: ĐÔNG KHÊ VÀ ĐƯỜNG SỐ 4
+# BIÊN GIỚI 1950: QUYẾT ĐỊNH MỞ ĐƯỜNG
 
 ## PHẦN 1 | Mở đầu
 
-Ngày 16 tháng 9 năm 1950.
+Mùa thu năm 1950, trên vùng biên giới phía bắc, một con đường đang bóp nghẹt cả một căn cứ kháng chiến.
 
-Ở vùng núi biên giới phía Bắc, tiếng súng nổ quanh cứ điểm Đông Khê.
+Đó là Đường số 4, nơi quân Pháp dựng chuỗi đồn bốt để chặn các lối ra biên giới.
 
-Quân Pháp tin rằng dãy đồn dọc Đường số 4 sẽ giữ chặt cửa ngõ biên giới.
+Muốn phá thế bị vây, quân ta phải đánh vỡ chính con đường ấy.
 
-Họ không ngờ chỉ vài tuần sau, cả tuyến đường ấy sẽ sụp đổ.
+Nhưng quyết định đó không đến trong một ngày.
 
-Đây là chiến dịch Biên giới thu đông năm 1950.
+Nó bắt đầu từ những biến động ở rất xa Việt Nam.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Con đường bị khóa
 
-Từ Cao Bằng, qua Thất Khê, Đông Khê, đến Lạng Sơn, quân Pháp dựng một chuỗi cứ điểm dọc Đường số 4.
+Đường số 4 chạy từ Lạng Sơn lên Cao Bằng, dọc theo biên giới với Trung Quốc.
 
-Chuỗi đồn ấy chặn con đường nối căn cứ địa Việt Bắc với biên giới Việt Trung.
+Con đường hẹp, một bên là rừng rậm, một bên là những dãy núi đá vôi.
 
-Căn cứ địa Việt Bắc bị cô lập.
+Dọc đường, quân Pháp dựng nhiều đồn bốt để giữ các điểm xung yếu.
 
-Quân đội nhân dân Việt Nam muốn phá thế bao vây này.
+Họ giữ con đường này để cô lập căn cứ Việt Bắc.
 
-## PHẦN 3 | Kế hoạch
+Giữa năm 1949, tướng Georges Revers, tham mưu trưởng lục quân Pháp, sang Đông Dương khảo sát.
 
-Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch, Hoàng Văn Thái làm tham mưu trưởng.
+Báo cáo của ông nhận xét rằng các đồn bốt của Pháp nằm rải rác, rất dễ bị tấn công.
 
-Mục tiêu đầu tiên là cứ điểm Đông Khê, nằm giữa tuyến đường.
+Tháng 8 năm 1949, một phần báo cáo ấy bị đài phát thanh của phía Việt Minh đọc lên.
 
-Sau đó, quân ta sẽ tiến lên Thất Khê, rồi Cao Bằng, và quấy rối đoạn đường từ Thất Khê đến Lạng Sơn.
+## PHẦN 3 | Thế cờ đổi thay
 
-Theo tính toán của bộ chỉ huy, trận Đông Khê cần giải quyết thật nhanh.
+Ngày 1 tháng 10 năm 1949, nước Cộng hòa Nhân dân Trung Hoa ra đời.
 
-## PHẦN 4 | Diễn biến trận đánh
+Đầu năm 1950, Trung Quốc và Liên Xô công nhận nước Việt Nam Dân chủ Cộng hòa.
 
-Ngày 16 tháng 9, quân ta nổ súng tiến công Đông Khê.
+Mở được đường biên giới là cơ hội để nhận viện trợ từ bên ngoài.
 
-Sau năm mươi bốn giờ chiến đấu, đến ngày 18 tháng 9, cứ điểm này thất thủ.
+Quân Pháp hiểu rất rõ điều đó, nên tìm cách khóa chặt biên giới.
 
-Pháp quyết định rút khỏi Cao Bằng, và đưa hai đạo quân ra ứng cứu.
+Cuối tháng 5 năm 1950, quân ta đã đánh vào chính Đông Khê một lần.
 
-Một đạo từ Cao Bằng đi xuống, một đạo từ Thất Khê tiến lên, hẹn gặp nhau ở Đông Khê.
+Nhưng quân Pháp nhảy dù xuống phản kích và chiếm lại cứ điểm.
 
-Đầu tháng 10, hai đạo quân ấy bị chặn đánh giữa núi rừng, và tan rã.
+Cuộc chạm trán ấy chỉ là lời báo trước cho trận đánh lớn.
 
-Giữa tháng 10, Pháp bỏ Lạng Sơn, rút khỏi Đường số 4.
+## PHẦN 4 | Quyết định
 
-## PHẦN 5 | Kết quả và dấu ấn
+Tháng 6 năm 1950, Thường vụ Trung ương Đảng quyết định mở một chiến dịch lớn ở biên giới.
 
-Chiến dịch phá vỡ thế bao vây Việt Bắc, khai thông biên giới Việt Trung.
+Mục tiêu là khai thông đường biên giới, phá thế cô lập của Việt Bắc.
 
-Đây là thắng lợi chiến lược của quân đội nhân dân Việt Nam.
+Tháng 7, hướng Đông Bắc, vùng Cao Bằng và Lạng Sơn, được chọn.
 
-Quân Pháp mất cả tuyến Đường số 4 chỉ trong vài tuần.
+Chiến dịch có mật danh Lê Hồng Phong hai.
 
-Biên giới 1950, một tuyến đường bị cắt, thế trận đảo chiều.
+Ngày 25 tháng 7, bộ chỉ huy chiến dịch được thành lập.
+
+Tướng Võ Nguyên Giáp là chỉ huy, kiêm chính ủy.
+
+Chủ tịch Hồ Chí Minh cũng ra mặt trận để chỉ đạo chiến dịch.
+
+## PHẦN 5 | Chuẩn bị
+
+Ban đầu, kế hoạch là đánh thẳng vào Cao Bằng.
+
+Từ đầu tháng 8, bộ chỉ huy trinh sát khu vực này.
+
+Theo sử liệu Việt Nam, sau khi trinh sát, tướng Giáp đề nghị đổi hướng sang Đông Khê.
+
+Chủ tịch Hồ Chí Minh đồng ý với đề nghị ấy.
+
+Đông Khê nằm giữa Cao Bằng và Thất Khê.
+
+Đánh được Đông Khê là chia cắt hai nơi ấy.
+
+Nguyên tắc của chiến dịch là đánh điểm, diệt viện.
+
+Nghĩa là đánh một cứ điểm trước, rồi tiêu diệt quân đến cứu.
+
+Sau Đông Khê mới đến Thất Khê, và cuối cùng là Cao Bằng.
+
+Đến giữa tháng 9, mọi việc chuẩn bị hoàn tất.
+
+## PHẦN 6 | Dẫn sang phần sau
+
+Mọi thứ đã sẵn sàng, nhưng Đông Khê vẫn là một cứ điểm có lô cốt và lính lê dương.
+
+Liệu quân ta có phá được nó?
+
+Ở phần sau, ta sẽ đến với trận Đông Khê.

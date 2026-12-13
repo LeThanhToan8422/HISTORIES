@@ -1,45 +1,90 @@
-# ẤP BẮC 1963
+# ẤP BẮC 1963 (PHẦN 2): MỘT NGÀY TRÊN CÁNH ĐỒNG
 
 ## PHẦN 1 | Mở đầu
 
-Ngày 2 tháng 1 năm 1963, trên cánh đồng Ấp Bắc, tỉnh Định Tường.
+Ở phần trước, Sư đoàn 7 soạn xong kế hoạch càn vào Ấp Bắc, nhưng chỉ có mười trực thăng thay vì ba mươi.
 
-Quân Sài Gòn được Mỹ trang bị xe bọc thép và trực thăng.
+Ngày 2 tháng 1 năm 1963, kế hoạch ấy bắt đầu chạy.
 
-Quân Giải phóng chờ sẵn trong hàng cây.
+Phía trước là một đối thủ đã đào sẵn công sự.
 
-Đây là trận Ấp Bắc.
+## PHẦN 2 | Buổi sáng
 
-## PHẦN 2 | Bối cảnh
+Trước bình minh, trinh sát Quân Giải phóng nghe tiếng xe cộ và tàu thuyền kéo đến.
 
-Lực lượng Sài Gòn gồm các đơn vị của Sư đoàn 7, do đại tá Bùi Đình Đạm chỉ huy.
+Các đơn vị vào vị trí, nằm trong công sự dọc theo bờ ruộng và hàng cây.
 
-Cố vấn Mỹ bên cạnh là John Paul Vann.
+Khoảng bảy giờ ba mươi, cánh quân bảo an từ phía nam chạm vào đầu ấp.
 
-Họ mở cuộc hành quân vào Ấp Bắc, huyện Châu Thành.
+Một đại đội trưởng bị bắn chết, chỉ huy cánh quân bị thương.
 
-## PHẦN 3 | Hai phe
+Ở phía bắc, sương mù làm chậm đợt đổ quân đến khoảng chín giờ ba mươi.
 
-Quân Sài Gòn có xe bọc thép M113 và trực thăng H-21.
+Bộ binh tiến vào xóm Tân Thới thì bị chặn lại.
 
-Quân Giải phóng có lực lượng ít hơn nhiều.
+## PHẦN 3 | Trực thăng bị bắn rơi
 
-Đó là các đại đội thuộc tiểu đoàn 261 và tiểu đoàn 514.
+Vann theo dõi trận đánh từ chiếc máy bay trinh sát L-19.
 
-## PHẦN 4 | Diễn biến
+Quân Giải phóng không bắn vào nó, theo một số tài liệu là để giữ bí mật trận địa.
 
-Trực thăng đổ quân xuống cánh đồng.
+Khoảng mười giờ hai mươi, chuyến trực thăng thứ tư chở đại đội dự bị hạ cánh phía tây ấp.
 
-Quân Giải phóng nổ súng từ các hàng cây.
+Họ xuống gần hơn nhiều so với vị trí trong kế hoạch.
 
-Khoảng năm trực thăng bị bắn rơi hoặc phá hủy.
+Chỉ trong vài phút, bốn chiếc đã cháy hoặc bị hỏng.
 
-Xe bọc thép bị cản lại giữa đồng lúa.
+Một chiếc xuống cứu tổ lái cũng bị bắn trúng.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Các trực thăng vũ trang bắn rốc két, nhưng không dập được hỏa lực.
 
-Quân Giải phóng giành thắng lợi.
+Khoảng năm trực thăng bị bắn rơi, gần như chiếc nào cũng trúng đạn.
 
-Ấp Bắc là một trong những chiến thắng lớn đầu tiên của họ trước thiết giáp và trực thăng.
+## PHẦN 4 | Thiết giáp
 
-Ấp Bắc 1963, trận đánh trên cánh đồng.
+Mười ba xe M113 dừng lại ở con kênh cuối cùng trước ấp.
+
+Chỉ huy đơn vị là đại úy Bá, người ngại đưa xe nặng vượt kênh.
+
+Vann phải dọa ông mới chịu tiến.
+
+Khoảng mười ba giờ ba mươi, những chiếc xe đầu tiên lăn vào đồng lúa.
+
+Xạ thủ súng máy ngồi hở nửa người trên nóc xe, trở thành mục tiêu.
+
+Đại úy Bá bị hất ngất, bộ binh không chịu rời xe.
+
+Quân Giải phóng không có vũ khí chống tăng, nên dồn hỏa lực vào tốp xe đi đầu.
+
+Đợt xung kích bị chặn lại.
+
+## PHẦN 5 | Chiều muộn
+
+Vann đề nghị thả tiểu đoàn dù xuống phía đông ấp, con đường rút lui của Quân Giải phóng.
+
+Bộ chỉ huy quân Sài Gòn quyết định thả ở phía tây.
+
+Cuối chiều, tiểu đoàn dù số 8 nhảy xuống, ngay trước trận địa.
+
+Nhiều lính dù bị bắn khi còn lơ lửng, số khác bị bắn khi dù mắc trên cây.
+
+Giao tranh rời rạc kéo dài đến khi trời tối, còn phía đông vẫn bỏ ngỏ.
+
+
+## PHẦN 6 | Đêm rút lui
+
+Trời tối, quân Sài Gòn rút ra ngoài đóng chốt, định đánh tiếp vào hôm sau.
+
+Khoảng hai mươi hai giờ, Quân Giải phóng rút về phía đông, hướng Đồng Tháp Mười.
+
+Đến bảy giờ sáng ngày 3 tháng 1, họ về đến nơi an toàn.
+
+Khi quân Sài Gòn tiến vào, ấp đã trống.
+
+Phía Mỹ có ba người chết và khoảng tám người bị thương.
+
+Quân Sài Gòn có hơn sáu mươi người chết, hơn một trăm người bị thương.
+
+Con số thường được nêu cho Quân Giải phóng là mười tám người chết.
+
+Ở phần sau, ta xem báo chí và các sĩ quan Mỹ kể lại trận đánh ra sao.

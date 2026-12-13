@@ -10,38 +10,92 @@ Ban đêm, thuyền độc mộc lao ra đánh úp.
 
 Đó là cuộc chiến của Triệu Quang Phục chống quân Lương.
 
-## PHẦN 2 | Bối cảnh
+Nhưng để hiểu vì sao họ phải trốn vào đầm, phải bắt đầu từ một vị vua vừa dựng nước.
 
-Lý Nam Đế dựng nước Vạn Xuân, nhưng quân Lương kéo sang đánh.
+## PHẦN 2 | Vạn Xuân
 
-Tướng Lương là Trần Bá Tiên dẫn quân tiến sâu.
+Những năm 540, Lý Bí nổi dậy chống chính quyền nhà Lương, đuổi thứ sử Tiêu Tư.
 
-Lý Nam Đế rút lui, giao việc quân cho Triệu Quang Phục.
+Trước đó, ông từng làm quan cho nhà Lương rồi trở về quê.
 
-## PHẦN 3 | Kế hoạch
+Triệu Túc, một tướng người Chu Diên, cùng con là Triệu Quang Phục theo ông.
 
-Triệu Quang Phục lui vào đầm Dạ Trạch.
+Năm 544, Lý Bí xưng đế, đặt niên hiệu Thiên Đức, lập trăm quan.
+
+Ông đặt tên nước là Vạn Xuân.
+
+Sử gọi ông là Lý Nam Đế.
+
+Nhà Lương không chịu bỏ qua.
+
+## PHẦN 3 | Quân Lương kéo sang
+
+Năm 545, quân Lương kéo sang đánh, do Dương Phiêu chỉ huy.
+
+Trần Bá Tiên giữ chức tư mã, đi tiên phong.
+
+Lý Nam Đế đem ba vạn quân ra đánh ở Chu Diên, nhưng thất bại.
+
+Quân ông lại thua ở cửa sông Tô Lịch.
+
+Ông lui về giữ thành Gia Ninh.
+
+Tháng giêng năm 546, Trần Bá Tiên hạ được thành Gia Ninh.
+
+Lý Nam Đế phải chạy vào vùng người Lạo ở Tân Xương.
+
+## PHẦN 4 | Hồ Điển Triệt
+
+Tháng tám năm ấy, ông lại đem hai vạn quân ra đóng ở hồ Điển Triệt.
+
+Thuyền đậu nhiều trên mặt hồ, quân Lương không dám vào.
+
+Nhưng đêm đó, nước sông dâng cao bảy thước, đổ vào hồ.
+
+Trần Bá Tiên thừa thế tiến quân theo dòng nước.
+
+Quân Vạn Xuân không kịp phòng bị, tan vỡ.
+
+Lý Nam Đế lui vào động Khuất Lão.
+
+Ông giao việc giữ nước cho đại tướng Triệu Quang Phục, và sai điều quân đánh Trần Bá Tiên.
+
+## PHẦN 5 | Đầm Dạ Trạch
+
+Triệu Quang Phục thuộc đường đi lối lại ở quê mình.
+
+Ông đem hơn hai vạn người lui vào đầm Dạ Trạch, ở vùng Chu Diên.
+
+Theo Toàn thư, đầm rộng mênh mông, không ai biết chu vi.
 
 Giữa đầm có nền đất cao, đủ chỗ đóng quân.
 
 Quanh đó toàn bùn lầy và lau sậy, chỉ đi được bằng thuyền độc mộc.
 
-## PHẦN 4 | Diễn biến
+Quân Lương muốn vào đầm đánh, nhưng không có đường đi.
 
-Ban ngày, quân của ông giấu khói lửa, xóa dấu người.
+## PHẦN 6 | Đánh ban đêm
+
+Ban ngày, quân của ông tuyệt không để khói lửa, không để dấu người.
 
 Ban đêm, họ chèo thuyền độc mộc ra đánh doanh trại Trần Bá Tiên.
 
 Quân Lương bị đánh liên tục mà không biết quân địch ở đâu.
 
-Người dân gọi ông là Dạ Trạch Vương.
+Triệu Quang Phục đã chuẩn bị lương thực để cầm cự lâu dài.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Trần Bá Tiên đánh nhiều lần nhưng không chiếm được đầm.
 
-Về sau, trong nước Lương có loạn, Trần Bá Tiên phải rút quân.
+Trần Bá Tiên bèn tính vây lâu ngày, để quân trong đầm hết lương rồi mới phá.
 
-Triệu Quang Phục xưng là Triệu Việt Vương.
+Người dân gọi Triệu Quang Phục là Dạ Trạch Vương.
 
-Năm 571, ông thua Lý Phật Tử và qua đời.
+## PHẦN 7 | Người giữ đầm
 
-Dạ Trạch, trận đánh của đầm lầy và bóng đêm.
+Năm 548, Lý Nam Đế qua đời trong động Khuất Lão, vì bệnh.
+
+Theo Đại Việt sử ký toàn thư, Triệu Quang Phục xưng vương, sử gọi ông là Triệu Việt Vương.
+
+Ông chỉ có đầm lầy, thuyền độc mộc và bóng đêm.
+
+Ở phần sau, một biến loạn bên nước Lương sẽ phá vỡ thế giằng co ấy, và họ Lý trở lại trên đất Vạn Xuân.

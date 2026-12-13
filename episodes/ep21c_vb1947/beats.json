@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, đoàn tàu Pháp bị chặn ở sông Lô, và các mũi quân không gặp nhau đúng kế hoạch.",
+  "tts": "Ở phần trước, đoàn tàu Pháp bị chặn ở sông Lô, và các mũi quân không gặp nhau đúng kế hoạch.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng chiến dịch chưa kết thúc.",
+  "tts": "Nhưng chiến dịch chưa kết thúc.",
+  "words": 6
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần này kể từ đèo Bông Lau trên Đường số 4 đến ngày Pháp rút khỏi Việt Bắc.",
+  "tts": "Phần này kể từ đèo Bông Lau trên Đường số bốn đến ngày Pháp rút khỏi Việt Bắc.",
+  "words": 18
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 0,
+  "para_end": true,
+  "text": "Đèo Bông Lau thuộc tỉnh Lạng Sơn, trên Đường số 4.",
+  "tts": "Đèo Bông Lau thuộc tỉnh Lạng Sơn, trên Đường số bốn.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối tháng 10, ngay sau trận Sông Lô, Trung đoàn 11 bố trí phục kích ở đoạn Bản Sao và đèo Bông Lau.",
+  "tts": "Cuối tháng mười, ngay sau trận Sông Lô, Trung đoàn mười một bố trí phục kích ở đoạn Bản Sao và đèo Bông Lau.",
+  "words": 23
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 2,
+  "para_end": true,
+  "text": "Một đoàn xe Pháp tiến vào, có xe bọc thép đi hộ tống.",
+  "tts": "Một đoàn xe Pháp tiến vào, có xe bọc thép đi hộ tống.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 3,
+  "para_end": true,
+  "text": "Hàng chục xe bị phá hủy.",
+  "tts": "Hàng chục xe bị phá hủy.",
+  "words": 6
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 4,
+  "para_end": true,
+  "text": "Hàng trăm lính Pháp bị diệt hoặc bị bắt.",
+  "tts": "Hàng trăm lính Pháp bị diệt hoặc bị bắt.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 5,
+  "para_end": true,
+  "text": "Các nguồn ghi ngày là 29 hoặc 30 tháng 10.",
+  "tts": "Các nguồn ghi ngày là hai mươi chín hoặc ba mươi tháng mười.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đèo Bông Lau",
+  "para": 6,
+  "para_end": true,
+  "text": "Khi đường tiếp tế bị cắt, các vị trí phía trước càng khó trụ lại.",
+  "tts": "Khi đường tiếp tế bị cắt, các vị trí phía trước càng khó trụ lại.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Pháp phải lùi",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 13 tháng 11, quân Pháp rút khỏi Chợ Đồn, nơi lính dù đổ xuống từ đầu chiến dịch.",
+  "tts": "Ngày mười ba tháng mười một, quân Pháp rút khỏi Chợ Đồn, nơi lính dù đổ xuống từ đầu chiến dịch.",
+  "words": 19
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Pháp phải lùi",
+  "para": 1,
+  "para_end": true,
+  "text": "Kế hoạch Léa, bước đầu của cuộc tiến công, thất bại sau hơn một tháng.",
+  "tts": "Kế hoạch Lê-a, bước đầu của cuộc tiến công, thất bại sau hơn một tháng.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ khoảng 20 tháng 11, Pháp chuyển sang bước hai, mang tên Ceinture.",
+  "tts": "Từ khoảng hai mươi tháng mười một, Pháp chuyển sang bước hai, mang tên Xanh-tuya.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 1,
+  "para_end": true,
+  "text": "Lần này họ càn quét khu vực giữa Tuyên Quang, Thái Nguyên, Phủ Lạng Thương và Việt Trì.",
+  "tts": "Lần này họ càn quét khu vực giữa Tuyên Quang, Thái Nguyên, Phủ Lạng Thương và Việt Trì.",
+  "words": 18
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 2,
+  "para_end": true,
+  "text": "Pháp phá được một số cơ sở của ta, trong đó có đài phát thanh.",
+  "tts": "Pháp phá được một số cơ sở của ta, trong đó có đài phát thanh.",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng họ vẫn không bắt được cơ quan đầu não.",
+  "tts": "Nhưng họ vẫn không bắt được cơ quan đầu não.",
+  "words": 10
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong tháng 11, Pháp bí mật rút khỏi thị xã Tuyên Quang.",
+  "tts": "Trong tháng mười một, Pháp bí mật rút khỏi thị xã Tuyên Quang.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Bước thứ hai của Pháp",
+  "para": 5,
+  "para_end": true,
+  "text": "Càng ở sâu trong vùng núi, họ càng bị bộ đội và du kích đánh vào đường tiếp tế.",
+  "tts": "Càng ở sâu trong vùng núi, họ càng bị bộ đội và du kích đánh vào đường tiếp tế.",
+  "words": 19
+ },
+ {
+  "id": 19,
+  "part": 5,
+  "part_title": "Đèo Giàng và ngày rút quân",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 15 tháng 12, bộ đội ta phục kích trên đèo Giàng, trên Đường số 3.",
+  "tts": "Ngày mười lăm tháng mười hai, bộ đội ta phục kích trên đèo Giàng, trên Đường số ba.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 5,
+  "part_title": "Đèo Giàng và ngày rút quân",
+  "para": 1,
+  "para_end": true,
+  "text": "Mười bảy xe Pháp bị phá hủy.",
+  "tts": "Mười bảy xe Pháp bị phá hủy.",
+  "words": 7
+ },
+ {
+  "id": 21,
+  "part": 5,
+  "part_title": "Đèo Giàng và ngày rút quân",
+  "para": 2,
+  "para_end": true,
+  "text": "Khoảng 60 lính Pháp bị diệt.",
+  "tts": "Khoảng sáu mươi lính Pháp bị diệt.",
+  "words": 6
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Đèo Giàng và ngày rút quân",
+  "para": 3,
+  "para_end": true,
+  "text": "Bốn ngày sau, ngày 19 tháng 12 năm 1947, phần lớn quân Pháp rút khỏi Việt Bắc.",
+  "tts": "Bốn ngày sau, ngày mười chín tháng mười hai năm một nghìn chín trăm bốn mươi bảy, phần lớn quân Pháp rút khỏi Việt Bắc.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Đèo Giàng và ngày rút quân",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuộc tiến công mùa đông của Pháp kết thúc.",
+  "tts": "Cuộc tiến công mùa đông của Pháp kết thúc.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo thống kê của ta, từ 6 nghìn đến hơn 7 nghìn quân địch bị loại khỏi vòng chiến đấu.",
+  "tts": "Theo thống kê của ta, từ sáu nghìn đến hơn bảy nghìn quân địch bị loại khỏi vòng chiến đấu.",
+  "words": 20
+ },
+ {
+  "id": 25,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Ta cũng bắn rơi 18 máy bay và phá hủy 255 xe quân sự.",
+  "tts": "Ta cũng bắn rơi mười tám máy bay và phá hủy hai trăm năm mươi lăm xe quân sự.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Phía ta có 260 người hy sinh và 168 người bị thương.",
+  "tts": "Phía ta có hai trăm sáu mươi người hy sinh và một trăm sáu mươi tám người bị thương.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Các con số của phía Pháp thấp hơn nhiều, nên người đọc cần thận trọng khi so sánh.",
+  "tts": "Các con số của phía Pháp thấp hơn nhiều, nên người đọc cần thận trọng khi so sánh.",
+  "words": 18
+ },
+ {
+  "id": 28,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Điều không tranh cãi là Pháp không tiêu diệt được cơ quan lãnh đạo và bộ đội chủ lực.",
+  "tts": "Điều không tranh cãi là Pháp không tiêu diệt được cơ quan lãnh đạo và bộ đội chủ lực.",
+  "words": 19
+ },
+ {
+  "id": 29,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 5,
+  "para_end": true,
+  "text": "Chiến lược đánh nhanh thắng nhanh bị phá sản.",
+  "tts": "Chiến lược đánh nhanh thắng nhanh bị phá sản.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 6,
+  "part_title": "Con số và ý nghĩa",
+  "para": 6,
+  "para_end": true,
+  "text": "Tạp chí Quốc phòng toàn dân gọi đây là chiến thắng có ý nghĩa chiến lược đầu tiên của quân đội ta.",
+  "tts": "Tạp chí Quốc phòng toàn dân gọi đây là chiến thắng có ý nghĩa chiến lược đầu tiên của quân đội ta.",
+  "words": 22
+ },
+ {
+  "id": 31,
+  "part": 7,
+  "part_title": "Điều rút ra",
+  "para": 0,
+  "para_end": true,
+  "text": "Một bài nghiên cứu trên Tạp chí Quốc phòng toàn dân nêu ba bài học.",
+  "tts": "Một bài nghiên cứu trên Tạp chí Quốc phòng toàn dân nêu ba bài học.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 7,
+  "part_title": "Điều rút ra",
+  "para": 1,
+  "para_end": true,
+  "text": "Thứ nhất, nắm chắc tình hình và chỉ đạo sát sao công tác chuẩn bị trước các cuộc tiến công lớn của địch.",
+  "tts": "Thứ nhất, nắm chắc tình hình và chỉ đạo sát sao công tác chuẩn bị trước các cuộc tiến công lớn của địch.",
+  "words": 23
+ },
+ {
+  "id": 33,
+  "part": 7,
+  "part_title": "Điều rút ra",
+  "para": 2,
+  "para_end": true,
+  "text": "Thứ hai, kịp thời chuyển hóa thế trận, linh hoạt và sáng tạo để bẻ gãy từng gọng kìm của địch.",
+  "tts": "Thứ hai, kịp thời chuyển hóa thế trận, linh hoạt và sáng tạo để bẻ gãy từng gọng kìm của địch.",
+  "words": 21
+ },
+ {
+  "id": 34,
+  "part": 7,
+  "part_title": "Điều rút ra",
+  "para": 3,
+  "para_end": true,
+  "text": "Thứ ba, vận dụng cách đánh linh hoạt, sáng tạo để đánh bại cuộc hành binh quy mô lớn của địch.",
+  "tts": "Thứ ba, vận dụng cách đánh linh hoạt, sáng tạo để đánh bại cuộc hành binh quy mô lớn của địch.",
+  "words": 21
+ },
+ {
+  "id": 35,
+  "part": 7,
+  "part_title": "Điều rút ra",
+  "para": 4,
+  "para_end": true,
+  "text": "Việt Bắc 1947, nơi cuộc kháng chiến bước sang giai đoạn mới.",
+  "tts": "Việt Bắc một nghìn chín trăm bốn mươi bảy, nơi cuộc kháng chiến bước sang giai đoạn mới.",
+  "words": 12
+ }
+]

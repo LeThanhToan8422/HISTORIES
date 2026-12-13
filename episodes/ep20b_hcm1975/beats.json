@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, vòng vây đã khép lại quanh Sài Gòn, và Quân đoàn 2 nhắm vào Dinh Độc Lập.",
+  "tts": "Ở phần trước, vòng vây đã khép lại quanh Sài Gòn, và Quân đoàn hai nhắm vào Dinh Độc Lập.",
+  "words": 20
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Sáng ngày 30 tháng 4 năm 1975, các cánh quân tiến vào trung tâm thành phố.",
+  "tts": "Sáng ngày ba mươi tháng bốn năm một nghìn chín trăm bảy mươi lăm, các cánh quân tiến vào trung tâm thành phố.",
+  "words": 16
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Trên đường phố, xe tăng chạy về phía Dinh.",
+  "tts": "Trên đường phố, xe tăng chạy về phía Dinh.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Chỉ trong ít giờ nữa, cuộc chiến tranh kéo dài hai mươi năm sẽ khép lại.",
+  "tts": "Chỉ trong ít giờ nữa, cuộc chiến tranh kéo dài hai mươi năm sẽ khép lại.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là phần ba, phần cuối của Chiến dịch Hồ Chí Minh.",
+  "tts": "Đây là phần ba, phần cuối của Chiến dịch Hồ Chí Minh.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Rạng sáng",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong lúc ấy, cuộc sơ tán của Mỹ bằng trực thăng vẫn tiếp diễn.",
+  "tts": "Trong lúc ấy, cuộc sơ tán của Mỹ bằng trực thăng vẫn tiếp diễn.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Rạng sáng",
+  "para": 1,
+  "para_end": true,
+  "text": "Đại sứ Mỹ rời Sài Gòn bằng trực thăng vào rạng sáng ngày 30 tháng 4.",
+  "tts": "Đại sứ Mỹ rời Sài Gòn bằng trực thăng vào rạng sáng ngày ba mươi tháng bốn.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Rạng sáng",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở Dinh Độc Lập, Tổng thống Dương Văn Minh nhậm chức mới hai ngày.",
+  "tts": "Ở Dinh Độc Lập, Tổng thống Dương Văn Minh nhậm chức mới hai ngày.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Rạng sáng",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuộc sơ tán của Mỹ kết thúc vào sáng hôm ấy.",
+  "tts": "Cuộc sơ tán của Mỹ kết thúc vào sáng hôm ấy.",
+  "words": 11
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 0,
+  "para_end": true,
+  "text": "Sáng ngày 30 tháng 4, pháo ta bắn vào Tân Sơn Nhất và Bộ Tổng tham mưu.",
+  "tts": "Sáng ngày ba mươi tháng bốn, pháo ta bắn vào Tân Sơn Nhất và Bộ Tổng tham mưu.",
+  "words": 17
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 1,
+  "para_end": true,
+  "text": "Khoảng mười giờ ba mươi, Biệt khu Thủ đô bị chiếm.",
+  "tts": "Khoảng mười giờ ba mươi, Biệt khu Thủ đô bị chiếm.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 2,
+  "para_end": true,
+  "text": "Cùng lúc, xe tăng của Lữ đoàn 203, Quân đoàn 2, tiến đến Dinh Độc Lập.",
+  "tts": "Cùng lúc, xe tăng của Lữ đoàn hai trăm linh ba, Quân đoàn hai, tiến đến Dinh Độc Lập.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 3,
+  "para_end": true,
+  "text": "Có hai chiếc xe tăng được nhắc đến nhiều nhất: xe 843 và xe 390.",
+  "tts": "Có hai chiếc xe tăng được nhắc đến nhiều nhất: xe tám trăm bốn mươi ba và xe ba trăm chín mươi.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 4,
+  "para_end": true,
+  "text": "Chiếc 390 húc đổ cổng chính của Dinh.",
+  "tts": "Chiếc ba trăm chín mươi húc đổ cổng chính của Dinh.",
+  "words": 8
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Tiến vào nội đô",
+  "para": 5,
+  "para_end": true,
+  "text": "Giờ chính xác các sự kiện được ghi lại khác nhau, tùy theo từng tài liệu.",
+  "tts": "Giờ chính xác các sự kiện được ghi lại khác nhau, tùy theo từng tài liệu.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Lá cờ trên nóc Dinh",
+  "para": 0,
+  "para_end": true,
+  "text": "Khoảng mười một giờ ba mươi, lá cờ được kéo lên nóc Dinh.",
+  "tts": "Khoảng mười một giờ ba mươi, lá cờ được kéo lên nóc Dinh.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Lá cờ trên nóc Dinh",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo kết luận chính thức, người cắm cờ là Bùi Quang Thận.",
+  "tts": "Theo kết luận chính thức, người cắm cờ là Bùi Quang Thận.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Lá cờ trên nóc Dinh",
+  "para": 2,
+  "para_end": true,
+  "text": "Bộ đội ta vào Dinh, tìm thấy Tổng thống Dương Văn Minh cùng nội các ở tầng hai.",
+  "tts": "Bộ đội ta vào Dinh, tìm thấy Tổng thống Dương Văn Minh cùng nội các ở tầng hai.",
+  "words": 18
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Lá cờ trên nóc Dinh",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo kết luận chính thức, ông Phạm Xuân Thệ, phó trung đoàn trưởng Trung đoàn 66, dẫn người vào Dinh bắt giữ nội các.",
+  "tts": "Theo kết luận chính thức, ông Phạm Xuân Thệ, phó trung đoàn trưởng Trung đoàn sáu mươi sáu, dẫn người vào Dinh bắt giữ nội các.",
+  "words": 24
+ },
+ {
+  "id": 20,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 0,
+  "para_end": true,
+  "text": "Cũng theo kết luận ấy, ông Bùi Văn Tùng, chính ủy Lữ đoàn 203, soạn và đọc bản tuyên bố tiếp nhận đầu hàng.",
+  "tts": "Cũng theo kết luận ấy, ông Bùi Văn Tùng, chính ủy Lữ đoàn hai trăm linh ba, soạn và đọc bản tuyên bố tiếp nhận đầu hàng.",
+  "words": 24
+ },
+ {
+  "id": 21,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo một số tài liệu, ông Minh nói rằng họ đã chờ để bàn giao chính quyền.",
+  "tts": "Theo một số tài liệu, ông Minh nói rằng họ đã chờ để bàn giao chính quyền.",
+  "words": 17
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 2,
+  "para_end": true,
+  "text": "Phía ta đáp rằng không có gì để bàn giao, chỉ còn đầu hàng vô điều kiện.",
+  "tts": "Phía ta đáp rằng không có gì để bàn giao, chỉ còn đầu hàng vô điều kiện.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 3,
+  "para_end": true,
+  "text": "Dương Văn Minh tuyên bố đầu hàng vô điều kiện.",
+  "tts": "Dương Văn Minh tuyên bố đầu hàng vô điều kiện.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 4,
+  "para_end": true,
+  "text": "Bản tuyên bố cũng được phát trên đài phát thanh Sài Gòn.",
+  "tts": "Bản tuyên bố cũng được phát trên đài phát thanh Sài Gòn.",
+  "words": 12
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Đầu hàng",
+  "para": 5,
+  "para_end": true,
+  "text": "Cuộc chiến tranh kéo dài hai mươi năm kết thúc.",
+  "tts": "Cuộc chiến tranh kéo dài hai mươi năm kết thúc.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 6,
+  "part_title": "Sau Sài Gòn",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến dịch không dừng lại ở Sài Gòn.",
+  "tts": "Chiến dịch không dừng lại ở Sài Gòn.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 6,
+  "part_title": "Sau Sài Gòn",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 1 tháng 5, thị xã Cà Mau được giải phóng.",
+  "tts": "Ngày một tháng năm, thị xã Cà Mau được giải phóng.",
+  "words": 11
+ },
+ {
+  "id": 28,
+  "part": 6,
+  "part_title": "Sau Sài Gòn",
+  "para": 2,
+  "para_end": true,
+  "text": "Đến ngày hôm ấy, toàn bộ đất liền miền Nam đã được giải phóng.",
+  "tts": "Đến ngày hôm ấy, toàn bộ đất liền miền Nam đã được giải phóng.",
+  "words": 14
+ },
+ {
+  "id": 29,
+  "part": 6,
+  "part_title": "Sau Sài Gòn",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 1976, đất nước được thống nhất về mặt nhà nước.",
+  "tts": "Năm một nghìn chín trăm bảy mươi sáu, đất nước được thống nhất về mặt nhà nước.",
+  "words": 11
+ },
+ {
+  "id": 30,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Kế hoạch ban đầu của Bộ Chính trị là hai năm.",
+  "tts": "Kế hoạch ban đầu của Bộ Chính trị là hai năm.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Từ Buôn Ma Thuột đến Sài Gòn, mục tiêu ấy được hoàn thành chưa đầy hai tháng.",
+  "tts": "Từ Buôn Ma Thuột đến Sài Gòn, mục tiêu ấy được hoàn thành chưa đầy hai tháng.",
+  "words": 17
+ },
+ {
+  "id": 32,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Bức điện ngày 1 tháng 4 đề ra: bắt đầu và kết thúc trong tháng 4.",
+  "tts": "Bức điện ngày một tháng bốn đề ra: bắt đầu và kết thúc trong tháng bốn.",
+  "words": 16
+ },
+ {
+  "id": 33,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Chiến dịch Hồ Chí Minh kéo dài năm ngày, từ ngày 26 đến ngày 30 tháng 4.",
+  "tts": "Chiến dịch Hồ Chí Minh kéo dài năm ngày, từ ngày hai mươi sáu đến ngày ba mươi tháng bốn.",
+  "words": 17
+ },
+ {
+  "id": 34,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai chiếc xe tăng 843 và 390 sau này được công nhận là bảo vật quốc gia.",
+  "tts": "Hai chiếc xe tăng tám trăm bốn mươi ba và ba trăm chín mươi sau này được công nhận là bảo vật quốc gia.",
+  "words": 17
+ },
+ {
+  "id": 35,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngày 30 tháng 4 từ đó được ghi nhớ là ngày giải phóng miền Nam, thống nhất đất nước.",
+  "tts": "Ngày ba mươi tháng bốn từ đó được ghi nhớ là ngày giải phóng miền Nam, thống nhất đất nước.",
+  "words": 19
+ }
+]

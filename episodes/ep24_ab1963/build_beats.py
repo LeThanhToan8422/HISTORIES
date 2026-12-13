@@ -1,4 +1,4 @@
-"""script.md -> beats.json (+ voice/run.py with the normalised TTS lines). Run: python -X utf8 episodes/ep21_ab1963/build_beats.py"""
+"""script.md -> beats.json (+ voice/run.py with the normalised TTS lines). Run: python -X utf8 episodes/ep24_ab1963/build_beats.py"""
 import re, json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 txt = open('script.md', encoding='utf-8').read()
@@ -52,7 +52,7 @@ def tok(m):
         a, b = s.split(','); return num(int(a)) + ' phẩy ' + ' '.join(D[int(c)] for c in b)
     if len(s) > 1 and s[0] == '0': return ' '.join(D[int(c)] for c in s)
     return num(int(s))
-PRON = [('Ấp Bắc','Ấp Bắc'), ('H-21','H hai mươi mốt'), ('M113','M một trăm mười ba')]
+PRON = [('Ấp Bắc','Ấp Bắc'), ('H-21','H hai mươi mốt'), ('M113','M một trăm mười ba'), ('Vann','Van'), ('L-19','L mười chín'), ('Staley','Xtây-li'), ('Taylor','Tây-lơ'), ('Harkins','Hác-kin'), ('MACV','em ây xi vê'), ('Sheehan','Si-han'), ('Halberstam','Hôn-bơ-xtam'), ('UPI','U P I'), ('Moyar','Mô-i-a'), ('New York Times','Niu Yoóc Taimz'), ('A Bright Shining Lie','Ơ Brai Sai-ning Lai'), ('Pulitzer','Piu-lit-xơ'), ('Maxwell','Mác-xoen'), ('Paul','Pôn'), ('Neil','Niu'), ('David','Đây-vít'), ('Mark','Mác')]
 def tts_text(s):
     for a, b in PRON: s = s.replace(a, b)
     s = s.replace('"', '').replace('…', '.').replace('...', '.').replace(' – ', ', ').replace('–', ',')

@@ -5,9 +5,9 @@
   "part_title": "Mở đầu",
   "para": 0,
   "para_end": true,
-  "text": "Tối ngày 18 tháng 12 năm 1972.",
-  "tts": "Tối ngày mười tám tháng mười hai năm một nghìn chín trăm bảy mươi hai.",
-  "words": 7
+  "text": "Tối ngày 18 tháng 12 năm 1972, còi báo động vang lên khắp Hà Nội.",
+  "tts": "Tối ngày mười tám tháng mười hai năm một nghìn chín trăm bảy mươi hai, còi báo động vang lên khắp Hà Nội.",
+  "words": 15
  },
  {
   "id": 2,
@@ -15,9 +15,9 @@
   "part_title": "Mở đầu",
   "para": 1,
   "para_end": true,
-  "text": "Màn đêm buông xuống Hà Nội.",
-  "tts": "Màn đêm buông xuống Hà Nội.",
-  "words": 6
+  "text": "Những chiếc B-52, máy bay ném bom chiến lược của Mỹ, bay vào bầu trời thủ đô.",
+  "tts": "Những chiếc B năm mươi hai, máy bay ném bom chiến lược của Mỹ, bay vào bầu trời thủ đô.",
+  "words": 17
  },
  {
   "id": 3,
@@ -25,9 +25,9 @@
   "part_title": "Mở đầu",
   "para": 2,
   "para_end": true,
-  "text": "Trên bầu trời miền Bắc, những chiếc máy bay ném bom khổng lồ B năm hai đang tiến vào.",
-  "tts": "Trên bầu trời miền Bắc, những chiếc máy bay ném bom khổng lồ B năm hai đang tiến vào.",
-  "words": 19
+  "text": "Cuối tháng ấy, Báo Nhân Dân gọi cuộc đối đầu này là Điện Biên Phủ trên không.",
+  "tts": "Cuối tháng ấy, Báo Nhân Dân gọi cuộc đối đầu này là Điện Biên Phủ trên không.",
+  "words": 17
  },
  {
   "id": 4,
@@ -35,178 +35,338 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Mục tiêu của chúng là Hà Nội, Hải Phòng và nhiều nơi khác ở miền Bắc.",
-  "tts": "Mục tiêu của chúng là Hà Nội, Hải Phòng và nhiều nơi khác ở miền Bắc.",
-  "words": 16
+  "text": "Đây là Hà Nội 1972, phần một.",
+  "tts": "Đây là Hà Nội một nghìn chín trăm bảy mươi hai, phần một.",
+  "words": 7
  },
  {
   "id": 5,
-  "part": 1,
-  "part_title": "Mở đầu",
-  "para": 4,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 0,
   "para_end": true,
-  "text": "Đây là trận Hà Nội, mười hai ngày đêm cuối năm 1972.",
-  "tts": "Đây là trận Hà Nội, mười hai ngày đêm cuối năm một nghìn chín trăm bảy mươi hai.",
-  "words": 12
+  "text": "Để hiểu vì sao B-52 đến Hà Nội, ta phải quay lại bàn đàm phán ở Paris.",
+  "tts": "Để hiểu vì sao B năm mươi hai đến Hà Nội, ta phải quay lại bàn đàm phán ở Paris.",
+  "words": 17
  },
  {
   "id": 6,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 0,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 1,
   "para_end": true,
-  "text": "Cuối năm 1972, đàm phán ở Paris giữa các bên đang đi vào bước cuối.",
-  "tts": "Cuối năm một nghìn chín trăm bảy mươi hai, đàm phán ở Paris giữa các bên đang đi vào bước cuối.",
-  "words": 15
+  "text": "Ngày 8 tháng 10 năm 1972, phái đoàn Việt Nam đưa ra dự thảo hiệp định chấm dứt chiến tranh.",
+  "tts": "Ngày tám tháng mười năm một nghìn chín trăm bảy mươi hai, phái đoàn Việt Nam đưa ra dự thảo hiệp định chấm dứt chiến tranh.",
+  "words": 20
  },
  {
   "id": 7,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 1,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 2,
   "para_end": true,
-  "text": "Hai bên bất đồng, cuộc đàm phán chưa thể kết thúc.",
-  "tts": "Hai bên bất đồng, cuộc đàm phán chưa thể kết thúc.",
-  "words": 11
+  "text": "Dự thảo nói đến việc Mỹ rút quân và việc trao trả tù binh.",
+  "tts": "Dự thảo nói đến việc Mỹ rút quân và việc trao trả tù binh.",
+  "words": 14
  },
  {
   "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 3,
   "para_end": true,
-  "text": "Chính quyền Mỹ quyết định dùng không quân để gây sức ép.",
-  "tts": "Chính quyền Mỹ quyết định dùng không quân để gây sức ép.",
-  "words": 12
+  "text": "Khoảng mười ngày sau, Henry Kissinger và Lê Đức Thọ về cơ bản đã thống nhất được văn bản.",
+  "tts": "Khoảng mười ngày sau, Henry Ki-xinh-giơ và Lê Đức Thọ về cơ bản đã thống nhất được văn bản.",
+  "words": 19
  },
  {
   "id": 9,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 3,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 4,
   "para_end": true,
-  "text": "Chiến dịch ném bom ấy mang tên Linebacker hai.",
-  "tts": "Chiến dịch ném bom ấy mang tên Lai-bách-cơ hai.",
-  "words": 9
- },
- {
-  "id": 10,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
-  "para_end": true,
-  "text": "Máy bay Mỹ tập trung đánh vào các thành phố lớn ở miền Bắc.",
-  "tts": "Máy bay Mỹ tập trung đánh vào các thành phố lớn ở miền Bắc.",
+  "text": "Ngày 26 tháng 10, Kissinger tuyên bố hòa bình đã nằm trong tầm tay.",
+  "tts": "Ngày hai mươi sáu tháng mười, Ki-xinh-giơ tuyên bố hòa bình đã nằm trong tầm tay.",
   "words": 14
  },
  {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng Nguyễn Văn Thiệu, người đứng đầu chính quyền Sài Gòn, không được hỏi ý kiến trong các cuộc đàm phán bí mật.",
+  "tts": "Nhưng Nguyễn Văn Thiệu, người đứng đầu chính quyền Sài Gòn, không được hỏi ý kiến trong các cuộc đàm phán bí mật.",
+  "words": 23
+ },
+ {
   "id": 11,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 1,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 6,
   "para_end": true,
-  "text": "Lực lượng phòng không của ta xác định phải bảo vệ Hà Nội bằng tên lửa SA hai, cùng pháo cao xạ và không quân tiêm kích.",
-  "tts": "Lực lượng phòng không của ta xác định phải bảo vệ Hà Nội bằng tên lửa SA hai, cùng pháo cao xạ và không quân tiêm kích.",
-  "words": 27
- },
- {
-  "id": 12,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
-  "para_end": true,
-  "text": "Bộ đội tên lửa phải chọn đúng thời cơ để khai hỏa.",
-  "tts": "Bộ đội tên lửa phải chọn đúng thời cơ để khai hỏa.",
-  "words": 12
- },
- {
-  "id": 13,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 0,
-  "para_end": true,
-  "text": "Đêm 18 tháng 12, những tốp B năm hai đầu tiên bay vào bầu trời Hà Nội.",
-  "tts": "Đêm mười tám tháng mười hai, những tốp B năm hai đầu tiên bay vào bầu trời Hà Nội.",
-  "words": 17
- },
- {
-  "id": 14,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 1,
-  "para_end": true,
-  "text": "Tên lửa SA hai vút lên, và có những chiếc B năm hai bị bắn rơi.",
-  "tts": "Tên lửa SA hai vút lên, và có những chiếc B năm hai bị bắn rơi.",
+  "text": "Ông đòi sửa nhiều điều khoản, và Hà Nội cũng rút lại một số nhượng bộ.",
+  "tts": "Ông đòi sửa nhiều điều khoản, và Hà Nội cũng rút lại một số nhượng bộ.",
   "words": 16
  },
  {
-  "id": 15,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 2,
+  "id": 12,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 7,
   "para_end": true,
-  "text": "Những ngày sau, các cuộc ném bom nhằm vào Hà Nội, Hải Phòng và nhiều nơi khác.",
-  "tts": "Những ngày sau, các cuộc ném bom nhằm vào Hà Nội, Hải Phòng và nhiều nơi khác.",
-  "words": 17
+  "text": "Ngày 13 tháng 12, cuộc đàm phán ở Paris đổ vỡ.",
+  "tts": "Ngày mười ba tháng mười hai, cuộc đàm phán ở Paris đổ vỡ.",
+  "words": 11
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngày 14 tháng 12, Tổng thống Richard Nixon đưa ra tối hậu thư.",
+  "tts": "Ngày mười bốn tháng mười hai, Tổng thống Ri-chớt Níc-xơn đưa ra tối hậu thư.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 9,
+  "para_end": true,
+  "text": "Rồi ông ra lệnh dội bom tập trung xuống Hà Nội và Hải Phòng.",
+  "tts": "Rồi ông ra lệnh dội bom tập trung xuống Hà Nội và Hải Phòng.",
+  "words": 14
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Bàn đàm phán Paris",
+  "para": 10,
+  "para_end": true,
+  "text": "Phía Mỹ đặt tên cho chiến dịch này là Linebacker II.",
+  "tts": "Phía Mỹ đặt tên cho chiến dịch này là Lai-bách-cơ II.",
+  "words": 11
  },
  {
   "id": 16,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 3,
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 0,
   "para_end": true,
-  "text": "Phố Khâm Thiên và bệnh viện Bạch Mai bị bom tàn phá.",
-  "tts": "Phố Khâm Thiên và bệnh viện Bạch Mai bị bom tàn phá.",
-  "words": 12
+  "text": "Mỹ dùng B-52 vì loại máy bay này có thể ném bom ban đêm, xuyên qua mùa gió mùa.",
+  "tts": "Mỹ dùng B năm mươi hai vì loại máy bay này có thể ném bom ban đêm, xuyên qua mùa gió mùa.",
+  "words": 19
  },
  {
   "id": 17,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 4,
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 1,
   "para_end": true,
-  "text": "Cuộc không kích kéo dài mười hai ngày đêm.",
-  "tts": "Cuộc không kích kéo dài mười hai ngày đêm.",
-  "words": 9
+  "text": "Đây là lần B-52 đánh dồn dập vào Hà Nội và Hải Phòng với quy mô rất lớn.",
+  "tts": "Đây là lần B năm mươi hai đánh dồn dập vào Hà Nội và Hải Phòng với quy mô rất lớn.",
+  "words": 18
  },
  {
   "id": 18,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 0,
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 2,
   "para_end": true,
-  "text": "Cuối tháng 12, Mỹ ngừng ném bom miền Bắc.",
-  "tts": "Cuối tháng mười hai, Mỹ ngừng ném bom miền Bắc.",
-  "words": 9
+  "text": "Phía Mỹ là lực lượng B-52 của Bộ Tư lệnh Không quân Chiến lược.",
+  "tts": "Phía Mỹ là lực lượng B năm mươi hai của Bộ Tư lệnh Không quân Chiến lược.",
+  "words": 14
  },
  {
   "id": 19,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 1,
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 3,
   "para_end": true,
-  "text": "Đầu năm 1973, Hiệp định Paris được ký.",
-  "tts": "Đầu năm một nghìn chín trăm bảy mươi ba, Hiệp định Paris được ký.",
-  "words": 8
+  "text": "Họ cất cánh từ căn cứ Andersen ở đảo Guam và căn cứ U-Tapao ở Thái Lan.",
+  "tts": "Họ cất cánh từ căn cứ An-đơ-sần ở đảo Goam và căn cứ U-ta-pao ở Thái Lan.",
+  "words": 17
  },
  {
   "id": 20,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 2,
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 4,
   "para_end": true,
-  "text": "Phía Việt Nam gọi đây là trận Điện Biên Phủ trên không.",
-  "tts": "Phía Việt Nam gọi đây là trận Điện Biên Phủ trên không.",
-  "words": 12
+  "text": "Phía ta là bộ đội tên lửa phòng không SA-2.",
+  "tts": "Phía ta là bộ đội tên lửa phòng không sa hai.",
+  "words": 10
  },
  {
   "id": 21,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 3,
+  "part_title": "Vì sao là B-52",
+  "para": 5,
+  "para_end": true,
+  "text": "Cả Hà Nội trở thành một mặt trận.",
+  "tts": "Cả Hà Nội trở thành một mặt trận.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Những đêm đầu tiên",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiều ngày 18 tháng 12, hơn một trăm chiếc B-52 cất cánh hướng về miền Bắc.",
+  "tts": "Chiều ngày mười tám tháng mười hai, hơn một trăm chiếc B năm mươi hai cất cánh hướng về miền Bắc.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Những đêm đầu tiên",
+  "para": 1,
+  "para_end": true,
+  "text": "Tên lửa SA-2 được phóng lên đón đầu.",
+  "tts": "Tên lửa sa hai được phóng lên đón đầu.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Những đêm đầu tiên",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong đêm đầu tiên, phía Mỹ ghi nhận mất ba chiếc B-52, còn phía Việt Nam ghi nhận bốn chiếc.",
+  "tts": "Trong đêm đầu tiên, phía Mỹ ghi nhận mất ba chiếc B năm mươi hai, còn phía Việt Nam ghi nhận bốn chiếc.",
+  "words": 20
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Những đêm đầu tiên",
   "para": 3,
   "para_end": true,
-  "text": "Hà Nội 1972, mười hai ngày đêm trên bầu trời Thủ đô.",
-  "tts": "Hà Nội một nghìn chín trăm bảy mươi hai, mười hai ngày đêm trên bầu trời Thủ đô.",
+  "text": "Ngày 22 tháng 12, bệnh viện Bạch Mai bị bom đánh trúng.",
+  "tts": "Ngày hai mươi hai tháng mười hai, bệnh viện Bạch Mai bị bom đánh trúng.",
   "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Những đêm đầu tiên",
+  "para": 4,
+  "para_end": true,
+  "text": "Hàng chục thầy thuốc, y tá và nhân viên bệnh viện thiệt mạng hoặc bị thương.",
+  "tts": "Hàng chục thầy thuốc, y tá và nhân viên bệnh viện thiệt mạng hoặc bị thương.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm Giáng sinh, Mỹ ngừng ném bom khoảng ba mươi sáu giờ.",
+  "tts": "Đêm Giáng sinh, Mỹ ngừng ném bom khoảng ba mươi sáu giờ.",
+  "words": 12
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 1,
+  "para_end": true,
+  "text": "Hà Nội không có báo động.",
+  "tts": "Hà Nội không có báo động.",
+  "words": 6
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhiều người Hà Nội hiểu đó chỉ là sự yên tĩnh trước cơn bão.",
+  "tts": "Nhiều người Hà Nội hiểu đó chỉ là sự yên tĩnh trước cơn bão.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 3,
+  "para_end": true,
+  "text": "Rồi các đợt bom lại tiếp tục.",
+  "tts": "Rồi các đợt bom lại tiếp tục.",
+  "words": 7
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 4,
+  "para_end": true,
+  "text": "Tối ngày 26 tháng 12, bom B-52 rơi xuống phố Khâm Thiên.",
+  "tts": "Tối ngày hai mươi sáu tháng mười hai, bom B năm mươi hai rơi xuống phố Khâm Thiên.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo số liệu chính thức, 287 người thiệt mạng và 290 người bị thương.",
+  "tts": "Theo số liệu chính thức, hai trăm tám mươi bảy người thiệt mạng và hai trăm chín mươi người bị thương.",
+  "words": 14
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 6,
+  "para_end": true,
+  "text": "Phần lớn là phụ nữ, người già và trẻ em.",
+  "tts": "Phần lớn là phụ nữ, người già và trẻ em.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 7,
+  "para_end": true,
+  "text": "Đó cũng là đợt đánh phá lớn nhất của B-52 trong cả chiến dịch.",
+  "tts": "Đó cũng là đợt đánh phá lớn nhất của B năm mươi hai trong cả chiến dịch.",
+  "words": 14
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngày nay, ở số nhà 47 phố Khâm Thiên có một tượng đài người mẹ bế con.",
+  "tts": "Ngày nay, ở số nhà bốn mươi bảy phố Khâm Thiên có một tượng đài người mẹ bế con.",
+  "words": 17
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 9,
+  "para_end": true,
+  "text": "Ở phần sau, ta sẽ theo những phi công và bộ đội tên lửa trong các đêm 27 và 28 tháng 12.",
+  "tts": "Ở phần sau, ta sẽ theo những phi công và bộ đội tên lửa trong các đêm hai mươi bảy và hai mươi tám tháng mười hai.",
+  "words": 22
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Đêm Giáng sinh và đêm Khâm Thiên",
+  "para": 10,
+  "para_end": true,
+  "text": "Rồi đến đêm cuối cùng, và bản Hiệp định Paris ra đời sau đó.",
+  "tts": "Rồi đến đêm cuối cùng, và bản Hiệp định Paris ra đời sau đó.",
+  "words": 14
  }
 ]
