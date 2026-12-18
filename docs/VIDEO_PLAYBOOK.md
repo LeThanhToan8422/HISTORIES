@@ -227,3 +227,10 @@ Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không com
 - **Ổ đĩa**: frames JPG mỗi tập ~0,8 GB, 23 tập làm đầy ổ D (lỗi "No space left", mp4 hỏng ngắn 15–90 s). `qrender2.sh` nay xoá `frames` sau mỗi tập; luôn kiểm DURATION hợp lý (≥135 s).
 - Thumbnail theo phần: bảng `T` trong `thumb_h.html`, dòng 1 "PHẦN n".
 - Điểm yếu: nhiều tập chỉ có 1 cảnh riêng nên nhiều khung là banner; nguồn mỏng ở ep22, ep24.
+
+### Dựng lại toàn bộ ep01–25 thành 71 phần (17–18/12/2026)
+- Chạy tuần tự bằng `build/build_rerun.sh` (bỏ qua phần đã có mp4; log `build/rerun.log`), mỗi phần qua `studio/tools/build_part.py`. Mọi phần 2:20–2:51, âm lượng đạt, đều có `thumbnail_v.jpg`.
+- Lần đầu ep05–18 "xong" chỉ sau 10–30 giây vì ổ D đầy 100% (xem mục Lỗi hay gặp trong `HISTORIES_RULES.md`). Sau khi dọn frames và `body.mp4`, mỗi phần mất ~11 phút (17 phút với 6 luồng; nâng `WORKERS` lên 10 trên máy 12 nhân còn ~11 phút, chỉ ~6 phút khi máy rảnh). Ổ D chỉ còn 2–8 GB suốt đợt chạy nên cần xoá khung ngay sau mỗi phần.
+- Vòng lặp nền có lúc tự dừng không báo lỗi (khoảng 08:21, giữa lúc ghép ep22): luôn kiểm tra còn tiến trình python/node rồi chạy lại `build_rerun.sh` nếu không còn.
+- ep04b và ep07b chỉ có 34 beat (giọng đọc) nhưng plan còn 35: đã bỏ cảnh nhấn beat 34 và chuyển thẻ `endcard2` sang beat 34; cảnh cuối hai phần này đơn giản hơn dự kiến, nên xem lại trước khi đăng.
+- Việc còn lại: chưa đăng các phần b/c của ep01–16 và cả ep17–25.
