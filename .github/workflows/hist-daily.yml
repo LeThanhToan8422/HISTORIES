@@ -1,6 +1,6 @@
 name: Một Phút Sử Việt - đăng mỗi ngày 1 trận
 
-# YouTube (trực tiếp) + TikTok/Facebook/Instagram (qua Buffer). Mỗi ngày bắt đầu đúng 1 trận (3 phần), hẹn giờ 12:00/18:00/21:00 giờ VN.
+# YouTube (trực tiếp) + TikTok/Facebook/Instagram (qua Buffer). Mỗi ngày bắt đầu đúng 1 trận (3 phần), các phần hẹn kề nhau: 19:00, 19:15, 19:30 giờ VN.
 # Chạy 08:00 giờ VN. LƯU Ý: GitHub chỉ chạy lịch (cron) của file workflow nằm trên NHÁNH MẶC ĐỊNH của repo.
 on:
   schedule:

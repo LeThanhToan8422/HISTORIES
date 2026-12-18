@@ -21,7 +21,7 @@ PLAN, STATE = 'publish/hist_plan.json', 'publish/hist_state.json'
 VN = dt.timezone(dt.timedelta(hours=7))
 PLATFORMS = ['youtube', 'tiktok', 'facebook', 'instagram']
 CHANNEL = {'tiktok': 'motphutsuvietnam', 'facebook': 'Một Phút Sử Việt', 'instagram': 'motphutsuviet'}
-HOURS = {1: [19], 2: [12, 20], 3: [12, 18, 21]}  # giờ VN theo số phần của trận
+HOURS = {1: [19], 2: [19, 19], 3: [19, 19, 19]}  # giờ VN: các phần của một trận đăng kề nhau (19:00, rồi cách nhau 15 phút)
 ORDER = {20: ['ep20', 'ep20c', 'ep20b'], 24: ['ep24b', 'ep24', 'ep24c'], 25: ['ep25b', 'ep25c', 'ep25']}  # thứ tự thời gian ≠ mã thư mục
 BASE = 'https://github.com/' + T.REPO + '/releases/download/hist-media/'
 FF = shutil.which('ffmpeg')
@@ -122,6 +122,7 @@ def cmd_media(a):
             with open(path, 'rb') as f:
                 r = T.gh('POST', f'{up}?name={name}', data=f, headers={'Content-Type': ct}, timeout=1800)
             r.raise_for_status(); have[name] = 1; print('  +', name)
+            if name.endswith('_b.mp4'): os.remove(path)  # bản chèn ảnh bìa chỉ để tải lên, xóa ngay cho đỡ tốn ổ đĩa
 
 
 def media_ok(pid):
