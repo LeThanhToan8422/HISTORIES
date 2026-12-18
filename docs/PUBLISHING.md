@@ -56,3 +56,14 @@ python -X utf8 studio/tools/publish_tiktok.py fix --every 15 --go               
 4. Gói Buffer free: tối đa **10 bài chờ** mỗi kênh → `--limit 10`, đợi đăng xong mới xếp lô sau. API: ~100 request/24 h.
 5. **Giữ release `tiktok-media`** đến khi bài cuối đăng xong (Buffer tải video lúc đăng). Video bản TikTok tên `<ep>_tt.mp4`.
 6. Kênh sai là dừng (tool kiểm tên `motphutsuvietnam`). Không đăng khi người dùng chưa xem video/ảnh bìa/caption.
+
+
+# Đăng lại cả loạt, mỗi ngày 1 trận (GitHub Actions) — `studio/tools/hist_daily.py`
+
+Đăng lại từ ep01 → ep25 (71 phần). **Mỗi ngày bắt đầu đúng 1 trận** (2–3 phần của trận đó, hẹn 12:00/18:00/21:00 giờ VN; trận 1 phần hẹn 19:00). Trận chưa xong (có nền tảng lỗi) được làm tiếp trước khi sang trận mới.
+- **YouTube**: đăng trực tiếp bằng `publish.py` (hẹn giờ công khai, kiểm trùng tiêu đề, đặt ảnh bìa sau khi YouTube xử lý xong). **TikTok/Facebook/Instagram**: Buffer (kiểm tên kênh `motphutsuvietnam` / `Một Phút Sử Việt` / `motphutsuviet`), bản `_b` có ảnh bìa chèn 0,2 s đầu.
+- Kế hoạch (tiêu đề, mô tả, thẻ, caption, giờ) sinh từ `episodes/*/script.md`: `hist_daily.py plan` → `publish/hist_plan.json`. Trạng thái: `publish/hist_state.json` (workflow tự commit lại).
+- Media: Release công khai `hist-media`: `<phần>.mp4`, `<phần>_b.mp4`, `<phần>.jpg`. Tải lên từ máy có `output/`: `hist_daily.py media --go`.
+- Workflow `.github/workflows/hist-daily.yml` (08:00 giờ VN). Secrets: `HIST_PUBLISH_JSON` (= `.secrets/publish.json`, kênh Một Phút Sử Việt), `HIST_BUFFER_JSON` (= `.secrets/buffer.json`); biến `HIST_PLATFORMS` để tạm tắt kênh. Không dùng chung secret của SAU ĐỒNG TIỀN.
+- **Cron chỉ chạy từ nhánh mặc định của repo** (`master`): workflow ở nhánh `histories` chỉ chạy tay khi file có trên nhánh mặc định. Xem quyết định ở `docs/HANDOFF.md`/lịch sử chat; chưa kích hoạt.
+- Không chạy `run --go` ở máy song song với Actions (đăng trùng). Trước khi bật: người dùng phải xem video/tiêu đề/mô tả.

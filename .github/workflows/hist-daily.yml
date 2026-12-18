@@ -1,0 +1,51 @@
+name: Một Phút Sử Việt - đăng mỗi ngày 1 trận
+
+# YouTube (trực tiếp) + TikTok/Facebook/Instagram (qua Buffer). Mỗi ngày bắt đầu đúng 1 trận (3 phần), hẹn giờ 12:00/18:00/21:00 giờ VN.
+# Chạy 08:00 giờ VN. LƯU Ý: GitHub chỉ chạy lịch (cron) của file workflow nằm trên NHÁNH MẶC ĐỊNH của repo.
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hist-daily
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests
+      - name: Ghi khóa
+        env:
+          HIST_PUBLISH_JSON: ${{ secrets.HIST_PUBLISH_JSON }}
+          HIST_BUFFER_JSON: ${{ secrets.HIST_BUFFER_JSON }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          test -n "$HIST_PUBLISH_JSON" || { echo "::error::Thiếu secret HIST_PUBLISH_JSON"; exit 1; }
+          test -n "$HIST_BUFFER_JSON" || { echo "::error::Thiếu secret HIST_BUFFER_JSON"; exit 1; }
+          mkdir -p .secrets
+          printf '%s' "$HIST_PUBLISH_JSON" > .secrets/publish.json
+          printf '%s' "$HIST_BUFFER_JSON" > .secrets/buffer.json
+          printf '{"token":"%s"}' "$GH_TOKEN" > .secrets/github.json
+      - name: Đăng trận kế tiếp
+        env:
+          PLATFORMS: ${{ vars.HIST_PLATFORMS || 'youtube tiktok facebook instagram' }}  # Settings → Variables → HIST_PLATFORMS để tạm tắt kênh
+        run: python -X utf8 -u studio/tools/hist_daily.py run --go --platforms $PLATFORMS
+      - name: Lưu trạng thái về repo
+        if: always()
+        run: |
+          git config user.name "hist-bot"
+          git config user.email "hist-bot@users.noreply.github.com"
+          git add publish/hist_state.json
+          if git diff --cached --quiet; then echo "không có thay đổi"; exit 0; fi
+          git commit -m "ci: cập nhật trạng thái đăng Một Phút Sử Việt"
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 5; done
+          exit 1
