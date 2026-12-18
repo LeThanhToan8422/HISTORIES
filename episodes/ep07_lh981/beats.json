@@ -5,9 +5,9 @@
   "part_title": "Mở đầu",
   "para": 0,
   "para_end": true,
-  "text": "Năm 981.",
-  "tts": "Năm chín trăm tám mươi mốt.",
-  "words": 2
+  "text": "Cuối năm 979, nước Đại Cồ Việt mất cả vua lẫn con trưởng của vua gần như cùng một lúc.",
+  "tts": "Cuối năm chín trăm bảy mươi chín, nước Đại Cồ Việt mất cả vua lẫn con trưởng của vua gần như cùng một lúc.",
+  "words": 20
  },
  {
   "id": 2,
@@ -15,9 +15,9 @@
   "part_title": "Mở đầu",
   "para": 1,
   "para_end": true,
-  "text": "Nhà Tống đem quân sang đánh nước ta, và bị đại bại.",
-  "tts": "Nhà Tống đem quân sang đánh nước ta, và bị đại bại.",
-  "words": 12
+  "text": "Chưa đầy một năm sau, quân nhà Tống đã sẵn sàng vượt biên giới.",
+  "tts": "Chưa đầy một năm sau, quân nhà Tống đã sẵn sàng vượt biên giới.",
+  "words": 14
  },
  {
   "id": 3,
@@ -25,9 +25,9 @@
   "part_title": "Mở đầu",
   "para": 2,
   "para_end": true,
-  "text": "Người chống giặc là Lê Hoàn, vị vua vừa lên ngôi.",
-  "tts": "Người chống giặc là Lê Hoàn, vị vua vừa lên ngôi.",
-  "words": 11
+  "text": "Họ tin rằng một nước vừa mất vua sẽ tự rối loạn, không cần đánh cũng đổ.",
+  "tts": "Họ tin rằng một nước vừa mất vua sẽ tự rối loạn, không cần đánh cũng đổ.",
+  "words": 17
  },
  {
   "id": 4,
@@ -35,9 +35,9 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Đây không phải Bạch Đằng năm 938 của Ngô Quyền, cũng không phải Bạch Đằng năm 1288 của Trần Hưng Đạo.",
-  "tts": "Đây không phải Bạch Đằng năm chín trăm ba mươi tám của Ngô Quyền, cũng không phải Bạch Đằng năm một nghìn hai trăm tám mươi tám của Trần Hưng Đạo.",
-  "words": 21
+  "text": "Người phải gánh lấy việc nặng ấy là Lê Hoàn.",
+  "tts": "Người phải gánh lấy việc nặng ấy là Lê Hoàn.",
+  "words": 10
  },
  {
   "id": 5,
@@ -45,248 +45,328 @@
   "part_title": "Mở đầu",
   "para": 4,
   "para_end": true,
-  "text": "Đây là trận Lê Hoàn đại phá quân Tống năm 981.",
-  "tts": "Đây là trận Lê Hoàn đại phá quân Tống năm chín trăm tám mươi mốt.",
-  "words": 11
+  "text": "Đây là phần một của trận Lê Hoàn đại phá quân Tống năm 981.",
+  "tts": "Đây là phần một của trận Lê Hoàn đại phá quân Tống năm chín trăm tám mươi mốt.",
+  "words": 14
  },
  {
   "id": 6,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 0,
   "para_end": true,
-  "text": "Năm 968, Đinh Bộ Lĩnh thống nhất đất nước, lập nên nước Đại Cồ Việt.",
-  "tts": "Năm chín trăm sáu mươi tám, Đinh Bộ Lĩnh thống nhất đất nước, lập nên nước Đại Cồ Việt.",
+  "text": "Năm 968, Đinh Bộ Lĩnh dẹp loạn mười hai sứ quân, thống nhất đất nước.",
+  "tts": "Năm chín trăm sáu mươi tám, Đinh Bộ Lĩnh dẹp loạn mười hai sứ quân, thống nhất đất nước.",
   "words": 15
  },
  {
   "id": 7,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 1,
   "para_end": true,
-  "text": "Năm 979, vua Đinh Tiên Hoàng bị ám hại.",
-  "tts": "Năm chín trăm bảy mươi chín, vua Đinh Tiên Hoàng bị ám hại.",
-  "words": 9
+  "text": "Ông đóng đô ở Hoa Lư, đặt quốc hiệu là Đại Cồ Việt.",
+  "tts": "Ông đóng đô ở Hoa Lư, đặt quốc hiệu là Đại Cồ Việt.",
+  "words": 13
  },
  {
   "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 2,
   "para_end": true,
-  "text": "Người con nối ngôi còn nhỏ, triều đình rối ren.",
-  "tts": "Người con nối ngôi còn nhỏ, triều đình rối ren.",
-  "words": 10
+  "text": "Triều đình phương Bắc cũng đã có những lần phong tước cho cha con nhà Đinh.",
+  "tts": "Triều đình phương Bắc cũng đã có những lần phong tước cho cha con nhà Đinh.",
+  "words": 16
  },
  {
   "id": 9,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 3,
   "para_end": true,
-  "text": "Nhà Tống thấy vậy liền tính chuyện đem quân sang.",
-  "tts": "Nhà Tống thấy vậy liền tính chuyện đem quân sang.",
-  "words": 10
+  "text": "Nhưng nền thống nhất ấy còn rất mới, chưa kịp bền chặt.",
+  "tts": "Nhưng nền thống nhất ấy còn rất mới, chưa kịp bền chặt.",
+  "words": 12
  },
  {
   "id": 10,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 4,
   "para_end": true,
-  "text": "Năm 980, Thập đạo tướng quân Lê Hoàn được suy tôn lên ngôi, để lo việc chống giặc.",
-  "tts": "Năm chín trăm tám mươi, Thập đạo tướng quân Lê Hoàn được suy tôn lên ngôi, để lo việc chống giặc.",
-  "words": 18
+  "text": "Cuối năm 979, vua Đinh Tiên Hoàng và con trưởng là Đinh Liễn bị ám sát.",
+  "tts": "Cuối năm chín trăm bảy mươi chín, vua Đinh Tiên Hoàng và con trưởng là Đinh Liễn bị ám sát.",
+  "words": 16
  },
  {
   "id": 11,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 5,
   "para_end": true,
-  "text": "Phía Tống, sử cũ chép tướng Hầu Nhân Bảo giữ chức chỉ huy cuộc tiến quân.",
-  "tts": "Phía Tống, sử cũ chép tướng Hầu Nhân Bảo giữ chức chỉ huy cuộc tiến quân.",
-  "words": 16
+  "text": "Người nối ngôi là Đinh Toàn, còn nhỏ tuổi.",
+  "tts": "Người nối ngôi là Đinh Toàn, còn nhỏ tuổi.",
+  "words": 9
  },
  {
   "id": 12,
   "part": 2,
-  "part_title": "Bối cảnh",
+  "part_title": "Đất nước còn non trẻ",
   "para": 6,
+  "para_end": true,
+  "text": "Lê Hoàn, giữ chức Thập đạo tướng quân, nắm binh quyền và đứng ra nhiếp chính.",
+  "tts": "Lê Hoàn, giữ chức Thập đạo tướng quân, nắm binh quyền và đứng ra nhiếp chính.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Đất nước còn non trẻ",
+  "para": 7,
+  "para_end": true,
+  "text": "Trong triều bất ổn, nhiều nơi nổi lên chống đối.",
+  "tts": "Trong triều bất ổn, nhiều nơi nổi lên chống đối.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Tin ấy nhanh chóng đến tai triều đình nhà Tống.",
+  "tts": "Tin ấy nhanh chóng đến tai triều đình nhà Tống.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Có quan nhà Tống tâu rằng Đại Cồ Việt đang rối ren.",
+  "tts": "Có quan nhà Tống tâu rằng Đại Cồ Việt đang rối ren.",
+  "words": 12
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Vua Tống Thái Tông thấy đây là dịp tốt để đưa quân xuống phía nam.",
+  "tts": "Vua Tống Thái Tông thấy đây là dịp tốt để đưa quân xuống phía nam.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ viện cớ Lê Hoàn chuyên quyền, lấn át ông vua còn nhỏ tuổi.",
+  "tts": "Họ viện cớ Lê Hoàn chuyên quyền, lấn át ông vua còn nhỏ tuổi.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Năm 980, Tống Thái Tông giao cho Hầu Nhân Bảo giữ chức vụ cao nhất của cuộc tiến quân.",
+  "tts": "Năm chín trăm tám mươi, Tống Thái Tông giao cho Hầu Nhân Bảo giữ chức vụ cao nhất của cuộc tiến quân.",
+  "words": 19
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Cùng đi có các tướng Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ và Giả Thực.",
+  "tts": "Cùng đi có các tướng Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ và Giả Thực.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Đến mùa đông năm 980, nhà vua hạ chiếu chinh phạt.",
+  "tts": "Đến mùa đông năm chín trăm tám mươi, nhà vua hạ chiếu chinh phạt.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo sử cũ, vua Tống còn gửi thư với giọng ngạo mạn, đe dọa kẻ nào cưỡng lại sẽ bị trị tội.",
+  "tts": "Theo sử cũ, vua Tống còn gửi thư với giọng ngạo mạn, đe dọa kẻ nào cưỡng lại sẽ bị trị tội.",
+  "words": 22
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 8,
   "para_end": true,
   "text": "Quân Tống chia làm hai đạo, một đạo thủy, một đạo bộ.",
   "tts": "Quân Tống chia làm hai đạo, một đạo thủy, một đạo bộ.",
   "words": 12
  },
  {
-  "id": 13,
+  "id": 23,
   "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 9,
   "para_end": true,
-  "text": "Lê Hoàn đích thân cầm quân.",
-  "tts": "Lê Hoàn đích thân cầm quân.",
-  "words": 6
- },
- {
-  "id": 14,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 1,
-  "para_end": true,
-  "text": "Ông dựa vào chỗ hiểm của sông núi, chặn giặc cả trên sông lẫn trên bộ.",
-  "tts": "Ông dựa vào chỗ hiểm của sông núi, chặn giặc cả trên sông lẫn trên bộ.",
-  "words": 16
- },
- {
-  "id": 15,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
-  "para_end": true,
-  "text": "Hai đạo quân Tống ở xa nhau, khó phối hợp, lại bị cầm chân và hao mòn dần.",
-  "tts": "Hai đạo quân Tống ở xa nhau, khó phối hợp, lại bị cầm chân và hao mòn dần.",
+  "text": "Các sách chép rằng họ tiến theo nhiều hướng, từ Lạng Sơn cho đến cửa sông Bạch Đằng.",
+  "tts": "Các sách chép rằng họ tiến theo nhiều hướng, từ Lạng Sơn cho đến cửa sông Bạch Đằng.",
   "words": 18
  },
  {
-  "id": 16,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 3,
-  "para_end": true,
-  "text": "Còn quân ta chọn chỗ hiểm, dụ địch vào trận địa đã chuẩn bị sẵn.",
-  "tts": "Còn quân ta chọn chỗ hiểm, dụ địch vào trận địa đã chuẩn bị sẵn.",
-  "words": 15
- },
- {
-  "id": 17,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 0,
-  "para_end": true,
-  "text": "Đầu năm 981, thủy quân Tống tiến vào cửa sông Bạch Đằng.",
-  "tts": "Đầu năm chín trăm tám mươi mốt, thủy quân Tống tiến vào cửa sông Bạch Đằng.",
-  "words": 12
- },
- {
-  "id": 18,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 1,
-  "para_end": true,
-  "text": "Quân ta chặn đánh, giữ chân đạo thủy quân trên sông.",
-  "tts": "Quân ta chặn đánh, giữ chân đạo thủy quân trên sông.",
-  "words": 11
- },
- {
-  "id": 19,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 2,
-  "para_end": true,
-  "text": "Trên bộ, theo sử cũ, quân Tống tiến lên Lạng Sơn, vào vùng Chi Lăng.",
-  "tts": "Trên bộ, theo sử cũ, quân Tống tiến lên Lạng Sơn, vào vùng Chi Lăng.",
-  "words": 15
- },
- {
-  "id": 20,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 3,
-  "para_end": true,
-  "text": "Lê Hoàn cho quân dụ địch vào chỗ hiểm, rồi phục binh đổ ra đánh.",
-  "tts": "Lê Hoàn cho quân dụ địch vào chỗ hiểm, rồi phục binh đổ ra đánh.",
-  "words": 15
- },
- {
-  "id": 21,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 4,
-  "para_end": true,
-  "text": "Hầu Nhân Bảo bị giết, còn nơi ông ngã xuống, các sách chép không giống nhau.",
-  "tts": "Hầu Nhân Bảo bị giết, còn nơi ông ngã xuống, các sách chép không giống nhau.",
-  "words": 16
- },
- {
-  "id": 22,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 5,
-  "para_end": true,
-  "text": "Quân Tống mất chủ tướng, tan vỡ.",
-  "tts": "Quân Tống mất chủ tướng, tan vỡ.",
-  "words": 7
- },
- {
-  "id": 23,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 6,
-  "para_end": true,
-  "text": "Hai tướng Quách Quân Biện và Triệu Phụng Huân bị bắt sống.",
-  "tts": "Hai tướng Quách Quân Biện và Triệu Phụng Huân bị bắt sống.",
-  "words": 12
- },
- {
   "id": 24,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 7,
+  "part": 3,
+  "part_title": "Nhà Tống sang đánh",
+  "para": 10,
   "para_end": true,
-  "text": "Thủy quân Tống cũng phải tháo chạy ra biển.",
-  "tts": "Thủy quân Tống cũng phải tháo chạy ra biển.",
-  "words": 9
+  "text": "Số quân được các nhà nghiên cứu ước tính khoảng ba đến bốn vạn người.",
+  "tts": "Số quân được các nhà nghiên cứu ước tính khoảng ba đến bốn vạn người.",
+  "words": 15
  },
  {
   "id": 25,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
   "para": 0,
   "para_end": true,
-  "text": "Mùa xuân năm 981, cuộc xâm lược của nhà Tống thất bại hoàn toàn.",
-  "tts": "Mùa xuân năm chín trăm tám mươi mốt, cuộc xâm lược của nhà Tống thất bại hoàn toàn.",
-  "words": 14
+  "text": "Tại Hoa Lư, triều đình bàn việc chống giặc.",
+  "tts": "Tại Hoa Lư, triều đình bàn việc chống giặc.",
+  "words": 9
  },
  {
   "id": 26,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
   "para": 1,
   "para_end": true,
-  "text": "Về sau, Lê Hoàn cho trả hai tướng bị bắt, và hai nước lại giao hảo.",
-  "tts": "Về sau, Lê Hoàn cho trả hai tướng bị bắt, và hai nước lại giao hảo.",
-  "words": 16
+  "text": "Đại tướng Phạm Cự Lạng cùng các tướng lĩnh đều thấy cần một người đủ uy tín cầm quân.",
+  "tts": "Đại tướng Phạm Cự Lạng cùng các tướng lĩnh đều thấy cần một người đủ uy tín cầm quân.",
+  "words": 19
  },
  {
   "id": 27,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
   "para": 2,
   "para_end": true,
-  "text": "Nhờ trận thắng này, nền độc lập mà nhà Đinh vừa dựng nên được giữ vững.",
-  "tts": "Nhờ trận thắng này, nền độc lập mà nhà Đinh vừa dựng nên được giữ vững.",
-  "words": 16
+  "text": "Theo sử cũ, Thái hậu Dương Vân Nga sai lấy áo long cổn khoác lên người Lê Hoàn.",
+  "tts": "Theo sử cũ, Thái hậu Dương Vân Nga sai lấy áo long cổn khoác lên người Lê Hoàn.",
+  "words": 18
  },
  {
   "id": 28,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
   "para": 3,
   "para_end": true,
-  "text": "Cùng một dòng Bạch Đằng, ba thời, ba người chống giặc: 938, 981, 1288.",
-  "tts": "Cùng một dòng Bạch Đằng, ba thời, ba người chống giặc: chín trăm ba mươi tám, chín trăm tám mươi mốt, một nghìn hai trăm tám mươi tám.",
+  "text": "Bà trao ngôi vua cho ông, để việc chống giặc có người đứng đầu.",
+  "tts": "Bà trao ngôi vua cho ông, để việc chống giặc có người đứng đầu.",
   "words": 14
  },
  {
   "id": 29,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
   "para": 4,
   "para_end": true,
-  "text": "Lê Hoàn năm 981, trận đại phá quân Tống, giữ vững nền độc lập.",
-  "tts": "Lê Hoàn năm chín trăm tám mươi mốt, trận đại phá quân Tống, giữ vững nền độc lập.",
-  "words": 14
+  "text": "Cũng trong năm 980, giữa lúc giặc đang tới, Lê Hoàn lên ngôi, đặt niên hiệu Thiên Phúc.",
+  "tts": "Cũng trong năm chín trăm tám mươi, giữa lúc giặc đang tới, Lê Hoàn lên ngôi, đặt niên hiệu Thiên Phúc.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 5,
+  "para_end": true,
+  "text": "Về sau, sử gọi ông là Lê Đại Hành.",
+  "tts": "Về sau, sử gọi ông là Lê Đại Hành.",
+  "words": 9
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 6,
+  "para_end": true,
+  "text": "Từ một vị tướng nhiếp chính, ông trở thành vua và trở thành tổng chỉ huy.",
+  "tts": "Từ một vị tướng nhiếp chính, ông trở thành vua và trở thành tổng chỉ huy.",
+  "words": 16
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 7,
+  "para_end": true,
+  "text": "Ông quyết định đích thân cầm quân.",
+  "tts": "Ông quyết định đích thân cầm quân.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 8,
+  "para_end": true,
+  "text": "Ông cho dựng thành Bình Lỗ làm một trận địa quan trọng.",
+  "tts": "Ông cho dựng thành Bình Lỗ làm một trận địa quan trọng.",
+  "words": 12
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 9,
+  "para_end": true,
+  "text": "Ông cho cắm cọc trên sông Bạch Đằng, như Ngô Quyền từng làm năm 938.",
+  "tts": "Ông cho cắm cọc trên sông Bạch Đằng, như Ngô Quyền từng làm năm chín trăm ba mươi tám.",
+  "words": 15
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 10,
+  "para_end": true,
+  "text": "Mục tiêu là chặn đạo thủy trên sông và cầm chân đạo bộ trên đường tiến.",
+  "tts": "Mục tiêu là chặn đạo thủy trên sông và cầm chân đạo bộ trên đường tiến.",
+  "words": 16
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 11,
+  "para_end": true,
+  "text": "Còn phía bắc, quân Tống đã sẵn sàng tiến xuống.",
+  "tts": "Còn phía bắc, quân Tống đã sẵn sàng tiến xuống.",
+  "words": 10
+ },
+ {
+  "id": 37,
+  "part": 4,
+  "part_title": "Áo long cổn ở Hoa Lư",
+  "para": 12,
+  "para_end": true,
+  "text": "Ở phần sau, hai đạo quân Tống tiến vào đất ta, và trận đầu tiên nổ ra trên sông Bạch Đằng.",
+  "tts": "Ở phần sau, hai đạo quân Tống tiến vào đất ta, và trận đầu tiên nổ ra trên sông Bạch Đằng.",
+  "words": 21
  }
 ]

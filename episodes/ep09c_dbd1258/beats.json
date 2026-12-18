@@ -1,0 +1,382 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 28 rạng ngày 29 tháng 1 năm 1258.",
+  "tts": "Đêm hai mươi tám rạng ngày hai mươi chín tháng một năm một nghìn hai trăm năm mươi tám.",
+  "words": 9
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử Việt, trên sông Hồng, thuyền của vua tôi nhà Trần lặng lẽ ngược dòng.",
+  "tts": "Theo sử Việt, trên sông Hồng, thuyền của vua tôi nhà Trần lặng lẽ ngược dòng.",
+  "words": 16
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Phía trước là bến Đông Bộ Đầu, nơi quân Mông Cổ đóng trại.",
+  "tts": "Phía trước là bến Đông Bộ Đầu, nơi quân Mông Cổ đóng trại.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân giặc đang thiếu ăn và mệt mỏi.",
+  "tts": "Quân giặc đang thiếu ăn và mệt mỏi.",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ không biết đòn đánh đang đến gần.",
+  "tts": "Họ không biết đòn đánh đang đến gần.",
+  "words": 8
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, phần cuối.",
+  "tts": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, phần cuối.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Mông Cổ vào Thăng Long, và chỉ thấy một kinh thành bỏ ngỏ.",
+  "tts": "Ở phần trước, quân Mông Cổ vào Thăng Long, và chỉ thấy một kinh thành bỏ ngỏ.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 1,
+  "para_end": true,
+  "text": "Tướng Ngột Lương Hợp Thai không đóng trong thành.",
+  "tts": "Tướng Ngột Lương Hợp Thai không đóng trong thành.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông đưa quân ra bến Đông Bộ Đầu bên sông Hồng.",
+  "tts": "Ông đưa quân ra bến Đông Bộ Đầu bên sông Hồng.",
+  "words": 11
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây vốn là bến thủy quân của nhà Trần, sát kinh thành.",
+  "tts": "Đây vốn là bến thủy quân của nhà Trần, sát kinh thành.",
+  "words": 12
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 4,
+  "para_end": true,
+  "text": "Giặc dựng lều da, bố trí ba tuyến canh gác.",
+  "tts": "Giặc dựng lều da, bố trí ba tuyến canh gác.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 5,
+  "para_end": true,
+  "text": "Từng toán kỵ binh nhỏ đi lùng sục, cướp lương thực quanh vùng.",
+  "tts": "Từng toán kỵ binh nhỏ đi lùng sục, cướp lương thực quanh vùng.",
+  "words": 13
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo Hà Văn Tấn và Phạm Thị Tâm, ở Cổ Sở, nhân dân đoàn kết chống trả, đánh tan một toán giặc đi cướp.",
+  "tts": "Theo Hà Văn Tấn và Phạm Thị Tâm, ở Cổ Sở, nhân dân đoàn kết chống trả, đánh tan một toán giặc đi cướp.",
+  "words": 24
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 7,
+  "para_end": true,
+  "text": "Quân Trần cũng vây chặt Thăng Long, không cho giặc tự do đi lại.",
+  "tts": "Quân Trần cũng vây chặt Thăng Long, không cho giặc tự do đi lại.",
+  "words": 14
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Giặc ở đất lạ",
+  "para": 8,
+  "para_end": true,
+  "text": "Thời cơ phản công đã đến.",
+  "tts": "Thời cơ phản công đã đến.",
+  "words": 6
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo sử Việt, vua Trần Thái Tông cùng thái tử Hoảng chỉ huy thuyền lớn, từ Thiên Mạc ngược sông Hồng lên Đông Bộ Đầu.",
+  "tts": "Theo sử Việt, vua Trần Thái Tông cùng thái tử Hoảng chỉ huy thuyền lớn, từ Thiên Mạc ngược sông Hồng lên Đông Bộ Đầu.",
+  "words": 25
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Đêm 28 rạng ngày 29 tháng 1 năm 1258, tức ngày 24 tháng Chạp năm Đinh Tỵ, trận đánh bắt đầu.",
+  "tts": "Đêm hai mươi tám rạng ngày hai mươi chín tháng một năm một nghìn hai trăm năm mươi tám, tức ngày hai mươi bốn tháng Chạp năm Đinh Tỵ, trận đánh bắt đầu.",
+  "words": 21
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Tiền quân của ta áp sát tuyến canh gác mà giặc không hay biết.",
+  "tts": "Tiền quân của ta áp sát tuyến canh gác mà giặc không hay biết.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuộc tập kích đánh thẳng vào doanh trại của chúng.",
+  "tts": "Cuộc tập kích đánh thẳng vào doanh trại của chúng.",
+  "words": 10
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Giặc hỗn loạn, nhiều người không kịp mặc giáp, ngựa chưa kịp đóng yên.",
+  "tts": "Giặc hỗn loạn, nhiều người không kịp mặc giáp, ngựa chưa kịp đóng yên.",
+  "words": 14
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đến sáng, Ngột Lương Hợp Thai thấy quân mình thiệt hại nặng.",
+  "tts": "Đến sáng, Ngột Lương Hợp Thai thấy quân mình thiệt hại nặng.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông ra lệnh mở đường máu, rút về phía Bạch Hạc.",
+  "tts": "Ông ra lệnh mở đường máu, rút về phía Bạch Hạc.",
+  "words": 11
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 7,
+  "para_end": true,
+  "text": "Sáng ngày 29 tháng 1, vua cùng tướng sĩ tiến vào kinh thành.",
+  "tts": "Sáng ngày hai mươi chín tháng một, vua cùng tướng sĩ tiến vào kinh thành.",
+  "words": 13
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 8,
+  "para_end": true,
+  "text": "Thăng Long được lấy lại.",
+  "tts": "Thăng Long được lấy lại.",
+  "words": 5
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Đêm Đông Bộ Đầu",
+  "para": 9,
+  "para_end": true,
+  "text": "Giặc chỉ chiếm kinh thành khoảng 9 ngày.",
+  "tts": "Giặc chỉ chiếm kinh thành khoảng chín ngày.",
+  "words": 8
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 0,
+  "para_end": true,
+  "text": "Trên đường rút, quân giặc không được yên.",
+  "tts": "Trên đường rút, quân giặc không được yên.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử Việt, ở Bạch Hạc và Sơn Vi, quân địa phương do Phùng Lộc Hộ chỉ huy đánh chặn.",
+  "tts": "Theo sử Việt, ở Bạch Hạc và Sơn Vi, quân địa phương do Phùng Lộc Hộ chỉ huy đánh chặn.",
+  "words": 20
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 2,
+  "para_end": true,
+  "text": "Lên đến vùng Quy Hóa, thủ lĩnh Hà Bổng cùng dân miền núi phục kích, giặc lại thua nặng.",
+  "tts": "Lên đến vùng Quy Hóa, thủ lĩnh Hà Bổng cùng dân miền núi phục kích, giặc lại thua nặng.",
+  "words": 19
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 3,
+  "para_end": true,
+  "text": "Sử Việt coi đó là chiến thắng kết thúc cuộc kháng chiến lần thứ nhất.",
+  "tts": "Sử Việt coi đó là chiến thắng kết thúc cuộc kháng chiến lần thứ nhất.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng các nhà nghiên cứu hiện đại có cách nhìn khác.",
+  "tts": "Nhưng các nhà nghiên cứu hiện đại có cách nhìn khác.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ dựa vào Nguyên sử, cho rằng Ngột Lương Hợp Thai rút quân, vì còn phải đánh nước Tống ở Quảng Tây.",
+  "tts": "Họ dựa vào Nguyên sử, cho rằng Ngột Lương Hợp Thai rút quân, vì còn phải đánh nước Tống ở Quảng Tây.",
+  "words": 22
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ không nhắc đến trận phản công Đông Bộ Đầu.",
+  "tts": "Họ không nhắc đến trận phản công Đông Bộ Đầu.",
+  "words": 10
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 7,
+  "para_end": true,
+  "text": "Điều chắc chắn là đạo quân Mông Cổ đã rời Thăng Long, và nhà Trần vẫn giữ được đất nước.",
+  "tts": "Điều chắc chắn là đạo quân Mông Cổ đã rời Thăng Long, và nhà Trần vẫn giữ được đất nước.",
+  "words": 20
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 8,
+  "para_end": true,
+  "text": "Sau đó, nhà Trần sai sứ sang Vân Nam, bắt đầu quan hệ triều cống với Mông Cổ.",
+  "tts": "Sau đó, nhà Trần sai sứ sang Vân Nam, bắt đầu quan hệ triều cống với Mông Cổ.",
+  "words": 18
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 9,
+  "para_end": true,
+  "text": "Trong năm 1258, vua Trần Thái Tông nhường ngôi cho thái tử Hoảng, tức vua Trần Thánh Tông, và làm Thái thượng hoàng.",
+  "tts": "Trong năm một nghìn hai trăm năm mươi tám, vua Trần Thái Tông nhường ngôi cho thái tử Hoảng, tức vua Trần Thánh Tông, và làm Thái thượng hoàng.",
+  "words": 23
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 10,
+  "para_end": true,
+  "text": "Theo sử Việt, nhà Trần đã lui để giữ sức, rồi đánh khi giặc đã mỏi.",
+  "tts": "Theo sử Việt, nhà Trần đã lui để giữ sức, rồi đánh khi giặc đã mỏi.",
+  "words": 16
+ },
+ {
+  "id": 37,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 11,
+  "para_end": true,
+  "text": "Gần ba mươi năm sau, quân Nguyên Mông còn trở lại hai lần nữa, và nhà Trần lại dùng đúng cách ấy.",
+  "tts": "Gần ba mươi năm sau, quân Nguyên Mông còn trở lại hai lần nữa, và nhà Trần lại dùng đúng cách ấy.",
+  "words": 22
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "Đường rút và những cách nhìn",
+  "para": 12,
+  "para_end": true,
+  "text": "Đông Bộ Đầu 1258, theo sử Việt, là trận lui để giữ sức, đánh để giành lại kinh thành.",
+  "tts": "Đông Bộ Đầu một nghìn hai trăm năm mươi tám, theo sử Việt, là trận lui để giữ sức, đánh để giành lại kinh thành.",
+  "words": 19
+ }
+]

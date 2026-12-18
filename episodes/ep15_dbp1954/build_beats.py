@@ -52,7 +52,9 @@ def tok(m):
         a, b = s.split(','); return num(int(a)) + ' phẩy ' + ' '.join(D[int(c)] for c in b)
     if len(s) > 1 and s[0] == '0': return ' '.join(D[int(c)] for c in s)
     return num(int(s))
+PRON = [('Castor','Ca-xtơ'), ('Navarre','Na-va'), ('Henri','Ăng-ri'), ('Castries','Cát-xtơ-ri'), ('Christian','Cri-xti-ăng'), ('Giơ-ne-vơ','Giơ-ne-vơ')]
 def tts_text(s):
+    for a, b in PRON: s = s.replace(a, b)
     s = s.replace('"', '').replace('…', '.').replace('...', '.').replace(' – ', ', ').replace('–', ',')
     s = re.sub(r'\d+(?:,\d+)?', tok, s)
     return re.sub(r'\s+', ' ', s).strip()

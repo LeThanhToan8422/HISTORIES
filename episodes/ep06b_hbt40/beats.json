@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Hai Bà Trưng đánh đuổi thái thú Tô Định, và Trưng Trắc lên làm vua ở Mê Linh.",
+  "tts": "Ở phần trước, Hai Bà Trưng đánh đuổi thái thú Tô Định, và Trưng Trắc lên làm vua ở Mê Linh.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng nhà Hán không chịu bỏ Giao Chỉ.",
+  "tts": "Nhưng nhà Hán không chịu bỏ Giao Chỉ.",
+  "words": 8
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Lần này, họ cử đến một vị tướng từng trải trận mạc.",
+  "tts": "Lần này, họ cử đến một vị tướng từng trải trận mạc.",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 0,
+  "para_end": true,
+  "text": "Vua Hán Quang Vũ phong Mã Viện làm Phục Ba tướng quân.",
+  "tts": "Vua Hán Quang Vũ phong Mã Viện làm Phục Ba tướng quân.",
+  "words": 12
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử nhà Hán, Mã Viện từng chinh chiến nhiều năm ở miền tây bắc.",
+  "tts": "Theo sử nhà Hán, Mã Viện từng chinh chiến nhiều năm ở miền tây bắc.",
+  "words": 15
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 2,
+  "para_end": true,
+  "text": "Cùng đi có Lưu Long làm phó tướng, và Đoàn Chí chỉ huy đội thuyền lầu.",
+  "tts": "Cùng đi có Lưu Long làm phó tướng, và Đoàn Chí chỉ huy đội thuyền lầu.",
+  "words": 16
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là chuyến viễn chinh đường dài xuống đất Giao Chỉ.",
+  "tts": "Đây là chuyến viễn chinh đường dài xuống đất Giao Chỉ.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 4,
+  "para_end": true,
+  "text": "Con số quân thì các sách chép không giống nhau.",
+  "tts": "Con số quân thì các sách chép không giống nhau.",
+  "words": 10
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 5,
+  "para_end": true,
+  "text": "Hậu Hán thư chép khoảng hai vạn quân và hơn hai nghìn thuyền.",
+  "tts": "Hậu Hán thư chép khoảng hai vạn quân và hơn hai nghìn thuyền.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 6,
+  "para_end": true,
+  "text": "Một số học giả hiện đại cho rằng quân chính quy chỉ khoảng một vạn.",
+  "tts": "Một số học giả hiện đại cho rằng quân chính quy chỉ khoảng một vạn.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 7,
+  "para_end": true,
+  "text": "Dù thế nào, đây là một đạo quân lớn, đã quen đánh trận.",
+  "tts": "Dù thế nào, đây là một đạo quân lớn, đã quen đánh trận.",
+  "words": 13
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 8,
+  "para_end": true,
+  "text": "Đường đi cũng không dễ.",
+  "tts": "Đường đi cũng không dễ.",
+  "words": 5
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 9,
+  "para_end": true,
+  "text": "Quân Hán phải vượt rừng núi để xuống phía nam.",
+  "tts": "Quân Hán phải vượt rừng núi để xuống phía nam.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 10,
+  "para_end": true,
+  "text": "Khi quân đến Hợp Phố, Đoàn Chí lâm bệnh rồi chết.",
+  "tts": "Khi quân đến Hợp Phố, Đoàn Chí lâm bệnh rồi chết.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 11,
+  "para_end": true,
+  "text": "Mã Viện được lệnh nắm luôn quân của ông.",
+  "tts": "Mã Viện được lệnh nắm luôn quân của ông.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 12,
+  "para_end": true,
+  "text": "Sử cũ chép quân Hán men theo bờ biển mà tiến, theo núi đẽo đường.",
+  "tts": "Sử cũ chép quân Hán men theo bờ biển mà tiến, theo núi đẽo đường.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "Đại quân từ phương bắc",
+  "para": 13,
+  "para_end": true,
+  "text": "Từ đó, đạo quân tiếp tục tiến sâu vào đất Giao Chỉ.",
+  "tts": "Từ đó, đạo quân tiếp tục tiến sâu vào đất Giao Chỉ.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa xuân năm 42, hai bên giáp mặt ở Lãng Bạc.",
+  "tts": "Mùa xuân năm bốn mươi hai, hai bên giáp mặt ở Lãng Bạc.",
+  "words": 11
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 1,
+  "para_end": true,
+  "text": "Hậu Hán thư chép rằng quân Hán tiến đến Lãng Bạc, giao chiến và thắng.",
+  "tts": "Hậu Hán thư chép rằng quân Hán tiến đến Lãng Bạc, giao chiến và thắng.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo Hậu Hán thư, quân Hán chém hàng nghìn người, và hơn một vạn người ra hàng.",
+  "tts": "Theo Hậu Hán thư, quân Hán chém hàng nghìn người, và hơn một vạn người ra hàng.",
+  "words": 17
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 3,
+  "para_end": true,
+  "text": "Trận ấy còn lại rất ít chi tiết.",
+  "tts": "Trận ấy còn lại rất ít chi tiết.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 4,
+  "para_end": true,
+  "text": "Chúng ta không biết quân hai bên dàn trận ra sao, cũng không biết ai chỉ huy từng cánh.",
+  "tts": "Chúng ta không biết quân hai bên dàn trận ra sao, cũng không biết ai chỉ huy từng cánh.",
+  "words": 19
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 5,
+  "para_end": true,
+  "text": "Chính Mã Viện về sau kể: vùng này nước lụt dưới chân, sương mù trên đầu, chim diều bay cũng rơi xuống nước.",
+  "tts": "Chính Mã Viện về sau kể: vùng này nước lụt dưới chân, sương mù trên đầu, chim diều bay cũng rơi xuống nước.",
+  "words": 23
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngay cả vị trí Lãng Bạc cũng còn bàn cãi.",
+  "tts": "Ngay cả vị trí Lãng Bạc cũng còn bàn cãi.",
+  "words": 10
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 7,
+  "para_end": true,
+  "text": "Toàn thư cho đó là Hồ Tây.",
+  "tts": "Toàn thư cho đó là Hồ Tây.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhiều nhà nghiên cứu lại đoán là vùng Tiên Du, nay thuộc Bắc Ninh.",
+  "tts": "Nhiều nhà nghiên cứu lại đoán là vùng Tiên Du, nay thuộc Bắc Ninh.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 9,
+  "para_end": true,
+  "text": "Theo một số tác giả hiện đại, quân Hán chiếm được thế cao ở nơi này.",
+  "tts": "Theo một số tác giả hiện đại, quân Hán chiếm được thế cao ở nơi này.",
+  "words": 16
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 10,
+  "para_end": true,
+  "text": "Nghĩa quân thất thế.",
+  "tts": "Nghĩa quân thất thế.",
+  "words": 4
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhiều thủ lĩnh tan rã, số khác ra hàng.",
+  "tts": "Nhiều thủ lĩnh tan rã, số khác ra hàng.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 12,
+  "para_end": true,
+  "text": "Một số nhà sử học cổ cho rằng vì Hai Bà là phụ nữ nên nhiều người không phục.",
+  "tts": "Một số nhà sử học cổ cho rằng vì Hai Bà là phụ nữ nên nhiều người không phục.",
+  "words": 19
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 13,
+  "para_end": true,
+  "text": "Các học giả ngày nay nghi ngờ cách giải thích này.",
+  "tts": "Các học giả ngày nay nghi ngờ cách giải thích này.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "Hai quân gặp nhau ở Lãng Bạc",
+  "para": 14,
+  "para_end": true,
+  "text": "Họ lưu ý rằng nghĩa quân làm chủ nhiều vùng nông thôn, nhưng không chiếm được các thành lớn có phòng thủ vững chắc.",
+  "tts": "Họ lưu ý rằng nghĩa quân làm chủ nhiều vùng nông thôn, nhưng không chiếm được các thành lớn có phòng thủ vững chắc.",
+  "words": 24
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 0,
+  "para_end": true,
+  "text": "Trưng Trắc và Trưng Nhị không đầu hàng.",
+  "tts": "Trưng Trắc và Trưng Nhị không đầu hàng.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 1,
+  "para_end": true,
+  "text": "Hai Bà lui quân về Cấm Khê, có sách chép là Kim Khê.",
+  "tts": "Hai Bà lui quân về Cấm Khê, có sách chép là Kim Khê.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 2,
+  "para_end": true,
+  "text": "Vị trí chính xác của nơi này cũng còn tranh cãi.",
+  "tts": "Vị trí chính xác của nơi này cũng còn tranh cãi.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 3,
+  "para_end": true,
+  "text": "Có nhà nghiên cứu đặt nó ở vùng Ba Vì hoặc Thạch Thất, Hà Nội, người khác lại chọn nơi khác.",
+  "tts": "Có nhà nghiên cứu đặt nó ở vùng Ba Vì hoặc Thạch Thất, Hà Nội, người khác lại chọn nơi khác.",
+  "words": 21
+ },
+ {
+  "id": 37,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 4,
+  "para_end": true,
+  "text": "Mã Viện đuổi theo.",
+  "tts": "Mã Viện đuổi theo.",
+  "words": 4
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo Hậu Hán thư, quân Hán đánh bại quân Trưng nhiều lần ở đây.",
+  "tts": "Theo Hậu Hán thư, quân Hán đánh bại quân Trưng nhiều lần ở đây.",
+  "words": 14
+ },
+ {
+  "id": 39,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 6,
+  "para_end": true,
+  "text": "Nghĩa quân càng lúc càng cô lập.",
+  "tts": "Nghĩa quân càng lúc càng cô lập.",
+  "words": 7
+ },
+ {
+  "id": 40,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 7,
+  "para_end": true,
+  "text": "Lực lượng còn lại ít dần, trong khi quân Hán vẫn bám sát phía sau.",
+  "tts": "Lực lượng còn lại ít dần, trong khi quân Hán vẫn bám sát phía sau.",
+  "words": 15
+ },
+ {
+  "id": 41,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 8,
+  "para_end": true,
+  "text": "Thế trận đã xoay hẳn về phía nhà Hán.",
+  "tts": "Thế trận đã xoay hẳn về phía nhà Hán.",
+  "words": 9
+ },
+ {
+  "id": 42,
+  "part": 4,
+  "part_title": "Lui về Cấm Khê",
+  "para": 9,
+  "para_end": true,
+  "text": "Ở phần sau, Hai Bà bước vào những ngày cuối cùng, và nhà Hán dựng lại chính quyền trên đất Giao Chỉ.",
+  "tts": "Ở phần sau, Hai Bà bước vào những ngày cuối cùng, và nhà Hán dựng lại chính quyền trên đất Giao Chỉ.",
+  "words": 22
+ }
+]

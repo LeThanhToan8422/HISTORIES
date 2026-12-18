@@ -1,6 +1,6 @@
-// Scene plan: BÔ CÔ 1408. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
+// Scene plan ep10_bc1408 (extended). Beat ids absolute; S() converts to segment-relative.
 export const BRAND = {
-  name: 'MỘT PHÚT SỬ VIỆT', epNo: '10', epLabel: 'TRẬN 10', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
+  name: 'MỘT PHÚT SỬ VIỆT', epNo: '10', epLabel: 'TRẬN 10 · PHẦN 1', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
   hosts: { L: { cast: 'giandinh', label: 'GIẢN ĐỊNH ĐẾ · HẬU TRẦN', col: '#f2c14e' }, R: { cast: 'mocthanh', label: 'MỘC THẠNH · QUÂN MINH', col: '#9fd4b8' } },
 };
 import { H } from '/studio/engine/war.js';
@@ -13,38 +13,47 @@ function rel(o, from) {
 }
 const S = (from, to, scene, params = {}, o = {}) => ({ from, to, scene, params: rel(params, from), ...o });
 const G_ = H.gold, R_ = '#ff8f86';
-// bản đồ (sơ đồ minh họa): Ninh Bình (Hậu Trần), Bô Cô (Nam Định), Đông Quan (Thăng Long), Cổ Lộng, Vân Nam (bắc)
-const POINTS = { NB: { x: 330, y: 700, t: 'NINH BÌNH' }, BC: { x: 560, y: 640, t: 'BÔ CÔ' }, DQ: { x: 330, y: 400, t: 'ĐÔNG QUAN' }, CL: { x: 520, y: 480, t: 'CỔ LỘNG' }, VN: { x: 130, y: 90, t: 'VÂN NAM' } };
-const CAM = { z: [1.04, 1.14], shake: 5, pulse: { every: 0.38, amp: 0.04, from: 0 } };
+const CAM = { z: [1.04, 1.12], shake: 4, pulse: { every: 0.4, amp: 0.035, from: 0 } };
 
 export const PLAN = [
-  // ===== PHẦN 1 · Mở đầu =====
-  S(1, 1, 'date', { date: '1408', kicker: 'CUỐI NĂM', fleet: 'none' }, { mood: 'plot' }),
-  S(2, 2, 'march', { side: 'h', flagText: '明', labels: [{ at: 2, text: 'NHÀ HỒ SỤP ĐỔ · QUÂN MINH CHIẾM ĐÓNG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(3, 3, 'warmap', { points: POINTS, pins: [{ at: 3, id: 'NB', col: H.gold, pulse: true, label: 'NINH BÌNH', size: 38 }], labels: [{ at: 3, text: 'MỘT NGỌN CỜ KHÔI PHỤC NHÀ TRẦN DẤY LÊN', y: 940, size: 34, max: 32, fill: G_ }] }, { mood: 'scheme' }),
-  S(4, 4, 'hero', { cast: 'giandinh', expr: 'determined', pose: 'hips', name: 'GIẢN ĐỊNH ĐẾ', nameAt: 4, sub: 'TRẦN NGỖI · VUA HẬU TRẦN' }, { mood: 'plot' }),
-  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'BÔ CÔ', bigSize: 130, stakes: false, year: '1408', sub: 'HẬU TRẦN ĐẠI PHÁ QUÂN MINH', subAt: 5, ships: false }, { mood: 'plot' }),
-
-  // ===== PHẦN 2 · Bối cảnh =====
-  S(6, 6, 'banner', { icon: 'flag', glow: H.red, lines: [{ at: 6, text: 'NHÀ MINH CAI TRỊ', size: 56, max: 18 }, { at: 6, dl: 2.0, text: 'KHẮP NƯỚC TA', size: 50, max: 18, fill: R_ }] }, { mood: 'doom' }),
-  S(7, 7, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 7, text: 'GIẢN ĐỊNH ĐẾ · TRẦN NGỖI', size: 46, max: 20 }, { at: 7, dl: 2.0, text: 'NHÂN DANH NHÀ TRẦN · DẤY BINH CHỐNG MINH', size: 36, max: 26, fill: G_ }] }, { mood: 'scheme' }),
-  S(8, 8, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 8, text: 'ĐẶNG TẤT CẦM QUÂN', size: 54, max: 18 }, { at: 8, dl: 2.0, text: 'NGHĨA SĨ KÉO VỀ THEO', size: 46, max: 20, fill: G_ }] }, { mood: 'plot' }),
-  S(9, 9, 'warmap', { points: POINTS, pins: [{ at: 9, id: 'NB', col: H.gold, label: 'NINH BÌNH', size: 32 }, { at: 9, id: 'DQ', col: H.red, pulse: true, label: 'ĐÔNG QUAN', size: 36 }], routes: [{ at: 9, a: 'NB', b: 'DQ', col: H.gold, bend: 0.2, w: 14, dur: 2.0, label: 'HẬU TRẦN', lx: -80, ly: 0 }], labels: [{ at: 9, text: 'QUÂN HẬU TRẦN TIẾN VỀ PHÍA BẮC · ĐÔNG QUAN', y: 940, size: 32, max: 36, fill: G_ }] }, { mood: 'scheme' }),
-
-  // ===== PHẦN 3 · Kế hoạch / thế trận =====
-  S(10, 10, 'warmap', { points: POINTS, pins: [{ at: 10, id: 'VN', col: H.red, label: 'VÂN NAM', size: 34 }], routes: [{ at: 10, a: 'VN', b: 'BC', col: H.red, bend: 0.25, w: 14, dur: 2.4, label: 'MỘC THẠNH', lx: 90, ly: -10 }], labels: [{ at: 10, text: 'MỘC THẠNH TỪ VÂN NAM SANG TIẾP VIỆN', y: 940, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(11, 11, 'warmap', { points: POINTS, pins: [{ at: 11, id: 'BC', col: H.red, pulse: true, label: 'BẾN BÔ CÔ', size: 40 }], zoom: { at: 11, to: 'BC', k: 1.6 }, labels: [{ at: 11, text: 'MỘC THẠNH HỢP VỚI LỮ NGHỊ · BÔ CÔ · NAM ĐỊNH', y: 92, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(12, 12, 'banner', { icon: 'target', glow: H.gold, lines: [{ at: 12, text: 'ĐÓN ĐÁNH NGAY', size: 58, max: 18 }, { at: 12, dl: 2.0, text: 'TẠI BẾN BÔ CÔ', size: 50, max: 18, fill: G_ }] }, { mood: 'scheme' }),
-  S(13, 14, 'triple', { rows: [{ at: 13, a: { icon: 'ship', text: 'QUÂN THỦY' }, b: { icon: 'sword', text: 'QUÂN BỘ' } }, { at: 14, a: { icon: 'flag', text: 'HAI BÊN ĐỐI ĐẦU' }, b: { icon: 'target', text: 'TRẬN LỚN SẮP NỔ' } }] }, { mood: 'scheme' }),
-
-  // ===== PHẦN 4 · Diễn biến =====
-  S(15, 20, 'bc_river', { ph: [{ at: 15, v: 0.4, to: 1.4 }, { at: 16, v: 1.4, to: 2.6 }, { at: 17, v: 2.6, to: 3.4 }, { at: 18, v: 3.4, to: 4.2 }, { at: 19, v: 4.2, to: 5.0 }, { at: 20, v: 5.0, to: 5.4 }], labels: [{ at: 15, text: 'VUA ĐÍCH THÂN THÚC TRỐNG', y: 92, size: 42, max: 28, fill: G_ }, { at: 16, text: 'ĐẶNG TẤT CHỈ HUY · TỪ SÁNG ĐẾN CHIỀU', y: 92, size: 36, max: 30, fill: G_ }, { at: 18, text: 'QUÂN MINH BỊ ĐÁNH TAN · LỮ NGHỊ BỊ DIỆT', y: 92, size: 36, max: 30, fill: R_ }, { at: 19, text: 'MỘC THẠNH CHẠY VÀO THÀNH CỔ LỘNG', y: 92, size: 38, max: 28, fill: R_ }] }, { mood: 'crash', cam: CAM }),
-
-  // ===== PHẦN 5 · Kết quả và dấu ấn =====
-  S(21, 21, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 21, text: 'BÔ CÔ', size: 70, max: 18 }, { at: 21, dl: 2.0, text: 'THẮNG LỢI LỚN CỦA HẬU TRẦN', size: 42, max: 24, fill: G_ }] }, { mood: 'lose' }),
-  S(22, 23, 'triple', { rows: [{ at: 22, a: { icon: 'flag', text: 'VUA: ĐÁNH NGAY' }, b: { icon: 'target', text: 'TƯỚNG: DIỆT TÀN QUÂN' } }, { at: 23, a: { icon: 'cross', text: 'KHÔNG QUYẾT' }, b: { icon: 'wave', text: 'MẤT CƠ HỘI' } }] }, { mood: 'lose' }),
-  S(24, 24, 'events', { items: [{ at: 24, year: '1409', text: 'VUA NGHE GIÈM PHA · GIẾT ĐẶNG TẤT, NGUYỄN CẢNH CHÂN', icon: 'cross', col: H.red, max: 22 }] }, { mood: 'lose' }),
-  S(25, 26, 'events', { items: [{ at: 25, year: '1409', text: 'LẬP TRẦN QUÝ KHOÁNG · TRÙNG QUANG ĐẾ', icon: 'crown', col: G_, max: 24 }, { at: 26, dl: 0.2, year: 'SAU ĐÓ', size: 36, text: 'HẬU TRẦN MẤT HAI TƯỚNG GIỎI · SUY YẾU DẦN', icon: 'cross', col: H.red, max: 24 }] }, { mood: 'lose' }),
-  S(27, 27, 'lessons', { items: [{ at: 27, dl: 0.4, icon: 'flag', text: 'ĐỒNG LÒNG', edge: H.red }, { at: 27, dl: 2.0, icon: 'cross', text: 'CHIA RẼ', size: 46 }] }, { mood: 'lose' }),
-  S(28, 28, 'endcard2', { l1: 'BÔ CÔ 1408', l2: 'TRẬN THẮNG LỚN HẬU TRẦN' }, { mood: 'lose', hosts: false }),
+  S(1, 1, 'date', { date: '1407', kicker: 'CUỐI NĂM · QUÂN MINH CHIẾM ĐẤT', fleet: 'none' }, { mood: 'plot' }),
+  S(2, 2, 'banner', { icon: 'flag', glow: H.red, edge: H.red, lines: [{ at: 2, text: 'NHÀ HỒ SỤP ĐỔ', size: 48, max: 20, fill: R_ }, { at: 2, dl: 1.8, text: 'MINH CHIẾM KHẮP NƯỚC', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(3, 3, 'hero', { cast: 'giandinh', expr: 'determined', pose: 'hips', name: 'GIẢN ĐỊNH ĐẾ', nameAt: 3, sub: 'TRẦN NGỖI · VUA HẬU TRẦN' }, { mood: 'plot' }),
+  S(4, 4, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 4, text: 'NGỌN CỜ DỰNG LÊN', size: 48, max: 20 }, { at: 4, dl: 1.8, text: 'Ở NINH BÌNH', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(5, 5, 'banner', { icon: 'brain', glow: H.gold, lines: [{ at: 5, text: 'VÌ SAO NGỌN CỜ', size: 48, max: 20 }, { at: 5, dl: 1.8, text: 'VẪN CHÁY TIẾP?', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(6, 6, 'titlecard', { kicker: 'CHIẾN DỊCH', big: 'BÔ CÔ', bigSize: 130, stakes: false, year: '1408', sub: 'PHẦN 1 · NGỌN CỜ HẬU TRẦN', subAt: 6, ships: false }, { mood: 'plot' }),
+  S(7, 7, 'events', { items: [{ at: 7, year: '1406', text: 'NHÀ MINH SANG ĐÁNH ĐẠI NGU', icon: 'sword', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(8, 8, 'banner', { icon: 'sword', glow: H.red, edge: H.red, lines: [{ at: 8, text: 'TRƯƠNG PHỤ', size: 48, max: 20, fill: R_ }, { at: 8, dl: 1.8, text: 'MỘC THẠNH', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(9, 9, 'events', { items: [{ at: 9, year: '1407', text: 'CUỘC CHIẾN NGÃ NGŨ', icon: 'scroll', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(10, 10, 'banner', { icon: 'cross', glow: H.red, edge: H.red, lines: [{ at: 10, text: 'HỒ QUÝ LY · HỒ HÁN THƯƠNG', size: 48, max: 20, fill: R_ }, { at: 10, dl: 1.8, text: 'BỊ BẮT Ở HÀ TĨNH', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(11, 11, 'banner', { icon: 'ship', glow: H.red, edge: H.red, lines: [{ at: 11, text: 'HAI CHA CON', size: 48, max: 20, fill: R_ }, { at: 11, dl: 1.8, text: 'BỊ GIẢI SANG TRUNG QUỐC', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(12, 12, 'banner', { icon: 'hourglass', glow: H.red, edge: H.red, lines: [{ at: 12, text: 'NHÀ MINH', size: 48, max: 20, fill: R_ }, { at: 12, dl: 1.8, text: 'KHÔNG DỪNG LẠI', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(13, 13, 'events', { items: [{ at: 13, year: '1407', text: 'ĐẶT GIAO CHỈ · ĐỔI THĂNG LONG THÀNH ĐÔNG QUAN', icon: 'map', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(14, 14, 'banner', { icon: 'flag', glow: H.red, edge: H.red, lines: [{ at: 14, text: 'LỮ NGHỊ · HOÀNG PHÚC', size: 48, max: 20, fill: R_ }, { at: 14, dl: 1.8, text: 'CAI QUẢN VÙNG ĐẤT MỚI', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(15, 15, 'banner', { icon: 'dagger', glow: H.red, edge: H.red, lines: [{ at: 15, text: 'LÙNG BẮT', size: 48, max: 20, fill: R_ }, { at: 15, dl: 1.8, text: 'CON CHÁU HỌ TRẦN', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(16, 16, 'banner', { icon: 'crown', glow: H.red, edge: H.red, lines: [{ at: 16, text: 'MỘC THẠNH', size: 48, max: 20, fill: R_ }, { at: 16, dl: 1.8, text: 'PHONG KIỀM QUỐC CÔNG', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(17, 17, 'bc_river', { ph: [{ at: 17, v: 0, to: 0.5 }], labels: [{ at: 17, text: 'MÔ ĐỘ · TRƯỜNG YÊN · NINH BÌNH', y: 92, size: 36, max: 32, fill: G_ }] }, { mood: 'plot' }),
+  S(18, 18, 'hero', { cast: 'giandinh', expr: 'determined', pose: 'hips', name: 'TRẦN NGỖI', nameAt: 18, sub: 'CON VUA TRẦN NGHỆ TÔNG' }, { mood: 'plot' }),
+  S(19, 19, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 19, text: 'TRẦN TRIỆU CƠ', size: 48, max: 20 }, { at: 19, dl: 1.8, text: 'GOM QUÂN CHỐNG MINH', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(20, 20, 'events', { items: [{ at: 20, year: 'MỒNG 2 THÁNG 10 ÂM', text: '1407 · TRẦN NGỖI LÊN NGÔI · GIẢN ĐỊNH ĐẾ', icon: 'crown', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(21, 21, 'banner', { icon: 'crown', glow: H.gold, lines: [{ at: 21, text: 'NIÊN HIỆU HƯNG KHÁNH', size: 48, max: 20 }, { at: 21, dl: 1.8, text: 'NHÀ HẬU TRẦN', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(22, 22, 'banner', { icon: 'cross', glow: H.red, edge: H.red, lines: [{ at: 22, text: 'TRƯƠNG PHỤ ĐÁNH TỚI', size: 48, max: 20, fill: R_ }, { at: 22, dl: 1.8, text: 'QUÂN HẬU TRẦN TAN VỠ', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(23, 23, 'banner', { icon: 'flag', glow: H.red, edge: H.red, lines: [{ at: 23, text: 'GIẢN ĐỊNH ĐẾ', size: 48, max: 20, fill: R_ }, { at: 23, dl: 1.8, text: 'RÚT VÀO NGHỆ AN', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(24, 24, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 24, text: 'NGƯỜI SẴN SÀNG', size: 48, max: 20 }, { at: 24, dl: 1.8, text: 'GIƯƠNG CỜ LẦN NỮA', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(25, 25, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 25, text: 'ĐẶNG TẤT', size: 48, max: 20 }, { at: 25, dl: 1.8, text: 'NGƯỜI XỨ NGHỆ', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(26, 26, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 26, text: 'THÁI HỌC SINH THỜI TRẦN', size: 48, max: 20 }, { at: 26, dl: 1.8, text: 'QUAN Ở HÓA CHÂU', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(27, 27, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 27, text: 'ĐẠI TRI CHÂU', size: 48, max: 20 }, { at: 27, dl: 1.8, text: 'HÓA CHÂU', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(28, 28, 'banner', { icon: 'dagger', glow: H.gold, lines: [{ at: 28, text: 'GIẾT QUAN MINH', size: 48, max: 20 }, { at: 28, dl: 1.8, text: 'ĐEM QUÂN RA THEO VUA', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(29, 29, 'banner', { icon: 'crown', glow: H.gold, lines: [{ at: 29, text: 'ĐẶNG TẤT', size: 48, max: 20 }, { at: 29, dl: 1.8, text: 'PHONG QUỐC CÔNG', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(30, 30, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 30, text: 'NGUYỄN CẢNH CHÂN', size: 48, max: 20 }, { at: 30, dl: 1.8, text: 'THÁI HỌC SINH 1384 · MƯU LƯỢC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(31, 31, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 31, text: 'ĐỒNG TRI', size: 48, max: 20 }, { at: 31, dl: 1.8, text: 'KHU MẬT', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(32, 32, 'banner', { icon: 'target', glow: H.gold, lines: [{ at: 32, text: 'MỖI NGƯỜI', size: 48, max: 20 }, { at: 32, dl: 1.8, text: 'MỘT VIỆC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(33, 33, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 33, text: 'ĐẶNG TẤT', size: 48, max: 20 }, { at: 33, dl: 1.8, text: 'CẦM QUÂN NƠI TRẬN MẠC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(34, 34, 'banner', { icon: 'brain', glow: H.gold, lines: [{ at: 34, text: 'NGUYỄN CẢNH CHÂN', size: 48, max: 20 }, { at: 34, dl: 1.8, text: 'BÀY MƯU TÍNH KẾ', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(35, 35, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 35, text: 'HAI TƯỚNG GIỎI', size: 48, max: 20 }, { at: 35, dl: 1.8, text: 'QUÂN HẬU TRẦN MẠNH DẦN', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(36, 36, 'events', { items: [{ at: 36, year: 'GIỮA 1408', text: 'LÀM CHỦ NGHỆ AN · THUẬN HÓA', icon: 'map', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(37, 37, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 37, text: 'NGỌN CỜ VỮNG CHÂN', size: 48, max: 20 }, { at: 37, dl: 1.8, text: 'Ở PHƯƠNG NAM', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(38, 38, 'banner', { icon: 'target', glow: H.gold, lines: [{ at: 38, text: 'TÍNH CHUYỆN', size: 48, max: 20 }, { at: 38, dl: 1.8, text: 'TIẾN RA BẮC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(39, 39, 'banner', { icon: 'target', glow: H.red, edge: H.red, lines: [{ at: 39, text: 'MỤC TIÊU', size: 48, max: 20, fill: R_ }, { at: 39, dl: 1.8, text: 'THÀNH ĐÔNG QUAN', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(40, 40, 'endcard2', { l1: 'BÔ CÔ 1408', l2: 'PHẦN 1 · NGỌN CỜ HẬU TRẦN' }, { mood: 'lose', hosts: false }),
 ];

@@ -1,59 +1,75 @@
-# CẦU GIẤY 1873: Ổ PHỤC KÍCH NGOÀI CỬA Ô HÀ NỘI
+# CẦU GIẤY 1873 (PHẦN 1): GARNIER RA BẮC VÀ THÀNH HÀ NỘI THẤT THỦ
 
 ## PHẦN 1 | Mở đầu
 
-Ngày 21 tháng 12 năm 1873.
+Rạng sáng ngày 20 tháng 11 năm 1873, tiếng đại bác vang lên ở thành Hà Nội.
 
-Ngoài cửa ô Cầu Giấy, phía tây thành Hà Nội, một toán lính Pháp đuổi theo địch ra khỏi tường thành.
+Theo ghi chép của phía Pháp, chưa đầy hai trăm người đã tấn công một tòa thành có vài nghìn quân trấn giữ.
 
-Họ không biết rằng phía trước là ổ phục kích.
+Người chỉ huy cuộc tấn công là Francis Garnier, một sĩ quan hải quân Pháp.
 
-Người dẫn đầu toán quân ấy là Francis Garnier. Ông sẽ không trở về.
+Đó mới chỉ là khởi đầu của chuỗi sự kiện dẫn tới trận Cầu Giấy lần thứ nhất.
 
-Đây là trận Cầu Giấy lần thứ nhất.
+## PHẦN 2 | Nam Kỳ và con đường sông Hồng
 
-## PHẦN 2 | Bối cảnh
+Để hiểu vì sao Garnier ra Bắc, phải quay về miền Nam.
 
-Năm 1873, nước Đại Nam dưới triều vua Tự Đức.
+Từ năm 1859, quân Pháp đặt chân đến Nam Kỳ. Năm 1862, triều Nguyễn ký hòa ước nhượng cho Pháp ba tỉnh miền Đông Nam Kỳ.
 
-Francis Garnier, sĩ quan hải quân Pháp, mang quân từ Nam Kỳ ra Bắc, với lý do giải quyết một vụ tranh chấp thương mại.
+Đến năm 1867, Pháp chiếm nốt ba tỉnh miền Tây.
 
-Ngày 20 tháng 11, quân Pháp hạ thành Hà Nội. Danh tướng Nguyễn Tri Phương, người giữ thành, bị thương nặng và bị bắt.
+Có Nam Kỳ trong tay, người Pháp nhìn lên phía bắc. Họ muốn tìm đường buôn bán sang miền nam Trung Hoa, qua sông Hồng.
 
-Sau đó, Garnier chiếm thêm nhiều tỉnh ở đồng bằng sông Hồng.
+Chính Garnier từng đi tìm con đường ấy, trong đoàn thám hiểm sông Mê Công những năm 1866 đến 1868.
 
-## PHẦN 3 | Kế hoạch
+Từ cuối năm 1872 sang năm 1873, một thương nhân người Pháp tên Jean Dupuis ngược sông Hồng buôn bán với vùng Vân Nam.
 
-Triều đình cử Hoàng Tá Viêm, còn gọi là Hoàng Kế Viêm, làm Tiết chế quân vụ Bắc Kỳ, lo việc chống giữ.
+Ông ta xung đột với chính quyền Hà Nội, vốn không muốn mở sông Hồng cho thương nhân nước ngoài.
 
-Ông liên kết với Lưu Vĩnh Phúc, thủ lĩnh quân Cờ Đen, đội quân người Hoa đóng ở vùng Sơn Tây.
+Triều đình Huế yêu cầu phía Pháp đưa Dupuis rời khỏi Bắc Kỳ.
 
-Trong lúc sứ thần của triều đình còn thương thuyết với Garnier, quân ta tiến sát Hà Nội.
+Đô đốc Dupré, thống đốc Pháp ở Nam Kỳ, cử Garnier ra Bắc với lý do giải quyết vụ tranh chấp ấy.
 
-Cách đánh là nhử địch ra khỏi tường thành, rồi đánh ở nơi đã bố trí mai phục.
+Garnier mang theo gần hai trăm quân cùng vài khẩu pháo.
 
-## PHẦN 4 | Diễn biến trận đánh
+## PHẦN 3 | Hai bên đối mặt ở Hà Nội
 
-Ngày 21 tháng 12, quân của Hoàng Tá Viêm cùng quân Cờ Đen kéo đến sát thành Hà Nội.
+Ngày 5 tháng 11 năm 1873, Garnier đến Hà Nội.
 
-Đại bác trên thành nổ vang, đẩy lui họ.
+Quan trấn thủ thành Hà Nội là Nguyễn Tri Phương, vị danh tướng già, từng chỉ huy chống Pháp ở Nam Kỳ.
 
-Garnier chớp thời cơ, dẫn một nhóm nhỏ lính đuổi theo về phía Cầu Giấy.
+Ông không ra tiếp Garnier. Garnier cho rằng ông đã đối xử bất công với Dupuis.
 
-Giữa đồng ruộng và bụi tre ngoài thành, họ rơi vào ổ phục kích. Garnier ngã xuống gần chân đê La Thành.
+Thay vì đứng giữa hòa giải, Garnier đứng về phía Dupuis và tuyên bố sông Hồng đã mở cửa buôn bán.
 
-Sĩ quan Balny d'Avricourt đem lính ra tiếp ứng, cũng tử trận gần đền Voi Phục.
+Ngày 12 tháng 11, hai pháo thuyền Pháp cũng đến Hà Nội, lực lượng của Garnier đã đủ mặt.
 
-Quân Pháp trong thành mất người chỉ huy.
+Ông quyết định dùng vũ lực.
 
-## PHẦN 5 | Kết quả và dấu ấn
+## PHẦN 4 | Một buổi sáng đánh thành
 
-Tin Garnier chết gây chấn động. Quân Pháp ở Hà Nội không tiến công nữa, và hai bên ngồi vào thương nghị.
+Rạng sáng ngày 20 tháng 11, cuộc tấn công bắt đầu.
 
-Sang năm 1874, quân Pháp rút khỏi Hà Nội. Hòa ước Giáp Tuất được ký ngày 15 tháng 3: Pháp trả lại các tỉnh đã chiếm ở Bắc Kỳ.
+Một mũi quân nhỏ đánh vào cửa tây nam, chiếm công sự trước cổng rồi phá cửa.
 
-Nhưng triều đình phải công nhận Nam Kỳ thuộc Pháp và mở sông Hồng cho thương nhân Pháp.
+Garnier dẫn mũi chính đến cửa đông nam, dùng pháo bắn vào tường thành rồi phá cửa.
 
-Năm 1883, quân Pháp trở lại, và lại thua một trận ngay tại Cầu Giấy.
+Cùng lúc, các pháo thuyền trên sông bắn vào cửa bắc và cửa tây.
 
-Cầu Giấy năm 1873, trận phục kích buộc Pháp phải rời Hà Nội.
+Nhiều quân giữ thành rút chạy qua cửa bắc, ra cánh đồng lúa.
+
+Chưa đến bảy giờ sáng, lá cờ Pháp được kéo lên cột cờ.
+
+Nguyễn Tri Phương bị thương nặng khi đang đi đầu chỉ huy. Ông cố lên ngựa thoát thân nhưng bị bắt.
+
+Con trai ông là Nguyễn Lâm, con rể vua Thiệu Trị, tử trận trong cuộc chiến.
+
+Thành Hà Nội thất thủ chỉ trong một buổi sáng.
+
+## PHẦN 5 | Kết
+
+Garnier đã nắm được Hà Nội, nhưng trong tay ông chỉ có một lực lượng rất nhỏ.
+
+Thành đã mất, tướng giỏi đã bị bắt, và triều đình Huế còn đang tìm cách ứng phó.
+
+Ở phần sau, Garnier đưa quân đánh chiếm các tỉnh quanh đồng bằng sông Hồng, và triều đình bắt đầu tổ chức đáp trả.

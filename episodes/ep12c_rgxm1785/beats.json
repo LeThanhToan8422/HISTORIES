@@ -1,0 +1,332 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Nguyễn Huệ đã giăng sẵn trận địa trên sông Tiền, còn Chiêu Tăng thì chuẩn bị đánh úp.",
+  "tts": "Ở phần trước, Nguyễn Huệ đã giăng sẵn trận địa trên sông Tiền, còn Chiêu Tăng thì chuẩn bị đánh úp.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giữa tháng 1 năm 1785, đoàn thuyền Xiêm rời Trà Tân, tiến về phía Mỹ Tho.",
+  "tts": "Giữa tháng một năm một nghìn bảy trăm tám mươi lăm, đoàn thuyền Xiêm rời Trà Tân, tiến về phía Mỹ Tho.",
+  "words": 16
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ nghĩ mình đang đi đánh một đối thủ yếu.",
+  "tts": "Họ nghĩ mình đang đi đánh một đối thủ yếu.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Thực ra, họ đang đi vào một cái bẫy.",
+  "tts": "Thực ra, họ đang đi vào một cái bẫy.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiêu Tăng và Chiêu Sương đem toàn bộ thủy binh và một phần bộ binh.",
+  "tts": "Chiêu Tăng và Chiêu Sương đem toàn bộ thủy binh và một phần bộ binh.",
+  "words": 15
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân của Nguyễn Ánh, do Lê Văn Quân chỉ huy, đi trước mở đường.",
+  "tts": "Quân của Nguyễn Ánh, do Lê Văn Quân chỉ huy, đi trước mở đường.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Nguyễn Ánh đi sau cùng, cùng một số cận thần.",
+  "tts": "Nguyễn Ánh đi sau cùng, cùng một số cận thần.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi đoàn thuyền lọt hẳn vào khúc sông giữa Rạch Gầm và Xoài Mút, Nguyễn Huệ ra lệnh tấn công.",
+  "tts": "Khi đoàn thuyền lọt hẳn vào khúc sông giữa Rạch Gầm và Xoài Mút, Nguyễn Huệ ra lệnh tấn công.",
+  "words": 20
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai đội thủy binh Tây Sơn từ hai cửa rạch xông ra, chặn cả đầu lẫn đuôi.",
+  "tts": "Hai đội thủy binh Tây Sơn từ hai cửa rạch xông ra, chặn cả đầu lẫn đuôi.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Pháo từ hai bờ và cù lao Thới Sơn dồn dập bắn vào khúc giữa, nơi thuyền địch đang ùn lại.",
+  "tts": "Pháo từ hai bờ và cù lao Thới Sơn dồn dập bắn vào khúc giữa, nơi thuyền địch đang ùn lại.",
+  "words": 21
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Thuyền Tây Sơn ẩn trong các nhánh sông lao ra đánh tạt sườn, và thủy binh từ Mỹ Tho kịp đến tiếp ứng.",
+  "tts": "Thuyền Tây Sơn ẩn trong các nhánh sông lao ra đánh tạt sườn, và thủy binh từ Mỹ Tho kịp đến tiếp ứng.",
+  "words": 23
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Đội hình Xiêm rối loạn, bị chia thành nhiều mảng rồi bị tiêu diệt từng mảng.",
+  "tts": "Đội hình Xiêm rối loạn, bị chia thành nhiều mảng rồi bị tiêu diệt từng mảng.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 8,
+  "para_end": true,
+  "text": "Ai bơi được vào bờ thì bị bộ binh Tây Sơn đón bắt.",
+  "tts": "Ai bơi được vào bờ thì bị bộ binh Tây Sơn đón bắt.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 9,
+  "para_end": true,
+  "text": "Trận đánh chỉ diễn ra trong một ngày.",
+  "tts": "Trận đánh chỉ diễn ra trong một ngày.",
+  "words": 8
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 10,
+  "para_end": true,
+  "text": "Theo sử Việt, gần như toàn bộ chiến thuyền Xiêm bị đánh đắm hoặc phá hủy.",
+  "tts": "Theo sử Việt, gần như toàn bộ chiến thuyền Xiêm bị đánh đắm hoặc phá hủy.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Trận đánh",
+  "para": 11,
+  "para_end": true,
+  "text": "Các nguồn còn lệch nhau về ngày chính xác, giữa mười chín và hai mươi tháng 1, và lệch nhiều về quân số.",
+  "tts": "Các nguồn còn lệch nhau về ngày chính xác, giữa mười chín và hai mươi tháng một, và lệch nhiều về quân số.",
+  "words": 23
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiêu Tăng và Chiêu Sương chạy lên bờ bắc sông Mỹ Tho, mở đường rút qua đất Chân Lạp.",
+  "tts": "Chiêu Tăng và Chiêu Sương chạy lên bờ bắc sông Mỹ Tho, mở đường rút qua đất Chân Lạp.",
+  "words": 19
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 1,
+  "para_end": true,
+  "text": "Phải đến tháng 3 năm 1785, nhóm tàn quân này mới về tới Vọng Các.",
+  "tts": "Phải đến tháng ba năm một nghìn bảy trăm tám mươi lăm, nhóm tàn quân này mới về tới Vọng Các.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 4 tháng 2, vua Xiêm nhận được tin bại trận, và cho thuyền đi cứu những người còn sống.",
+  "tts": "Ngày bốn tháng hai, vua Xiêm nhận được tin bại trận, và cho thuyền đi cứu những người còn sống.",
+  "words": 20
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Nguyễn tan vỡ.",
+  "tts": "Quân Nguyễn tan vỡ.",
+  "words": 4
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 4,
+  "para_end": true,
+  "text": "Nguyễn Ánh rút chạy theo sông ra Trấn Giang, bên cạnh chỉ còn rất ít người.",
+  "tts": "Nguyễn Ánh rút chạy theo sông ra Trấn Giang, bên cạnh chỉ còn rất ít người.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông trú trên các đảo ngoài khơi, rồi sang Xiêm.",
+  "tts": "Ông trú trên các đảo ngoài khơi, rồi sang Xiêm.",
+  "words": 10
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Tàn quân tháo chạy",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông sống lưu vong ở đó, cho đến năm 1787.",
+  "tts": "Ông sống lưu vong ở đó, cho đến năm một nghìn bảy trăm tám mươi bảy.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc can thiệp quân sự của Xiêm vào Gia Định bị chặn đứng.",
+  "tts": "Cuộc can thiệp quân sự của Xiêm vào Gia Định bị chặn đứng.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Tây Sơn giữ vững được phía nam.",
+  "tts": "Tây Sơn giữ vững được phía nam.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Các nhà nghiên cứu nhìn thấy ở Nguyễn Huệ nghệ thuật chọn địa hình, nghi binh, nhử địch ra xa căn cứ.",
+  "tts": "Các nhà nghiên cứu nhìn thấy ở Nguyễn Huệ nghệ thuật chọn địa hình, nghi binh, nhử địch ra xa căn cứ.",
+  "words": 22
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ cũng thấy sự phối hợp giữa pháo binh, thủy binh và bộ binh, và cách chia cắt địch thành từng mảng.",
+  "tts": "Họ cũng thấy sự phối hợp giữa pháo binh, thủy binh và bộ binh, và cách chia cắt địch thành từng mảng.",
+  "words": 22
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Nguyễn Ánh thì không bỏ cuộc.",
+  "tts": "Nguyễn Ánh thì không bỏ cuộc.",
+  "words": 6
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông tìm sự giúp đỡ của người phương Tây, và đến năm 1788 mới chiếm lại được Gia Định.",
+  "tts": "Ông tìm sự giúp đỡ của người phương Tây, và đến năm một nghìn bảy trăm tám mươi tám mới chiếm lại được Gia Định.",
+  "words": 19
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn với Nguyễn Huệ, trận Rạch Gầm, Xoài Mút làm tên tuổi ông vang khắp cả nước.",
+  "tts": "Còn với Nguyễn Huệ, trận Rạch Gầm, Xoài Mút làm tên tuổi ông vang khắp cả nước.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 7,
+  "para_end": true,
+  "text": "Bốn năm sau, ông đại phá quân Thanh ở Đống Đa.",
+  "tts": "Bốn năm sau, ông đại phá quân Thanh ở Đống Đa.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngày nay, khu di tích chiến thắng Rạch Gầm, Xoài Mút vẫn nằm bên dòng sông Tiền.",
+  "tts": "Ngày nay, khu di tích chiến thắng Rạch Gầm, Xoài Mút vẫn nằm bên dòng sông Tiền.",
+  "words": 17
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Dấu ấn",
+  "para": 9,
+  "para_end": true,
+  "text": "Một trận mai phục, đã chặn đứng một cuộc xâm lược.",
+  "tts": "Một trận mai phục, đã chặn đứng một cuộc xâm lược.",
+  "words": 11
+ }
+]

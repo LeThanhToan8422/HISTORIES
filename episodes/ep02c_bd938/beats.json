@@ -1,0 +1,392 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, thuyền Nam Hán đã vào cửa sông Bạch Đằng, và thuyền nhẹ của Ngô Quyền ra khiêu chiến giữa lúc nước triều đang lên.",
+  "tts": "Ở phần trước, thuyền Nam Hán đã vào cửa sông Bạch Đằng, và thuyền nhẹ của Ngô Quyền ra khiêu chiến giữa lúc nước triều đang lên.",
+  "words": 27
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bây giờ, mọi thứ chỉ còn phụ thuộc vào một thứ: con nước.",
+  "tts": "Bây giờ, mọi thứ chỉ còn phụ thuộc vào một thứ: con nước.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân ta giả cách thua, quay thuyền rút lui.",
+  "tts": "Quân ta giả cách thua, quay thuyền rút lui.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 1,
+  "para_end": true,
+  "text": "Hoằng Tháo tưởng quân ta yếu thế, thúc thuyền đuổi theo.",
+  "tts": "Hoằng Tháo tưởng quân ta yếu thế, thúc thuyền đuổi theo.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 2,
+  "para_end": true,
+  "text": "Đoàn thuyền Nam Hán lần lượt vượt qua bãi cọc đang nằm ngầm dưới nước.",
+  "tts": "Đoàn thuyền Nam Hán lần lượt vượt qua bãi cọc đang nằm ngầm dưới nước.",
+  "words": 15
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 3,
+  "para_end": true,
+  "text": "Đến khi thủy triều rút, mực nước hạ xuống.",
+  "tts": "Đến khi thủy triều rút, mực nước hạ xuống.",
+  "words": 9
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 4,
+  "para_end": true,
+  "text": "Những cọc nhọn bịt sắt chặn đường các thuyền chiến.",
+  "tts": "Những cọc nhọn bịt sắt chặn đường các thuyền chiến.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 5,
+  "para_end": true,
+  "text": "Thuyền lớn mắc cạn, va vào nhau, đội hình rối loạn.",
+  "tts": "Thuyền lớn mắc cạn, va vào nhau, đội hình rối loạn.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 6,
+  "para_end": true,
+  "text": "Đúng lúc ấy, quân ta xuất hiện từ nhiều phía.",
+  "tts": "Đúng lúc ấy, quân ta xuất hiện từ nhiều phía.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 7,
+  "para_end": true,
+  "text": "Thuyền chiến áp sát, trong khi quân mai phục ở hai bờ và các nhánh sông cùng đánh xuống.",
+  "tts": "Thuyền chiến áp sát, trong khi quân mai phục ở hai bờ và các nhánh sông cùng đánh xuống.",
+  "words": 19
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 8,
+  "para_end": true,
+  "text": "Thuyền giặc bị đâm thủng, nhiều chiếc chìm.",
+  "tts": "Thuyền giặc bị đâm thủng, nhiều chiếc chìm.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 9,
+  "para_end": true,
+  "text": "Theo sử, hơn một nửa quân Nam Hán thiệt mạng, phần lớn chết đuối.",
+  "tts": "Theo sử, hơn một nửa quân Nam Hán thiệt mạng, phần lớn chết đuối.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 10,
+  "para_end": true,
+  "text": "Hoằng Tháo bị giết ngay trong trận.",
+  "tts": "Hoằng Tháo bị giết ngay trong trận.",
+  "words": 7
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Nước rút",
+  "para": 11,
+  "para_end": true,
+  "text": "Số thiệt hại cụ thể thì sử cũ không ghi rõ.",
+  "tts": "Số thiệt hại cụ thể thì sử cũ không ghi rõ.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 0,
+  "para_end": true,
+  "text": "Vua Nam Hán đang đóng quân ở gần biên giới.",
+  "tts": "Vua Nam Hán đang đóng quân ở gần biên giới.",
+  "words": 10
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông không kịp tiếp viện cho con.",
+  "tts": "Ông không kịp tiếp viện cho con.",
+  "words": 7
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 2,
+  "para_end": true,
+  "text": "Nghe tin thua trận, nhà vua khóc thương, rồi thu nhặt tàn quân rút về.",
+  "tts": "Nghe tin thua trận, nhà vua khóc thương, rồi thu nhặt tàn quân rút về.",
+  "words": 15
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 3,
+  "para_end": true,
+  "text": "Nam Hán từ bỏ cuộc tiến công vào đất Giao Châu.",
+  "tts": "Nam Hán từ bỏ cuộc tiến công vào đất Giao Châu.",
+  "words": 11
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuộc xâm lược do chính con trai nhà vua cầm đầu đã thất bại hoàn toàn.",
+  "tts": "Cuộc xâm lược do chính con trai nhà vua cầm đầu đã thất bại hoàn toàn.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 5,
+  "para_end": true,
+  "text": "Sử cũ khen Ngô Quyền là người mưu giỏi mà đánh cũng giỏi.",
+  "tts": "Sử cũ khen Ngô Quyền là người mưu giỏi mà đánh cũng giỏi.",
+  "words": 13
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 6,
+  "para_end": true,
+  "text": "Với Ngô Quyền, cuộc chiến đấu ngoài sông đã kết thúc.",
+  "tts": "Với Ngô Quyền, cuộc chiến đấu ngoài sông đã kết thúc.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Nam Hán rút quân",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng việc dựng nên một nhà nước mới thì chỉ vừa bắt đầu.",
+  "tts": "Nhưng việc dựng nên một nhà nước mới thì chỉ vừa bắt đầu.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa xuân năm 939, Ngô Quyền xưng vương.",
+  "tts": "Mùa xuân năm chín trăm ba mươi chín, Ngô Quyền xưng vương.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Toàn thư, ông lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi và phẩm phục.",
+  "tts": "Theo Toàn thư, ông lập Dương thị làm hoàng hậu, đặt trăm quan, chế định triều nghi và phẩm phục.",
+  "words": 20
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông đóng đô ở Cổ Loa, kinh thành cổ của đất Việt.",
+  "tts": "Ông đóng đô ở Cổ Loa, kinh thành cổ của đất Việt.",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 3,
+  "para_end": true,
+  "text": "Chức Tiết độ sứ, vốn do phương Bắc ban, không còn được dùng nữa.",
+  "tts": "Chức Tiết độ sứ, vốn do phương Bắc ban, không còn được dùng nữa.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhà nước mới này sử gọi là nhà Ngô.",
+  "tts": "Nhà nước mới này sử gọi là nhà Ngô.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông trị vì từ năm 939 đến năm 944.",
+  "tts": "Ông trị vì từ năm chín trăm ba mươi chín đến năm chín trăm bốn mươi bốn.",
+  "words": 9
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo sử cũ, Ngô Quyền mất ngày 18 tháng giêng năm Giáp Thìn, tức năm 944.",
+  "tts": "Theo sử cũ, Ngô Quyền mất ngày mười tám tháng giêng năm Giáp Thìn, tức năm chín trăm bốn mươi bốn.",
+  "words": 16
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 7,
+  "para_end": true,
+  "text": "Trước khi mất, ông giao Dương Tam Kha phò tá con trưởng là Ngô Xương Ngập.",
+  "tts": "Trước khi mất, ông giao Dương Tam Kha phò tá con trưởng là Ngô Xương Ngập.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng Dương Tam Kha lại cướp ngôi.",
+  "tts": "Nhưng Dương Tam Kha lại cướp ngôi.",
+  "words": 7
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 9,
+  "para_end": true,
+  "text": "Năm 950, Ngô Xương Văn lật đổ Dương Tam Kha.",
+  "tts": "Năm chín trăm năm mươi, Ngô Xương Văn lật đổ Dương Tam Kha.",
+  "words": 10
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 10,
+  "para_end": true,
+  "text": "Sau khi Ngô Xương Văn mất năm 965, triều Ngô suy tàn, loạn 12 sứ quân lan khắp nơi.",
+  "tts": "Sau khi Ngô Xương Văn mất năm chín trăm sáu mươi lăm, triều Ngô suy tàn, loạn mười hai sứ quân lan khắp nơi.",
+  "words": 19
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Xưng vương năm 939",
+  "para": 11,
+  "para_end": true,
+  "text": "Năm 968, Đinh Bộ Lĩnh dẹp loạn, lập nên nhà Đinh.",
+  "tts": "Năm chín trăm sáu mươi tám, Đinh Bộ Lĩnh dẹp loạn, lập nên nhà Đinh.",
+  "words": 11
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Bạch Đằng năm 938 được coi là bước ngoặt chấm dứt thời Bắc thuộc.",
+  "tts": "Bạch Đằng năm chín trăm ba mươi tám được coi là bước ngoặt chấm dứt thời Bắc thuộc.",
+  "words": 14
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Nền tự chủ ấy đã được dựng qua nhiều đời: họ Khúc, Dương Đình Nghệ, rồi Ngô Quyền.",
+  "tts": "Nền tự chủ ấy đã được dựng qua nhiều đời: họ Khúc, Dương Đình Nghệ, rồi Ngô Quyền.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Trận đánh này nối lại một chuỗi nỗ lực kéo dài hơn 30 năm.",
+  "tts": "Trận đánh này nối lại một chuỗi nỗ lực kéo dài hơn ba mươi năm.",
+  "words": 14
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Hơn 300 năm sau, năm 1288, Trần Hưng Đạo lại dùng kế bãi cọc ở chính dòng sông này.",
+  "tts": "Hơn ba trăm năm sau, năm một nghìn hai trăm tám mươi tám, Trần Hưng Đạo lại dùng kế bãi cọc ở chính dòng sông này.",
+  "words": 19
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Bạch Đằng năm 938, một dòng sông, một bãi cọc, mở ra kỷ nguyên tự chủ.",
+  "tts": "Bạch Đằng năm chín trăm ba mươi tám, một dòng sông, một bãi cọc, mở ra kỷ nguyên tự chủ.",
+  "words": 16
+ }
+]

@@ -1,67 +1,71 @@
-# VÂN ĐỒN 1288: CHẶN ĐỨNG ĐOÀN THUYỀN LƯƠNG
+# VÂN ĐỒN 1288: NGƯỜI GIỮ CỬA BIỂN
 
 ## PHẦN 1 | Mở đầu
 
-Đầu năm 1288.
+Có một viên tướng từng bị đánh 100 roi, bị tịch thu gia sản, rồi phải sống bằng nghề than củi.
 
-Một đoàn thuyền chở đầy lương thực của quân Nguyên Mông lặng lẽ tiến vào vùng biển Vân Đồn.
+Khi giặc kéo tới cuối năm 1287, chính người ấy đang giữ cửa biển phía đông bắc của Đại Việt.
 
-Nhưng chúng không biết, một cái bẫy đang chờ sẵn giữa những hòn đảo.
+Từ phương bắc, một đạo thủy quân lớn của nhà Nguyên đang kéo tới.
 
-Người giăng bẫy là Nhân Huệ vương Trần Khánh Dư.
+Theo sau chúng là cả một đoàn thuyền chở đầy lương thực.
 
-Đây là trận Vân Đồn, trận đánh cắt đứt lương thực của giặc, ngay trước chiến thắng Bạch Đằng.
+Ai giữ được cửa biển ấy sẽ nắm lấy cái bụng của đạo quân xâm lược.
 
-## PHẦN 2 | Bối cảnh
+Đây là trận Vân Đồn, phần đầu tiên.
 
-Cuối năm 1287, quân Nguyên Mông đánh vào nước ta lần thứ ba.
+## PHẦN 2 | Cửa ngõ đông bắc
 
-Thoát Hoan chỉ huy đại quân, còn Ô Mã Nhi cầm quân thủy đi đường biển.
+Vân Đồn không phải một con sông, mà là cả một vùng đảo ở vịnh Bái Tử Long, thuộc Quảng Ninh ngày nay.
 
-Đoàn thuyền lương do Trương Văn Hổ chỉ huy, đi theo sau đạo thủy quân.
+Năm 1149, dưới thời vua Lý Anh Tông, thuyền buôn từ Trảo Oa, Xiêm La và Lộ Lạc xin ở lại buôn bán ở vùng biển này.
 
-Theo sử cũ, đoàn thuyền ấy chở khoảng mười bảy vạn thạch lương.
+Nhà vua cho lập một trang buôn bán trên đảo, gọi là Vân Đồn.
 
-Ngoài khơi, Trần Khánh Dư giữ vùng biển Đông Bắc.
+Từ đó, nơi đây thành thương cảng với cả hệ thống bến thuyền trên các đảo, tồn tại gần bảy thế kỷ.
 
-Ông từng bị vua cách chức, phải về Chí Linh sống bằng nghề than củi, rồi được triệu lại và giao trấn giữ Vân Đồn.
+Vân Đồn còn là vị trí canh giữ cửa ngõ đông bắc của Đại Việt trước các cuộc xâm lược từ phương bắc.
 
-## PHẦN 3 | Kế hoạch
+Nhà Trần giao việc trấn giữ nơi này cho các thân vương và đại thần.
 
-Khi chiến thuyền của Ô Mã Nhi kéo tới, quân ta đánh không nổi và để chúng vượt qua.
+## PHẦN 3 | Viên tướng bị cách chức
 
-Trần Khánh Dư bị trách, ông xin hoãn vài ba ngày để lập công chuộc tội.
+Trần Khánh Dư quê ở Chí Linh, con của Trần Phó Duyệt, một người trong hoàng tộc nhà Trần, và được vua Trần Thánh Tông nhận làm con nuôi.
 
-Ô Mã Nhi tưởng thủy quân ta đã tan, nên bỏ lại đoàn thuyền lương phía sau để đi thẳng về Vạn Kiếp.
+Nhưng theo Toàn thư, ông có quan hệ bất chính với công chúa Thiên Thụy.
 
-Trần Khánh Dư gom tàn binh, mai phục sẵn giữa vùng đảo Vân Đồn.
+Ông bị đánh 100 roi, bị tước binh quyền, bị tịch thu gia sản, rồi phải về Chí Linh sống bằng nghề than củi.
 
-Đoàn thuyền lương nặng nề, đi chậm, lại không có chiến thuyền hộ tống.
+Năm 1282, trước nguy cơ giặc Nguyên trở lại, nhà vua gọi ông về Bình Than để bàn việc chống giặc.
 
-## PHẦN 4 | Diễn biến trận đánh
+Sau đó ông được dùng lại và giao trấn giữ Vân Đồn.
 
-Đầu năm 1288, đoàn thuyền lương tiến vào vùng đảo Vân Đồn.
+Ông cũng nổi tiếng là người giỏi buôn bán, và bị người đời chê là tham lợi.
 
-Quân ta từ các đảo bất ngờ xông ra đánh.
+## PHẦN 4 | Bài toán lương thực
 
-Trương Văn Hổ không có quân hộ tống, đoàn thuyền nhanh chóng tan vỡ.
+Sau thất bại năm 1285, nhà Nguyên chuẩn bị đánh Đại Việt lần thứ ba.
 
-Quân ta đuổi đánh hàng chục ki-lô-mét, tới tận vùng Cửa Lục.
+Thoát Hoan chỉ huy đại quân đi đường bộ, còn Ô Mã Nhi chỉ huy thủy quân đi đường biển.
 
-Lương thực bị đánh chìm hoặc đổ xuống biển, khí giới bị thu, nhiều quân giặc bị bắt sống.
+Nuôi một đạo quân lớn ở xa nhà là bài toán rất khó.
 
-Trương Văn Hổ chỉ kịp lên một chiếc thuyền, bỏ chạy về phương bắc.
+Vì vậy nhà Nguyên cho một phần lương đi theo đường biển.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Trương Văn Hổ chỉ huy đoàn thuyền lương đi theo thủy quân.
 
-Từ đó, quân Nguyên thiếu lương ăn, ngày một quẫn bách.
+Hai đoàn khác, của Phí Củng Thìn và Từ Khánh, đi sau để tiếp vận.
 
-Thoát Hoan đóng ở Thăng Long, chờ mãi không có lương, rồi phải rút quân.
+Theo sử cũ, đoàn của Trương Văn Hổ chở khoảng 17 vạn thạch lương.
 
-Tháng Tư năm 1288, thủy quân Nguyên bị đánh tan ở Bạch Đằng.
+Số thuyền và số lương, các sách chép không thống nhất.
 
-Vân Đồn không phải trận cuối, nhưng đã bẻ gãy đường tiếp tế của giặc.
+Cuối năm 1287, Ô Mã Nhi xuất phát từ Khâm Châu rồi tách khỏi đoàn thuyền lương, tiến vào vùng biển Đại Việt.
 
-Một viên tướng từng bị cách chức, đã lập công chuộc tội bằng một trận phục kích.
+## PHẦN 5 | Phía trước
 
-Vân Đồn năm 1288, chặn đứng đoàn thuyền lương của giặc.
+Ở cuối con đường biển ấy là vùng đảo Vân Đồn.
+
+Thủy quân Ô Mã Nhi sẽ đến đó trước, còn đoàn thuyền lương thì chưa.
+
+Ở phần sau, thủy quân Nguyên áp sát Vân Đồn, và Trần Khánh Dư gặp thử thách đầu tiên.

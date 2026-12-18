@@ -1,18 +1,28 @@
-# Nguồn đã kiểm — Đông Bộ Đầu 1258
-Đã đọc (trang gốc qua WebFetch): giaoduc.net.vn "Trận Đông Bộ Đầu - Chiến công hiển hách..." (Đại tá Đặng Việt Thủy, dẫn Toàn thư tập II tr.29); vusta.vn "Từ Bình Lệ Nguyên đến Đông Bộ Đầu"; nguonluc.com.vn "Thời kỳ đầu cuộc kháng chiến chống Mông–Nguyên lần thứ nhất (II)"; en.wikipedia "Mongol invasions of Vietnam" (mục 1257–1258, dẫn Lien & Sharrock 2014, Haw 2013, Baldanza 2016...), "Trần Thái Tông", "Trần Thủ Độ". vi.wikipedia (các URL thử) không truy cập được.
-## Dùng (>=2 nguồn khớp)
-- Thu 1257 Ngột Lương Hợp Thai (Uriyangkhadai) cử sứ đòi mượn đường đánh nhà Tống; Trần Thái Tông từ chối, giam sứ (giaoduc, en-wiki).
-- Giữa 1/1258 (17/1) trận Bình Lệ Nguyên, vua Trần trực tiếp chỉ huy, quân Trần không giữ được; hôm sau Phù Lỗ (giaoduc, vusta, nguonluc, en-wiki). Chỉ nói "giữa tháng một".
-- Triều đình rút khỏi Thăng Long; quân Mông Cổ vào thành vắng, thấy sứ giả trong ngục, một người đã chết (giaoduc, vusta, en-wiki).
-- Mông Cổ chỉ ở Thăng Long khoảng 9 ngày (giaoduc, en-wiki/Haw 2013).
-- Thanh dã "vườn không nhà trống", giặc thiếu lương, mệt mỏi (giaoduc, vusta, nguonluc).
-- Đông Bộ Đầu: tập kích ban đêm, cuối tháng 1/1258 (đêm 28 rạng 29/1 theo giaoduc/vusta/nguonluc; 29/1/1258 = 24 tháng Chạp Đinh Tỵ theo giaoduc; mồng 1 Tết Mậu Ngọ = 5/2/1258). Chỉ nói "cuối tháng một, trong đêm" vì ngày dương/âm không rõ trong 2 bài (không ghi rõ) và en-wiki không có trận này. Giặc thua, rút chạy qua Bạch Hạc; quân Trần vào lại Thăng Long.
-## Tương truyền / nói "theo sử cũ"
-- Lời Trần Thủ Độ "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo": giaoduc dẫn Toàn thư (tr.29), en-wiki Trần Thủ Độ dẫn Ngô Sĩ Liên tr.173 + Trần Trọng Kim (cùng gốc Toàn thư, không độc lập); vusta không dẫn nguồn. Thời điểm không rõ. Dùng dạng "Theo sử cũ... tâu rằng", diễn lại ý, không đặt vào ngày cụ thể.
-## BỎ (đơn nguồn/bất đồng)
-- Quân số (3 vạn / 2 vạn chết / 5 nghìn còn lại; en-wiki cho học giả hiện đại ước vài nghìn), thương vong.
-- Vai trò tiên phong Trần Khánh Dư, Trần Quốc Tuấn chỉ huy 4 vạn (vusta/giaoduc, các bài khác không xác nhận), Lê Phụ Trần (Lê Tần) được phong, Hà Bổng và dân đánh chặn đường rút (đơn nguồn).
-- Triều đình rút về Thiên Mạc (giaoduc/vusta/nguonluc) vs en-wiki "chạy ra đảo ngoài khơi" → không nêu nơi rút.
-- Vị trí vua ở Đông Bộ Đầu, ngày chính xác Thăng Long bị chiếm/rút.
-- BẤT ĐỒNG LỚN: en-wiki (Lien & Sharrock, Haw) cho rằng Uriyangkhadai tự rút sau 9 ngày để đánh Tống ở Quảng Tây, Trần Thái Tông sau đó thần phục/triều cống; không nhắc phản công Đông Bộ Đầu. Video theo sử Việt (Toàn thư) nhưng KHÔNG nói "tiêu diệt", không nêu số.
-- Nhường ngôi cho Trần Hoảng (en-wiki hai mốc 30/1 và 30/3/1258 chưa thống nhất) → không đưa.
+# Nguồn — Đông Bộ Đầu 1258, Phần 1 (Lời đòi mượn đường)
+## Làm lại 12/2026
+Viết lại hoàn toàn; chia 3 phần: P1 bối cảnh–mượn đường–tập kết (1253–12/1257), P2 Bình Lệ Nguyên–Thăng Long bị chiếm (17–~22/1/1258), P3 Đông Bộ Đầu–đường rút–kết cục (28–29/1/1258 trở đi).
+## Đã ĐỌC (WebFetch)
+- giaoduc.net.vn, "Trận Đông Bộ Đầu - Chiến công hiển hách..." (Đặng Việt Thủy, dẫn Toàn thư II tr.29): https://giaoduc.net.vn/tran-dong-bo-dau-chien-cong-hien-hach-cua-quan-dan-ta-thoi-nha-tran-post184152.gd
+- nguonluc.com.vn, "Thời kỳ đầu cuộc kháng chiến chống Mông–Nguyên lần thứ nhất (II)" (Nguyễn Đình Chiến, không chú thích)
+- truongthanhmedia.com "Trận phản công quyết định ở Đông Bộ Đầu" (dẫn Hà Văn Tấn–Phạm Thị Tâm)
+- cauchuyenlichsu.vn (không nguồn, chỉ tham khảo, không dùng chi tiết riêng)
+- en.wikipedia: Mongol invasions of Vietnam (mục 1257–58); Battle of Bình Lệ Nguyên; Uriyangkhadai; Trần Thái Tông; Trần Thủ Độ; Mongol conquest of the Song dynasty (dẫn Lien & Sharrock 2014, Atwood 2004, Baldanza 2016, Haw 2013, Buell 2009, Sun 2014...). vi.wikipedia và Wikisource không truy cập được; Toàn thư gốc CHƯA đọc trực tiếp (chỉ qua trích dẫn).
+## DÙNG (>=2 nguồn)
+- 1253 Mông Cổ chiếm Đại Lý (giaoduc, en-wiki Song/Uriyangkhadai); Hốt Tất Liệt và Ngột Lương Hợp Thai tham gia (en-wiki); con Tốc Bất Đài (en-wiki Uriyangkhadai; kiến thức chung).
+- 1257 Mông Kha quyết đánh Tống, Ngột Lương Hợp Thai là cánh phía nam (giaoduc; en-wiki: tấn công phối hợp 1259 qua Quảng Tây).
+- Mùa thu 1257 sứ đòi mượn đường; Thái Tông từ chối, giam sứ (giaoduc, en-wiki nhiều trang). Mục đích đánh Ung, Quế Châu (giaoduc; en-wiki: Nanning/Guilin 1259).
+- 12/1257 tập kết, quân gồm kỵ binh Mông Cổ + Lô Lô/Thoán Bặc (giaoduc, truongthanh; en-wiki "Yi troops"). Hai đường dọc sông Thao, Triệt Triệt Đô tiên phong, A Truật 18 tuổi (giaoduc, nguonluc).
+- Chiến lược để giặc vào sâu, vườn không nhà trống, sơ tán (giaoduc, nguonluc, truongthanh). Tuyến Bình Lệ Nguyên bên sông Cà Lồ, Vĩnh Phúc (giaoduc, nguonluc).
+## HEDGE
+- Ba thư/ba đoàn sứ bị giam: chỉ en-wiki (Lien & Sharrock) -> "một số nghiên cứu hiện đại". Tượng binh: en-wiki (Sun, Baldanza) + nguonluc (có tượng binh ở Bình Lệ Nguyên).
+- Quân số: nêu cả hai phía (sử Việt ~3 vạn; nghiên cứu hiện đại ít hơn nhiều; Atwood ~3.000 Mông + 10.000 Di). Không nêu số cụ thể.
+- Nhà Trần lập ngôi: 1225 (sử Việt) hay 11/1/1226 (en-wiki) -> chỉ nói "hơn ba mươi năm".
+## BỎ
+- Mông Kha được bầu 1251/hành quân 10/1257 (en-wiki, "citation needed"); Thủ Độ ở vai trò lập triều chỉ nói "nắm việc quân dân" (Toàn thư qua en-wiki). Số quân Việt "gần 4 vạn", Trần Quốc Tuấn tiết chế (giaoduc, vusta cũ — đơn nguồn).
+
+## Rà soát 12/2026
+- Đọc lại giaoduc + en-wiki: mượn đường 1257, 1253 Đại Lý, Ngột Lương Hợp Thai cánh nam, tập kết 12/1257, A Truật 18 tuổi. Khớp; không sửa lời.
+
+
+## Rà soát 12/2026 (đợt 2)
+- Bỏ tuổi A Truật (Việt 18 tuổi, en-wiki sinh 1227 → lệch). Rào 'theo sử Việt' cho Triệt Triệt Đô tiên phong; '1257' đổi thành 'những năm 1250'.

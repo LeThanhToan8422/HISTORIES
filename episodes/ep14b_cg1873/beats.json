@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Garnier chiếm thành Hà Nội ngày 20 tháng 11 năm 1873 với một lực lượng rất nhỏ.",
+  "tts": "Ở phần trước, Gác-ni-ê chiếm thành Hà Nội ngày hai mươi tháng mười một năm một nghìn tám trăm bảy mươi ba với một lực lượng rất nhỏ.",
+  "words": 20
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng cả đồng bằng sông Hồng vẫn còn nằm ngoài tầm tay ông.",
+  "tts": "Nhưng cả đồng bằng sông Hồng vẫn còn nằm ngoài tầm tay ông.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo ghi chép của phía Pháp, sau khi chiếm Hà Nội, Garnier tính đến chuyện chiếm thêm các tỉnh quanh đó.",
+  "tts": "Theo ghi chép của phía Pháp, sau khi chiếm Hà Nội, Gác-ni-ê tính đến chuyện chiếm thêm các tỉnh quanh đó.",
+  "words": 21
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông giao việc cho các sĩ quan trẻ, mỗi người dẫn một nhóm nhỏ lính cùng pháo thuyền.",
+  "tts": "Ông giao việc cho các sĩ quan trẻ, mỗi người dẫn một nhóm nhỏ lính cùng pháo thuyền.",
+  "words": 18
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 24 tháng 11, Hưng Yên nộp thành mà không kháng cự.",
+  "tts": "Ngày hai mươi bốn tháng mười một, Hưng Yên nộp thành mà không kháng cự.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngày 26 tháng 11, thành Phủ Lý bị chiếm.",
+  "tts": "Ngày hai mươi sáu tháng mười một, thành Phủ Lý bị chiếm.",
+  "words": 9
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân giữ thành bỏ chạy, và Pháp leo tường vào thành.",
+  "tts": "Quân giữ thành bỏ chạy, và Pháp leo tường vào thành.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 4,
+  "para_end": false,
+  "text": "Đầu tháng 12, Pháp tiến đến Hải Dương.",
+  "tts": "Đầu tháng mười hai, Pháp tiến đến Hải Dương.",
+  "words": 8
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ bắn pháo vào thành, tấn công, và chiếm được thành trong buổi sáng ngày 4 tháng 12.",
+  "tts": "Họ bắn pháo vào thành, tấn công, và chiếm được thành trong buổi sáng ngày bốn tháng mười hai.",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 5,
+  "para_end": true,
+  "text": "Hôm sau, Ninh Bình thất thủ.",
+  "tts": "Hôm sau, Ninh Bình thất thủ.",
+  "words": 6
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 6,
+  "para_end": false,
+  "text": "Garnier còn nhận được thư của một giáo sĩ, nói về việc đàn áp ở Nam Định.",
+  "tts": "Gác-ni-ê còn nhận được thư của một giáo sĩ, nói về việc đàn áp ở Nam Định.",
+  "words": 17
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông gác kế hoạch đánh Sơn Tây, đi xuống Nam Định bằng đường sông.",
+  "tts": "Ông gác kế hoạch đánh Sơn Tây, đi xuống Nam Định bằng đường sông.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 7,
+  "para_end": false,
+  "text": "Ngày 10 tháng 12, pháo thuyền bắn vào các pháo đài ven sông, rồi vào thành Nam Định.",
+  "tts": "Ngày mười tháng mười hai, pháo thuyền bắn vào các pháo đài ven sông, rồi vào thành Nam Định.",
+  "words": 18
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 7,
+  "para_end": true,
+  "text": "Hôm sau, thành này cũng thất thủ.",
+  "tts": "Hôm sau, thành này cũng thất thủ.",
+  "words": 7
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 8,
+  "para_end": true,
+  "text": "Chỉ trong khoảng ba tuần, quân Pháp đã kiểm soát nhiều thành quan trọng ở đồng bằng sông Hồng.",
+  "tts": "Chỉ trong khoảng ba tuần, quân Pháp đã kiểm soát nhiều thành quan trọng ở đồng bằng sông Hồng.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Mở rộng chiếm đóng",
+  "para": 9,
+  "para_end": true,
+  "text": "Nhưng quân số ít ỏi phải dàn mỏng ra khắp nơi.",
+  "tts": "Nhưng quân số ít ỏi phải dàn mỏng ra khắp nơi.",
+  "words": 11
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Triều đình đáp trả",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong lúc ấy, triều đình Huế phải tìm người đứng ra chống giữ.",
+  "tts": "Trong lúc ấy, triều đình Huế phải tìm người đứng ra chống giữ.",
+  "words": 13
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Triều đình đáp trả",
+  "para": 1,
+  "para_end": true,
+  "text": "Người được chọn là Hoàng Tá Viêm, còn gọi là Hoàng Kế Viêm, giữ chức Tiết chế quân vụ Bắc Kỳ.",
+  "tts": "Người được chọn là Hoàng Tá Viêm, còn gọi là Hoàng Kế Viêm, giữ chức Tiết chế quân vụ Bắc Kỳ.",
+  "words": 21
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Triều đình đáp trả",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông quê ở Quảng Bình, từng làm quan ở nhiều tỉnh, và là con rể vua Minh Mạng.",
+  "tts": "Ông quê ở Quảng Bình, từng làm quan ở nhiều tỉnh, và là con rể vua Minh Mạng.",
+  "words": 18
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Triều đình đáp trả",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ năm 1870, ông được giao chỉ huy việc quân ở vùng biên giới phía bắc, để dẹp tàn quân Thái Bình Thiên Quốc và các nhóm thổ phỉ.",
+  "tts": "Từ năm một nghìn tám trăm bảy mươi, ông được giao chỉ huy việc quân ở vùng biên giới phía bắc, để dẹp tàn quân Thái Bình Thiên Quốc và các nhóm thổ phỉ.",
+  "words": 29
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Triều đình đáp trả",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông cũng thu phục được Lưu Vĩnh Phúc, thủ lĩnh của quân Cờ Đen.",
+  "tts": "Ông cũng thu phục được Lưu Vĩnh Phúc, thủ lĩnh của quân Cờ Đen.",
+  "words": 14
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 0,
+  "para_end": true,
+  "text": "Lưu Vĩnh Phúc người Hoa, sinh năm 1837 ở vùng Khâm Châu.",
+  "tts": "Lưu Vĩnh Phúc người Hoa, sinh năm một nghìn tám trăm ba mươi bảy ở vùng Khâm Châu.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông từng theo một nhóm tàn quân của Thái Bình Thiên Quốc.",
+  "tts": "Ông từng theo một nhóm tàn quân của Thái Bình Thiên Quốc.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 2,
+  "para_end": false,
+  "text": "Năm 1865, ông đem khoảng hai trăm người sang đất Đại Nam, dưới lá cờ đen.",
+  "tts": "Năm một nghìn tám trăm sáu mươi lăm, ông đem khoảng hai trăm người sang đất Đại Nam, dưới lá cờ đen.",
+  "words": 16
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 2,
+  "para_end": true,
+  "text": "Vì thế, đội quân này được gọi là quân Cờ Đen.",
+  "tts": "Vì thế, đội quân này được gọi là quân Cờ Đen.",
+  "words": 11
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 3,
+  "para_end": true,
+  "text": "Triều Nguyễn phong cho ông chức nhỏ, và dùng quân của ông để đánh các nhóm vũ trang khác, nhất là quân Cờ Vàng.",
+  "tts": "Triều Nguyễn phong cho ông chức nhỏ, và dùng quân của ông để đánh các nhóm vũ trang khác, nhất là quân Cờ Vàng.",
+  "words": 24
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Cờ Đen đóng ở vùng Sơn Tây và Lào Cai, kiểm soát việc buôn bán trên sông Hồng.",
+  "tts": "Quân Cờ Đen đóng ở vùng Sơn Tây và Lào Cai, kiểm soát việc buôn bán trên sông Hồng.",
+  "words": 19
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 5,
+  "para_end": true,
+  "text": "Có sử gia Việt Nam phê phán quân Cờ Đen vì cướp bóc dân.",
+  "tts": "Có sử gia Việt Nam phê phán quân Cờ Đen vì cướp bóc dân.",
+  "words": 14
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Quân Cờ Đen",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng trước quân Pháp, hai bên có chung một mục tiêu.",
+  "tts": "Nhưng trước quân Pháp, hai bên có chung một mục tiêu.",
+  "words": 11
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Hưu chiến và kết",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở Sài Gòn, đô đốc Dupré lo ngại, vì Garnier thiếu quân tiếp viện.",
+  "tts": "Ở Sài Gòn, đô đốc Đuy-pê-rê lo ngại, vì Gác-ni-ê thiếu quân tiếp viện.",
+  "words": 14
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Hưu chiến và kết",
+  "para": 1,
+  "para_end": false,
+  "text": "Ngày 19 tháng 12, sứ thần từ Huế đến Hà Nội.",
+  "tts": "Ngày mười chín tháng mười hai, sứ thần từ Huế đến Hà Nội.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Hưu chiến và kết",
+  "para": 1,
+  "para_end": true,
+  "text": "Garnier hủy kế hoạch đánh Sơn Tây và tuyên bố hưu chiến.",
+  "tts": "Gác-ni-ê hủy kế hoạch đánh Sơn Tây và tuyên bố hưu chiến.",
+  "words": 12
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Hưu chiến và kết",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng trong lúc thương lượng, quân Hoàng Tá Viêm và quân Cờ Đen cũng tiến gần Hà Nội.",
+  "tts": "Nhưng trong lúc thương lượng, quân Hoàng Tá Viêm và quân Cờ Đen cũng tiến gần Hà Nội.",
+  "words": 18
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Hưu chiến và kết",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở phần sau, ngày 21 tháng 12 năm 1873, Garnier ra khỏi thành và đi vào ổ phục kích ngoài cửa ô Cầu Giấy.",
+  "tts": "Ở phần sau, ngày hai mươi mốt tháng mười hai năm một nghìn tám trăm bảy mươi ba, Gác-ni-ê ra khỏi thành và đi vào ổ phục kích ngoài cửa ô Cầu Giấy.",
+  "words": 24
+ }
+]

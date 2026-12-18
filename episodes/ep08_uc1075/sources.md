@@ -1,17 +1,31 @@
-# Nguồn đã kiểm — Ung Châu 1075–1076 (tập 08)
-Đã đọc: vi.wikipedia "Chiến dịch đánh Tống 1075–1076" (trang Ung Châu) và "Lý Thường Kiệt"; en.wikipedia "Lý–Song War" (qua tìm kiếm + đọc tóm lược); daidoanket.vn "Tông Đản đánh tướng phạt Tống vương triều Lý" (trích Toàn thư và Khâm định Việt sử thông giám cương mục); tapchiqptd.vn (EN) "The thought of strike first in the war against Song aggressors 1075–1077".
-## Dùng (≥2 nguồn khớp)
-- Tiên phát chế nhân, đánh trước chặn thế giặc; Nhân Tông còn nhỏ, Lý Thường Kiệt phò tá (vi-wiki, tapchiqptd, tập 03).
-- Hai đạo: Tông Đản (tù trưởng người Nùng) quân bộ từ biên giới đánh trại biên giới; Lý Thường Kiệt thủy quân từ Vĩnh An đánh Khâm, Liêm (vi-wiki, tapchiqptd, DDK, en-wiki).
-- Hạ Khâm cuối 1075 (30/12 theo vi-wiki; 31/12 theo tapchiqptd) rồi Liêm đầu 1076 (2/1 cả hai) → chỉ nói "cuối năm 1075 / đầu năm 1076".
-- Ung Châu: Tô Giám tri châu cố thủ, ~2.800 quân (vi-wiki, DDK; en-wiki ~3.000) → "chưa đầy ba nghìn quân".
-- Viện binh Trương Thủ Tiết bị đánh tan ở ải Côn Lôn, bị chém (vi-wiki, en-wiki, DDK; tapchiqptd nói viện binh bị phục kích ở Côn Lôn).
-- Vây thành hơn bốn mươi ngày (DDK trích Cương mục, vi-wiki 42 ngày, en-wiki 42 ngày).
-- Quân Tống dùng lửa chống leo thành (vi-wiki, en-wiki); quân ta dùng bao đất chất thành dốc sát chân thành rồi lên mặt thành (vi-wiki, DDK, en-wiki).
-- Thành vỡ, Tô Giám để người thân chết trước rồi tự thiêu (vi-wiki, DDK, en-wiki).
-- Sau đó phá thành lũy kho tàng, lấp sông bằng đá chặn viện binh (vi-wiki, DDK), chủ động rút về (tapchiqptd, en-wiki, vi-wiki). Tống báo thù, Như Nguyệt 1077 (tập 03).
-## BỎ (bất đồng/đơn nguồn)
-- Ngày Khâm (20/11/1075 theo DDK, 30 hay 31/12 theo hai nguồn khác), ngày thất thủ Ung Châu (1/3/1076 theo vi/en-wiki, nhưng tapchiqptd ghi kết thúc chiến dịch tháng 4/1076; chưa kiểm đổi âm/dương) → chỉ nói "hơn bốn mươi ngày", "năm 1076".
-- Quân số hai bên (6 vạn / 10 vạn / 8 vạn...), thương vong, số dân thường bị giết (hơn 5 vạn, 58.000, 100.000: lệch nhau) → chỉ nói chung "nhiều mất mát cả với dân thường".
-- Phạt Tống lộ bố văn / lý do Vương An Thạch (không có nguồn thứ hai xác nhận nội dung), "36 người nhà" (chỉ vi-wiki + DDK, nhưng cách mô tả lệch: tự sát hay bị giết → nói chung "người thân chết trước"), núi Hỏa Giáp / Đại Giáp, ngày 11/2/1076 (đơn nguồn).
-- Quân Tống ở Ung/Khâm/Liêm "10 vạn tân binh" (đơn nguồn vi-wiki); Trần Trọng Kim "10.000 quân ta tử trận".
+# Nguồn — Ung Châu 1075–1076, Phần 1 (làm lại 12/2026): bối cảnh, chuẩn bị, quyết định đánh trước
+## Nguồn đã ĐỌC (12/2026)
+- vi.wikipedia.org/wiki/Chiến_dịch_đánh_Tống_1075–1076 (có trích dẫn)
+- vi.wikipedia.org/wiki/Lý_Thường_Kiệt
+- en.wikipedia.org/wiki/Lý–Song_War
+- daidoanket.vn/tong-dan-danh-tuong-phat-tong-vuong-trieu-ly-10070090.html (trích Cương mục; bản 10132925 lỗi 404)
+- tapchiqptd.vn/en/research-and-discussion/the-thought-of-strike-first-in-the-war-against-song-aggressors-1075-–-1077/8109.html (Tạp chí Quốc phòng toàn dân)
+- quanlynhanuoc.vn/?p=69210 (dẫn Toàn thư, Cương mục, Việt sử lược)
+- sggp.org.vn/ly-thuong-kiet-khi-phach-tuyen-ngon-doc-lap-post466799.html
+- Tìm kiếm kiểm tra ngày 1082/1084: kết quả chỉ xác nhận 1084 (Lê Văn Thịnh, đồn Vĩnh Bình); vietnamlawmagazine, dskbd.org (Hồ Bạch Thảo) CHƯA đọc trang.
+- Chưa đọc trực tiếp bản gốc Toàn thư/Cương mục/Tống sử.
+
+## Dùng (≥2 nguồn)
+- 1072 Thánh Tông mất, Nhân Tông nhỏ tuổi lên ngôi; Ỷ Lan nhiếp chính cùng Lý Thường Kiệt, Lý Đạo Thành (vi-wiki chiến dịch + vi-wiki Lý Thường Kiệt; en-wiki; quanlynhanuoc).
+- Tống bị Liêu, Tây Hạ ép, cải cách Vương An Thạch (vi-wiki, tapchiqptd, en-wiki). Vương An Thạch nhận định Đại Việt yếu "theo Toàn thư" (quanlynhanuoc + vi-wiki).
+- Thẩm Khởi, Lưu Di phụ trách Quế Châu, luyện quân, đóng thuyền, thủy chiến, hạn chế buôn bán (vi-wiki, quanlynhanuoc; en-wiki cũng nêu Shen Qi, Liu Yi). Năm cụ thể lệch (1073 vs 1075) nên không nêu năm.
+- Ung Châu: căn cứ, kho lương/binh khí; Tô Giám chỉ huy (vi-wiki, DDK). ~10 vạn quân mới ở Ung/Khâm/Liêm, phần lớn tân binh, quân thiện chiến chưa điều đủ (vi-wiki, tapchiqptd) — nói "theo các nghiên cứu".
+- Tiên phát chế nhân; câu "ngồi im đợi giặc không bằng đem quân ra trước chặn thế mạnh" (SGGP, vi-wiki) — nói "theo sử sách".
+- Hai đạo; đạo bộ binh dưới các thủ lĩnh Tông Đản, Lưu Kỷ, Hoàng Kim Mãn... (vi-wiki, tapchiqptd); Tông Đản tù trưởng Nùng (vi-wiki, DDK, en-wiki); đạo chính từ Vĩnh An (vi-wiki, tapchiqptd, SGGP).
+- Phạt Tống lộ bố văn: mục đích phá âm mưu xâm lược, nhắm triều đình không nhắm dân (SGGP, vi-wiki, tapchiqptd) — nói "theo sử sách"; nội dung nguyên văn không trích.
+## BỎ
+- Số quân hai bên (23.000/6 vạn/10 vạn/8 vạn lệch nhau); tình báo Từ Bá Tường (đơn nguồn); Lưu Ký đánh Ung 1075 bị Nùng Trí Hội đẩy lùi (đơn nguồn en-wiki); việc Lý đòi trả thủ lĩnh hàng 700 người (đơn nguồn en-wiki).
+## Làm lại 12/2026
+Viết lại từ trống thành chuỗi 3 phần: P1 bối cảnh/quyết định, P2 (ep08b) vượt biên giới tới chân thành Ung + Côn Lôn, P3 (ep08c) vây thành, thành vỡ, rút quân, ý nghĩa.
+
+## Rà soát 12/2026
+- P1: bỏ "nay thuộc Móng Cái" (vi-wiki LTK và SGGP chỉ nêu Vĩnh An thuộc Quảng Ninh) -> "nay thuộc Quảng Ninh". Đọc lại vi-wiki, en-wiki: ngày 27/10, 30/12, 2/1, 18/1, 11/2, 1/3, 42 ngày, Tô Giám đều khớp.
+
+
+## Rà soát 12/2026 (đợt 3)
+- Bỏ ngày 27/10 (xem ep03).

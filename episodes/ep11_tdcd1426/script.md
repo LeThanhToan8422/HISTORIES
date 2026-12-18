@@ -1,63 +1,65 @@
-# TỐT ĐỘNG – CHÚC ĐỘNG 1426: BẪY GIỮA ĐỒNG LẦY, BẺ GÃY CUỘC PHẢN CÔNG CỦA QUÂN MINH
+# TỐT ĐỘNG – CHÚC ĐỘNG 1426 (PHẦN 1): TỪ NGHỆ AN RA BẮC
 
 ## PHẦN 1 | Mở đầu
 
-Cuối năm 1426.
+Đầu tháng 11 năm 1426, một viên tướng nhà Minh tin rằng chỉ cần một trận là bắt gọn cả nghĩa quân Lam Sơn.
 
-Hàng vạn quân nhà Minh kéo ra khỏi thành Đông Quan, quyết đè bẹp nghĩa quân Lam Sơn.
+Ông ta là Vương Thông, người vừa đến thành Đông Quan, nay là Hà Nội, cùng hàng vạn quân mới.
 
-Nhưng chúng không biết, một cái bẫy đã giăng sẵn.
+Nhưng trước khi ông ta kịp ra tay, nghĩa quân đã tiến ra phía bắc, và đang chờ sẵn.
 
-Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng các tướng Lam Sơn.
+Đây là trận Tốt Động, Chúc Động, kể theo thứ tự thời gian, qua ba phần.
 
-Đây là trận Tốt Động, Chúc Động năm 1426.
+Phần đầu là chặng đường đưa quân Lam Sơn từ Nghệ An ra tới cửa ngõ Đông Quan.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Hướng đi về phía nam
 
-Từ năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.
+Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, Thanh Hóa, chống ách đô hộ của nhà Minh.
 
-Đến năm 1426, nghĩa quân đã làm chủ Nghệ An và vùng đất phía nam, rồi tiến quân ra phía bắc.
+Cuối năm 1424, theo kế của Nguyễn Chích, nghĩa quân không ra bắc ngay, mà tiến vào Nghệ An để lập căn cứ vững chắc trước.
 
-Nhà Minh sai Vương Thông làm tổng chỉ huy, đem thêm viện binh về thành Đông Quan, nay là Hà Nội.
+Ở Khả Lưu và Bồ Ải, Trần Trí thua trận và phải rút về thành Nghệ An.
 
-Hắn quyết mở một cuộc phản công lớn, đánh vào Cao Bộ, nơi quân chủ lực Lam Sơn đóng giữ.
+Từ đầu năm 1425, nghĩa quân vây thành Nghệ An, rồi mở rộng sang những nơi khác.
 
-## PHẦN 3 | Kế hoạch mai phục
+Giữa năm 1425, họ làm chủ Thanh Hóa và Diễn Châu.
 
-Nghĩa quân bắt được trinh sát của giặc, nên biết rõ ý đồ của Vương Thông.
+Tháng 8 năm 1425, Trần Nguyên Hãn dẫn quân tiến vào Tân Bình và Thuận Hóa.
 
-Các tướng Lý Triện, Đinh Lễ, Nguyễn Xí bố trí mai phục ở hai nơi: Tốt Động và Chúc Động.
+Đầu năm 1426, phần lớn đất từ Thanh Hóa đến Thuận Hóa đã nằm trong tay nghĩa quân.
 
-Tốt Động là cánh đồng lầy, giặc muốn đến Cao Bộ phải đi qua.
+## PHẦN 3 | Ba đạo quân tiến ra bắc
 
-Chúc Động nằm sát chân núi, nơi chặn đường lui của chúng về Đông Quan.
+Năm 1426, vua Minh sai Vương Thông làm Tổng binh, Mã Anh làm Tham tướng, đem khoảng 5 vạn quân và 5000 ngựa sang cứu Đông Quan.
 
-Quân ta im lặng, chờ giặc đi vào.
+Theo sử cũ, Lê Lợi nhận ra tinh binh nhà Minh đang dồn ở Nghệ An, nên các thành phía bắc yếu đi.
 
-## PHẦN 4 | Diễn biến trận đánh
+Quân Lam Sơn chia làm ba đạo.
 
-Vương Thông chia quân làm nhiều đạo, kéo ra khỏi Đông Quan, tiến về phía Cao Bộ.
+Đạo thứ nhất do Phạm Văn Xảo, Lý Triện, Trịnh Khả và Đỗ Bí chỉ huy, tiến về phía tây Đông Quan để chặn viện binh từ Vân Nam.
 
-Quân Minh qua Ninh Kiều, rồi dồn vào cánh đồng lầy Tốt Động.
+Đạo thứ hai do Lưu Nhân Chú và Bùi Bị chỉ huy, chặn viện binh từ Quảng Tây và Quảng Đông.
 
-Một tiếng pháo nổ vang. Giặc tưởng là hiệu lệnh của mình, càng thúc quân tiến nhanh.
+Đạo thứ ba do Đinh Lễ và Nguyễn Xí chỉ huy, đi sau và đóng ở Thanh Đàm.
 
-Khi chúng đã lọt hẳn vào trận, phục binh từ bốn phía đồng loạt xông ra.
+Mùa thu năm 1426, Lý Triện đánh quân Minh ở Ninh Kiều, chém hơn 2000 người.
 
-Quân Minh hoảng loạn, sa lầy, đội hình tan vỡ.
+Ngày 20 tháng 10 dương lịch, Phạm Văn Xảo và Trịnh Khả đánh tan đạo viện binh hơn 1 vạn người từ Vân Nam do Vương An Lão chỉ huy.
 
-Kẻ chạy về phía Chúc Động lại đâm vào ổ phục kích thứ hai, nhiều tên bị giết hoặc chết đuối.
+## PHẦN 4 | Vương Thông đến Đông Quan
 
-Vương Thông bị thương, tháo chạy về Đông Quan.
+Cuối tháng 10 năm 1426, Vương Thông vào thành Đông Quan và nắm quyền tổng chỉ huy.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Quân Minh ở đây lúc này đông hơn nhiều, và sách sử ghi con số khác nhau, từ khoảng 5 vạn đến hơn 10 vạn người.
 
-Quân Minh mất hàng vạn người, cùng rất nhiều ngựa và khí giới.
+Vương Thông không muốn ngồi yên trong thành.
 
-Cuộc phản công của Vương Thông thất bại hoàn toàn, nghĩa quân thừa thắng vây chặt thành Đông Quan.
+Theo các nghiên cứu quân sự, ông tự tin sẽ bắt gọn cả nghĩa quân trong một trận.
 
-Trong Bình Ngô đại cáo, Nguyễn Trãi ghi lại: Ninh Kiều máu chảy thành sông, Tốt Động thây chất đầy nội.
+Kế hoạch của ông là đánh tan lực lượng Lam Sơn quanh Đông Quan, rồi tiến thẳng vào Cao Bộ, nơi đóng quân chủ lực của đối phương.
 
-Để cứu Vương Thông, nhà Minh phải sai thêm viện binh sang, mở đường cho trận Chi Lăng, Xương Giang.
+Nghĩa quân đoán trước nguy cơ ấy.
 
-Tốt Động, Chúc Động năm 1426, giăng bẫy giữa đồng lầy, bẻ gãy cuộc phản công của quân Minh.
+Ở phần sau, Vương Thông chia quân làm ba đạo và ra khỏi thành.
+
+Những cuộc đụng độ đầu tiên sẽ đưa hai bên về phía cánh đồng Tốt Động.

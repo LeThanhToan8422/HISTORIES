@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Lê Lợi vây thành Đông Quan để chờ viện binh, còn Trần Lựu nhử Liễu Thăng tiến sâu vào Lạng Sơn.",
+  "tts": "Ở phần trước, Lê Lợi vây thành Đông Quan để chờ viện binh, còn Trần Lựu nhử Liễu Thăng tiến sâu vào Lạng Sơn.",
+  "words": 24
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ là lúc cái bẫy khép lại.",
+  "tts": "Giờ là lúc cái bẫy khép lại.",
+  "words": 7
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Chỉ trong mười ngày, ba viên tướng đầu sổ của đạo viện binh sẽ lần lượt gục ngã.",
+  "tts": "Chỉ trong mười ngày, ba viên tướng đầu sổ của đạo viện binh sẽ lần lượt gục ngã.",
+  "words": 18
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ Pha Lũy, quân Minh thấy quân ta lùi, càng đuổi gấp.",
+  "tts": "Từ Pha Lũy, quân Minh thấy quân ta lùi, càng đuổi gấp.",
+  "words": 12
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 1,
+  "para_end": true,
+  "text": "Chúng đi qua ải Lưu rồi tiến về Chi Lăng.",
+  "tts": "Chúng đi qua ải Lưu rồi tiến về Chi Lăng.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử cũ, Liễu Thăng đích thân dẫn đội tiền quân, khoảng một vạn người, tiến vào thung lũng, bỏ lại phần lớn đại quân ở phía sau.",
+  "tts": "Theo sử cũ, Liễu Thăng đích thân dẫn đội tiền quân, khoảng một vạn người, tiến vào thung lũng, bỏ lại phần lớn đại quân ở phía sau.",
+  "words": 28
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, Thượng thư Lý Khánh từng khuyên Liễu Thăng phải cẩn thận, vì Lê Lợi nổi tiếng giỏi mai phục.",
+  "tts": "Theo sử cũ, Thượng thư Lý Khánh từng khuyên Liễu Thăng phải cẩn thận, vì Lê Lợi nổi tiếng giỏi mai phục.",
+  "words": 22
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng Liễu Thăng không để ý đến lời cảnh báo ấy.",
+  "tts": "Nhưng Liễu Thăng không để ý đến lời cảnh báo ấy.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Cuộc truy đuổi",
+  "para": 5,
+  "para_end": true,
+  "text": "Hắn đã nếm quá nhiều chiến thắng dễ dàng trên đường đi.",
+  "tts": "Hắn đã nếm quá nhiều chiến thắng dễ dàng trên đường đi.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 20 tháng 9 âm lịch năm 1427, tức ngày 10 tháng 10 dương lịch, đội tiền quân tiến vào cánh đồng lầy trước ải Chi Lăng.",
+  "tts": "Ngày hai mươi tháng chín âm lịch năm một nghìn bốn trăm hai mươi bảy, tức ngày mười tháng mười dương lịch, đội tiền quân tiến vào cánh đồng lầy trước ải Chi Lăng.",
+  "words": 27
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngựa sa xuống bùn, đội hình rối loạn.",
+  "tts": "Ngựa sa xuống bùn, đội hình rối loạn.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 2,
+  "para_end": true,
+  "text": "Trên các sườn núi, quân của Lê Sát và Lưu Nhân Chú đồng loạt đổ xuống.",
+  "tts": "Trên các sườn núi, quân của Lê Sát và Lưu Nhân Chú đồng loạt đổ xuống.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 3,
+  "para_end": true,
+  "text": "Liễu Thăng bị giết dưới chân núi Mã Yên.",
+  "tts": "Liễu Thăng bị giết dưới chân núi Mã Yên.",
+  "words": 9
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 4,
+  "para_end": true,
+  "text": "Sử cũ chép khác nhau về cách ông ta chết: có nơi nói bị chém, có nơi nói bị đâm bằng giáo.",
+  "tts": "Sử cũ chép khác nhau về cách ông ta chết: có nơi nói bị chém, có nơi nói bị đâm bằng giáo.",
+  "words": 22
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 5,
+  "para_end": true,
+  "text": "Cả đội tiền quân bị tiêu diệt gần hết.",
+  "tts": "Cả đội tiền quân bị tiêu diệt gần hết.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 6,
+  "para_end": true,
+  "text": "Nguyễn Trãi ghi lại trong Bình Ngô đại cáo:",
+  "tts": "Nguyễn Trãi ghi lại trong Bình Ngô đại cáo:",
+  "words": 9
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Núi Mã Yên",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.",
+  "tts": "Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.",
+  "words": 10
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Phó tướng Lương Minh lên thay Liễu Thăng, cầm đầu số quân còn lại.",
+  "tts": "Phó tướng Lương Minh lên thay Liễu Thăng, cầm đầu số quân còn lại.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Đạo quân ấy vẫn còn đông, nhưng đã mất người chỉ huy và mất cả tinh thần.",
+  "tts": "Đạo quân ấy vẫn còn đông, nhưng đã mất người chỉ huy và mất cả tinh thần.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ Chi Lăng, quân ta đuổi theo, không cho chúng kịp nghỉ.",
+  "tts": "Từ Chi Lăng, quân ta đuổi theo, không cho chúng kịp nghỉ.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Nghĩa quân bám sát, đánh vào sườn và vào đuôi đoàn quân.",
+  "tts": "Nghĩa quân bám sát, đánh vào sườn và vào đuôi đoàn quân.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Minh mệt mỏi dừng lại nghỉ ở Cần Trạm.",
+  "tts": "Quân Minh mệt mỏi dừng lại nghỉ ở Cần Trạm.",
+  "words": 10
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngày 25 tháng 9 âm lịch, tức 15 tháng 10,",
+  "tts": "Ngày hai mươi lăm tháng chín âm lịch, tức mười lăm tháng mười,",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "khoảng 3 vạn phục binh của Lê Văn An và Nguyễn Đình Lý từ nơi mai phục đánh ập ra, vây kín.",
+  "tts": "khoảng ba vạn phục binh của Lê Văn An và Nguyễn Đình Lý từ nơi mai phục đánh ập ra, vây kín.",
+  "words": 22
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Lương Minh tử trận.",
+  "tts": "Lương Minh tử trận.",
+  "words": 4
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Đạo quân mất đầu",
+  "para": 7,
+  "para_end": true,
+  "text": "Bình Ngô đại cáo viết: Ngày hăm lăm, Bá tước Lương Minh bại trận tử vong.",
+  "tts": "Bình Ngô đại cáo viết: Ngày hăm lăm, Bá tước Lương Minh bại trận tử vong.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 0,
+  "para_end": true,
+  "text": "Thôi Tụ lên nắm quyền chỉ huy, mở đường máu chạy về phía Xương Giang.",
+  "tts": "Thôi Tụ lên nắm quyền chỉ huy, mở đường máu chạy về phía Xương Giang.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ vẫn chưa biết rằng thành Xương Giang đã mất.",
+  "tts": "Họ vẫn chưa biết rằng thành Xương Giang đã mất.",
+  "words": 10
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 28 tháng 9 âm lịch, tức 18 tháng 10, họ lại bị chặn đánh ở Phố Cát.",
+  "tts": "Ngày hai mươi tám tháng chín âm lịch, tức mười tám tháng mười, họ lại bị chặn đánh ở Phố Cát.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, Lưu Nhân Chú đánh bại đạo quân của Thôi Tụ và Hoàng Phúc, giết hàng vạn người.",
+  "tts": "Theo Đại Việt sử ký toàn thư, Lưu Nhân Chú đánh bại đạo quân của Thôi Tụ và Hoàng Phúc, giết hàng vạn người.",
+  "words": 24
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 4,
+  "para_end": true,
+  "text": "Thượng thư Binh bộ Lý Khánh cùng đường, đã tự vẫn.",
+  "tts": "Thượng thư Binh bộ Lý Khánh cùng đường, đã tự vẫn.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 5,
+  "para_end": true,
+  "text": "Bình Ngô đại cáo ghi: Ngày hăm tám, Thượng thư Lý Khánh cùng kế tự vẫn.",
+  "tts": "Bình Ngô đại cáo ghi: Ngày hăm tám, Thượng thư Lý Khánh cùng kế tự vẫn.",
+  "words": 16
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 6,
+  "para_end": true,
+  "text": "Đến đây, đạo viện binh đã mất cả ba người đứng đầu là Liễu Thăng, Lương Minh và Lý Khánh, cùng hàng vạn quân.",
+  "tts": "Đến đây, đạo viện binh đã mất cả ba người đứng đầu là Liễu Thăng, Lương Minh và Lý Khánh, cùng hàng vạn quân.",
+  "words": 24
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Phố Cát",
+  "para": 7,
+  "para_end": true,
+  "text": "Ở phần sau, tàn quân của Thôi Tụ và Hoàng Phúc sẽ dừng lại trước thành Xương Giang, và gặp trận quyết định cuối cùng.",
+  "tts": "Ở phần sau, tàn quân của Thôi Tụ và Hoàng Phúc sẽ dừng lại trước thành Xương Giang, và gặp trận quyết định cuối cùng.",
+  "words": 25
+ }
+]

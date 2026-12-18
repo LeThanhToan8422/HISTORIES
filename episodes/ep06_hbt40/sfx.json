@@ -4,14 +4,14 @@
   {
    "type": "bed",
    "from": 1,
-   "to": 31,
+   "to": 35,
    "chord": "dark",
    "gain": 0.5
   },
   {
    "type": "bed",
-   "from": 28,
-   "to": 31,
+   "from": 32,
+   "to": 35,
    "chord": "hero",
    "gain": 0.8,
    "ramp": 1.5
@@ -20,83 +20,28 @@
    "type": "horn",
    "beat": 2,
    "t": 0.0,
-   "dur": 2.4
+   "dur": 2.0
   },
   {
    "type": "drum",
-   "from": 2,
-   "to": 2,
-   "every": 1.2,
+   "from": 4,
+   "to": 28,
+   "every": 0.9,
    "gain": 0.6
-  },
-  {
-   "type": "drum",
-   "from": 9,
-   "to": 11,
-   "every": 1.0,
-   "gain": 0.6
-  },
-  {
-   "type": "swell",
-   "beat": 9,
-   "t": 0.0
-  },
-  {
-   "type": "drum",
-   "from": 16,
-   "to": 17,
-   "every": 1.4,
-   "gain": 0.5
-  },
-  {
-   "type": "crackle",
-   "from": 19,
-   "to": 20,
-   "gain": 0.4
-  },
-  {
-   "type": "drum",
-   "from": 19,
-   "to": 20,
-   "every": 0.6,
-   "gain": 0.8
-  },
-  {
-   "type": "crash",
-   "beat": 19,
-   "t": 0.5
-  },
-  {
-   "type": "crash",
-   "beat": 20,
-   "t": 0.2
-  },
-  {
-   "type": "drum",
-   "from": 21,
-   "to": 22,
-   "every": 1.0,
-   "gain": 0.5
-  },
-  {
-   "type": "sea",
-   "from": 24,
-   "to": 24,
-   "gain": 0.45
   },
   {
    "type": "boom",
    "beat": 23,
-   "t": 0.0
+   "t": 0.4
+  },
+  {
+   "type": "crash",
+   "beat": 23,
+   "t": 0.4
   },
   {
    "type": "swell",
-   "beat": 28,
-   "t": 0.0
-  },
-  {
-   "type": "swell",
-   "beat": 31,
+   "beat": 35,
    "t": 0.0
   }
  ]

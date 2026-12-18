@@ -1,0 +1,392 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, đợt tiến công thứ hai vào Điện Biên Phủ đã bắt đầu từ ngày 30 tháng 3.",
+  "tts": "Ở phần trước, đợt tiến công thứ hai vào Điện Biên Phủ đã bắt đầu từ ngày ba mươi tháng ba.",
+  "words": 20
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên đồi A1, hai bên chia nhau mỗi bên một nửa ngọn đồi.",
+  "tts": "Trên đồi Amột, hai bên chia nhau mỗi bên một nửa ngọn đồi.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Phía đông thuộc về ta, phía tây thuộc về quân Pháp.",
+  "tts": "Phía đông thuộc về ta, phía tây thuộc về quân Pháp.",
+  "words": 11
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Làm sao phá được thế giằng co ấy?",
+  "tts": "Làm sao phá được thế giằng co ấy?",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là Điện Biên Phủ, phần cuối cùng.",
+  "tts": "Đây là Điện Biên Phủ, phần cuối cùng.",
+  "words": 8
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở đồi C1, quân Pháp phản kích suốt ba ngày liền.",
+  "tts": "Ở đồi Cmột, quân Pháp phản kích suốt ba ngày liền.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 1,
+  "para_end": true,
+  "text": "Đến ngày 11 tháng 4, trên đỉnh đồi không còn chiến hào hay hầm trú ẩn nào nguyên vẹn.",
+  "tts": "Đến ngày mười một tháng bốn, trên đỉnh đồi không còn chiến hào hay hầm trú ẩn nào nguyên vẹn.",
+  "words": 19
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 2,
+  "para_end": true,
+  "text": "Trung đoàn 98 giữ đồi, Đại đội 811 được tăng cường, vào thay vị trí chiều hôm ấy.",
+  "tts": "Trung đoàn chín mươi tám giữ đồi, Đại đội tám trăm mười một được tăng cường, vào thay vị trí chiều hôm ấy.",
+  "words": 18
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 3,
+  "para_end": true,
+  "text": "Đồi C1 cũng bị chia đôi, mỗi bên giữ một nửa.",
+  "tts": "Đồi Cmột cũng bị chia đôi, mỗi bên giữ một nửa.",
+  "words": 11
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai bên vẫn ném lựu đạn, bắn súng máy, dùng súng phun lửa và đánh những trận chớp nhoáng.",
+  "tts": "Hai bên vẫn ném lựu đạn, bắn súng máy, dùng súng phun lửa và đánh những trận chớp nhoáng.",
+  "words": 19
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 5,
+  "para_end": true,
+  "text": "Đại đội 811 giữ C1 suốt hai mươi ngày đêm.",
+  "tts": "Đại đội tám trăm mười một giữ Cmột suốt hai mươi ngày đêm.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Giằng co trên các đồi",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn trên đồi A1, hai bên giằng co nhiều tuần liền.",
+  "tts": "Còn trên đồi Amột, hai bên giằng co nhiều tuần liền.",
+  "words": 11
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ đầu tháng 4, ta chuyển sang đào hào, tiến sát từng bước.",
+  "tts": "Từ đầu tháng bốn, ta chuyển sang đào hào, tiến sát từng bước.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 1,
+  "para_end": true,
+  "text": "Cách đánh ấy được gọi là vây lấn, và về sau được phổ biến trên toàn mặt trận.",
+  "tts": "Cách đánh ấy được gọi là vây lấn, và về sau được phổ biến trên toàn mặt trận.",
+  "words": 18
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 2,
+  "para_end": true,
+  "text": "Chiến hào nối các đồi với nhau, rồi vươn tới sát hàng rào của quân Pháp.",
+  "tts": "Chiến hào nối các đồi với nhau, rồi vươn tới sát hàng rào của quân Pháp.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 3,
+  "para_end": true,
+  "text": "Đến cuối tháng 4, sân bay Mường Thanh gần như nằm trong tầm kiểm soát của ta.",
+  "tts": "Đến cuối tháng bốn, sân bay Mường Thanh gần như nằm trong tầm kiểm soát của ta.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 4,
+  "para_end": true,
+  "text": "Máy bay Pháp thả dù tiếp tế rất khó rơi đúng chỗ.",
+  "tts": "Máy bay Pháp thả dù tiếp tế rất khó rơi đúng chỗ.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Siết vòng vây",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Pháp bị thu hẹp dần trong một vùng ngày một nhỏ.",
+  "tts": "Quân Pháp bị thu hẹp dần trong một vùng ngày một nhỏ.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Khối thuốc nổ dưới đồi A1",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 20 tháng 4, bộ đội công binh bắt đầu đào đường hầm dưới đồi A1.",
+  "tts": "Đêm hai mươi tháng bốn, bộ đội công binh bắt đầu đào đường hầm dưới đồi Amột.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Khối thuốc nổ dưới đồi A1",
+  "para": 1,
+  "para_end": true,
+  "text": "Đường hầm hẹp đến mức mỗi lần chỉ một người bò qua được.",
+  "tts": "Đường hầm hẹp đến mức mỗi lần chỉ một người bò qua được.",
+  "words": 13
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Khối thuốc nổ dưới đồi A1",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau mười lăm ngày đêm, đường hầm hoàn thành vào ngày 5 tháng 5.",
+  "tts": "Sau mười lăm ngày đêm, đường hầm hoàn thành vào ngày năm tháng năm.",
+  "words": 14
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Khối thuốc nổ dưới đồi A1",
+  "para": 3,
+  "para_end": true,
+  "text": "Dưới các lô cốt của quân Pháp, ta đặt gần một tấn thuốc nổ.",
+  "tts": "Dưới các lô cốt của quân Pháp, ta đặt gần một tấn thuốc nổ.",
+  "words": 14
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ ngày 1 tháng 5, đợt tiến công thứ ba bắt đầu.",
+  "tts": "Từ ngày một tháng năm, đợt tiến công thứ ba bắt đầu.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 1,
+  "para_end": true,
+  "text": "Đêm 1 rạng ngày 2 tháng 5, ta chiếm đồi C1 và các cứ điểm xung quanh.",
+  "tts": "Đêm một rạng ngày hai tháng năm, ta chiếm đồi Cmột và các cứ điểm xung quanh.",
+  "words": 17
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 6 tháng 5, từ tám giờ tối, pháo binh bắn dồn dập vào các đồi phía đông.",
+  "tts": "Ngày sáu tháng năm, từ tám giờ tối, pháo binh bắn dồn dập vào các đồi phía đông.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 3,
+  "para_end": true,
+  "text": "Lần đầu tiên, dàn hỏa tiễn nhiều nòng cũng nổ súng.",
+  "tts": "Lần đầu tiên, dàn hỏa tiễn nhiều nòng cũng nổ súng.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai mươi giờ ba mươi phút, khối thuốc nổ dưới đồi A1 nổ tung.",
+  "tts": "Hai mươi giờ ba mươi phút, khối thuốc nổ dưới đồi Amột nổ tung.",
+  "words": 14
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 5,
+  "para_end": true,
+  "text": "Tiếng nổ ấy là tín hiệu tổng công kích.",
+  "tts": "Tiếng nổ ấy là tín hiệu tổng công kích.",
+  "words": 9
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Đợt thứ ba",
+  "para": 6,
+  "para_end": true,
+  "text": "Rạng sáng ngày 7 tháng 5, đồi A1 hoàn toàn thuộc về ta.",
+  "tts": "Rạng sáng ngày bảy tháng năm, đồi Amột hoàn toàn thuộc về ta.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 6,
+  "part_title": "Chiều 7 tháng 5",
+  "para": 0,
+  "para_end": true,
+  "text": "Sáng ngày 7 tháng 5, các đồi phía đông lần lượt thất thủ.",
+  "tts": "Sáng ngày bảy tháng năm, các đồi phía đông lần lượt thất thủ.",
+  "words": 13
+ },
+ {
+  "id": 31,
+  "part": 6,
+  "part_title": "Chiều 7 tháng 5",
+  "para": 1,
+  "para_end": true,
+  "text": "Chiều hôm ấy, quân ta tiến vào khu trung tâm từ ba hướng, rồi vào hầm chỉ huy của Pháp ở Mường Thanh.",
+  "tts": "Chiều hôm ấy, quân ta tiến vào khu trung tâm từ ba hướng, rồi vào hầm chỉ huy của Pháp ở Mường Thanh.",
+  "words": 23
+ },
+ {
+  "id": 32,
+  "part": 6,
+  "part_title": "Chiều 7 tháng 5",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng de Castries cùng bộ tham mưu ra hàng.",
+  "tts": "Tướng de Cát-xtơ-ri cùng bộ tham mưu ra hàng.",
+  "words": 9
+ },
+ {
+  "id": 33,
+  "part": 6,
+  "part_title": "Chiều 7 tháng 5",
+  "para": 3,
+  "para_end": true,
+  "text": "Đêm đó, lực lượng còn lại ở Hồng Cúm cũng đầu hàng.",
+  "tts": "Đêm đó, lực lượng còn lại ở Hồng Cúm cũng đầu hàng.",
+  "words": 12
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Chiều 7 tháng 5",
+  "para": 4,
+  "para_end": true,
+  "text": "Sau năm mươi sáu ngày đêm, chiến dịch Điện Biên Phủ toàn thắng.",
+  "tts": "Sau năm mươi sáu ngày đêm, chiến dịch Điện Biên Phủ toàn thắng.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Hôm sau, ngày 8 tháng 5, Hội nghị Giơ-ne-vơ bắt đầu bàn về Đông Dương.",
+  "tts": "Hôm sau, ngày tám tháng năm, Hội nghị Giơ-ne-vơ bắt đầu bàn về Đông Dương.",
+  "words": 15
+ },
+ {
+  "id": 36,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Tháng 7 năm 1954, hiệp định được ký, và Việt Nam tạm chia ở vĩ tuyến mười bảy.",
+  "tts": "Tháng bảy năm một nghìn chín trăm năm mươi bốn, hiệp định được ký, và Việt Nam tạm chia ở vĩ tuyến mười bảy.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Điện Biên Phủ trở thành trận đánh quyết định của cuộc kháng chiến chống thực dân Pháp.",
+  "tts": "Điện Biên Phủ trở thành trận đánh quyết định của cuộc kháng chiến chống thực dân Pháp.",
+  "words": 17
+ },
+ {
+  "id": 38,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Thắng lợi ấy đến từ một quyết định khó: biết dừng lại, để đánh chắc, tiến chắc.",
+  "tts": "Thắng lợi ấy đến từ một quyết định khó: biết dừng lại, để đánh chắc, tiến chắc.",
+  "words": 17
+ },
+ {
+  "id": 39,
+  "part": 7,
+  "part_title": "Ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Điện Biên Phủ năm 1954, chắc thắng mới đánh.",
+  "tts": "Điện Biên Phủ năm một nghìn chín trăm năm mươi bốn, chắc thắng mới đánh.",
+  "words": 9
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, viện binh nhà Tống bị đánh tan ở ải Côn Lôn, và Ung Châu bị cô lập sau những vòng vây.",
+  "tts": "Ở phần trước, viện binh nhà Tống bị đánh tan ở ải Côn Lôn, và Ung Châu bị cô lập sau những vòng vây.",
+  "words": 24
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ chỉ còn lại tòa thành ấy, và người giữ nó.",
+  "tts": "Giờ chỉ còn lại tòa thành ấy, và người giữ nó.",
+  "words": 11
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Thành Ung Châu sẽ cầm cự được bao lâu?",
+  "tts": "Thành Ung Châu sẽ cầm cự được bao lâu?",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong thành, tri châu Tô Giám đã hết đường chờ cứu.",
+  "tts": "Trong thành, tri châu Tô Giám đã hết đường chờ cứu.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 1,
+  "para_end": true,
+  "text": "Không còn viện binh, ông vẫn quyết giữ thành.",
+  "tts": "Không còn viện binh, ông vẫn quyết giữ thành.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Đại Việt công thành, còn quân Tống dùng lửa để chặn những người leo lên tường.",
+  "tts": "Quân Đại Việt công thành, còn quân Tống dùng lửa để chặn những người leo lên tường.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày qua ngày, thành vẫn đứng vững.",
+  "tts": "Ngày qua ngày, thành vẫn đứng vững.",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo Khâm định Việt sử thông giám cương mục, Tông Đản vây Ung Châu hơn bốn mươi ngày đêm.",
+  "tts": "Theo Khâm định Việt sử thông giám cương mục, Tông Đản vây Ung Châu hơn bốn mươi ngày đêm.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 5,
+  "para_end": true,
+  "text": "Các nguồn khác tính cụ thể là 42 ngày.",
+  "tts": "Các nguồn khác tính cụ thể là bốn mươi hai ngày.",
+  "words": 9
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Cuộc vây hãm",
+  "para": 6,
+  "para_end": true,
+  "text": "Với một đạo quân xa nhà, thời gian càng dài thì càng bất lợi.",
+  "tts": "Với một đạo quân xa nhà, thời gian càng dài thì càng bất lợi.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 0,
+  "para_end": true,
+  "text": "Cần một cách khác để lên được mặt thành.",
+  "tts": "Cần một cách khác để lên được mặt thành.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Đại Việt dùng kế thổ công.",
+  "tts": "Quân Đại Việt dùng kế thổ công.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ xúc đất đổ vào hàng loạt bao, rồi xếp sát chân tường.",
+  "tts": "Họ xúc đất đổ vào hàng loạt bao, rồi xếp sát chân tường.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 3,
+  "para_end": true,
+  "text": "Từng bao đất chồng lên nhau, thành một con dốc đất, cao dần đến mặt thành.",
+  "tts": "Từng bao đất chồng lên nhau, thành một con dốc đất, cao dần đến mặt thành.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 4,
+  "para_end": true,
+  "text": "Các tài liệu ghi khác nhau: có nơi nói một tù binh Tống hiến kế, có nơi ghi là kế của Lý Thường Kiệt và Tông Đản.",
+  "tts": "Các tài liệu ghi khác nhau: có nơi nói một tù binh Tống hiến kế, có nơi ghi là kế của Lý Thường Kiệt và Tông Đản.",
+  "words": 27
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế thổ công",
+  "para": 5,
+  "para_end": true,
+  "text": "Khi dốc đất chạm tới đầu tường, quân Đại Việt tràn lên.",
+  "tts": "Khi dốc đất chạm tới đầu tường, quân Đại Việt tràn lên.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 1 tháng 3 năm 1076, sau 42 ngày, thành Ung Châu thất thủ.",
+  "tts": "Ngày một tháng ba năm một nghìn không trăm bảy mươi sáu, sau bốn mươi hai ngày, thành Ung Châu thất thủ.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Cương mục, Tô Giám giết 36 người nhà rồi tự thiêu.",
+  "tts": "Theo Cương mục, Tô Giám giết ba mươi sáu người nhà rồi tự thiêu.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông không chịu hàng.",
+  "tts": "Ông không chịu hàng.",
+  "words": 4
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 3,
+  "para_end": true,
+  "text": "Số người chết ở Ung Châu được các nguồn ghi rất khác nhau.",
+  "tts": "Số người chết ở Ung Châu được các nguồn ghi rất khác nhau.",
+  "words": 13
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 4,
+  "para_end": true,
+  "text": "Có nguồn nói hơn 50.000 người chết ở Ung Châu, có nguồn nói hơn 100.000 nếu tính cả Khâm và Liêm.",
+  "tts": "Có nguồn nói hơn năm mươi.không không không người chết ở Ung Châu, có nguồn nói hơn một trăm.không không không nếu tính cả Khâm và Liêm.",
+  "words": 21
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Ngày thành vỡ",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì con số lệch nhau xa, ta chỉ nên nói chung là mất mát rất nặng.",
+  "tts": "Vì con số lệch nhau xa, ta chỉ nên nói chung là mất mát rất nặng.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Rút quân",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau khi hạ Ung Châu, Lý Thường Kiệt cho phá thành lũy, kho tàng ở vùng đó.",
+  "tts": "Sau khi hạ Ung Châu, Lý Thường Kiệt cho phá thành lũy, kho tàng ở vùng đó.",
+  "words": 17
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Rút quân",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông cho lấp sông bằng đá để chặn đường tiến của viện binh.",
+  "tts": "Ông cho lấp sông bằng đá để chặn đường tiến của viện binh.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Rút quân",
+  "para": 2,
+  "para_end": true,
+  "text": "Rồi ông quyết định rút về nước.",
+  "tts": "Rồi ông quyết định rút về nước.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Rút quân",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân đã mệt sau hơn một tháng đánh thành, và có tin quân Tống từ phương Bắc đang kéo xuống.",
+  "tts": "Quân đã mệt sau hơn một tháng đánh thành, và có tin quân Tống từ phương Bắc đang kéo xuống.",
+  "words": 20
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Rút quân",
+  "para": 4,
+  "para_end": true,
+  "text": "Mục tiêu của Đại Việt là phá căn cứ, không phải chiếm đất.",
+  "tts": "Mục tiêu của Đại Việt là phá căn cứ, không phải chiếm đất.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến dịch đã đánh sập các căn cứ Khâm, Liêm, Ung, nơi nhà Tống đang chuẩn bị xâm lược.",
+  "tts": "Chiến dịch đã đánh sập các căn cứ Khâm, Liêm, Ung, nơi nhà Tống đang chuẩn bị xâm lược.",
+  "words": 19
+ },
+ {
+  "id": 29,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo một nghiên cứu quân sự, thành công của nó đến từ ba điều: đánh đúng lúc Tống chưa chuẩn bị xong,",
+  "tts": "Theo một nghiên cứu quân sự, thành công của nó đến từ ba điều: đánh đúng lúc Tống chưa chuẩn bị xong,",
+  "words": 22
+ },
+ {
+  "id": 30,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "giữ được lòng người nhờ lời tuyên cáo, và cách đánh linh hoạt, nhử địch ở biên giới rồi đánh vào bờ biển.",
+  "tts": "giữ được lòng người nhờ lời tuyên cáo, và cách đánh linh hoạt, nhử địch ở biên giới rồi đánh vào bờ biển.",
+  "words": 23
+ },
+ {
+  "id": 31,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Sử gia Hoàng Xuân Hãn cho rằng nhờ chủ động, Đại Việt đã tránh được một thất bại lớn hơn.",
+  "tts": "Sử gia Hoàng Xuân Hãn cho rằng nhờ chủ động, Đại Việt đã tránh được một thất bại lớn hơn.",
+  "words": 20
+ },
+ {
+  "id": 32,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Giới nghiên cứu hiện đại vẫn tranh luận về tính chất của nó, một đòn phòng thủ chủ động hay một cuộc tiến công.",
+  "tts": "Giới nghiên cứu hiện đại vẫn tranh luận về tính chất của nó, một đòn phòng thủ chủ động hay một cuộc tiến công.",
+  "words": 24
+ },
+ {
+  "id": 33,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhà Tống chưa bỏ ý định báo thù.",
+  "tts": "Nhà Tống chưa bỏ ý định báo thù.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 5,
+  "para_end": true,
+  "text": "Cuối năm 1076, đại quân của Quách Quỳ tiến vào Đại Việt, và bị chặn lại ở sông Như Nguyệt năm 1077.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi sáu, đại quân của Quách Quỳ tiến vào Đại Việt, và bị chặn lại ở sông Như Nguyệt năm một nghìn không trăm bảy mươi bảy.",
+  "words": 22
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 6,
+  "para_end": true,
+  "text": "Về sau, cuộc đàm phán do Lê Văn Thịnh dẫn đầu năm 1084 đã giúp phân định lại biên giới.",
+  "tts": "Về sau, cuộc đàm phán do Lê Văn Thịnh dẫn đầu năm một nghìn không trăm tám mươi bốn đã giúp phân định lại biên giới.",
+  "words": 20
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Ý nghĩa",
+  "para": 7,
+  "para_end": true,
+  "text": "Ung Châu 1075, đánh trước để chặn giặc.",
+  "tts": "Ung Châu một nghìn không trăm bảy mươi lăm, đánh trước để chặn giặc.",
+  "words": 8
+ }
+]

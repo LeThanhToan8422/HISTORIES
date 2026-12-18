@@ -1,6 +1,6 @@
-// Scene plan: CHƯƠNG DƯƠNG – HÀM TỬ 1285. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
+// Scene plan ep05_cdht1285 (extended). Beat ids absolute; S() converts to segment-relative.
 export const BRAND = {
-  name: 'MỘT PHÚT SỬ VIỆT', epNo: '05', epLabel: 'TRẬN 05', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
+  name: 'MỘT PHÚT SỬ VIỆT', epNo: '05', epLabel: 'TRẬN 05 · PHẦN 1', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
   hosts: { L: { cast: 'quangkhai', label: 'TRẦN QUANG KHẢI · NHÀ TRẦN', col: '#f2c14e' }, R: { cast: 'toado', label: 'TOA ĐÔ · QUÂN NGUYÊN', col: '#e59a8a' } },
 };
 import { H } from '/studio/engine/war.js';
@@ -13,42 +13,42 @@ function rel(o, from) {
 }
 const S = (from, to, scene, params = {}, o = {}) => ({ from, to, scene, params: rel(params, from), ...o });
 const G_ = H.gold, R_ = '#ff8f86';
-// bản đồ: Lạng Sơn (bắc), Thăng Long, Chương Dương (phía nam Thăng Long, bên sông Hồng), Hàm Tử (cửa sông phía đông nam), Chiêm Thành (nam)
-const POINTS = { TL: { x: 330, y: 380, t: 'THĂNG LONG' }, LS: { x: 620, y: 70, t: 'LẠNG SƠN' }, CD: { x: 360, y: 520, t: 'CHƯƠNG DƯƠNG' }, HT: { x: 640, y: 560, t: 'HÀM TỬ' }, CT: { x: 200, y: 930, t: 'CHIÊM THÀNH' } };
-const CAM = { z: [1.04, 1.14], shake: 5, pulse: { every: 0.38, amp: 0.04, from: 0 } };
+const CAM = { z: [1.04, 1.12], shake: 4, pulse: { every: 0.4, amp: 0.035, from: 0 } };
 
 export const PLAN = [
-  // ===== PHẦN 1 · Mở đầu =====
-  S(1, 1, 'date', { date: '1285', kicker: 'NĂM', fleet: 'none' }, { mood: 'plot' }),
-  S(2, 2, 'march', { labels: [{ at: 2, text: 'NGUYÊN MÔNG XÂM LƯỢC LẦN THỨ HAI · CHIẾM THĂNG LONG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(3, 3, 'warmap', { points: POINTS, pins: [{ at: 3, id: 'TL', col: H.red, pulse: true, label: 'THĂNG LONG', size: 38 }], labels: [{ at: 3, text: 'CHỈ VÀI THÁNG SAU · QUÂN TRẦN PHẢN CÔNG GIÀNH LẠI', y: 940, size: 34, max: 32, fill: G_ }] }, { mood: 'scheme' }),
-  S(4, 4, 'hero', { cast: 'hungdao', expr: 'determined', pose: 'hips', name: 'HƯNG ĐẠO VƯƠNG', nameAt: 4, sub: 'TRẦN QUỐC TUẤN · TỔNG CHỈ HUY QUÂN TRẦN' }, { mood: 'plot' }),
-  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHƯƠNG DƯƠNG', bigSize: 104, stakes: false, year: '1285', sub: 'HÀM TỬ · GIÀNH LẠI KINH THÀNH', subAt: 5, ships: false }, { mood: 'plot' }),
-
-  // ===== PHẦN 2 · Bối cảnh =====
-  S(6, 6, 'warmap', { points: POINTS, pins: [{ at: 6, id: 'LS', col: H.red, pulse: true, label: 'LẠNG SƠN', size: 34 }], routes: [{ at: 6, a: 'LS', b: 'TL', col: H.red, bend: 0.2, w: 14, dur: 2.2, label: 'THOÁT HOAN', lx: 40, ly: -10 }], labels: [{ at: 6, text: 'CUỐI 1284 · THOÁT HOAN TIẾN TỪ PHÍA BẮC', y: 940, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(7, 7, 'warmap', { points: POINTS, pins: [{ at: 7, id: 'CT', col: H.red, label: 'CHIÊM THÀNH', size: 34 }], routes: [{ at: 7, a: 'CT', b: 'TL', col: '#e07a5a', bend: -0.2, w: 14, dur: 2.2, label: 'TOA ĐÔ', lx: 50, ly: 0 }], labels: [{ at: 7, text: 'TOA ĐÔ ĐÁNH RA TỪ PHÍA NAM · ĐỊNH HỢP QUÂN', y: 940, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
-  S(8, 8, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 8, text: 'QUÂN TRẦN CHỦ ĐỘNG RÚT LUI', size: 54, max: 18 }, { at: 8, dl: 2.2, text: 'BẢO TOÀN LỰC LƯỢNG', size: 48, max: 20, fill: G_ }] }, { mood: 'scheme' }),
-  S(9, 9, 'date', { date: '1285', kicker: 'ĐẦU NĂM', fleet: 'none' }, { mood: 'doom' }),
-  S(10, 10, 'banner', { icon: 'sword', glow: H.red, lines: [{ at: 10, text: 'VUA TÔI NHÀ TRẦN', size: 56, max: 18 }, { at: 10, dl: 2.0, text: 'CHƯA HỀ CHỊU THUA', size: 52, max: 18, fill: G_ }] }, { mood: 'scheme' }),
-
-  // ===== PHẦN 3 · Kế hoạch phản công =====
-  S(11, 12, 'triple', { rows: [{ at: 11, a: { icon: 'map', text: 'XA HẬU PHƯƠNG' }, b: { icon: 'cross', text: 'THIẾU LƯƠNG THỰC' } }, { at: 11, dl: 2.2, a: { icon: 'wave', text: 'KHÍ HẬU NÓNG ẨM' }, b: { icon: 'target', text: 'ĐÓ LÀ CƠ HỘI' } }] }, { mood: 'scheme' }),
-  S(13, 13, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 13, text: 'KẾ HƯNG ĐẠO VƯƠNG', size: 56, max: 18 }, { at: 13, dl: 2.0, text: 'ĐÁNH HAI HƯỚNG · KHÔNG CHO HỢP QUÂN', size: 40, max: 26, fill: G_ }] }, { mood: 'scheme' }),
-  S(14, 14, 'warmap', { points: POINTS, pins: [{ at: 14, id: 'HT', col: H.gold, pulse: true, label: 'HÀM TỬ', size: 38 }], routes: [{ at: 14, a: 'CT', b: 'HT', col: '#e07a5a', bend: -0.2, w: 14, dur: 1.6, label: 'TOA ĐÔ', lx: 40, ly: 0 }], labels: [{ at: 14, text: 'PHÍA NAM · TRẦN NHẬT DUẬT · TRẦN QUỐC TOẢN · NGUYỄN KHOÁI', y: 940, size: 30, max: 38, fill: G_ }] }, { mood: 'scheme' }),
-  S(15, 15, 'warmap', { points: POINTS, pins: [{ at: 15, id: 'CD', col: H.gold, pulse: true, label: 'CHƯƠNG DƯƠNG', size: 36 }, { at: 15, id: 'TL', col: H.red, label: 'THĂNG LONG', size: 32 }], routes: [{ at: 15, a: 'CD', b: 'TL', col: H.gold, bend: 0.2, w: 14, dur: 1.6 }], labels: [{ at: 15, text: 'PHÍA BẮC · TRẦN QUANG KHẢI CHỈ HUY QUÂN CHỦ LỰC', y: 940, size: 32, max: 36, fill: G_ }] }, { mood: 'scheme' }),
-
-  // ===== PHẦN 4 · Diễn biến =====
-  S(16, 17, 'riverbattle', { ph: [{ at: 16, v: 0.2, to: 2.0 }, { at: 17, v: 2.0, to: 3.0 }], labels: [{ at: 16, text: 'HÀM TỬ · QUÂN TA ĐÁNH BẠI ĐẠO QUÂN TOA ĐÔ', y: 92, size: 36, max: 32, fill: G_ }, { at: 17, text: 'TOA ĐÔ BUỘC PHẢI RÚT LUI', y: 92, size: 44, max: 26, fill: R_ }] }, { mood: 'crash', cam: CAM }),
-  S(18, 18, 'warmap', { points: POINTS, pins: [{ at: 18, id: 'CD', col: H.gold, pulse: true, label: 'CHƯƠNG DƯƠNG', size: 40 }], zoom: { at: 18, to: 'CD', k: 1.7 }, labels: [{ at: 18, text: 'MÙA HÈ 1285 · BẾN CHƯƠNG DƯƠNG · SÔNG HỒNG', y: 92, size: 36, max: 30, fill: G_ }] }, { mood: 'scheme' }),
-  S(19, 21, 'riverbattle', { ph: [{ at: 19, v: 0.8, to: 2.2 }, { at: 20, v: 2.2, to: 3.6 }, { at: 21, v: 3.6, to: 5.4 }], labels: [{ at: 19, text: 'THỦY QUÂN VÀ BỘ BINH TẤN CÔNG DỒN DẬP', y: 92, size: 38, max: 30, fill: G_ }, { at: 20, text: 'QUÂN NGUYÊN TAN VỠ · TOA ĐÔ TỬ TRẬN', y: 92, size: 40, max: 28, fill: R_ }, { at: 21, text: 'QUÂN TRẦN TIẾN VỀ THĂNG LONG', y: 92, size: 44, max: 26, fill: G_ }] }, { mood: 'crash', cam: CAM }),
-  S(22, 22, 'warmap', { points: POINTS, pins: [{ at: 22, id: 'TL', col: H.gold, pulse: true, label: 'THĂNG LONG', size: 38 }], routes: [{ at: 22, a: 'TL', b: 'LS', col: '#e07a5a', bend: -0.2, w: 14, dur: 2.0, label: 'THOÁT HOAN RÚT CHẠY', lx: 60, ly: 0 }], labels: [{ at: 22, text: 'THOÁT HOAN BỎ THÀNH · RÚT SANG BỜ BẮC SÔNG HỒNG', y: 940, size: 32, max: 36, fill: G_ }] }, { mood: 'crash' }),
-  S(23, 25, 'poem', { title: 'CHƯƠNG DƯƠNG · HÀM TỬ', size: 40, lines: [{ at: 24, text: 'Chương Dương cướp giáo giặc,' }, { at: 25, text: 'Hàm Tử bắt quân thù.' }], labels: [{ at: 23, text: 'TƯƠNG TRUYỀN · TRẦN QUANG KHẢI NGÂM THƠ', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'plot', cam: { z: [1, 1.06] } }),
-
-  // ===== PHẦN 5 · Kết quả và dấu ấn =====
-  S(26, 26, 'victory', { stakes: false, labels: [{ at: 26, text: 'THĂNG LONG ĐƯỢC GIẢI PHÓNG', y: 930, size: 40, max: 28, fill: G_ }] }, { mood: 'lose' }),
-  S(27, 27, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 27, text: 'ĐẢO NGƯỢC CỤC DIỆN', size: 58, max: 18 }, { at: 27, dl: 2.0, text: 'TỪ THẾ BỊ ĐỘNG SANG PHẢN CÔNG', size: 44, max: 24, fill: G_ }] }, { mood: 'lose' }),
-  S(28, 28, 'lessons', { items: [{ at: 28, dl: 0.4, icon: 'flag', text: 'VUA TÔI', edge: H.red }, { at: 28, dl: 1.8, icon: 'sword', text: 'TOÀN DÂN' }, { at: 28, dl: 3.2, icon: 'brain', text: 'MỘT LÒNG', size: 46 }] }, { mood: 'lose' }),
-  S(29, 29, 'events', { items: [{ at: 29, year: '1285', text: 'CHƯƠNG DƯƠNG · HÀM TỬ · GIÀNH LẠI KINH THÀNH', icon: 'flag', col: G_, max: 22 }, { at: 29, dl: 2.4, year: '1288', size: 36, text: 'QUÂN NGUYÊN TRỞ LẠI · THẤT BẠI Ở BẠCH ĐẰNG', icon: 'ship', col: H.red, max: 24 }] }, { mood: 'lose' }),
-  S(30, 30, 'endcard2', { l1: 'CHƯƠNG DƯƠNG 1285', l2: 'GIÀNH LẠI KINH THÀNH' }, { mood: 'lose', hosts: false }),
+  S(1, 1, 'date', { date: '1285', kicker: 'THÁNG 2', fleet: 'none' }, { mood: 'plot' }),
+  S(2, 2, 'riverbattle', { ph: [{ at: 2, v: 0, to: 0.8 }], labels: [{ at: 2, text: 'THĂNG LONG · KINH THÀNH BỎ TRỐNG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
+  S(3, 3, 'banner', { icon: 'target', glow: H.red, edge: H.red, lines: [{ at: 3, text: 'ĐỐI THỦ', size: 48, max: 20, fill: R_ }, { at: 3, dl: 1.8, text: 'CHƯA BỊ BẮT', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(4, 4, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHƯƠNG DƯƠNG', bigSize: 104, stakes: false, year: '1285', sub: 'PHẦN 1 · THĂNG LONG BỎ NGỎ', subAt: 4, ships: false }, { mood: 'plot' }),
+  S(5, 5, 'banner', { icon: 'brain', glow: H.gold, lines: [{ at: 5, text: 'VUA TÔI NHÀ TRẦN', size: 48, max: 20 }, { at: 5, dl: 1.8, text: 'ĐI ĐÂU?', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(6, 6, 'banner', { icon: 'scroll', glow: H.red, edge: H.red, lines: [{ at: 6, text: 'MỘT YÊU SÁCH', size: 48, max: 20, fill: R_ }, { at: 6, dl: 1.8, text: 'TƯỞNG NHƯ RẤT NHỎ', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(7, 7, 'events', { items: [{ at: 7, year: 'THẬP NIÊN 1280', text: 'NHÀ NGUYÊN MUỐN ĐÁNH CHIÊM THÀNH', icon: 'map', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(8, 8, 'events', { items: [{ at: 8, year: '1282', text: 'CHIÊM THÀNH GIỮ SỨ GIẢ NGUYÊN', icon: 'ship', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(9, 9, 'banner', { icon: 'map', glow: H.red, edge: H.red, lines: [{ at: 9, text: 'ĐÒI MƯỢN ĐƯỜNG', size: 48, max: 20, fill: R_ }, { at: 9, dl: 1.8, text: 'VÀ CẤP LƯƠNG THỰC', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(10, 10, 'banner', { icon: 'cross', glow: H.gold, lines: [{ at: 10, text: 'NHÀ TRẦN', size: 48, max: 20 }, { at: 10, dl: 1.8, text: 'TỪ CHỐI', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(11, 11, 'banner', { icon: 'dagger', glow: H.red, edge: H.red, lines: [{ at: 11, text: 'MƯỢN ĐƯỜNG', size: 48, max: 20, fill: R_ }, { at: 11, dl: 1.8, text: 'CHỈ LÀ CÁI CỚ', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(12, 12, 'events', { items: [{ at: 12, year: '1284', text: 'TRẦN NHÂN TÔNG RA LỆNH KHÁNG CHIẾN', icon: 'flag', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(13, 13, 'banner', { icon: 'crown', glow: H.red, edge: H.red, lines: [{ at: 13, text: 'THOÁT HOAN', size: 48, max: 20, fill: R_ }, { at: 13, dl: 1.8, text: 'TRẤN NAM VƯƠNG', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(14, 14, 'banner', { icon: 'flag', glow: H.red, edge: H.red, lines: [{ at: 14, text: 'A LÝ HẢI NHA', size: 48, max: 20, fill: R_ }, { at: 14, dl: 1.8, text: 'LÀM PHÓ TƯỚNG', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(15, 15, 'hero', { cast: 'toado', expr: 'determined', pose: 'hips', name: 'TOA ĐÔ', nameAt: 15, sub: 'ĐÁNH VÒNG TỪ CHIÊM THÀNH · QUÂN NGUYÊN' }, { mood: 'plot' }),
+  S(16, 16, 'events', { items: [{ at: 16, year: 'NĂM GIÁP THÂN', text: 'THƯỢNG HOÀNG MỜI BÔ LÃO VỀ ĐIỆN DIÊN HỒNG', icon: 'drum', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(17, 17, 'banner', { icon: 'drum', glow: H.gold, lines: [{ at: 17, text: 'CÁC BÔ LÃO', size: 48, max: 20 }, { at: 17, dl: 1.8, text: 'ĐỀU ĐÁP: ĐÁNH', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(18, 18, 'hero', { cast: 'hungdao', expr: 'determined', pose: 'hips', name: 'HƯNG ĐẠO VƯƠNG', nameAt: 18, sub: 'TRẦN QUỐC TUẤN · QUỐC CÔNG TIẾT CHẾ' }, { mood: 'plot' }),
+  S(19, 19, 'hero', { cast: 'quangkhai', expr: 'determined', pose: 'hips', name: 'TRẦN QUANG KHẢI', nameAt: 19, sub: 'THƯỢNG TƯỚNG THÁI SƯ' }, { mood: 'plot' }),
+  S(20, 20, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 20, text: 'SÁT THÁT', size: 48, max: 20 }, { at: 20, dl: 1.8, text: 'GIẾT GIẶC THÁT ĐÁT', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(21, 21, 'events', { items: [{ at: 21, year: 'CUỐI 1.1285', text: 'THOÁT HOAN VƯỢT BIÊN GIỚI · LẠNG SƠN', icon: 'flag', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(22, 22, 'banner', { icon: 'flag', glow: H.red, edge: H.red, lines: [{ at: 22, text: 'QUÂN NGUYÊN', size: 48, max: 20, fill: R_ }, { at: 22, dl: 1.8, text: 'CHIA NHIỀU ĐẠO', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(23, 23, 'triple', { rows: [{ at: 23, a: { icon: 'sword', text: 'SÁU MŨI TẤN CÔNG' }, b: { icon: 'target', text: 'NỘI BÀNG' } }] }, { mood: 'scheme' }),
+  S(24, 24, 'banner', { icon: 'ship', glow: H.red, edge: H.red, lines: [{ at: 24, text: 'ĐẠO VÂN NAM', size: 48, max: 20, fill: R_ }, { at: 24, dl: 1.8, text: 'THEO SÔNG CHẢY', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(25, 25, 'events', { items: [{ at: 25, year: 'ĐẦU THÁNG 2', text: 'QUÂN TRẦN THẤT BẠI · KHẢ LY · NỘI BÀNG', icon: 'cross', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(26, 26, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 26, text: 'TRẦN QUỐC TUẤN', size: 48, max: 20 }, { at: 26, dl: 1.8, text: 'RÚT VỀ VẠN KIẾP', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(27, 27, 'riverbattle', { ph: [{ at: 27, v: 0, to: 0.8 }], labels: [{ at: 27, text: 'Ô MÃ NHI ĐÁNH VÀO VẠN KIẾP', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'crash', cam: CAM }),
+  S(28, 28, 'riverbattle', { ph: [{ at: 28, v: 2.2, to: 3 }], labels: [{ at: 28, text: 'THỦY CHIẾN LỚN TRÊN SÔNG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'crash', cam: CAM }),
+  S(29, 29, 'banner', { icon: 'wave', glow: H.red, edge: H.red, lines: [{ at: 29, text: 'QUÂN TRẦN LUI', size: 48, max: 20, fill: R_ }, { at: 29, dl: 1.8, text: 'VỀ SÔNG HỒNG', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(30, 30, 'banner', { icon: 'cross', glow: H.red, edge: H.red, lines: [{ at: 30, text: 'QUÂN NGUYÊN QUA ĐUỐNG', size: 48, max: 20, fill: R_ }, { at: 30, dl: 1.8, text: 'TIẾN SÁT KINH THÀNH', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(31, 31, 'banner', { icon: 'scroll', glow: H.red, edge: H.red, lines: [{ at: 31, text: 'SỨ GIẢ XIN HÒA', size: 48, max: 20, fill: R_ }, { at: 31, dl: 1.8, text: 'BỊ BÁC BỎ', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(32, 32, 'banner', { icon: 'wave', glow: H.gold, lines: [{ at: 32, text: 'QUÂN TRẦN RÚT', size: 48, max: 20 }, { at: 32, dl: 1.8, text: 'XUÔI THEO DÒNG SÔNG', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(33, 33, 'riverbattle', { ph: [{ at: 33, v: 0.2, to: 0.9 }], labels: [{ at: 33, text: 'THĂNG LONG BỎ TRỐNG · GIẶC VÀO THÀNH', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
+  S(34, 34, 'banner', { icon: 'crown', glow: H.red, edge: H.red, lines: [{ at: 34, text: 'CHIẾM ĐƯỢC KINH ĐÔ', size: 48, max: 20, fill: R_ }, { at: 34, dl: 1.8, text: 'CHƯA BẮT ĐƯỢC TRIỀU ĐÌNH', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(35, 35, 'endcard2', { l1: 'CHƯƠNG DƯƠNG 1285', l2: 'PHẦN 1 · THĂNG LONG BỎ NGỎ' }, { mood: 'lose', hosts: false }),
 ];

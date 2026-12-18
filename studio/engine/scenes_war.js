@@ -79,6 +79,21 @@ const map = (c, p) => {
   return s;
 };
 
+
+// nền điện ảnh dùng chung cho các cảnh thẻ chữ: trời nhuộm màu, mặt trời có tia, núi, đạo quân bóng đen có cờ (y0 = đường chân trời)
+function cineBg(c, o = {}) {
+  const t = c.t, gl = o.glow || H.gold, hot = !!o.hot, ed = o.edge || (hot ? H.red : H.gold), y0 = o.y0 ?? 520, id = 'cb' + (o.id || '');
+  let s = sky(id, hot ? '#12060a' : '#0c0a1c', hot ? '#8a2418' : '#b8683a', 0, 1000);
+  const cy = y0 - 190;
+  s += `<circle cx="540" cy="${cy}" r="${300 + Math.sin(t * 3) * 8}" fill="${gl}" opacity=".15"/><circle cx="540" cy="${cy}" r="210" fill="${gl}" opacity=".18"/>`;
+  for (let i = 0; i < 14; i++) { const a = (i / 14) * 6.283 + t * 0.15; s += `<path d="M540 ${cy} L${540 + Math.cos(a - 0.07) * 900} ${cy + Math.sin(a - 0.07) * 900} L${540 + Math.cos(a + 0.07) * 900} ${cy + Math.sin(a + 0.07) * 900}Z" fill="${gl}" opacity=".05"/>`; }
+  s += hills(y0, hot ? '#2a0c12' : '#241a2c', 70, 3, 1080, Math.sin(t * 0.2) * 14) + hills(y0 + 60, hot ? '#1a070c' : '#17141f', 46, 5, 1080, -Math.sin(t * 0.25) * 10);
+  let ar = '';
+  for (let i = 0; i < 34; i++) { const x = 8 + i * 32 + Math.sin(t * 1.3 + i) * 1.5, y = y0 + 130 + (i % 3) * 10, h = 84 + (i % 5) * 12; ar += `<path d="M${x} ${y} V${y - h}" stroke="#08050a" stroke-width="3.5"/><circle cx="${x}" cy="${y - 30}" r="8" fill="#08050a"/><path d="M${x - 10} ${y} Q${x} ${y - 36} ${x + 10} ${y}Z" fill="#08050a"/>`; if (i % 6 === 3) ar += `<path d="M${x} ${y - h} l32 ${6 + Math.sin(t * 5 + i) * 4} l-32 12Z" fill="${ed}" opacity=".95"/>`; }
+  s += `<g>${ar}</g><rect y="${y0 + 140}" width="1080" height="${1000 - y0 - 140}" fill="#08050a" opacity=".92"/>`;
+  return s;
+}
+
 export const SCENES_WAR = {
   // ---------- Cảnh 1: hạm đội xâm lược xuất hiện ----------
   armada(c, p) {
@@ -108,25 +123,27 @@ export const SCENES_WAR = {
 
   // ---------- big statement with a war icon ----------
   banner(c, p) {
+    // áp phích điện ảnh: bầu trời nhuộm theo màu sự kiện, mặt trời lớn có tia, núi + đạo quân bóng đen, biểu tượng lớn, dải chữ phía dưới
     let s = '';
-    const k = pop(c.at(0), 0.55), pulse = 1 + Math.sin(c.t * 3) * 0.03;
-    s += R(50, 70, 980, 800, 34, 'rgba(14,10,26,.86)', { stroke: p.edge || H.gold, sw: 6 }) + `<rect x="74" y="94" width="932" height="752" rx="24" fill="none" stroke="${p.edge || H.gold}" stroke-width="2" opacity=".5"/>`;
-    if (p.glow) s += `<circle cx="540" cy="290" r="${150 * pulse}" fill="${p.glow}" opacity=".18"/>`;
-    s += wi(p.icon || 'sword', 540, 290, 2.3 * k * pulse, p.col);
-    let y = 520;
-    for (const l of p.lines || []) { const a = c.at(l.at); if (a < 0) continue; const kk = pop(a, 0.45), sz = l.size || 56, ls = wrap(l.text, l.max || 18); s += `<g transform="translate(540 ${y}) scale(${0.6 + 0.4 * clamp(kk)})" opacity="${clamp(kk)}">${ls.map((x, i) => TX(0, i * sz * 1.18, x, { size: sz, fill: l.fill || C.ivory, sw: 11 })).join('')}</g>`; y += ls.length * sz * 1.18 + 26; }
-    return s + labels(c, p);
+    const t = c.t, k = pop(c.at(0), 0.55), pulse = 1 + Math.sin(t * 3) * 0.03, gl = p.glow || H.gold, ed = p.edge || H.gold, hot = ed === H.red;
+    s += cineBg(c, { glow: gl, hot, edge: ed, y0: 520, id: 'bn' });
+    s += wi(p.icon || 'sword', 540, 330, 3 * k * pulse, p.col);
+    // dải chữ
+    s += `<rect y="700" width="1080" height="270" fill="rgba(8,5,12,.82)"/><path d="M0 700 H1080 M0 970 H1080" stroke="${ed}" stroke-width="5" opacity=".9"/>`;
+    let y = 780;
+    for (const l of p.lines || []) { const a = c.at(l.at); if (a < 0) continue; const kk = pop(a, 0.45), sz = l.size || 56, ls = wrap(l.text, l.max || 18); s += `<g transform="translate(540 ${y}) scale(${0.6 + 0.4 * clamp(kk)})" opacity="${clamp(kk)}">${ls.map((x, i) => TX(0, i * sz * 1.18, x, { size: sz, fill: l.fill || C.ivory, sw: 11 })).join('')}</g>`; y += ls.length * sz * 1.18 + 22; }
+    return s + vign(0.5) + labels(c, p);
   },
 
   // ---------- three "transformations" (river -> battlefield ...) ----------
   triple(c, p) {
-    let s = '';
+    let s = cineBg(c, { hot: !!p.hot, y0: 620, id: 'tr' });
     (p.rows || []).forEach((r, i) => {
       const a = c.at(r.at) - (r.dl || 0); if (a < 0) return; const k = pop(a, 0.5), y = 40 + i * 320;
       s += `<g opacity="${clamp(k)}" transform="translate(${(1 - clamp(k)) * -80} 0)">`;
-      s += R(30, y, 420, 270, 28, 'rgba(20,14,36,.9)', { stroke: H.gold2, sw: 5 }) + wi(r.a.icon, 240, y + 100, 1.3, r.a.col) + (r.a.text.length <= 16 ? TX(240, y + 220, r.a.text, { size: 38, fill: C.ivory, sw: 9 }) : P(240, y + 205, r.a.text, { size: 36, fill: C.ivory, sw: 9, stroke: ink, max: 15, lh: 1.15 }));
+      s += R(30, y, 420, 270, 28, 'rgba(20,14,36,.82)', { stroke: H.gold2, sw: 5 }) + wi(r.a.icon, 240, y + 100, 1.3, r.a.col) + (r.a.text.length <= 16 ? TX(240, y + 220, r.a.text, { size: 38, fill: C.ivory, sw: 9 }) : P(240, y + 205, r.a.text, { size: 36, fill: C.ivory, sw: 9, stroke: ink, max: 15, lh: 1.15 }));
       s += `<path d="M470 ${y + 135} H590" stroke="${ink}" stroke-width="26" stroke-linecap="round"/><path d="M470 ${y + 135} H590 M556 ${y + 100} L592 ${y + 135} L556 ${y + 170}" fill="none" stroke="${H.gold}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`;
-      s += R(630, y, 420, 270, 28, 'rgba(60,20,28,.92)', { stroke: H.red, sw: 6 }) + wi(r.b.icon, 840, y + 100, 1.3, r.b.col) + P(840, y + 205, r.b.text, { size: 36, fill: H.gold, sw: 9, stroke: ink, max: 15, lh: 1.15 });
+      s += R(630, y, 420, 270, 28, 'rgba(60,20,28,.86)', { stroke: H.red, sw: 6 }) + wi(r.b.icon, 840, y + 100, 1.3, r.b.col) + P(840, y + 205, r.b.text, { size: 36, fill: H.gold, sw: 9, stroke: ink, max: 15, lh: 1.15 });
       s += '</g>';
     });
     return s + labels(c, p);
@@ -427,10 +444,10 @@ export const SCENES_WAR = {
   // ---------- event cards: year | text | icon ----------
   events(c, p) {
     const its = p.items || [], n = its.length, h = Math.min(250, 900 / n - 24), y0 = (1000 - (n * h + (n - 1) * 24)) / 2;
-    let s = '';
+    let s = cineBg(c, { hot: its.some(x => x.col === H.red || x.col === '#ff8f86'), y0: 700, id: 'ev' });
     its.forEach((it, i) => {
       const a = c.at(it.at) - (it.dl || 0); if (a < 0) return; const k = pop(a, 0.5), y = y0 + i * (h + 24);
-      s += `<g opacity="${clamp(k)}" transform="translate(${(1 - clamp(k)) * -120} 0)">${R(40, y, 1000, h, 28, 'rgba(18,14,34,.92)', { stroke: it.col || H.gold2, sw: 6 })}${TX(200, y + h / 2 + 24, it.year, { size: it.year.length > 5 ? 38 : 92, fill: it.col || H.gold, sw: 14 })}${P(600, y + h / 2 - 4, it.text, { size: it.size || 38, fill: C.ivory, stroke: ink, sw: 9, max: it.max || 17, lh: 1.15 })}${wi(it.icon, 940, y + h / 2, Math.min(1.1, h / 190), it.iconCol)}${it.cross ? `<path d="M60 ${y + 20} L1020 ${y + h - 20}" stroke="${H.red}" stroke-width="14" stroke-linecap="round" opacity="${clamp(pop(a - 0.6, 0.35))}"/>` : ''}</g>`;
+      s += `<g opacity="${clamp(k)}" transform="translate(${(1 - clamp(k)) * -120} 0)">${R(40, y, 1000, h, 28, 'rgba(18,14,34,.82)', { stroke: it.col || H.gold2, sw: 6 })}${TX(200, y + h / 2 + 24, it.year, { size: it.year.length > 5 ? 38 : 92, fill: it.col || H.gold, sw: 14 })}${P(600, y + h / 2 - 4, it.text, { size: it.size || 38, fill: C.ivory, stroke: ink, sw: 9, max: it.max || 17, lh: 1.15 })}${wi(it.icon, 940, y + h / 2, Math.min(1.1, h / 190), it.iconCol)}${it.cross ? `<path d="M60 ${y + 20} L1020 ${y + h - 20}" stroke="${H.red}" stroke-width="14" stroke-linecap="round" opacity="${clamp(pop(a - 0.6, 0.35))}"/>` : ''}</g>`;
     });
     return s + labels(c, p);
   },

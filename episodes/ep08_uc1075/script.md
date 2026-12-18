@@ -2,58 +2,78 @@
 
 ## PHẦN 1 | Mở đầu
 
-Cuối năm 1075.
+Mùa thu năm 1075, ở vùng biên giới phía bắc Đại Việt, một cuộc hành quân bắt đầu.
 
-Một đạo quân của nhà Lý bất ngờ vượt biên giới, tiến vào đất Tống.
-
-Họ không chờ giặc đến, mà đánh vào nơi giặc đang chuẩn bị xâm lược.
+Quân Đại Việt không chờ giặc, mà tiến sang đất nhà Tống, nơi một đạo quân lớn đang được dồn lại để đánh xuống phương Nam.
 
 Người cầm quân là Thái úy Lý Thường Kiệt.
 
-Đây là cuộc tiến công Ung Châu, năm 1075 đến 1076.
+Đây là cuộc tiến công Ung Châu, phần đầu tiên.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Triều đình trẻ tuổi
 
-Vua Lý Nhân Tông còn nhỏ tuổi, Thái úy Lý Thường Kiệt cùng triều đình gánh vác việc nước.
+Năm 1072, vua Lý Thánh Tông qua đời, Lý Nhân Tông lên ngôi khi còn rất nhỏ.
 
-Ở phương Bắc, nhà Tống tập trung quân ở vùng biên giới, chuẩn bị đánh Đại Việt.
+Việc nước do Thái phi Ỷ Lan nhiếp chính, với sự phò tá của Lý Thường Kiệt và Lý Đạo Thành.
 
-Lý Thường Kiệt chủ trương tiên phát chế nhân: ra tay trước để chặn thế giặc.
+Nhà Tống phải đối phó với nước Liêu và nước Tây Hạ, mất đất và phải nộp tiền của để giữ hòa bình.
 
-Ông chia quân làm hai đạo. Tông Đản, thủ lĩnh người Nùng, dẫn quân bộ tiến từ biên giới. Còn ông cầm quân thủy, đi đường biển.
+Triều đình Tống, dưới ảnh hưởng của cải cách Vương An Thạch, nghĩ đến việc đánh các nước phía Nam để lấy lại thế mạnh.
 
-## PHẦN 3 | Kế hoạch
+Theo Đại Việt sử ký toàn thư, Vương An Thạch cho rằng Đại Việt đang yếu.
 
-Quân bộ đánh chiếm các trại biên giới, kéo quân Tống về phía tây.
+## PHẦN 3 | Nhà Tống chuẩn bị
 
-Cùng lúc, thủy quân vượt biển, đổ vào các châu ven biển.
+Việc chuẩn bị diễn ra ngay ở vùng Quảng Tây.
 
-Mục tiêu cuối cùng là Ung Châu, nay là thành phố Nam Ninh, nơi nhà Tống tập trung quân.
+Thẩm Khởi, rồi Lưu Di, được giao phụ trách Quế Châu.
 
-Cách đánh rất rõ: vây thành, diệt viện binh.
+Họ huy động lực lượng địa phương, luyện quân, đóng thuyền, huấn luyện thủy chiến.
 
-## PHẦN 4 | Diễn biến trận đánh
+Họ còn hạn chế việc buôn bán của người Đại Việt trên đất Tống.
 
-Cuối năm 1075, quân ta hạ châu Khâm. Đầu năm 1076, hạ tiếp châu Liêm.
+Ung Châu, nay là thành phố Nam Ninh, trở thành căn cứ xuất phát, nơi tập trung lương thảo và binh khí.
 
-Hai đạo quân hội lại, vây thành Ung Châu.
+Chỉ huy ở đó là tri châu Tô Giám.
 
-Tri châu Tô Giám, với chưa đầy ba nghìn quân, quyết giữ thành.
+Theo các nghiên cứu, khoảng 10 vạn quân mới được dồn về Ung, Khâm và Liêm.
 
-Quân Tống cử Trương Thủ Tiết đem viện binh đến cứu. Nhưng ở ải Côn Lôn, viện binh bị đánh tan, Trương Thủ Tiết bị chém.
+Nhưng đa số vẫn là tân binh, còn lực lượng thiện chiến từ phương Bắc chưa kịp điều xuống đủ.
 
-Thành cố thủ hơn bốn mươi ngày. Quân Tống dùng lửa chặn quân ta leo thành.
+Triều đình nhà Lý sớm biết rõ những động thái ấy.
 
-Quân ta đổ từng bao đất, chất dần thành dốc sát chân tường, rồi tràn lên mặt thành.
+## PHẦN 4 | Tiên phát chế nhân
 
-Thành vỡ. Tô Giám không chịu hàng, ông để người thân chết trước, rồi tự thiêu.
+Lý Thường Kiệt đứng trước hai lựa chọn.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Một là chờ giặc vào rồi mới đánh.
 
-Quân ta phá thành lũy, kho tàng, lấp sông chặn đường viện binh, rồi chủ động rút về nước.
+Hai là ra tay trước, phá thế chuẩn bị của giặc ngay trên đất của chúng.
 
-Kế hoạch xâm lược của nhà Tống bị đảo lộn. Với Lý Thường Kiệt, đây là đòn đánh để tự vệ, không phải để chiếm đất. Nhưng cuộc chiến cũng để lại nhiều mất mát, cả với dân thường.
+Theo sử sách, ông nói: ngồi yên đợi giặc, không bằng đem quân ra trước để chặn thế mạnh của giặc.
 
-Sang năm 1077, đại quân Tống báo thù, và bị chặn lại ở sông Như Nguyệt.
+Chủ trương ấy gọi là tiên phát chế nhân.
 
-Ung Châu năm 1075, đánh trước để chặn giặc.
+Triều đình đã đồng ý.
+
+Điều quan trọng là phải đánh khi quân Tống chưa kịp tập hợp.
+
+## PHẦN 5 | Hai đạo quân
+
+Ông chia quân làm hai đạo.
+
+Đạo bộ binh gồm quân các châu động vùng biên giới, dưới quyền các thủ lĩnh như Tông Đản, Lưu Kỷ và Hoàng Kim Mãn.
+
+Tông Đản là tù trưởng người Nùng, thông thuộc rừng núi, nhiều năm giao tranh với quan quân Tống ở vùng biên giới.
+
+Đạo này đánh các trại biên giới, kéo quân Tống về hướng tây.
+
+Đạo chính do Lý Thường Kiệt chỉ huy, theo đường biển từ châu Vĩnh An, nay thuộc Quảng Ninh.
+
+Khi quân Tống bị kéo lên phía tây, các châu ven biển sẽ trở nên trống trải.
+
+Ông còn cho soạn bài Phạt Tống lộ bố văn.
+
+Theo sử sách, bài văn nói rõ việc xuất quân là để phá âm mưu xâm lược của nhà Tống, nhắm vào triều đình chứ không nhắm vào dân thường.
+
+Ở phần sau, hai đạo quân ấy bắt đầu hành quân: từ trại Cổ Vạn đến hai châu Khâm và Liêm.

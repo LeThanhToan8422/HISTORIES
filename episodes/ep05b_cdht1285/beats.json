@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Nguyên vào Thăng Long giữa tháng 2 năm 1285 và chỉ thấy một kinh thành bỏ trống.",
+  "tts": "Ở phần trước, quân Nguyên vào Thăng Long giữa tháng hai năm một nghìn hai trăm tám mươi lăm và chỉ thấy một kinh thành bỏ trống.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Chiếm được kinh đô, nhưng họ vẫn chưa bắt được vua Trần.",
+  "tts": "Chiếm được kinh đô, nhưng họ vẫn chưa bắt được vua Trần.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Những tuần sau là khoảng thời gian khó khăn nhất của nhà Trần.",
+  "tts": "Những tuần sau là khoảng thời gian khó khăn nhất của nhà Trần.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Nguyên ở phía bắc, và một đạo quân khác đang tiến lên từ phía nam.",
+  "tts": "Quân Nguyên ở phía bắc, và một đạo quân khác đang tiến lên từ phía nam.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Trần rút xuôi theo sông Hồng, và quân Nguyên đuổi theo.",
+  "tts": "Quân Trần rút xuôi theo sông Hồng, và quân Nguyên đuổi theo.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 1,
+  "para_end": true,
+  "text": "Tướng Trần Bình Trọng được giao chặn hậu ở vùng Đà Mạc, thuộc Khoái Châu ngày nay.",
+  "tts": "Tướng Trần Bình Trọng được giao chặn hậu ở vùng Đà Mạc, thuộc Khoái Châu ngày nay.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân ít hơn nhiều, ông bị bắt.",
+  "tts": "Quân ít hơn nhiều, ông bị bắt.",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo Toàn thư, ông nhất quyết không hàng.",
+  "tts": "Theo Toàn thư, ông nhất quyết không hàng.",
+  "words": 8
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 4,
+  "para_end": true,
+  "text": "Khi bị hỏi có muốn làm vương đất Bắc không, ông đáp rằng thà làm ma nước Nam.",
+  "tts": "Khi bị hỏi có muốn làm vương đất Bắc không, ông đáp rằng thà làm ma nước Nam.",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông bị giết vào khoảng cuối tháng 2 hoặc đầu tháng 3 năm 1285.",
+  "tts": "Ông bị giết vào khoảng cuối tháng hai hoặc đầu tháng ba năm một nghìn hai trăm tám mươi lăm.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Người chặn hậu",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhờ trận chặn hậu ấy, vua tôi nhà Trần có thêm thời gian rút lui.",
+  "tts": "Nhờ trận chặn hậu ấy, vua tôi nhà Trần có thêm thời gian rút lui.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 0,
+  "para_end": true,
+  "text": "Đầu tháng 3, đạo quân của Toa Đô từ Chiêm Thành đánh ra phía bắc.",
+  "tts": "Đầu tháng ba, đạo quân của Toa Đô từ Chiêm Thành đánh ra phía bắc.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 1,
+  "para_end": true,
+  "text": "Toa Đô tiến qua Bố Chính, rồi vào Nghệ An và Thanh Hóa.",
+  "tts": "Toa Đô tiến qua Bố Chính, rồi vào Nghệ An và Thanh Hóa.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 2,
+  "para_end": true,
+  "text": "Các tướng nhà Trần ở phía nam phải lui trước sức ép ấy.",
+  "tts": "Các tướng nhà Trần ở phía nam phải lui trước sức ép ấy.",
+  "words": 13
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 15 tháng 3, Trần Ích Tắc cùng gia đình ra hàng quân Nguyên.",
+  "tts": "Ngày mười lăm tháng ba, Trần Ích Tắc cùng gia đình ra hàng quân Nguyên.",
+  "words": 14
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 4,
+  "para_end": true,
+  "text": "Một người trong hoàng tộc đã quay lưng với triều đình.",
+  "tts": "Một người trong hoàng tộc đã quay lưng với triều đình.",
+  "words": 11
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 5,
+  "para_end": true,
+  "text": "Trước đó, Trần Nhật Duật cũng phải rút lui khỏi mặt trận sông Chảy, về tận Bạch Hạc.",
+  "tts": "Trước đó, Trần Nhật Duật cũng phải rút lui khỏi mặt trận sông Chảy, về tận Bạch Hạc.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Mặt trận phía nam",
+  "para": 6,
+  "para_end": true,
+  "text": "Đó là lúc lòng người dễ dao động nhất.",
+  "tts": "Đó là lúc lòng người dễ dao động nhất.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo sử cũ, vua Trần Nhân Tông hỏi Trần Quốc Tuấn nên đánh tiếp hay nên hàng.",
+  "tts": "Theo sử cũ, vua Trần Nhân Tông hỏi Trần Quốc Tuấn nên đánh tiếp hay nên hàng.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông đáp rằng nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước.",
+  "tts": "Ông đáp rằng nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước.",
+  "words": 14
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 2,
+  "para_end": true,
+  "text": "Đầu tháng 4, Trần Quốc Tuấn đưa vua đi đường sông và đường biển về phía Thanh Hóa.",
+  "tts": "Đầu tháng bốn, Trần Quốc Tuấn đưa vua đi đường sông và đường biển về phía Thanh Hóa.",
+  "words": 18
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Nguyên đuổi theo nhưng không tìm thấy nhà vua.",
+  "tts": "Quân Nguyên đuổi theo nhưng không tìm thấy nhà vua.",
+  "words": 10
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 4,
+  "para_end": true,
+  "text": "Có một chiếc thuyền giả được cho đi hướng khác để đánh lạc hướng truy binh.",
+  "tts": "Có một chiếc thuyền giả được cho đi hướng khác để đánh lạc hướng truy binh.",
+  "words": 16
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 5,
+  "para_end": true,
+  "text": "Giữa tháng 4, Thoát Hoan phái Ô Mã Nhi đánh xuống Thiên Trường, và Toa Đô lại đánh vào Thanh Hóa.",
+  "tts": "Giữa tháng bốn, Thoát Hoan phái Ô Mã Nhi đánh xuống Thiên Trường, và Toa Đô lại đánh vào Thanh Hóa.",
+  "words": 21
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Không chịu hàng",
+  "para": 6,
+  "para_end": true,
+  "text": "Cả hai đều không bắt được triều đình.",
+  "tts": "Cả hai đều không bắt được triều đình.",
+  "words": 8
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 0,
+  "para_end": true,
+  "text": "Càng đi sâu, quân Nguyên càng xa hậu phương.",
+  "tts": "Càng đi sâu, quân Nguyên càng xa hậu phương.",
+  "words": 9
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Nguyên chiếm được kinh thành, nhưng cũng bị căng ra trên một địa bàn quá rộng.",
+  "tts": "Quân Nguyên chiếm được kinh thành, nhưng cũng bị căng ra trên một địa bàn quá rộng.",
+  "words": 17
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 2,
+  "para_end": true,
+  "text": "Đường tiếp tế kéo dài, lương thực và khí giới dần thiếu hụt.",
+  "tts": "Đường tiếp tế kéo dài, lương thực và khí giới dần thiếu hụt.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 3,
+  "para_end": true,
+  "text": "Mùa hè đến, khí hậu nóng ẩm khiến quân phương bắc mỏi mệt.",
+  "tts": "Mùa hè đến, khí hậu nóng ẩm khiến quân phương bắc mỏi mệt.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 4,
+  "para_end": true,
+  "text": "Thoát Hoan buộc phải gọi Toa Đô và Ô Mã Nhi trở về Thăng Long để hội quân.",
+  "tts": "Thoát Hoan buộc phải gọi Toa Đô và Ô Mã Nhi trở về Thăng Long để hội quân.",
+  "words": 18
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 5,
+  "para_end": true,
+  "text": "Trần Quang Khải báo tin ấy về triều đình.",
+  "tts": "Trần Quang Khải báo tin ấy về triều đình.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 6,
+  "para_end": true,
+  "text": "Vua Trần Nhân Tông cùng Trần Quốc Tuấn nhận ra đây là cơ hội.",
+  "tts": "Vua Trần Nhân Tông cùng Trần Quốc Tuấn nhận ra đây là cơ hội.",
+  "words": 14
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 7,
+  "para_end": true,
+  "text": "Cần chặn đạo quân phía nam, không cho họ hợp với quân chủ lực ở Thăng Long.",
+  "tts": "Cần chặn đạo quân phía nam, không cho họ hợp với quân chủ lực ở Thăng Long.",
+  "words": 17
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 8,
+  "para_end": true,
+  "text": "Trần Nhật Duật cùng Nguyễn Khoái được giao đón đánh đoàn thuyền của Toa Đô.",
+  "tts": "Trần Nhật Duật cùng Nguyễn Khoái được giao đón đánh đoàn thuyền của Toa Đô.",
+  "words": 15
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Thế trận bắt đầu đổi chiều",
+  "para": 9,
+  "para_end": true,
+  "text": "Ở phần sau, trận Hàm Tử, trận Chương Dương, và ngày kinh thành được giành lại.",
+  "tts": "Ở phần sau, trận Hàm Tử, trận Chương Dương, và ngày kinh thành được giành lại.",
+  "words": 16
+ }
+]

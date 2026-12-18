@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Xiêm chiếm nhiều vùng ở Nam Bộ, và Nguyễn Huệ được cử vào Nam để chặn họ.",
+  "tts": "Ở phần trước, quân Xiêm chiếm nhiều vùng ở Nam Bộ, và Nguyễn Huệ được cử vào Nam để chặn họ.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Đầu tháng 1 năm 1785, ông đưa thủy quân vượt biển vào Gia Định.",
+  "tts": "Đầu tháng một năm một nghìn bảy trăm tám mươi lăm, ông đưa thủy quân vượt biển vào Gia Định.",
+  "words": 14
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông đặt sở chỉ huy ở Mỹ Tho, chỉ cách căn cứ Trà Tân của địch một quãng sông.",
+  "tts": "Ông đặt sở chỉ huy ở Mỹ Tho, chỉ cách căn cứ Trà Tân của địch một quãng sông.",
+  "words": 19
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Trước mặt ông là một đạo quân lớn, và đang tin rằng mình sắp thắng.",
+  "tts": "Trước mặt ông là một đạo quân lớn, và đang tin rằng mình sắp thắng.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 0,
+  "para_end": true,
+  "text": "Nguyễn Huệ không vội đánh lớn.",
+  "tts": "Nguyễn Huệ không vội đánh lớn.",
+  "words": 6
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông cho thủy binh theo con nước lên khiêu chiến, rồi rút khi nước ròng.",
+  "tts": "Ông cho thủy binh theo con nước lên khiêu chiến, rồi rút khi nước ròng.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 2,
+  "para_end": true,
+  "text": "Những trận tập kích nhỏ ấy giúp ông dò được sức địch.",
+  "tts": "Những trận tập kích nhỏ ấy giúp ông dò được sức địch.",
+  "words": 12
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 3,
+  "para_end": true,
+  "text": "Đồng thời, nó khiến quân Xiêm và quân Nguyễn tin rằng Tây Sơn yếu.",
+  "tts": "Đồng thời, nó khiến quân Xiêm và quân Nguyễn tin rằng Tây Sơn yếu.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 4,
+  "para_end": true,
+  "text": "Rồi ông gửi sứ giả mang vàng bạc, gấm vóc đến xin giảng hòa với Chiêu Tăng.",
+  "tts": "Rồi ông gửi sứ giả mang vàng bạc, gấm vóc đến xin giảng hòa với Chiêu Tăng.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 5,
+  "para_end": true,
+  "text": "Chiêu Tăng càng thêm chủ quan.",
+  "tts": "Chiêu Tăng càng thêm chủ quan.",
+  "words": 6
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn Nguyễn Ánh thì bắt đầu nghi ngờ người Xiêm.",
+  "tts": "Còn Nguyễn Ánh thì bắt đầu nghi ngờ người Xiêm.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Dò xét và nghi binh",
+  "para": 7,
+  "para_end": true,
+  "text": "Nguyễn Huệ cũng hiểu rõ những rạn nứt trong hàng ngũ địch: giữa Xiêm và Nguyễn Ánh, và giữa quân Xiêm với dân chúng.",
+  "tts": "Nguyễn Huệ cũng hiểu rõ những rạn nứt trong hàng ngũ địch: giữa Xiêm và Nguyễn Ánh, và giữa quân Xiêm với dân chúng.",
+  "words": 24
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 0,
+  "para_end": true,
+  "text": "Ông nhận thấy không thể đánh thẳng vào Trà Tân.",
+  "tts": "Ông nhận thấy không thể đánh thẳng vào Trà Tân.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 1,
+  "para_end": true,
+  "text": "Nơi đó cù lao, sông rạch chằng chịt, rất khó tiến công.",
+  "tts": "Nơi đó cù lao, sông rạch chằng chịt, rất khó tiến công.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 2,
+  "para_end": true,
+  "text": "Nếu quân chủ lực bị giam chân ở đây, quân Trịnh ở phía bắc có thể đánh vào Quy Nhơn.",
+  "tts": "Nếu quân chủ lực bị giam chân ở đây, quân Trịnh ở phía bắc có thể đánh vào Quy Nhơn.",
+  "words": 20
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì thế, ông quyết định nhử địch ra khỏi căn cứ, và đánh ở nơi có lợi cho mình.",
+  "tts": "Vì thế, ông quyết định nhử địch ra khỏi căn cứ, và đánh ở nơi có lợi cho mình.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông chọn một khúc sông Tiền, từ Rạch Gầm đến Xoài Mút.",
+  "tts": "Ông chọn một khúc sông Tiền, từ Rạch Gầm đến Xoài Mút.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 5,
+  "para_end": true,
+  "text": "Đoạn sông này dài chừng bảy cây số, rộng hơn một cây số.",
+  "tts": "Đoạn sông này dài chừng bảy cây số, rộng hơn một cây số.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 6,
+  "para_end": true,
+  "text": "Hai bên bờ là rừng bần, cỏ lác, đủ che giấu cả một đạo quân.",
+  "tts": "Hai bên bờ là rừng bần, cỏ lác, đủ che giấu cả một đạo quân.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Chọn nơi quyết chiến",
+  "para": 7,
+  "para_end": true,
+  "text": "Giữa sông có cù lao Thới Sơn, nơi có thể đặt pháo bắn vào sườn đoàn thuyền địch.",
+  "tts": "Giữa sông có cù lao Thới Sơn, nơi có thể đặt pháo bắn vào sườn đoàn thuyền địch.",
+  "words": 18
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 0,
+  "para_end": true,
+  "text": "Hai đội thủy binh tinh nhuệ ẩn trong hai cửa rạch, Rạch Gầm và Xoài Mút.",
+  "tts": "Hai đội thủy binh tinh nhuệ ẩn trong hai cửa rạch, Rạch Gầm và Xoài Mút.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhiệm vụ của họ là chặn đầu và khóa đuôi đoàn thuyền địch.",
+  "tts": "Nhiệm vụ của họ là chặn đầu và khóa đuôi đoàn thuyền địch.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 2,
+  "para_end": true,
+  "text": "Pháo binh và bộ binh nấp ở hai bên bờ sông và trên cù lao Thới Sơn.",
+  "tts": "Pháo binh và bộ binh nấp ở hai bên bờ sông và trên cù lao Thới Sơn.",
+  "words": 17
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 3,
+  "para_end": true,
+  "text": "Một số thuyền khác giấu trong các nhánh sông, sẵn sàng xông ra đánh vào sườn, cắt đội hình địch làm nhiều khúc.",
+  "tts": "Một số thuyền khác giấu trong các nhánh sông, sẵn sàng xông ra đánh vào sườn, cắt đội hình địch làm nhiều khúc.",
+  "words": 23
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 4,
+  "para_end": true,
+  "text": "Một lực lượng thủy binh vẫn đóng ở Mỹ Tho, vừa để nghi binh, vừa chờ ứng cứu.",
+  "tts": "Một lực lượng thủy binh vẫn đóng ở Mỹ Tho, vừa để nghi binh, vừa chờ ứng cứu.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Tây Sơn có bộ binh, tượng binh, kỵ binh và thủy binh, cùng nhiều đại bác thu được của quân chúa Nguyễn.",
+  "tts": "Quân Tây Sơn có bộ binh, tượng binh, kỵ binh và thủy binh, cùng nhiều đại bác thu được của quân chúa Nguyễn.",
+  "words": 23
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Bày trận",
+  "para": 6,
+  "para_end": true,
+  "text": "Các nhà nghiên cứu gọi đó là kế điệu hổ ly sơn: nhử hổ rời núi, rồi đánh nó nơi đồng bằng.",
+  "tts": "Các nhà nghiên cứu gọi đó là kế điệu hổ ly sơn: nhử hổ rời núi, rồi đánh nó nơi đồng bằng.",
+  "words": 22
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 0,
+  "para_end": true,
+  "text": "Về phía địch, Chiêu Tăng tin rằng Tây Sơn không dám giao chiến.",
+  "tts": "Về phía địch, Chiêu Tăng tin rằng Tây Sơn không dám giao chiến.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông ta định đánh úp, dẫn thuyền theo sông Mỹ Tho, tiến thẳng tới sở chỉ huy của Nguyễn Huệ.",
+  "tts": "Ông ta định đánh úp, dẫn thuyền theo sông Mỹ Tho, tiến thẳng tới sở chỉ huy của Nguyễn Huệ.",
+  "words": 20
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 2,
+  "para_end": true,
+  "text": "Nguyễn Ánh thì dè chừng.",
+  "tts": "Nguyễn Ánh thì dè chừng.",
+  "words": 5
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông sai Mạc Tử Sinh chuẩn bị sẵn thuyền ở Long Hồ, để còn đường chạy nếu chuyện chẳng lành.",
+  "tts": "Ông sai Mạc Tử Sinh chuẩn bị sẵn thuyền ở Long Hồ, để còn đường chạy nếu chuyện chẳng lành.",
+  "words": 20
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 4,
+  "para_end": true,
+  "text": "Cả hai bên đều đã sẵn sàng.",
+  "tts": "Cả hai bên đều đã sẵn sàng.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 5,
+  "para_end": true,
+  "text": "Chỉ còn chờ đoàn thuyền Xiêm rời Trà Tân.",
+  "tts": "Chỉ còn chờ đoàn thuyền Xiêm rời Trà Tân.",
+  "words": 9
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Chiêu Tăng ra quân",
+  "para": 6,
+  "para_end": true,
+  "text": "Ở phần sau, trận đánh nổ ra trên sông Tiền, và số phận của Nguyễn Ánh được định đoạt.",
+  "tts": "Ở phần sau, trận đánh nổ ra trên sông Tiền, và số phận của Nguyễn Ánh được định đoạt.",
+  "words": 19
+ }
+]

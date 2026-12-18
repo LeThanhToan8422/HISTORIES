@@ -1,65 +1,73 @@
-# RẠCH GẦM – XOÀI MÚT 1785: MAI PHỤC TRÊN SÔNG TIỀN
+# RẠCH GẦM – XOÀI MÚT 1785, PHẦN 1: QUÂN XIÊM TRÀN VÀO NAM BỘ
 
 ## PHẦN 1 | Mở đầu
 
-Đầu năm 1785.
+Cuối năm 1784, trên những dòng sông miền Tây Nam Bộ, quân Xiêm đã làm chủ nhiều vùng nước.
 
-Một đoàn thuyền chiến Xiêm đông đảo tiến trên sông Tiền, định đánh chiếm Mỹ Tho.
+Hàng trăm chiến thuyền ngoại quốc tiến sát Mỹ Tho, cửa ngõ của đất Gia Định.
 
-Nhưng chúng không biết, một cái bẫy đã giăng sẵn hai bên bờ sông.
+Họ đến theo lời cầu viện của một người Việt, người đang tìm mọi cách giành lại đất cũ.
 
-Người giăng bẫy là Nguyễn Huệ, tướng của nhà Tây Sơn.
+Còn Tây Sơn thì đang bị dồn vào thế rất khó.
 
-Đây là trận Rạch Gầm, Xoài Mút năm 1785.
+Đây là câu chuyện dẫn đến trận Rạch Gầm, Xoài Mút năm 1785, bắt đầu từ những năm đất Gia Định chìm trong chiến tranh.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Gia Định những năm chiến tranh
 
-Năm 1783, quân Tây Sơn chiếm Gia Định, và Nguyễn Ánh phải chạy trốn.
+Năm 1771, ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ dấy binh ở Tây Sơn.
 
-Ông cầu viện vua Xiêm. Giữa năm 1784, quân Xiêm kéo vào Gia Định, do hai tướng Chiêu Tăng và Chiêu Sương chỉ huy.
+Năm 1777, họ tiêu diệt chính quyền chúa Nguyễn ở phía nam.
 
-Chúng chiếm nhiều vùng phía tây, đóng quân ở Trà Tân, gần Mỹ Tho.
+Cháu của chúa là Nguyễn Ánh, khi ấy mới mười lăm tuổi, trốn thoát được.
 
-Quân Xiêm cướp bóc dân lành, khiến nhiều người dân ngả theo Tây Sơn.
+Từ đó, Nguyễn Ánh nhiều lần chiếm lại Gia Định, rồi lại bị Tây Sơn đánh bật.
 
-Cuối năm 1784, Tây Sơn cử Nguyễn Huệ vào Nam chỉ huy cuộc chống trả.
+Đầu năm 1783, Nguyễn Huệ và Nguyễn Lữ đem quân vào Nam. Quân của Nguyễn Ánh đại bại, và ông phải chạy ra các đảo ngoài khơi.
 
-## PHẦN 3 | Kế hoạch mai phục
+Tướng Châu Văn Tiếp của ông tìm đường sang Xiêm, xin vua Xiêm giúp sức.
 
-Đầu năm 1785, Nguyễn Huệ đến Mỹ Tho. Ông không đánh thẳng vào Trà Tân, mà chọn cách dụ địch vào bẫy.
+Vua Xiêm vốn có tham vọng ở vùng Chân Lạp và Gia Định, nên nhận lời.
 
-Ông cho quân quấy phá nhỏ lẻ, và vờ xin giảng hòa để tướng Xiêm chủ quan.
+Đầu năm 1784, Nguyễn Ánh đến Vọng Các, kinh đô Xiêm, để gặp vua Xiêm.
 
-Rồi ông chọn khúc sông Tiền, từ Rạch Gầm đến Xoài Mút, làm trận địa.
+## PHẦN 3 | Hạm đội Xiêm vào Nam
 
-Thủy binh giấu trong hai con rạch, chờ chặn hai đầu đoàn thuyền địch.
+Ngày 25 tháng 7 năm 1784, theo sử Việt, khoảng ba trăm chiến thuyền Xiêm xuất phát từ Vọng Các.
 
-Pháo binh và bộ binh nấp ở hai bên bờ, và trên cù lao Thới Sơn.
+Hai tướng chỉ huy là Chiêu Tăng và Chiêu Sương.
 
-## PHẦN 4 | Diễn biến trận đánh
+Quân Xiêm đổ bộ lên Rạch Giá, rồi lần lượt chiếm Trà Ôn, Sa Đéc và nhiều nơi khác.
 
-Quân Xiêm rời Trà Tân, kéo thuyền tiến về Mỹ Tho, và lọt vào trận địa.
+Tướng Tây Sơn Trương Văn Đa đem thủy quân từ Gia Định xuống Long Hồ để chặn đường, nhưng chưa thể ngăn được họ.
 
-Lập tức, hai đội thủy binh Tây Sơn từ Rạch Gầm và Xoài Mút xông ra, chặn cả đầu lẫn đuôi đoàn thuyền địch.
+Ngày 30 tháng 11 năm 1784, ở sông Mân Thít, quân Tây Sơn đánh trúng hạm đội Xiêm và quân Nguyễn. Tướng Châu Văn Tiếp tử trận.
 
-Pháo binh và bộ binh hai bờ dồn lửa bắn vào giữa đội hình.
+Nhưng thế trận chung vẫn không đổi.
 
-Đoàn thuyền Xiêm bị chia cắt, không thể tiến, cũng không thể lui.
+Lê Văn Quân thay Châu Văn Tiếp, tiếp tục đánh lũy Ba Lai và Trà Tân.
 
-Gần như toàn bộ chiến thuyền Xiêm bị đánh chìm hoặc phá hủy.
+Liên quân đóng dọc sông Tiền, lấy Trà Tân, gần Mỹ Tho, làm căn cứ lớn.
 
-Chiêu Tăng và Chiêu Sương thoát được, cùng vài nghìn tàn quân, đi bộ qua đất Chân Lạp để về Xiêm.
+Đến cuối năm 1784, Mỹ Tho và Gia Định vẫn trong tay Tây Sơn, nhưng vùng phía tây đã mất.
 
-Còn Nguyễn Ánh bỏ chạy, chỉ còn vài người đi theo.
+## PHẦN 4 | Lòng dân và lời cầu cứu
 
-## PHẦN 5 | Kết quả và dấu ấn
+Quân Xiêm cướp bóc, giết hại dân, rồi chở của cải và phụ nữ về nước.
 
-Cuộc can thiệp của quân Xiêm bị chặn đứng, và phía nam được giữ vững cho Tây Sơn.
+Dân chúng oán giận, và mâu thuẫn giữa quân Xiêm với quân Nguyễn ngày một tăng.
 
-Nguyễn Ánh phải trốn sang Xiêm.
+Theo sử triều Nguyễn, chính Nguyễn Ánh từng tính rút quân, để dân bớt khổ.
 
-Tên tuổi Nguyễn Huệ từ đây vang khắp cả nước.
+Cuối năm 1784, ông còn nhờ giám mục Bá Đa Lộc đưa hoàng tử Cảnh sang Pháp cầu viện.
 
-Bốn năm sau, ông đại phá quân Thanh ở Đống Đa.
+Về phía Tây Sơn, Trương Văn Đa sai người cấp tốc về Quy Nhơn báo tin.
 
-Rạch Gầm, Xoài Mút năm 1785, trận mai phục trên sông Tiền.
+Nguyễn Nhạc giao cho em là Nguyễn Huệ chỉ huy cuộc phản công.
+
+Huệ không thể ở lại phương Nam lâu.
+
+Ở phía bắc, quân chúa Trịnh có thể đánh vào Quy Nhơn bất cứ lúc nào.
+
+Vì thế ông phải tìm một trận quyết định, đánh nhanh và đánh gọn.
+
+Ở phần sau, Nguyễn Huệ đến Mỹ Tho, và bắt đầu giăng cái bẫy trên sông Tiền.

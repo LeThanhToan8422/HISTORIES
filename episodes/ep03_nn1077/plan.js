@@ -1,6 +1,6 @@
-// Scene plan: NHƯ NGUYỆT 1077. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
+// Scene plan ep03_nn1077 (extended). Beat ids absolute; S() converts to segment-relative.
 export const BRAND = {
-  name: 'MỘT PHÚT SỬ VIỆT', epNo: '03', epLabel: 'TRẬN 03', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
+  name: 'MỘT PHÚT SỬ VIỆT', epNo: '03', epLabel: 'TRẬN 03 · PHẦN 1', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
   hosts: { L: { cast: 'lythuongkiet', label: 'LÝ THƯỜNG KIỆT', col: '#f2c14e' }, R: { cast: 'quachquy', label: 'QUÁCH QUỲ · NHÀ TỐNG', col: '#e59a8a' } },
 };
 import { H } from '/studio/engine/war.js';
@@ -13,53 +13,40 @@ function rel(o, from) {
 }
 const S = (from, to, scene, params = {}, o = {}) => ({ from, to, scene, params: rel(params, from), ...o });
 const G_ = H.gold, R_ = '#ff8f86';
-// bản đồ: Ung Châu (Quảng Tây) ở phía bắc, Khâm/Liêm ven biển phía đông bắc, Như Nguyệt trên sông Cầu phía đông bắc Thăng Long
-const POINTS = { UNG: { x: 700, y: 60, t: 'UNG CHÂU' }, KL: { x: 840, y: 250, t: 'KHÂM · LIÊM' }, NN: { x: 430, y: 520, t: 'NHƯ NGUYỆT' } };
-const CAM = { z: [1.04, 1.14], shake: 5, pulse: { every: 0.38, amp: 0.04, from: 0 } };
+const CAM = { z: [1.04, 1.12], shake: 4, pulse: { every: 0.4, amp: 0.035, from: 0 } };
 
 export const PLAN = [
-  // ===== PHẦN 1 · Mở đầu =====
-  S(1, 1, 'date', { date: '1077', kicker: 'ĐẦU NĂM', fleet: 'none' }, { mood: 'plot' }),
-  S(2, 2, 'march', { side: 'h', labels: [{ at: 2, text: 'ĐẠI QUÂN NHÀ TỐNG TIẾN GẦN THĂNG LONG', y: 92, size: 40, max: 28, fill: R_ }] }, { mood: 'doom' }),
-  S(3, 4, 'nnline', { ph: [{ at: 3, v: 0 }], wallAt: 3, labels: [{ at: 3, text: 'BỊ CHẶN LẠI · CHỈ BỞI MỘT DÒNG SÔNG', y: 92, size: 40, max: 28, fill: G_ }, { at: 4, text: 'SÔNG NHƯ NGUYỆT · MỘT ĐOẠN CỦA SÔNG CẦU', y: 92, size: 38, max: 30 }] }, { mood: 'plot' }),
-  S(5, 5, 'hero', { cast: 'lythuongkiet', expr: 'determined', pose: 'hips', name: 'LÝ THƯỜNG KIỆT', nameAt: 5, sub: 'THÁI ÚY NHÀ LÝ · NGƯỜI GIỮ CHIẾN TUYẾN' }, { mood: 'plot' }),
-  S(6, 6, 'poem', { lines: [], labels: [{ at: 6, text: 'MỘT BÀI THƠ KHẲNG ĐỊNH CHỦ QUYỀN NƯỚC NAM', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'plot' }),
-  S(7, 7, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'NHƯ NGUYỆT', year: '1077', sub: 'DÒNG SÔNG CHẶN ĐỨNG QUÂN TỐNG', subAt: 7, ships: false }, { mood: 'plot' }),
-
-  // ===== PHẦN 2 · Bối cảnh =====
-  S(8, 8, 'events', { items: [{ at: 8, year: '1072', text: 'LÝ NHÂN TÔNG LÊN NGÔI KHI MỚI 7 TUỔI', icon: 'crown', max: 20 }, { at: 8, dl: 2.6, year: 'THÁI ÚY', size: 34, text: 'LÝ THƯỜNG KIỆT PHÒ TÁ TRIỀU ĐÌNH', icon: 'sword', col: G_ }] }, { mood: 'plot' }),
-  S(9, 9, 'warmap', { points: POINTS, pins: [{ at: 9, id: 'UNG', col: H.red, pulse: true, label: 'UNG CHÂU', size: 36 }], labels: [{ at: 9, text: 'NHÀ TỐNG CHUẨN BỊ ĐEM QUÂN ĐÁNH ĐẠI VIỆT', y: 940, size: 36, max: 30, fill: R_ }] }, { mood: 'doom' }),
-  S(10, 10, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 10, text: 'TIÊN PHÁT CHẾ NHÂN', size: 60, max: 18 }, { at: 10, dl: 2.2, text: 'ĐÁNH TRƯỚC ĐỂ CHẶN THẾ GIẶC', size: 48, max: 20, fill: G_ }] }, { mood: 'scheme' }),
-  S(11, 13, 'warmap', {
-    points: POINTS,
-    pins: [{ at: 11, id: 'KL', col: H.red, label: 'KHÂM · LIÊM', size: 34 }, { at: 12, id: 'UNG', col: H.red, pulse: true, label: 'UNG CHÂU', size: 34 }],
-    routes: [{ at: 11, dl: 0.4, a: 'VK', b: 'KL', col: H.red, bend: 0.2, w: 14, dur: 2.0 }, { at: 12, dl: 0.2, a: 'LS', b: 'UNG', col: H.red, bend: -0.2, w: 14, dur: 1.8 }],
-    labels: [{ at: 11, text: 'CUỐI 1075 · HẠ CHÂU KHÂM VÀ CHÂU LIÊM', y: 940, size: 36, max: 30, fill: G_ }, { at: 12, text: 'VÂY HÃM THÀNH UNG CHÂU · HƠN 40 NGÀY', y: 940, size: 36, max: 30, fill: G_ }, { at: 13, text: 'KẾ HOẠCH XÂM LƯỢC CỦA TỐNG BỊ ĐẢO LỘN', y: 940, size: 36, max: 30, fill: G_ }],
-  }, { mood: 'scheme' }),
-  S(14, 14, 'hero', { cast: 'quachquy', expr: 'smug', pose: 'hips', name: 'QUÁCH QUỲ', nameAt: 14, sub: 'CHỦ SOÁI NHÀ TỐNG · PHÓ TƯỚNG TRIỆU TIẾT' }, { mood: 'doom' }),
-  S(15, 15, 'warmap', { points: POINTS, pins: [{ at: 15, id: 'NN', col: H.red, pulse: true, label: 'NHƯ NGUYỆT', size: 36 }], routes: [{ at: 15, a: 'UNG', b: 'LS', col: '#e07a5a', bend: -0.2, w: 14, dur: 1.2 }, { at: 15, dl: 1.0, a: 'LS', b: 'NN', col: '#e07a5a', bend: 0.2, w: 14, dur: 1.6 }], labels: [{ at: 15, text: 'ĐẦU 1077 · QUÂN TỐNG TIẾN VÀO ĐẠI VIỆT', y: 940, size: 36, max: 30, fill: R_ }] }, { mood: 'doom' }),
-
-  // ===== PHẦN 3 · Kế hoạch của Lý Thường Kiệt =====
-  S(16, 16, 'triple', { rows: [{ at: 16, a: { icon: 'flag', text: 'ĐẠI QUÂN TỐNG' }, b: { icon: 'cross', text: 'KHÔNG ĐỐI ĐẦU TRỰC DIỆN' } }, { at: 16, dl: 2.2, a: { icon: 'wave', text: 'CHỌN MỘT DÒNG SÔNG' }, b: { icon: 'target', text: 'LẬP TRẬN ĐỊA PHÒNG THỦ' } }] }, { mood: 'scheme' }),
-  S(17, 17, 'warmap', { points: POINTS, pins: [{ at: 17, id: 'NN', col: H.red, pulse: true, label: 'NHƯ NGUYỆT', size: 40 }], zoom: { at: 17, to: 'NN', k: 1.8 }, labels: [{ at: 17, text: 'CON ĐƯỜNG TẤT YẾU TIẾN VỀ THĂNG LONG', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'scheme' }),
-  S(18, 19, 'nnline', { ph: [{ at: 18, v: 0 }], wallAt: 18, spikesAt: 19, labels: [{ at: 18, text: 'BỜ NAM · LŨY ĐẤT · CỌC TRE DÀY NHIỀU TẦNG', y: 92, size: 36, max: 32, fill: G_ }, { at: 19, text: 'DƯỚI LÒNG SÔNG · CHÔNG NGẦM CHÔN SẴN', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'scheme' }),
-  S(20, 20, 'warmap', { points: { ...POINTS, BD: { x: 790, y: 565, t: 'BẠCH ĐẰNG' } }, pins: [{ at: 20, id: 'BD', col: H.red, pulse: true, label: 'CỬA SÔNG BẠCH ĐẰNG', size: 32 }], routes: [{ at: 20, a: 'KL', b: 'BD', col: '#e07a5a', bend: -0.25, w: 14, dur: 2.0, label: 'THỦY BINH TỐNG', lx: 40, ly: -10 }], labels: [{ at: 20, text: 'THỦY QUÂN TA CHẶN ĐÁNH THỦY BINH TỐNG', y: 940, size: 36, max: 30, fill: G_ }] }, { mood: 'plot' }),
-  S(21, 21, 'banner', { icon: 'hourglass', glow: H.gold, lines: [{ at: 21, text: 'GIỮ VỮNG PHÒNG TUYẾN', size: 58, max: 18 }, { at: 21, dl: 2.2, text: 'ĐỂ GIẶC TỰ KIỆT SỨC', size: 52, max: 18, fill: G_ }] }, { mood: 'scheme' }),
-
-  // ===== PHẦN 4 · Diễn biến =====
-  S(22, 22, 'date', { date: '1.1077', kicker: 'GIỮA THÁNG MỘT', fleet: 'none' }, { mood: 'plot' }),
-  S(23, 23, 'nnline', { ph: [{ at: 23, v: 0, to: 0.8 }], spikes: true, labels: [{ at: 23, text: 'QUÂN TỐNG DỪNG LẠI TRƯỚC DÒNG SÔNG', y: 92, size: 40, max: 28, fill: R_ }] }, { mood: 'worried', cam: { z: [1, 1.05] } }),
-  S(24, 25, 'nnline', { ph: [{ at: 24, v: 1, to: 2 }, { at: 25, v: 2, to: 3.7 }], spikes: true, labels: [{ at: 24, text: 'CẦU PHAO · BÈ LỚN · VƯỢT SÔNG', y: 92, size: 42, max: 28, fill: R_ }, { at: 25, text: 'LẦN NÀO CŨNG BỊ ĐÁNH BẬT', y: 92, size: 46, max: 24, fill: G_ }] }, { mood: 'crash', cam: { z: [1.02, 1.1], shake: 3 } }),
-  S(26, 27, 'nnline', { ph: [{ at: 26, v: 3.9, to: 4.7 }, { at: 27, v: 4.7, to: 5.9 }], spikes: true, labels: [{ at: 26, text: 'TIẾP TẾ QUÁ DÀI · KHÍ HẬU NÓNG ẨM · BỆNH TẬT', y: 92, size: 34, max: 34, fill: R_ }, { at: 27, text: 'GIẰNG CO KÉO DÀI NHIỀU TUẦN', y: 92, size: 44, max: 26 }] }, { mood: 'worried' }),
-  S(28, 32, 'poem', { lines: [{ at: 29, text: 'Nam quốc sơn hà Nam đế cư,' }, { at: 30, text: 'Tiệt nhiên định phận tại thiên thư.' }, { at: 31, text: 'Như hà nghịch lỗ lai xâm phạm,' }, { at: 32, text: 'Nhữ đẳng hành khan thủ bại hư.' }], labels: [{ at: 28, text: 'TƯƠNG TRUYỀN · LÝ THƯỜNG KIỆT NGÂM THƠ GIỮA ĐÊM', y: 92, size: 34, max: 34, fill: G_ }] }, { mood: 'plot', cam: { z: [1, 1.06] } }),
-  S(33, 33, 'nnline', { ph: [{ at: 33, v: 6, to: 6 }], night: [{ at: 33, v: 1 }], spikes: true, labels: [{ at: 33, text: 'QUÂN TA PHẤN CHẤN · QUÂN TỐNG HOANG MANG', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'crash', cam: { z: [1.02, 1.08] } }),
-  S(34, 35, 'nnline', { ph: [{ at: 34, v: 6, to: 7.4 }, { at: 35, v: 7.4, to: 8.6 }], night: [{ at: 34, v: 1 }], spikes: true, labels: [{ at: 34, text: 'LÝ THƯỜNG KIỆT TUNG QUÂN VƯỢT SÔNG PHẢN CÔNG!', y: 92, size: 38, max: 30, fill: G_ }, { at: 35, text: 'QUÂN TỐNG THIỆT HẠI NẶNG · CHUYỂN SANG PHÒNG THỦ', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'crash', cam: CAM }),
-
-  // ===== PHẦN 5 · Kết quả và dấu ấn =====
-  S(36, 36, 'hero', { cast: 'lythuongkiet', expr: 'determined', pose: 'hips', bg: 'smoke', name: 'KHÔNG TRUY KÍCH', nameAt: 36, sub: 'LÝ THƯỜNG KIỆT · DỪNG ĐÚNG LÚC' }, { mood: 'lose' }),
-  S(37, 37, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 37, text: 'CHỦ ĐỘNG GIẢNG HÒA', size: 58, max: 18 }, { at: 37, dl: 2.2, text: 'CHẤM DỨT CHIẾN TRANH · BẢO TOÀN LỰC LƯỢNG', size: 40, max: 24, fill: G_ }] }, { mood: 'lose' }),
-  S(38, 39, 'events', { items: [{ at: 38, year: '1077', text: 'QUÁCH QUỲ ĐỒNG Ý RÚT QUÂN VỀ NƯỚC', icon: 'flag', col: G_ }, { at: 39, year: 'THẤT BẠI', size: 34, text: 'CUỘC XÂM LƯỢC CỦA NHÀ TỐNG', icon: 'cross', col: H.red }] }, { mood: 'lose' }),
-  S(40, 40, 'poem', { lines: [{ at: 40, text: 'Nam quốc sơn hà Nam đế cư,' }, { at: 40, dl: 0.6, text: 'Tiệt nhiên định phận tại thiên thư.' }, { at: 40, dl: 1.2, text: 'Như hà nghịch lỗ lai xâm phạm,' }, { at: 40, dl: 1.8, text: 'Nhữ đẳng hành khan thủ bại hư.' }], labels: [{ at: 40, text: 'BẢN TUYÊN NGÔN ĐỘC LẬP ĐẦU TIÊN CỦA DÂN TỘC', y: 92, size: 34, max: 34, fill: G_ }] }, { mood: 'lose' }),
-  S(41, 41, 'lessons', { items: [{ at: 41, dl: 0.4, icon: 'sword', text: 'ĐÁNH', edge: H.red }, { at: 41, dl: 1.8, icon: 'scroll', text: 'ĐÀM' }, { at: 41, dl: 3.2, icon: 'brain', text: 'BIẾT TIẾN · BIẾT DỪNG', size: 46 }] }, { mood: 'lose' }),
-  S(42, 42, 'endcard2', { l1: 'NHƯ NGUYỆT 1077', l2: 'NƯỚC NAM ĐƯỢC KHẲNG ĐỊNH' }, { mood: 'lose', hosts: false }),
+  S(1, 1, 'date', { date: '1075', kicker: 'CUỐI NĂM', fleet: 'none' }, { mood: 'plot' }),
+  S(2, 2, 'banner', { icon: 'ship', glow: H.red, edge: H.red, lines: [{ at: 2, text: 'NHÀ TỐNG ĐÓNG THUYỀN', size: 48, max: 20, fill: R_ }, { at: 2, dl: 1.8, text: 'LUYỆN THỦY QUÂN', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(3, 3, 'hero', { cast: 'lythuongkiet', expr: 'determined', pose: 'hips', name: 'LÝ THƯỜNG KIỆT', nameAt: 3, sub: 'THÁI ÚY NHÀ LÝ · KHÔNG NGỒI CHỜ' }, { mood: 'plot' }),
+  S(4, 4, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'NHƯ NGUYỆT', bigSize: 116, stakes: false, year: '1077', sub: 'PHẦN 1 · ĐÁNH TRƯỚC', subAt: 4, ships: false }, { mood: 'plot' }),
+  S(5, 5, 'events', { items: [{ at: 5, year: '1072', text: 'LÝ NHÂN TÔNG LÊN NGÔI KHI CÒN NHỎ', icon: 'crown', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(6, 6, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 6, text: 'LÝ THƯỜNG KIỆT', size: 48, max: 20 }, { at: 6, dl: 1.8, text: 'PHÒ TÁ VIỆC NƯỚC VIỆC BINH', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(7, 7, 'banner', { icon: 'map', glow: H.gold, lines: [{ at: 7, text: 'VÙNG NÚI BIÊN GIỚI', size: 48, max: 20 }, { at: 7, dl: 1.8, text: 'TÙ TRƯỞNG THEO LÝ · THEO TỐNG', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(8, 8, 'banner', { icon: 'target', glow: H.red, edge: H.red, lines: [{ at: 8, text: 'BIÊN GIỚI', size: 48, max: 20, fill: R_ }, { at: 8, dl: 1.8, text: 'ĐẦY TRANH CHẤP', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(9, 9, 'banner', { icon: 'scroll', glow: H.red, edge: H.red, lines: [{ at: 9, text: 'VƯƠNG AN THẠCH', size: 48, max: 20, fill: R_ }, { at: 9, dl: 1.8, text: 'CẢI CÁCH · MẠNH TAY PHƯƠNG NAM', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(10, 10, 'banner', { icon: 'ship', glow: H.red, edge: H.red, lines: [{ at: 10, text: 'QUẾ CHÂU · QUẢNG TÂY', size: 48, max: 20, fill: R_ }, { at: 10, dl: 1.8, text: 'HUẤN LUYỆN THỦY CHIẾN', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(11, 11, 'banner', { icon: 'brain', glow: H.gold, lines: [{ at: 11, text: 'CHUẨN BỊ ĐÁNH', size: 48, max: 20 }, { at: 11, dl: 1.8, text: 'VÀO THĂNG LONG', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(12, 12, 'banner', { icon: 'dagger', glow: H.gold, lines: [{ at: 12, text: 'TIÊN PHÁT CHẾ NHÂN', size: 48, max: 20 }, { at: 12, dl: 1.8, text: 'RA TAY TRƯỚC CHẶN THẾ GIẶC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(13, 13, 'events', { items: [{ at: 13, year: 'CUỐI THÁNG 10.1075', text: 'HAI ĐẠO QUÂN TIẾN VÀO ĐẤT TỐNG', icon: 'flag', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(14, 14, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 14, text: 'TÔNG ĐẢN', size: 48, max: 20 }, { at: 14, dl: 1.8, text: 'QUÂN BỘ TỪ BIÊN GIỚI', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(15, 15, 'banner', { icon: 'ship', glow: H.gold, lines: [{ at: 15, text: 'LÝ THƯỜNG KIỆT', size: 48, max: 20 }, { at: 15, dl: 1.8, text: 'QUÂN THỦY ĐI ĐƯỜNG BIỂN', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(16, 16, 'events', { items: [{ at: 16, year: 'CUỐI 1075', text: 'QUÂN TA HẠ CHÂU KHÂM', icon: 'flag', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(17, 17, 'events', { items: [{ at: 17, year: 'ĐẦU 1076', text: 'QUÂN TA HẠ CHÂU LIÊM', icon: 'flag', col: G_, max: 24 }] }, { mood: 'plot' }),
+  S(18, 18, 'banner', { icon: 'target', glow: H.gold, lines: [{ at: 18, text: 'HỘI QUÂN VÂY', size: 48, max: 20 }, { at: 18, dl: 1.8, text: 'UNG CHÂU', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(19, 19, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 19, text: 'ẢI CÔN LÔN', size: 48, max: 20 }, { at: 19, dl: 1.8, text: 'VIỆN BINH TRƯƠNG THỦ TIẾT BỊ ĐÁNH TAN', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(20, 20, 'banner', { icon: 'hourglass', glow: H.gold, lines: [{ at: 20, text: 'UNG CHÂU CỐ THỦ', size: 48, max: 20 }, { at: 20, dl: 1.8, text: 'HƠN BỐN MƯƠI NGÀY', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(21, 21, 'events', { items: [{ at: 21, year: 'ĐẦU THÁNG 3.1076', text: 'THÀNH BỊ HẠ · TÔ GIÁM TỰ THIÊU', icon: 'cross', col: R_, max: 24 }] }, { mood: 'doom' }),
+  S(22, 22, 'banner', { icon: 'cross', glow: H.red, edge: H.red, lines: [{ at: 22, text: 'NHIỀU MẤT MÁT', size: 48, max: 20, fill: R_ }, { at: 22, dl: 1.8, text: 'CẢ VỚI DÂN THƯỜNG', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(23, 23, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 23, text: 'PHÁ KHO TÀNG', size: 48, max: 20 }, { at: 23, dl: 1.8, text: 'CHỦ ĐỘNG RÚT VỀ NƯỚC', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(24, 24, 'banner', { icon: 'hourglass', glow: H.red, edge: H.red, lines: [{ at: 24, text: 'KẾ HOẠCH TỐNG ĐẢO LỘN', size: 48, max: 20, fill: R_ }, { at: 24, dl: 1.8, text: 'NHƯNG KHÔNG BỎ Ý ĐỊNH', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(25, 25, 'hero', { cast: 'quachquy', expr: 'determined', pose: 'hips', name: 'QUÁCH QUỲ', nameAt: 25, sub: 'CHIÊU THẢO SỨ · PHÓ TƯỚNG TRIỆU TIẾT' }, { mood: 'plot' }),
+  S(26, 26, 'banner', { icon: 'scroll', glow: H.red, edge: H.red, lines: [{ at: 26, text: 'CHÍN TƯỚNG', size: 48, max: 20, fill: R_ }, { at: 26, dl: 1.8, text: 'HÀNG CHỤC VẠN DÂN PHU', size: 38, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(27, 27, 'banner', { icon: 'brain', glow: H.gold, lines: [{ at: 27, text: 'KHÔNG ĐỐI ĐẦU', size: 48, max: 20 }, { at: 27, dl: 1.8, text: 'Ở BIÊN GIỚI', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(28, 28, 'nnline', { ph: [{ at: 28, v: 0, to: 0.2 }], labels: [{ at: 28, text: 'CHẶN GIẶC · CAO BẰNG · BẮC KẠN · LẠNG SƠN', y: 92, size: 36, max: 32, fill: G_ }] }, { mood: 'plot' }),
+  S(29, 29, 'banner', { icon: 'dagger', glow: H.gold, lines: [{ at: 29, text: 'ĐÁNH QUẤY RỐI', size: 48, max: 20 }, { at: 29, dl: 1.8, text: 'TIÊU HAO QUÂN TỐNG', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(30, 30, 'nnline', { ph: [{ at: 30, v: 0, to: 0.4 }], labels: [{ at: 30, text: 'LUI VỀ NAM SÔNG CẦU · CỬA NGÕ THĂNG LONG', y: 92, size: 36, max: 32, fill: G_ }] }, { mood: 'plot' }),
+  S(31, 31, 'nnline', { ph: [{ at: 31, v: 0, to: 0.8 }], labels: [{ at: 31, text: 'DỰNG PHÒNG TUYẾN CHẶN ĐƯỜNG VỀ KINH THÀNH', y: 92, size: 36, max: 32, fill: G_ }] }, { mood: 'plot' }),
+  S(32, 32, 'banner', { icon: 'wave', glow: H.gold, lines: [{ at: 32, text: 'PHẦN SAU', size: 48, max: 20 }, { at: 32, dl: 1.8, text: 'TRẬN SÔNG NHƯ NGUYỆT', size: 38, max: 28, fill: G_ }] }, { mood: 'plot' }),
+  S(33, 33, 'endcard2', { l1: 'NHƯ NGUYỆT 1077', l2: 'PHẦN 1 · ĐÁNH TRƯỚC' }, { mood: 'lose', hosts: false }),
 ];

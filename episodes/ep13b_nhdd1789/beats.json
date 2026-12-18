@@ -1,0 +1,412 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Quang Trung hội quân ở Tam Điệp và chia quân thành 5 đạo, hẹn ăn Tết thật ở Thăng Long.",
+  "tts": "Ở phần trước, Quang Trung hội quân ở Tam Điệp và chia quân thành năm đạo, hẹn ăn Tết thật ở Thăng Long.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ là đêm Giao thừa Tết Kỷ Dậu, khoảng ngày 25 tháng 1 năm 1789.",
+  "tts": "Giờ là đêm Giao thừa Tết Kỷ Dậu, khoảng ngày hai mươi lăm tháng một năm một nghìn bảy trăm tám mươi chín.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Thanh đang ăn Tết.",
+  "tts": "Quân Thanh đang ăn Tết.",
+  "words": 5
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Còn quân Tây Sơn thì lặng lẽ lên đường.",
+  "tts": "Còn quân Tây Sơn thì lặng lẽ lên đường.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Từ Tam Điệp ra bắc",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm ấy, đại quân rời Tam Điệp, đi về phía Thăng Long.",
+  "tts": "Đêm ấy, đại quân rời Tam Điệp, đi về phía Thăng Long.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Từ Tam Điệp ra bắc",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ vượt sông, đánh chiếm đồn Gián Khẩu, nơi quân của vua Lê Chiêu Thống đang trấn giữ.",
+  "tts": "Họ vượt sông, đánh chiếm đồn Gián Khẩu, nơi quân của vua Lê Chiêu Thống đang trấn giữ.",
+  "words": 18
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Từ Tam Điệp ra bắc",
+  "para": 2,
+  "para_end": true,
+  "text": "Những ngày đầu năm, các tiền đồn Nguyệt Quyết và Nhật Tảo cũng lần lượt bị quét sạch.",
+  "tts": "Những ngày đầu năm, các tiền đồn Nguyệt Quyết và Nhật Tảo cũng lần lượt bị quét sạch.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Từ Tam Điệp ra bắc",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Thanh vẫn chưa hay biết gì.",
+  "tts": "Quân Thanh vẫn chưa hay biết gì.",
+  "words": 7
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Từ Tam Điệp ra bắc",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo sử cũ, nhiều tướng Thanh còn đang yến tiệc.",
+  "tts": "Theo sử cũ, nhiều tướng Thanh còn đang yến tiệc.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm mồng 3 Tết, tức ngày 28 tháng 1, quân Tây Sơn tới đồn Hà Hồi, cách Thăng Long khoảng 20 cây số.",
+  "tts": "Đêm mồng ba Tết, tức ngày hai mươi tám tháng một, quân Tây Sơn tới đồn Hà Hồi, cách Thăng Long khoảng hai mươi cây số.",
+  "words": 23
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ vây chặt đồn, rồi hô gọi quân Thanh ra hàng.",
+  "tts": "Họ vây chặt đồn, rồi hô gọi quân Thanh ra hàng.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân giữ đồn không kịp trở tay, và đầu hàng gần như không đánh.",
+  "tts": "Quân giữ đồn không kịp trở tay, và đầu hàng gần như không đánh.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhiều khí giới và lương thực rơi vào tay Tây Sơn.",
+  "tts": "Nhiều khí giới và lương thực rơi vào tay Tây Sơn.",
+  "words": 11
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 4,
+  "para_end": true,
+  "text": "Sáng mồng 4, Tôn Sĩ Nghị nghe tin Hà Hồi thất thủ.",
+  "tts": "Sáng mồng bốn, Tôn Sĩ Nghị nghe tin Hà Hồi thất thủ.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông ta vội cho quân ra tiếp viện đồn Ngọc Hồi.",
+  "tts": "Ông ta vội cho quân ra tiếp viện đồn Ngọc Hồi.",
+  "words": 11
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng quân chủ lực của Quang Trung đã đến sát nơi này.",
+  "tts": "Nhưng quân chủ lực của Quang Trung đã đến sát nơi này.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Hà Hồi",
+  "para": 7,
+  "para_end": true,
+  "text": "Đạo của đô đốc Bảo cũng tới Đại Áng, ở phía tây nam Ngọc Hồi.",
+  "tts": "Đạo của đô đốc Bảo cũng tới Đại Áng, ở phía tây nam Ngọc Hồi.",
+  "words": 15
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngọc Hồi là đồn kiên cố nhất của quân Thanh.",
+  "tts": "Ngọc Hồi là đồn kiên cố nhất của quân Thanh.",
+  "words": 10
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 1,
+  "para_end": true,
+  "text": "Quanh đồn có hào sâu, chông tre, hố bẫy và mìn.",
+  "tts": "Quanh đồn có hào sâu, chông tre, hố bẫy và mìn.",
+  "words": 11
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 2,
+  "para_end": true,
+  "text": "Đêm mồng 4, đạo của đô đốc Long đánh vào Khương Thượng, tức vùng Đống Đa.",
+  "tts": "Đêm mồng bốn, đạo của đô đốc Long đánh vào Khương Thượng, tức vùng Đống Đa.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, voi chiến kéo đại bác tiến sát đồn, nã thẳng vào trong.",
+  "tts": "Theo sử cũ, voi chiến kéo đại bác tiến sát đồn, nã thẳng vào trong.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Thanh bị đánh bất ngờ và tan vỡ.",
+  "tts": "Quân Thanh bị đánh bất ngờ và tan vỡ.",
+  "words": 9
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 5,
+  "para_end": true,
+  "text": "Chủ tướng giữ đồn là Sầm Nghi Đống đã chết ở đây.",
+  "tts": "Chủ tướng giữ đồn là Sầm Nghi Đống đã chết ở đây.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 6,
+  "para_end": true,
+  "text": "Sử sách chép ông tự vẫn, có nguồn lại chép ông tử trận.",
+  "tts": "Sử sách chép ông tự vẫn, có nguồn lại chép ông tử trận.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Ngọc Hồi và Khương Thượng",
+  "para": 7,
+  "para_end": true,
+  "text": "Tương truyền, xác quân Thanh được chôn thành những gò lớn, về sau gọi là gò Đống Đa.",
+  "tts": "Tương truyền, xác quân Thanh được chôn thành những gò lớn, về sau gọi là gò Đống Đa.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 0,
+  "para_end": true,
+  "text": "Rạng sáng mồng 5 Tết, tức ngày 30 tháng 1 năm 1789, Quang Trung tấn công Ngọc Hồi.",
+  "tts": "Rạng sáng mồng năm Tết, tức ngày ba mươi tháng một năm một nghìn bảy trăm tám mươi chín, Quang Trung tấn công Ngọc Hồi.",
+  "words": 18
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Thanh bắn dữ dội từ trong đồn.",
+  "tts": "Quân Thanh bắn dữ dội từ trong đồn.",
+  "words": 8
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Tây Sơn tiến lên sau những tấm mộc ghép bằng ván, theo sử cũ có phủ rơm ướt.",
+  "tts": "Quân Tây Sơn tiến lên sau những tấm mộc ghép bằng ván, theo sử cũ có phủ rơm ướt.",
+  "words": 19
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 3,
+  "para_end": true,
+  "text": "Voi chiến xông lên phía trước.",
+  "tts": "Voi chiến xông lên phía trước.",
+  "words": 6
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngựa của quân Thanh sợ hãi, quay đầu chạy lùi.",
+  "tts": "Ngựa của quân Thanh sợ hãi, quay đầu chạy lùi.",
+  "words": 10
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 5,
+  "para_end": true,
+  "text": "Quang Trung cưỡi voi, đích thân đốc chiến.",
+  "tts": "Quang Trung cưỡi voi, đích thân đốc chiến.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Tây Sơn ập vào chân lũy, rồi giáp lá cà với quân giữ đồn.",
+  "tts": "Quân Tây Sơn ập vào chân lũy, rồi giáp lá cà với quân giữ đồn.",
+  "words": 15
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhiều quân Thanh chạy trốn, giẫm phải chính mìn của mình đặt.",
+  "tts": "Nhiều quân Thanh chạy trốn, giẫm phải chính mìn của mình đặt.",
+  "words": 12
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo Đại Nam liệt truyện, các tướng Hứa Thế Hanh, Trương Triều Long và Thượng Duy Thăng đều bị giết.",
+  "tts": "Theo Đại Nam liệt truyện, các tướng Hứa Thế Hanh, Trương Triều Long và Thượng Duy Thăng đều bị giết.",
+  "words": 20
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Sáng mồng 5 ở Ngọc Hồi",
+  "para": 9,
+  "para_end": true,
+  "text": "Đồn Ngọc Hồi bị phá.",
+  "tts": "Đồn Ngọc Hồi bị phá.",
+  "words": 5
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Thanh bỏ chạy, và các đồn khác lần lượt vỡ.",
+  "tts": "Quân Thanh bỏ chạy, và các đồn khác lần lượt vỡ.",
+  "words": 11
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 1,
+  "para_end": true,
+  "text": "Văn Điển và Yên Quyết thất thủ.",
+  "tts": "Văn Điển và Yên Quyết thất thủ.",
+  "words": 7
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 2,
+  "para_end": true,
+  "text": "Có toán quân chạy đến Quỳnh Đô, rơi vào đầm Mực, nơi đô đốc Bảo đã mai phục.",
+  "tts": "Có toán quân chạy đến Quỳnh Đô, rơi vào đầm Mực, nơi đô đốc Bảo đã mai phục.",
+  "words": 18
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, voi chiến giẫm nát nhiều người ở đó.",
+  "tts": "Theo sử cũ, voi chiến giẫm nát nhiều người ở đó.",
+  "words": 11
+ },
+ {
+  "id": 40,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 4,
+  "para_end": true,
+  "text": "Đạo của đô đốc Long cũng đánh tới sát bản doanh của Tôn Sĩ Nghị ở Thăng Long.",
+  "tts": "Đạo của đô đốc Long cũng đánh tới sát bản doanh của Tôn Sĩ Nghị ở Thăng Long.",
+  "words": 18
+ },
+ {
+  "id": 41,
+  "part": 6,
+  "part_title": "Các đồn quanh Thăng Long",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở phần sau, Tôn Sĩ Nghị bỏ chạy, Quang Trung vào Thăng Long, và số phận của nhà Lê sẽ ngã ngũ.",
+  "tts": "Ở phần sau, Tôn Sĩ Nghị bỏ chạy, Quang Trung vào Thăng Long, và số phận của nhà Lê sẽ ngã ngũ.",
+  "words": 22
+ }
+]

@@ -1,65 +1,78 @@
-# ĐÔNG BỘ ĐẦU 1258: LUI ĐỂ GIỮ SỨC, ĐÁNH ĐỂ GIÀNH LẠI KINH THÀNH
+# ĐÔNG BỘ ĐẦU 1258: LỜI ĐÒI MƯỢN ĐƯỜNG
 
 ## PHẦN 1 | Mở đầu
 
-Năm 1258.
+Mùa thu năm 1257.
 
-Quân Mông Cổ từ phương bắc tràn vào Đại Việt, và tiến vào kinh thành Thăng Long.
+Trong ngục ở Thăng Long, có những sứ giả Mông Cổ đang bị giam.
 
-Nhưng vua tôi nhà Trần không chịu khuất phục.
+Họ đến để đòi nhà Trần cho quân Mông Cổ mượn đường.
 
-Người cầm quân là vua Trần Thái Tông.
+Nhà Trần từ chối, và đó là khởi đầu của một cuộc chiến.
 
-Đây là cuộc kháng chiến đầu tiên của nhà Trần trước quân Mông Cổ. Và đây là trận Đông Bộ Đầu năm 1258, trận phản công khép lại cuộc kháng chiến đầu tiên chống quân Mông Cổ.
+Vì sao một lời đòi mượn đường lại kéo theo cả một đạo quân tiến vào Đại Việt?
 
-## PHẦN 2 | Bối cảnh
+Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, năm 1258, phần đầu tiên.
 
-Mùa thu năm 1257, tướng Mông Cổ Ngột Lương Hợp Thai cho sứ sang đòi mượn đường để đánh nhà Tống.
+## PHẦN 2 | Đế quốc từ thảo nguyên
 
-Vua Trần Thái Tông không đồng ý, và cho giam các sứ giả.
+Từ đầu thế kỷ 13, đế quốc Mông Cổ lớn mạnh, từ thảo nguyên vươn ra khắp châu Á.
 
-Sau đó, quân Mông Cổ vượt biên giới, tiến vào nước ta.
+Năm 1253, quân Mông Cổ chiếm vương quốc Đại Lý, ở vùng Vân Nam.
 
-Giữa tháng một năm 1258, quân Trần chặn giặc ở Bình Lệ Nguyên, do chính nhà vua chỉ huy.
+Tham gia chiến dịch ấy có Hốt Tất Liệt, và tướng Ngột Lương Hợp Thai, con trai danh tướng Tốc Bất Đài.
 
-Nhưng quân giặc mạnh, quân Trần không giữ được tuyến phòng thủ.
+Vào những năm 1250, Đại hãn Mông Kha quyết định tiến đánh nước Tống, theo kế hoạch đánh từ nhiều hướng cùng lúc.
 
-Triều đình rút khỏi Thăng Long để bảo toàn lực lượng.
+Ngột Lương Hợp Thai, từ Vân Nam, sẽ là mũi kiếm đâm vào sườn phía nam của quân Tống.
 
-Theo sử cũ, trong lúc nguy nan ấy, Thái sư Trần Thủ Độ tâu với vua rằng, đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.
+Mà con đường từ Vân Nam xuống phía nam Trung Hoa lại đi qua đất Đại Việt.
 
-## PHẦN 3 | Kế hoạch phản công
+## PHẦN 3 | Nhà Trần và lời đòi mượn đường
 
-Quân Mông Cổ vào Thăng Long, chỉ thấy một kinh thành vắng người, không có lương thực.
+Lúc ấy, Đại Việt do vua Trần Thái Tông cai trị, nhà Trần lập ngôi mới hơn ba mươi năm.
 
-Trong ngục, chúng gặp lại các sứ giả của mình, và một người trong số đó đã chết.
+Thái sư Trần Thủ Độ nắm việc quân dân trong triều.
 
-Đó là kế vườn không nhà trống của nhà Trần.
+Mùa thu năm 1257, Ngột Lương Hợp Thai cử sứ sang Thăng Long.
 
-Giặc ở đất lạ, thiếu lương thực, ngày một mệt mỏi.
+Theo sử Việt, sứ giả đòi mượn đường để đánh vào các châu Ung và Quế của nhà Tống.
 
-Vua tôi nhà Trần kiên nhẫn chờ đúng thời cơ để phản công.
+Một số nghiên cứu hiện đại cho biết, ông ta gửi tới ba bức thư, và ba đoàn sứ lần lượt bị giam.
 
-## PHẦN 4 | Diễn biến trận đánh
+Vua Trần không đồng ý cho một đạo quân ngoại bang đi qua đất nước mình.
 
-Quân Mông Cổ chỉ giữ được Thăng Long khoảng chín ngày.
+Ông cho giam sứ giả, không cho về.
 
-Cuối tháng một năm 1258, trong đêm, quân Trần đánh vào nơi giặc đóng quân ở bến Đông Bộ Đầu, bên sông Hồng.
+Cũng theo các nghiên cứu ấy, nhà Trần còn chuẩn bị tượng binh, những đàn voi chiến.
 
-Cuộc tập kích bất ngờ, đánh thẳng vào đại bản doanh của giặc, khi chúng còn đang thiếu ăn và mệt mỏi.
 
-Quân Mông Cổ thua trận, phải mở đường máu để rút chạy khỏi Thăng Long.
+## PHẦN 4 | Mông Cổ tập kết, nhà Trần chuẩn bị
 
-Quân Trần tiến vào kinh thành, giành lại Thăng Long.
+Tháng 12 năm 1257, Ngột Lương Hợp Thai cho quân tập trung sát biên giới.
 
-Giặc tháo chạy về phía bắc, qua vùng Bạch Hạc.
+Đạo quân gồm kỵ binh Mông Cổ, và kỵ binh Lô Lô, người dân tộc ở Vân Nam.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Sử Việt chép là khoảng ba vạn quân.
 
-Thăng Long được giải phóng, cuộc kháng chiến chống Mông Cổ lần thứ nhất kết thúc.
+Các nhà nghiên cứu hiện đại thì cho rằng số quân Mông Cổ ít hơn nhiều.
 
-Nhà Trần thắng nhờ biết lui đúng lúc để giữ lực lượng, rồi phản công khi giặc đã suy yếu.
+Quân giặc vượt biên giới, theo hai đường bộ, dọc hai bờ sông Thao.
 
-Gần ba mươi năm sau, quân Nguyên Mông còn trở lại hai lần nữa, và nhà Trần lại dùng đúng cách ấy.
+Theo sử Việt, tướng Triệt Triệt Đô chỉ huy đội tiên phong.
 
-Đông Bộ Đầu năm 1258, lui để giữ sức, đánh để giành lại kinh thành.
+A Truật, con trai Ngột Lương Hợp Thai, đi sau để tiếp ứng và dò xét thế phòng thủ của ta.
+
+Phía nhà Trần, theo sử Việt, kế hoạch là không đón đánh quyết liệt ở biên giới.
+
+Họ để giặc tiến vào sâu, kéo dài đường tiếp tế, đánh tiêu hao dọc đường.
+
+Dân được sơ tán, lương thực không để lọt vào tay giặc.
+
+Đó là cách mà người Việt gọi là vườn không nhà trống.
+
+Nhưng trước khi lui, nhà Trần vẫn phải chặn giặc một trận, để biết sức giặc đến đâu.
+
+Nơi ấy là Bình Lệ Nguyên, bên sông Cà Lồ, nay thuộc Vĩnh Phúc.
+
+Ở phần sau, quân Mông Cổ tiến đến Bình Lệ Nguyên, nơi vua Trần đích thân cầm quân, và Thăng Long sẽ phải đối diện với thử thách đầu tiên.

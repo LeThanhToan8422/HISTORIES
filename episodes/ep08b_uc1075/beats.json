@@ -1,0 +1,332 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Lý Thường Kiệt quyết định ra tay trước, chia quân làm hai đạo, một đạo bộ binh biên giới và một đạo đi biển.",
+  "tts": "Ở phần trước, Lý Thường Kiệt quyết định ra tay trước, chia quân làm hai đạo, một đạo bộ binh biên giới và một đạo đi biển.",
+  "words": 27
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối năm 1075, kế hoạch ấy bắt đầu chạy.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, kế hoạch ấy bắt đầu chạy.",
+  "words": 9
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Điều gì xảy ra khi quân Đại Việt vượt qua biên giới?",
+  "tts": "Điều gì xảy ra khi quân Đại Việt vượt qua biên giới?",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Đại Việt hạ trại Cổ Vạn, một đồn biên giới của nhà Tống, ngay cửa ngõ Ung Châu.",
+  "tts": "Quân Đại Việt hạ trại Cổ Vạn, một đồn biên giới của nhà Tống, ngay cửa ngõ Ung Châu.",
+  "words": 19
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau đó là hàng loạt trại khác: Vĩnh Bình, Thái Bình, Hoành Sơn.",
+  "tts": "Sau đó là hàng loạt trại khác: Vĩnh Bình, Thái Bình, Hoành Sơn.",
+  "words": 13
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 2,
+  "para_end": true,
+  "text": "Mỗi trại bị đánh là một tiếng chuông báo động ở Ung Châu.",
+  "tts": "Mỗi trại bị đánh là một tiếng chuông báo động ở Ung Châu.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Tống phải điều binh từ trong thành xuống các trại, lực lượng bị kéo về phía tây.",
+  "tts": "Quân Tống phải điều binh từ trong thành xuống các trại, lực lượng bị kéo về phía tây.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó chính là điều Lý Thường Kiệt mong muốn.",
+  "tts": "Đó chính là điều Lý Thường Kiệt mong muốn.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đạo quân biên giới",
+  "para": 5,
+  "para_end": true,
+  "text": "Tông Đản và các thủ lĩnh biên giới cứ thế gây sức ép, giữ chân đối phương ở nơi xa biển.",
+  "tts": "Tông Đản và các thủ lĩnh biên giới cứ thế gây sức ép, giữ chân đối phương ở nơi xa biển.",
+  "words": 21
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong khi đó, đạo chính xuất phát từ Vĩnh An bằng đường biển.",
+  "tts": "Trong khi đó, đạo chính xuất phát từ Vĩnh An bằng đường biển.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử sách, đoàn quân có kèm theo voi chiến.",
+  "tts": "Theo sử sách, đoàn quân có kèm theo voi chiến.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 2,
+  "para_end": true,
+  "text": "Mục tiêu đầu tiên là châu Khâm, một châu ven biển của nhà Tống.",
+  "tts": "Mục tiêu đầu tiên là châu Khâm, một châu ven biển của nhà Tống.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là hướng mà nhà Tống bỏ ngỏ, vì lực lượng của họ đã bị kéo về phía tây.",
+  "tts": "Đây là hướng mà nhà Tống bỏ ngỏ, vì lực lượng của họ đã bị kéo về phía tây.",
+  "words": 19
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuối tháng 12 năm 1075, quân Đại Việt chiếm thành Khâm Châu và bắt tướng giữ thành là Trần Vĩnh Thái.",
+  "tts": "Cuối tháng mười hai năm một nghìn không trăm bảy mươi lăm, quân Đại Việt chiếm thành Khâm Châu và bắt tướng giữ thành là Trần Vĩnh Thái.",
+  "words": 21
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngày 2 tháng 1 năm 1076, Liêm Châu cũng thất thủ.",
+  "tts": "Ngày hai tháng một năm một nghìn không trăm bảy mươi sáu, Liêm Châu cũng thất thủ.",
+  "words": 11
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 6,
+  "para_end": true,
+  "text": "Hai châu ven biển ấy nằm trên con đường biển nối với Đại Việt.",
+  "tts": "Hai châu ven biển ấy nằm trên con đường biển nối với Đại Việt.",
+  "words": 14
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 7,
+  "para_end": true,
+  "text": "Mất cả hai, nhà Tống mất luôn bàn đạp để đưa quân xuống phía Nam bằng đường biển.",
+  "tts": "Mất cả hai, nhà Tống mất luôn bàn đạp để đưa quân xuống phía Nam bằng đường biển.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Từ Vĩnh An vượt biển",
+  "para": 8,
+  "para_end": true,
+  "text": "Số người chết và số tù binh trong hai trận này, các nguồn ghi lệch nhau, nên chưa thể nói chắc.",
+  "tts": "Số người chết và số tù binh trong hai trận này, các nguồn ghi lệch nhau, nên chưa thể nói chắc.",
+  "words": 21
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 0,
+  "para_end": false,
+  "text": "Theo một số sử liệu, dân Tống ở nhiều nơi đã đón quân Đại Việt,",
+  "tts": "Theo một số sử liệu, dân Tống ở nhiều nơi đã đón quân Đại Việt,",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 0,
+  "para_end": true,
+  "text": "vì lời tuyên cáo kể rõ cuộc đánh này nhắm vào triều đình nhà Tống, không nhắm vào dân.",
+  "tts": "vì lời tuyên cáo kể rõ cuộc đánh này nhắm vào triều đình nhà Tống, không nhắm vào dân.",
+  "words": 19
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 1,
+  "para_end": true,
+  "text": "Chi tiết ấy chủ yếu đến từ văn bia, nên cần đọc thận trọng.",
+  "tts": "Chi tiết ấy chủ yếu đến từ văn bia, nên cần đọc thận trọng.",
+  "words": 14
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 2,
+  "para_end": true,
+  "text": "Giữa tháng 1 năm 1076, đạo bộ binh của Tông Đản và đạo chính của Lý Thường Kiệt gặp nhau trước Ung Châu.",
+  "tts": "Giữa tháng một năm một nghìn không trăm bảy mươi sáu, đạo bộ binh của Tông Đản và đạo chính của Lý Thường Kiệt gặp nhau trước Ung Châu.",
+  "words": 23
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 3,
+  "para_end": true,
+  "text": "Hai cánh quân khép lại, vây thành nhiều vòng.",
+  "tts": "Hai cánh quân khép lại, vây thành nhiều vòng.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Hai đạo gặp nhau",
+  "para": 4,
+  "para_end": true,
+  "text": "Mục tiêu cuối cùng của cả chiến dịch đã hiện ra: Ung Châu, kho lương và binh khí của nhà Tống ở Quảng Tây.",
+  "tts": "Mục tiêu cuối cùng của cả chiến dịch đã hiện ra: Ung Châu, kho lương và binh khí của nhà Tống ở Quảng Tây.",
+  "words": 24
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong thành, tri châu Tô Giám có khoảng 2.800 quân.",
+  "tts": "Trong thành, tri châu Tô Giám có khoảng hai.tám trăm quân.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông phát lương thưởng cho binh lính và quyết giữ thành.",
+  "tts": "Ông phát lương thưởng cho binh lính và quyết giữ thành.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong lúc thành bị vây, nhà Tống cử Trương Thủ Tiết đem viện binh tới cứu.",
+  "tts": "Trong lúc thành bị vây, nhà Tống cử Trương Thủ Tiết đem viện binh tới cứu.",
+  "words": 16
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 3,
+  "para_end": true,
+  "text": "Lý Thường Kiệt theo nguyên tắc: vây thành thì phải diệt viện binh.",
+  "tts": "Lý Thường Kiệt theo nguyên tắc: vây thành thì phải diệt viện binh.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Đại Việt đón đánh ở ải Côn Lôn.",
+  "tts": "Quân Đại Việt đón đánh ở ải Côn Lôn.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 5,
+  "para_end": true,
+  "text": "Viện binh tan vỡ, Trương Thủ Tiết bị chém tại trận.",
+  "tts": "Viện binh tan vỡ, Trương Thủ Tiết bị chém tại trận.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 6,
+  "para_end": true,
+  "text": "Ung Châu bị cô lập.",
+  "tts": "Ung Châu bị cô lập.",
+  "words": 5
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 7,
+  "para_end": true,
+  "text": "Còn Tô Giám thì sao?",
+  "tts": "Còn Tô Giám thì sao?",
+  "words": 5
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Cố thủ và cứu viện",
+  "para": 8,
+  "para_end": true,
+  "text": "Ở phần sau, cuộc vây hãm hơn bốn mươi ngày, kế đắp đất bằng bao, ngày thành vỡ và cuộc rút quân.",
+  "tts": "Ở phần sau, cuộc vây hãm hơn bốn mươi ngày, kế đắp đất bằng bao, ngày thành vỡ và cuộc rút quân.",
+  "words": 22
+ }
+]

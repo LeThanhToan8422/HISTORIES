@@ -1,18 +1,21 @@
-# Nguồn đã kiểm — Bô Cô 1408
-Đã đọc: vi.wikipedia "Trận Bô Cô", "Giản Định Đế", "Đặng Tất" (dẫn Toàn thư, Cương mục); baonghean.vn "Hai vị tướng người Nghệ trong sử sách Trung Hoa" (10345178); nguoikesu.com "Đặng Tất"; tìm kiếm tổng hợp (en-wiki Later Trần dynasty, tranchieulai.vn chỉ thấy tiêu đề).
-## Chọn người dẫn (đã kiểm)
-- Người chỉ huy tại Bô Cô: **Giản Định Đế (Trần Ngỗi) đích thân đánh trống, Đặng Tất chỉ huy quân** (vi-wiki Bô Cô + Đặng Tất, nguoikesu, baonghean). Trần Quý Khoáng (Trùng Quang Đế) chỉ được lập SAU khi Đặng Tất bị giết (1409) → KHÔNG phải người dẫn trận này.
-- Phe Minh tại Bô Cô: **Mộc Thạnh** (Kiềm quốc công, từ Vân Nam) hợp Lữ Nghị; **Trương Phụ KHÔNG có mặt** (vi-wiki chỉ nhắc ông ở Diễn Châu xuân 1408 rồi về Đông Quan; en-wiki: 23/2/1409 Minh đổi Mộc Thạnh bằng Trương Phụ — đơn nguồn). → Người dẫn: `giandinh` · `mocthanh`. Trương Phụ chỉ có thể nhắc sau (bắt Đặng Dung, Cảnh Dị 1413 — baonghean) nhưng không dùng.
-- Khác Đông Bộ Đầu (1258, nhà Trần chống Mông Cổ): Bô Cô là cuối 1408, nhà Hậu Trần chống nhà Minh.
-## Dùng (≥2 nguồn khớp)
-- Nhà Hồ sụp đổ, quân Minh chiếm nước ta; Giản Định Đế (Trần Ngỗi) dựng cờ khôi phục nhà Trần ở vùng Ninh Bình (Mô Độ/Trường Yên) — không nêu năm.
-- Cuối 1408 quân Hậu Trần tiến ra đánh Đông Đô; Mộc Thạnh đem quân Minh từ Vân Nam sang tiếp viện, hợp Lữ Nghị ở bến Bô Cô (Nam Định).
-- Hai bên chia thủy quân, bộ quân; Giản Định Đế đích thân thúc trống; giao chiến từ sáng đến chiều; quân Minh thua, nhiều tướng bị giết (vi-wiki: Lữ Nghị, Lưu Tuấn; nguoikesu: cùng hai tên đó), Mộc Thạnh chạy vào thành Cổ Lộng, viện binh đón về Đông Quan.
-- Sau trận: vua muốn đánh thẳng Đông Quan, Đặng Tất muốn diệt hết tàn quân trước; không quyết kịp, cơ hội mất.
-- Đầu 1409 (tháng 2 âm lịch) vua nghe gièm giết Đặng Tất và Nguyễn Cảnh Chân (vi-wiki, nguoikesu, baonghean); con hai ông (Đặng Dung, Nguyễn Cảnh Dị) bỏ đi, lập Trần Quý Khoáng (Trùng Quang Đế) (vi-wiki, baonghean).
-## BỎ (bất đồng/đơn nguồn)
-- Ngày chính xác (30/12/1408 = 14/12 âm; vi-wiki ghi cả 14/12 và 30/12; nguồn khác nói "cuối năm") → chỉ nói "cuối năm 1408". Tháng giết Đặng Tất (2 âm hay tháng 3 dương) → "đầu năm 1409".
-- Quân số (Minh 40.000 / ≥100.000; Hậu Trần 50–60 nghìn), số thương vong 10 vạn (Toàn thư, bị coi là phóng đại), Lưu Tuấn chết thế nào (sử Việt: bị chém; sử Trung Quốc: tự thắt cổ) → không nêu số, không nêu ai giết ai.
-- Cọc sông, gió và thủy triều (chỉ vi-wiki Bô Cô; vi-wiki Đặng Tất không có) → bỏ.
-- Năm lên ngôi Giản Định Đế (1407 vs 1408 tùy nguồn) → bỏ.
-- Trương Phụ thay Mộc Thạnh (đơn nguồn en-wiki) → bỏ.
+# Nguồn đã kiểm: Bô Cô 1408, Phần 1 (ngọn cờ Hậu Trần, 1406 - giữa 1408)
+## Làm lại 12/2026 (viết lại từ đầu, kiểm chứng lại)
+ĐÃ ĐỌC: vi.wikipedia "Hậu Trần", "Giản Định Đế", "Đặng Tất", "Trận Bô Cô" (dẫn Toàn thư, Cương mục, Trần Trọng Kim); en.wikipedia "Ming conquest of Đại Ngu" (Chan 2008, Tsai 2011, Taylor 2013), "Mu Sheng"; nguoikesu.com "Nhà Hậu Trần"; baonghean.vn "Hai vị tướng người Nghệ trong sử sách Trung Hoa" (10345178); Ming Shilu (epress.nus.edu.sg/msl, Vĩnh Lạc 6/12/2, 6/12/24, 6/9/8).
+CHƯA ĐỌC (nguyên văn): Toàn thư, Cương mục (chỉ qua trích dẫn trên wiki/báo).
+## Dùng (>=2 nguồn)
+- Minh xâm lược 1406, kết thúc 1407; Hồ Quý Ly và Hồ Hán Thương bị bắt giữa 1407 ở Hà Tĩnh (en-wiki: 16/6/1407; vi-wiki Hậu Trần: cửa biển Kỳ La), bị giải sang Trung Quốc.
+- Nhà Minh đặt Giao Chỉ (7/1407), Thăng Long thành Đông Quan (en-wiki), Lữ Nghị đứng đầu quân sự, Hoàng Phúc (en-wiki + vi-wiki Hậu Trần; Minh thực lục xác nhận Lữ Nghị chỉ huy quân sự Giao Chỉ). Minh lùng bắt con cháu họ Trần (vi-wiki Bô Cô; baonghean: chiếu 1407 tìm người tài).
+- Mộc Thạnh cùng Trương Phụ đánh nhà Hồ, được phong Kiềm quốc công (en-wiki Mu Sheng; vi-wiki Bô Cô).
+- Trần Ngỗi, con Trần Nghệ Tông, lên ngôi mồng 2/10 âm 1407 ở Mô Độ (Trường Yên, Ninh Bình), niên hiệu Hưng Khánh, nhờ Trần Triệu Cơ (vi-wiki Giản Định Đế dẫn Toàn thư; nguoikesu: tháng 10 âm 1407; baonghean/vi-wiki Bô Cô: tháng 11 dương 1407).
+- Bị Trương Phụ đánh tan, rút vào Nghệ An (vi-wiki Giản Định, Đặng Tất, Bô Cô; nguoikesu).
+- Đặng Tất (Thái học sinh thời Trần, đại tri châu Hóa Châu) giết quan Minh, đem quân theo vua, phong Quốc công; Nguyễn Cảnh Chân (Thái học sinh 1384, mưu lược, Đồng tri khu mật viện sự); Tất cầm quân, Chân bày mưu (vi-wiki, nguoikesu, baonghean).
+- Giữa 1408 làm chủ Nghệ An - Thuận Hóa (vi-wiki Giản Định, Đặng Tất, Bô Cô; nguoikesu "đến Thăng Hoa").
+## BỎ / hedge
+- Ngày bắt họ Hồ chỉ nói "giữa năm" (nguồn ghi ngày khác nhau). Không nêu 15 phủ 41 châu 210 huyện (đơn nguồn Tsai).
+- Mô Độ tan vỡ tháng 4/1408, Đặng Tất dâng con gái, đánh Trần Thúc Dao/Trần Nhật Chiêu, lấy lại Nghệ An tháng 5/1408, Nhật Lệ 7/1408 (chỉ vi-wiki Đặng Tất).
+- Trương Phụ được triệu về vì Bắc Nguyên (đơn nguồn). en-wiki "Ngỗi nổi dậy 9/1408, bị bắt 12/1408" mâu thuẫn với Toàn thư/Cương mục và Minh thực lục: bỏ.
+- Năm sinh Đặng Tất/Cảnh Chân, quê quán: bỏ (tranh cãi).
+
+
+## Rà soát 12/2026 (đợt 2)
+- Chức Nguyễn Cảnh Chân rút gọn 'Đồng tri khu mật'.

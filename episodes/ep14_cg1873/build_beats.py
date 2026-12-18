@@ -52,7 +52,7 @@ def tok(m):
         a, b = s.split(','); return num(int(a)) + ' phẩy ' + ' '.join(D[int(c)] for c in b)
     if len(s) > 1 and s[0] == '0': return ' '.join(D[int(c)] for c in s)
     return num(int(s))
-PRON = [("Balny d'Avricourt", 'Ban-ni Đa-vơ-ri-cua'), ('Francis Garnier', 'Phờ-răng-xít Gác-ni-ê'), ('Garnier', 'Gác-ni-ê')]
+PRON = [("Balny d'Avricourt", 'Ban-ni Đa-vơ-ri-cua'), ('Francis Garnier', 'Phờ-răng-xít Gác-ni-ê'), ('Garnier', 'Gác-ni-ê'), ('Jean Dupuis', 'Giăng Đuy-pui'), ('Dupuis', 'Đuy-pui'), ('Dupré', 'Đuy-pê-rê'), ('Philastre', 'Phi-lát-trơ'), ('Jules Ferry', 'Giuyn Phê-ri'), ('Henri Rivière', 'Ăng-ri Ri-vi-e'), ('Rivière', 'Ri-vi-e')]
 def tts_text(s):
     for a, b in PRON: s = s.replace(a, b)
     s = s.replace('"', '').replace('…', '.').replace('...', '.').replace(' – ', ', ').replace('–', ',')

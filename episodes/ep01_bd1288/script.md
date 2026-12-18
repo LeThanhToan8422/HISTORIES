@@ -1,77 +1,97 @@
-# BẠCH ĐẰNG 1288 – CÁI BẪY NHẤN CHÌM HẠM ĐỘI NGUYÊN MÔNG!
+# BẠCH ĐẰNG 1288: THÀNH TRỐNG VÀ CÁI BẪY TRÊN SÔNG
 
 ## PHẦN 1 | Mở đầu
 
-Nếu bạn là một vị tướng, phải đối đầu với đội quân từng chinh phục gần như cả thế giới, bạn sẽ chiến đấu như thế nào?
+Đầu năm 1288, quân Nguyên tiến vào Thăng Long.
 
-Trần Hưng Đạo đã có câu trả lời.
+Họ gặp một kinh thành bỏ trống.
 
-Ông không chọn đối đầu trực diện.
+Vị tướng giữ trọng trách chống giặc, Quốc công Tiết chế Trần Hưng Đạo, đang chờ họ ở một nơi khác.
 
-Ông biến cả một dòng sông thành chiến trường, biến thủy triều thành vũ khí, và biến sự tự tin của kẻ thù thành con đường dẫn đến diệt vong!
+Đó là một con sông.
 
-Đó chính là trận Bạch Đằng năm 1288!
+Đây là trận Bạch Đằng năm 1288, phần đầu tiên.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Kinh thành bỏ trống
 
-Cuối năm 1287, quân Nguyên Mông một lần nữa tràn vào Đại Việt với tham vọng khuất phục nhà Trần.
+Đây là lần thứ ba nhà Nguyên đưa quân sang đánh Đại Việt.
 
-Chúng chiếm được kinh thành Thăng Long, nhưng quân đội nhà Trần vẫn chưa bị tiêu diệt.
+Họ chiếm được Thăng Long, nhưng quân đội nhà Trần vẫn còn nguyên.
 
-Quân dân Đại Việt chủ động rút lui, thực hiện kế sách vườn không nhà trống, khiến quân Nguyên dần rơi vào cảnh thiếu lương thực và kiệt quệ.
+Triều đình rút lui, thực hiện kế sách vườn không nhà trống.
 
-Đặc biệt, đầu năm 1288, tại Vân Đồn, tướng Trần Khánh Dư đã đánh tan đoàn thuyền lương của Trương Văn Hổ.
+Quân Nguyên đóng giữa một vùng đất thiếu người, thiếu kho lương.
 
-Không còn nguồn tiếp tế quan trọng, quân Nguyên buộc phải rút khỏi Đại Việt: bộ binh của Thoát Hoan rút theo đường bộ, còn thủy quân của Ô Mã Nhi rút theo đường sông.
+Trần Hưng Đạo từng chỉ huy quân dân nhà Trần đánh thắng cuộc xâm lược năm 1285.
 
-Và đó cũng chính là lúc một cái bẫy khổng lồ đang chờ đợi họ!
+Ông biết một đạo quân lớn ở xa nhà cần nhất là lương thực.
 
-## PHẦN 3 | Chuẩn bị trận địa
+Cắt nguồn tiếp tế, sớm muộn đạo quân ấy sẽ phải rút.
 
-Đoán trước đường rút lui của thủy quân Nguyên do Ô Mã Nhi chỉ huy, Trần Hưng Đạo lựa chọn sông Bạch Đằng làm nơi quyết chiến.
+## PHẦN 3 | Đoàn thuyền lương bị chặn
 
-Ông tiếp nối kế đóng cọc của Ngô Quyền năm 938.
+Cùng thời gian ấy, quân Nguyên cho một đoàn thuyền chở lương đi tiếp tế cho đạo quân ở Đại Việt.
 
-Tại đây, quân dân nhà Trần bí mật đóng những bãi cọc gỗ vót nhọn, bịt sắt dưới lòng sông, kết hợp với thủy binh và bộ binh mai phục dọc hai bên bờ.
+Chỉ huy đoàn thuyền ấy là Trương Văn Hổ.
 
-Nhưng điều đáng sợ nhất không chỉ nằm ở những chiếc cọc.
+Ở vùng biển Vân Đồn, họ bị thủy quân nhà Trần do Trần Khánh Dư chỉ huy đánh tan.
 
-Mà chính là thủy triều!
+Ở Thăng Long, quân Nguyên chờ lương mà không thấy lương đến.
 
-Khi nước dâng, những chiếc cọc gần như biến mất dưới mặt nước. Nhưng khi nước rút, chúng sẽ trở thành chướng ngại chết người đối với những chiến thuyền lớn.
+Thoát Hoan, chủ soái đạo quân, phải lui về căn cứ Vạn Kiếp, rồi tính chuyện rút về nước.
 
-## PHẦN 4 | Cao trào
+Quân Nguyên rút theo hai đường.
 
-Sáng sớm ngày 9 tháng 4 năm 1288.
+Bộ binh đi đường bộ về phía Lạng Sơn.
 
-Đoàn chiến thuyền của Ô Mã Nhi tiến vào sông Bạch Đằng.
+Thủy quân của Ô Mã Nhi đi theo đường sông.
 
-Quân Đại Việt cho thuyền nhẹ ra khiêu chiến, rồi giả vờ thua chạy, nhử đối phương tiến sâu vào khu vực đã bố trí trận địa.
+Đường sông thì sao?
 
-Và khi thủy triều bắt đầu rút...
+## PHẦN 4 | Vì sao là Bạch Đằng
 
-Cái bẫy chính thức khép lại!
+Sông Bạch Đằng chảy ra biển ở vùng ngày nay thuộc Quảng Ninh và Hải Phòng.
 
-Những bãi cọc ngầm dần lộ ra. Nhiều chiến thuyền quân Nguyên mắc cạn, va vào cọc, đội hình trở nên hỗn loạn.
+Từ cửa sông ấy, thuyền có thể đi ngược vào nội địa.
 
-Đúng thời khắc ấy, quân thủy và quân bộ Đại Việt từ nhiều hướng đồng loạt đổ ra tiến công!
+Theo sử cũ, đường biển đã bị thủy quân nhà Trần phong tỏa.
 
-Tiếng trống trận vang dậy. Lửa cháy trên sông. Những chiến thuyền khổng lồ bị dồn vào thế không thể xoay xở.
+Vậy nên Ô Mã Nhi chọn đi đường sông.
 
-Đạo thủy quân xâm lược nhanh chóng tan vỡ!
+Năm 938, Ngô Quyền đã đánh thắng quân Nam Hán ngay trên dòng sông này.
 
-## PHẦN 5 | Kết thúc
+Ông dùng cọc gỗ cắm dưới lòng sông, chờ nước triều lên rồi rút.
 
-Ô Mã Nhi cùng nhiều tướng giặc bị bắt sống. Hạm đội Nguyên Mông mất hơn bốn trăm chiến thuyền.
+Hơn ba trăm năm sau, Trần Hưng Đạo dùng lại chính kế ấy.
 
-Cuộc xâm lược Đại Việt lần thứ ba của quân Nguyên Mông chính thức thất bại.
+Gỗ lim được chặt ở rừng, vót nhọn đầu, rồi cắm xuống lòng sông.
 
-Một lần nữa, dòng sông Bạch Đằng trở thành nơi ghi dấu chiến công hiển hách của dân tộc Việt Nam.
+Theo một số tài liệu, đầu cọc còn được bịt sắt.
 
-Và chiến thắng ấy đã chứng minh một điều:
+## PHẦN 5 | Trận địa
 
-Sức mạnh không chỉ nằm ở quân số hay vũ khí.
+Cọc chỉ là một nửa của cái bẫy.
 
-Đôi khi, trí tuệ, sự kiên nhẫn và khả năng nắm bắt thời cơ mới là vũ khí quyết định vận mệnh của cả một cuộc chiến!
+Nửa còn lại là con người.
 
-Bạch Đằng năm 1288 – Hào khí ngàn năm không tắt!
+Theo một công trình nghiên cứu gần đây, quân nhà Trần chia làm ba cánh.
+
+Cánh thứ nhất, do chính Trần Hưng Đạo chỉ huy, dồn thuyền giặc vào bãi cọc khi nước rút.
+
+Cánh thứ hai, do Nguyễn Khoái chỉ huy, nhử địch vào bãi cọc rồi chặn đường lui ra biển.
+
+Cánh thứ ba gồm thuyền của hai vua, Thượng hoàng và vua Trần Nhân Tông, đánh vào phía sau đội hình địch.
+
+Trên bờ, bộ binh mai phục sẵn.
+
+Giặc mà bỏ thuyền lên bờ sẽ gặp quân phục kích.
+
+Tất cả đều chờ một thứ.
+
+Nước triều.
+
+Khi nước lớn, bãi cọc chìm dưới mặt sông, thuyền giặc có thể đi qua.
+
+Khi nước rút, cọc nhô lên, chiến thuyền lớn nặng nề sẽ mắc kẹt.
+
+Ở phần sau, Ô Mã Nhi dẫn đoàn thuyền vào sông Bạch Đằng, và cái bẫy khép lại.

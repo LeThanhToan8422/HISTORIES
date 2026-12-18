@@ -1,69 +1,83 @@
-# LÊ HOÀN 981: ĐẠI PHÁ QUÂN TỐNG
+# LÊ HOÀN 981: ĐẠI PHÁ QUÂN TỐNG · PHẦN 1
 
 ## PHẦN 1 | Mở đầu
 
-Năm 981.
+Cuối năm 979, nước Đại Cồ Việt mất cả vua lẫn con trưởng của vua gần như cùng một lúc.
 
-Nhà Tống đem quân sang đánh nước ta, và bị đại bại.
+Chưa đầy một năm sau, quân nhà Tống đã sẵn sàng vượt biên giới.
 
-Người chống giặc là Lê Hoàn, vị vua vừa lên ngôi.
+Họ tin rằng một nước vừa mất vua sẽ tự rối loạn, không cần đánh cũng đổ.
 
-Đây không phải Bạch Đằng năm 938 của Ngô Quyền, cũng không phải Bạch Đằng năm 1288 của Trần Hưng Đạo.
+Người phải gánh lấy việc nặng ấy là Lê Hoàn.
 
-Đây là trận Lê Hoàn đại phá quân Tống năm 981.
+Đây là phần một của trận Lê Hoàn đại phá quân Tống năm 981.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Đất nước còn non trẻ
 
-Năm 968, Đinh Bộ Lĩnh thống nhất đất nước, lập nên nước Đại Cồ Việt.
+Năm 968, Đinh Bộ Lĩnh dẹp loạn mười hai sứ quân, thống nhất đất nước.
 
-Năm 979, vua Đinh Tiên Hoàng bị ám hại.
+Ông đóng đô ở Hoa Lư, đặt quốc hiệu là Đại Cồ Việt.
 
-Người con nối ngôi còn nhỏ, triều đình rối ren.
+Triều đình phương Bắc cũng đã có những lần phong tước cho cha con nhà Đinh.
 
-Nhà Tống thấy vậy liền tính chuyện đem quân sang.
+Nhưng nền thống nhất ấy còn rất mới, chưa kịp bền chặt.
 
-Năm 980, Thập đạo tướng quân Lê Hoàn được suy tôn lên ngôi, để lo việc chống giặc.
+Cuối năm 979, vua Đinh Tiên Hoàng và con trưởng là Đinh Liễn bị ám sát.
 
-Phía Tống, sử cũ chép tướng Hầu Nhân Bảo giữ chức chỉ huy cuộc tiến quân.
+Người nối ngôi là Đinh Toàn, còn nhỏ tuổi.
+
+Lê Hoàn, giữ chức Thập đạo tướng quân, nắm binh quyền và đứng ra nhiếp chính.
+
+Trong triều bất ổn, nhiều nơi nổi lên chống đối.
+
+## PHẦN 3 | Nhà Tống sang đánh
+
+Tin ấy nhanh chóng đến tai triều đình nhà Tống.
+
+Có quan nhà Tống tâu rằng Đại Cồ Việt đang rối ren.
+
+Vua Tống Thái Tông thấy đây là dịp tốt để đưa quân xuống phía nam.
+
+Họ viện cớ Lê Hoàn chuyên quyền, lấn át ông vua còn nhỏ tuổi.
+
+Năm 980, Tống Thái Tông giao cho Hầu Nhân Bảo giữ chức vụ cao nhất của cuộc tiến quân.
+
+Cùng đi có các tướng Tôn Toàn Hưng, Lưu Trừng, Trần Khâm Tộ và Giả Thực.
+
+Đến mùa đông năm 980, nhà vua hạ chiếu chinh phạt.
+
+Theo sử cũ, vua Tống còn gửi thư với giọng ngạo mạn, đe dọa kẻ nào cưỡng lại sẽ bị trị tội.
 
 Quân Tống chia làm hai đạo, một đạo thủy, một đạo bộ.
 
-## PHẦN 3 | Kế hoạch
+Các sách chép rằng họ tiến theo nhiều hướng, từ Lạng Sơn cho đến cửa sông Bạch Đằng.
 
-Lê Hoàn đích thân cầm quân.
+Số quân được các nhà nghiên cứu ước tính khoảng ba đến bốn vạn người.
 
-Ông dựa vào chỗ hiểm của sông núi, chặn giặc cả trên sông lẫn trên bộ.
+## PHẦN 4 | Áo long cổn ở Hoa Lư
 
-Hai đạo quân Tống ở xa nhau, khó phối hợp, lại bị cầm chân và hao mòn dần.
+Tại Hoa Lư, triều đình bàn việc chống giặc.
 
-Còn quân ta chọn chỗ hiểm, dụ địch vào trận địa đã chuẩn bị sẵn.
+Đại tướng Phạm Cự Lạng cùng các tướng lĩnh đều thấy cần một người đủ uy tín cầm quân.
 
-## PHẦN 4 | Diễn biến trận đánh
+Theo sử cũ, Thái hậu Dương Vân Nga sai lấy áo long cổn khoác lên người Lê Hoàn.
 
-Đầu năm 981, thủy quân Tống tiến vào cửa sông Bạch Đằng.
+Bà trao ngôi vua cho ông, để việc chống giặc có người đứng đầu.
 
-Quân ta chặn đánh, giữ chân đạo thủy quân trên sông.
+Cũng trong năm 980, giữa lúc giặc đang tới, Lê Hoàn lên ngôi, đặt niên hiệu Thiên Phúc.
 
-Trên bộ, theo sử cũ, quân Tống tiến lên Lạng Sơn, vào vùng Chi Lăng.
+Về sau, sử gọi ông là Lê Đại Hành.
 
-Lê Hoàn cho quân dụ địch vào chỗ hiểm, rồi phục binh đổ ra đánh.
+Từ một vị tướng nhiếp chính, ông trở thành vua và trở thành tổng chỉ huy.
 
-Hầu Nhân Bảo bị giết, còn nơi ông ngã xuống, các sách chép không giống nhau.
+Ông quyết định đích thân cầm quân.
 
-Quân Tống mất chủ tướng, tan vỡ.
+Ông cho dựng thành Bình Lỗ làm một trận địa quan trọng.
 
-Hai tướng Quách Quân Biện và Triệu Phụng Huân bị bắt sống.
+Ông cho cắm cọc trên sông Bạch Đằng, như Ngô Quyền từng làm năm 938.
 
-Thủy quân Tống cũng phải tháo chạy ra biển.
+Mục tiêu là chặn đạo thủy trên sông và cầm chân đạo bộ trên đường tiến.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Còn phía bắc, quân Tống đã sẵn sàng tiến xuống.
 
-Mùa xuân năm 981, cuộc xâm lược của nhà Tống thất bại hoàn toàn.
-
-Về sau, Lê Hoàn cho trả hai tướng bị bắt, và hai nước lại giao hảo.
-
-Nhờ trận thắng này, nền độc lập mà nhà Đinh vừa dựng nên được giữ vững.
-
-Cùng một dòng Bạch Đằng, ba thời, ba người chống giặc: 938, 981, 1288.
-
-Lê Hoàn năm 981, trận đại phá quân Tống, giữ vững nền độc lập.
+Ở phần sau, hai đạo quân Tống tiến vào đất ta, và trận đầu tiên nổ ra trên sông Bạch Đằng.

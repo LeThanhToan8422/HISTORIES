@@ -1,27 +1,37 @@
-# Nguồn đã kiểm — Khởi nghĩa Hai Bà Trưng 40–43
-Đã đọc (WebFetch): en.wikipedia "Trưng sisters' rebellion"; vi.wikipedia "Khởi nghĩa Hai Bà Trưng", "Mã Viện"; lsvn.vn (Luật Việt thời Hai Bà Trưng, bài tóm tắt diễn biến); baotanglichsu.vn (Bảo tàng Lịch sử Quốc gia, "Cuộc khởi nghĩa Hai Bà Trưng (40-43)", dẫn Minh Hà 1962, Đào Duy Anh 1957, UBKHXH 1971); WebSearch kết quả Báo Nhân Dân / QĐND / vietnamtourism (chỉ đối chiếu, không đọc nguyên trang).
-## Dùng (>=2 nguồn khớp)
-- Khởi nghĩa năm 40 (mùa xuân, Canh Tý) do Trưng Trắc và em Trưng Nhị, chống Đông Hán ở Giao Chỉ (en-wiki, vi-wiki, lsvn, BTLS). Chỉ nói "mùa xuân năm 40".
-- Tô Định (thái thú) tham tàn; bỏ chạy khi khởi nghĩa nổ ra (vi-wiki, lsvn, BTLS, en-wiki).
-- 65 thành: chỉ nói "theo sử cũ" (Toàn thư, Cương mục, lsvn, BTLS, en-wiki "about sixty-five"; vi-wiki ghi Ngô Thì Sĩ kê 56 thành -> phải kèm "theo sử cũ").
-- Trưng Trắc lên làm vua, đóng đô Mê Linh (lsvn, BTLS; vi-wiki chỉ nói lên ngôi, không nêu nơi đóng đô).
-- Lan sang Cửu Chân, Nhật Nam (vi-wiki, lsvn).
-- Hán Quang Vũ sai Phục Ba tướng quân Mã Viện đem quân thủy bộ sang (vi-wiki Mã Viện, BTLS, lsvn, en-wiki). KHÔNG nêu năm cử quân (en/vi-wiki khởi nghĩa: 41; vi-wiki Mã Viện + BTLS: 42) và KHÔNG nêu quân số (20.000 + 2.000 thuyền chỉ ở Hậu Hán thư qua wiki; lsvn "hai vạn").
-- Lãng Bạc năm 42: quân Hai Bà từ Mê Linh ra đánh, thua (en-wiki spring 42, vi-wiki Mã Viện 42, BTLS 42). Vị trí KHÔNG nêu (Toàn thư: Hồ Tây; nhiều nhà nghiên cứu: Tiên Du/Bắc Ninh).
-- Nghĩa quân thất thế, nhiều thủ lĩnh tan rã hoặc hàng (vi-wiki, en-wiki "more than ten thousand surrendered").
-- Lui về Cấm Khê (viết "Cẩm Khê" ở BTLS/lsvn; "Cấm Khê/Kim Khê" ở vi-wiki), Mã Viện truy kích (vi-wiki, BTLS, en-wiki "Jinxi"). Vị trí KHÔNG nêu (Yên Lạc, Vĩnh Phúc hay Thạch Thất, Hà Nội).
-- Năm 43 thất bại/Hai Bà hy sinh (vi-wiki, lsvn tháng 5/43, BTLS). Chỉ nói "sang năm 43".
-- Cái chết: "tương truyền" gieo mình xuống sông Hát (BTLS, vi-wiki "truyền thuyết", en-wiki "Vietnamese chronicles"); Hậu Hán thư chép bị chém đầu, bất đồng -> không nói cách chết cụ thể, chỉ "hy sinh" + "tương truyền".
-- Cửu Chân còn chống cự đến cuối 43 (vi-wiki "Đô Dương", BTLS "Đô Đương" tháng 11/43) -> không nêu tên tướng; chỉ "đến cuối năm 43".
-- Hơn 300 thủ lĩnh bị đày sang Linh Lăng (vi-wiki, lsvn).
-- Khởi nghĩa đầu tiên chống ách đô hộ phương Bắc của người Việt và đầu tiên do phụ nữ lãnh đạo (vi-wiki, BTLS; en-wiki "first rebellion").
-- Nhiều nữ tướng: chỉ "tương truyền" (vi-wiki dẫn thần tích; đơn nguồn).
-- Đền thờ Hai Bà (Hát Môn, Hạ Lôi...; lễ hội mùng 6 tháng Giêng ở Mê Linh theo Báo Nhân Dân/Hà Nội mới) -> chỉ nói "lập đền thờ".
-## BỎ (bất đồng/đơn nguồn)
-- Tháng khởi nghĩa (tháng 2 BTLS/vi-wiki; tháng 3 lsvn/en-wiki), Hội thề Hát Môn 4/9/39 (thần tích), năm xưng vương (40 hay 41).
-- Thi Sách: các nguồn mâu thuẫn (Toàn thư: bị giết trước; Giao châu ngoại vực ký: tham gia; Thủy kinh chú: chết sau) -> không nêu động cơ báo thù chồng.
-- Cha là lạc tướng, họ tên đầy đủ, mẹ Man Thiện, Lê Chân, Phùng Thị Chính, Đô Dương (thần tích/đơn nguồn).
-- Voi trận: không nguồn sử nào xác nhận (chỉ tranh Đông Hồ/truyền thuyết) -> không vẽ, không nói.
-- Cột đồng Mã Viện "Đồng trụ chiết, Giao Chỉ diệt", đúc trống đồng (tương truyền/đơn nguồn); Hán tổn thất 40-50% do bệnh; Đoàn Chí chết bệnh; số người bị giết (5.000-10.000, hơn 5.000...).
-- Thời gian độc lập ("gần 3 năm" BTLS vs "hơn 3 năm" vi-wiki) -> chỉ nói "mấy năm ngắn ngủi".
-- Không dùng "Đại Việt", "Bắc thuộc" (khái niệm hậu thế) trong lời đọc; dùng "Giao Chỉ", "Lạc Việt", "nhà Đông Hán". Địa danh hiện đại không dùng.
+# Nguồn đã kiểm — Hai Bà Trưng, Phần 1 (bối cảnh, khởi nghĩa 40, Trưng Vương)
+## Đã ĐỌC (WebFetch, 12/2026)
+- vi.wikipedia: Khởi nghĩa Hai Bà Trưng; Mã Viện — https://vi.wikipedia.org/wiki/Khởi_nghĩa_Hai_Bà_Trưng ; https://vi.wikipedia.org/wiki/Mã_Viện
+- en.wikipedia: Trưng sisters' rebellion; Ma Yuan (general) (mục ngắn, nhiều chỗ thiếu trích dẫn).
+- Hậu Hán thư (Wikisource chữ Hán): Quang Vũ kỷ (quyển 1 hạ) và Mã Viện liệt truyện (quyển 24) — https://zh.wikisource.org/wiki/後漢書/卷1下 ; /卷24 . Kiến Vũ 16 (40) tháng 2: Trưng Trắc phản, chiếm thành ấp; Kiến Vũ 18 (42): sai Mã Viện + Đoàn Chí; Kiến Vũ 19 (43): phá Giao Chỉ, chém Trưng Trắc, rồi phá Đô Dương ở Cửu Chân, hàng. Mã Viện truyện: Đoàn Chí chết ở Hợp Phố, Mã Viện nhận quân; Lãng Bạc, chém hơn nghìn, hơn vạn hàng; truy Cấm Khê; tháng Giêng sau chém Trắc, Nhị, đưa đầu về Lạc Dương; năm 44 đánh Vô Công, Cư Phong; Phong Khê, Vọng Hải; ngựa đồng. (Đọc qua công cụ tóm tắt trang, không phải bản dịch đối chiếu từng chữ.)
+- Báo Nhân Dân "Hai Bà Trưng" — https://nhandan.vn/hai-ba-trung-post484759.html
+- lsvn.vn "Luật Việt thời Hai Bà Trưng" — https://lsvn.vn/luat-viet-thoi-hai-ba-trung-a30272.html
+- vietnamtourism.com (EN) "The Trưng Sisters" — https://www.vietnamtourism.com/en/the-trung-sisters-vietnam-s-first-rebellion-against-china
+- Không đọc được: baotanglichsu.vn (trang trả về menu), Toàn thư Wikisource (404). Toàn thư/Việt sử lược/Cương mục chỉ biết qua dẫn trong các trang trên.
+## Làm lại 12/2026 (viết lại từ đầu, không dùng lời đọc cũ)
+### DÙNG (>=2 nguồn)
+- 111 TCN Tây Hán diệt Nam Việt, lập Giao Chỉ (vi-wiki, vietnamtourism). Từ 111 TCN đến 40 là hơn 150 năm.
+- Tích Quang (Giao Chỉ), Nhâm Diên (Cửu Chân) đẩy mạnh đồng hóa hôn nhân, trang phục, lễ nghĩa (vi-wiki, en-wiki).
+- Tô Định tham tàn, thuế và phu dịch nặng, dùng luật Hán trói buộc (vi-wiki, lsvn). Không nêu năm nhậm chức (34 hay 37 tùy nguồn).
+- Trưng Trắc, Trưng Nhị con gia đình lạc tướng Mê Linh; Thi Sách dòng lạc tướng Chu Diên (en-wiki, Nhân Dân).
+- Thi Sách: "nhiều sử sách chép bị Tô Định giết" (Hậu Hán thư qua en-wiki, Nhân Dân, Toàn thư qua vi-wiki); nhưng Thủy kinh chú, Giao châu ngoại vực ký khác (vi-wiki) -> nêu là bất đồng, không dùng làm động cơ.
+- Hát Môn: chỉ "tương truyền" (thần tích; vi-wiki, vietnamtourism). BỎ ngày 4/9 năm 39.
+- Tháng 2 năm 40 (Hậu Hán thư, vi-wiki); en-wiki và lsvn ghi tháng 3 -> nêu cả hai.
+- Lan sang Cửu Chân, Nhật Nam, Hợp Phố (Hậu Hán thư, Nhân Dân, en-wiki); Hợp Phố nay nam Quảng Đông (Nhân Dân).
+- Tô Định chạy về Nam Hải (vi-wiki, lsvn).
+- 65 thành (Toàn thư, Sử lược, Cương mục, Hậu Hán thư), Ngô Thì Sĩ đếm 56 (vi-wiki). Không nêu "4 quận" (Trần Trọng Kim) vì chỉ một nguồn.
+- Trưng Vương đóng đô Mê Linh (lsvn, vietnamtourism). Trưng Nhị phó vương: BỎ khỏi lời (chỉ thần tích/vi-wiki).
+- Quang Vũ không chịu mất Giao Chỉ, chọn Mã Viện (Hậu Hán thư, vi-wiki Mã Viện, en-wiki).
+- Nữ tướng: "tương truyền" (Nhân Dân nêu tên, vi-wiki thần tích; đơn nguồn dân gian nên hedge, không nêu tên).
+### BỎ: voi trận, áo hổ bì, 80.000 quân, 3 vạn quân (truyền thuyết/đơn nguồn); Lê Chân, Bát Nàn... (thần tích); câu thề bốn câu (Thiên Nam ngữ lục, thế kỷ 17); mẹ, cha, ngày sinh 14 (ngọc phả).
+### Cần quyết: nguồn thiếu chi tiết chính quyền Trưng Vương, Phần 1 phải kể bối cảnh sâu để đủ ~500 từ.
+
+## Rà soát 12/2026 (độc lập)
+- Đối chiếu Hậu Hán thư văn bản gốc (zh.wikisource quyển 76 Tích Quang/Nhâm Diên, 1 hạ, 24) + vi-wiki/en-wiki: Tích Quang làm thái thú Giao Chỉ dưới Bình Đế (Tây Hán), Nhâm Diên Cửu Chân đầu Kiến Vũ (Đông Hán) -> SỬA câu "Sang đời Đông Hán, Tích Quang...".
+- Kiến Vũ 16 tháng 2: "Giao Chỉ nữ tử Trưng Trắc phản, lược hữu thành ấp" (Quang Vũ kỷ) xác nhận.
+- Hợp Phố thời Hán gồm cả Quảng Tây và Quảng Đông ngày nay -> sửa "nay thuộc nam Quảng Đông" thành "Quảng Tây và Quảng Đông".
+- Thi Sách: en-wiki nêu rõ hai tuyến (Toàn thư: bị giết trước; Giao châu ngoại vực ký: tham gia khởi nghĩa) -> bỏ câu suy luận "nên nguyên nhân chủ yếu là ách cai trị".
+- "Lần đầu tiên" đặt thành "lần đầu tiên sau hơn một thế kỷ rưỡi". "Nhiều thủ lĩnh bị giết" hạ thành "có thủ lĩnh bị giết".
+
+
+## Rà soát 12/2026 (đợt 3)
+- 111 TCN đến năm 40 là 150 năm → 'khoảng một thế kỷ rưỡi'.

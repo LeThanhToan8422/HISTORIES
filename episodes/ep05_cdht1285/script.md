@@ -1,69 +1,73 @@
-# CHƯƠNG DƯƠNG – HÀM TỬ 1285: ĐÁNH BẬT QUÂN NGUYÊN, GIÀNH LẠI KINH THÀNH
+# CHƯƠNG DƯƠNG – HÀM TỬ 1285: KINH THÀNH BỊ BỎ NGỎ
 
 ## PHẦN 1 | Mở đầu
 
-Năm 1285.
+Giữa tháng 2 năm 1285, quân Nguyên Mông tiến vào Thăng Long.
 
-Quân Nguyên Mông ồ ạt tràn vào nước ta lần thứ hai, và chiếm được kinh thành Thăng Long.
+Họ chỉ thấy một kinh thành vắng lặng, không một bóng người.
 
-Nhưng chỉ vài tháng sau, quân Trần đã phản công, giành lại kinh thành.
+Đại quân đã đến tận nơi, nhưng đối thủ vẫn chưa bị bắt.
 
-Người cầm quân là Hưng Đạo Vương Trần Quốc Tuấn, cùng các tướng nhà Trần.
+Vua tôi nhà Trần đã rời đi từ trước. Họ đi đâu, và vì sao họ bỏ lại cả kinh đô?
 
-Đây là trận Chương Dương, Hàm Tử năm 1285.
+Câu chuyện bắt đầu từ một yêu sách tưởng như rất nhỏ.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Yêu sách mượn đường
 
-Cuối năm 1284, Trấn Nam vương Thoát Hoan dẫn đại quân Nguyên từ phía bắc tiến vào Đại Việt.
+Đầu thập niên 1280, nhà Nguyên muốn đánh Chiêm Thành ở phía nam.
 
-Cùng lúc, tướng Toa Đô từ Chiêm Thành đánh ra từ phía nam, định hợp quân với Thoát Hoan.
+Năm 1282, Chiêm Thành giữ sứ giả của nhà Nguyên, và Hốt Tất Liệt cho đưa quân đi đánh bằng đường biển.
 
-Quân Trần chủ động rút lui để bảo toàn lực lượng.
+Họ đòi Đại Việt cho mượn đường và cấp lương thực cho quân.
 
-Đầu năm 1285, quân Nguyên vào Thăng Long, chỉ thấy một kinh thành trống rỗng.
+Nhà Trần từ chối. Triều đình hiểu rằng mượn đường chỉ là cái cớ để đưa quân vào bờ cõi.
 
-Nhưng vua tôi nhà Trần chưa hề chịu thua.
+Năm 1284, vua Trần Nhân Tông ra lệnh chuẩn bị kháng chiến.
 
-## PHẦN 3 | Kế hoạch phản công
+Hốt Tất Liệt phong con trai là Thoát Hoan làm Trấn Nam vương, giao việc đánh Đại Việt.
 
-Quân Nguyên ở xa hậu phương, lương thực thiếu thốn, lại không quen khí hậu nóng ẩm.
+Tướng A Lý Hải Nha, người Duy Ngô Nhĩ, được cử làm phó cho Thoát Hoan.
 
-Đó là cơ hội của quân Trần. Theo kế của Hưng Đạo Vương, quân ta đánh vào hai hướng của giặc, không để chúng hợp lại.
+Tướng Toa Đô, đang ở phía nam, cũng được giao việc đánh vòng từ Chiêm Thành ra.
 
-Ở phía nam, Trần Nhật Duật cùng Trần Quốc Toản, Nguyễn Khoái chặn đánh đạo quân của Toa Đô.
+Cùng thời gian ấy, Thượng hoàng Trần Thánh Tông mời các bô lão về điện Diên Hồng.
 
-Ở phía bắc, Trần Quang Khải chỉ huy quân chủ lực, chuẩn bị đánh thẳng vào quân Nguyên quanh Thăng Long.
+Theo Toàn thư, được hỏi nên đánh hay nên hòa, các bô lão đều đáp rằng đánh.
 
-## PHẦN 4 | Diễn biến trận đánh
+Trần Quốc Tuấn được giao làm Quốc công tiết chế, thống lĩnh quân đội cả nước.
 
-Tại Hàm Tử, quân ta đánh bại đạo quân của Toa Đô.
+Trần Quang Khải giữ chức Thượng tướng thái sư.
 
-Toa Đô buộc phải rút lui.
+Theo sử cũ, quân sĩ nhà Trần thích lên cánh tay hai chữ Sát Thát, nghĩa là giết giặc Thát Đát.
 
-Sang mùa hè năm 1285, quân Trần đánh vào bến Chương Dương, trên sông Hồng.
+## PHẦN 3 | Giặc tràn qua biên giới
 
-Thủy quân và bộ binh tấn công dồn dập, quân Nguyên tan vỡ.
+Cuối tháng 1 năm 1285, Thoát Hoan đưa quân vượt biên giới ở Lạng Sơn.
 
-Toa Đô tử trận trong cuộc truy kích.
+Quân Nguyên chia thành nhiều đạo, Thoát Hoan cùng A Lý Hải Nha chỉ huy bộ binh, cùng tiến xuống.
 
-Quân Trần tiến thẳng về Thăng Long, giành lại kinh thành.
+Đến Nội Bàng, họ tấn công bằng sáu mũi cùng lúc.
 
-Thoát Hoan phải bỏ thành, rút sang bờ bắc sông Hồng.
+Một đạo khác, do Nạp Tốc Lạt Đinh chỉ huy, từ Vân Nam men theo sông Chảy tiến vào.
 
-Chiến thắng này, tương truyền, khiến Trần Quang Khải viết hai câu thơ:
+Đầu tháng 2, quân Trần thất bại ở ải Khả Ly và Nội Bàng.
 
-Chương Dương cướp giáo giặc,
+Trần Quốc Tuấn rút về Vạn Kiếp, nơi đóng đại bản doanh của ông.
 
-Hàm Tử bắt quân thù.
+Chưa đầy mười ngày sau, thủy quân Nguyên do Ô Mã Nhi chỉ huy đánh vào Vạn Kiếp.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Một trận thủy chiến lớn nổ ra trên sông.
 
-Thăng Long được giải phóng, đạo quân Nguyên tháo chạy về nước.
+Quân Trần không giữ nổi, phải lui về phía sông Hồng, gần Thăng Long.
 
-Hai trận Chương Dương, Hàm Tử đã đảo ngược cục diện cuộc chiến.
+Quân Nguyên vượt sông Đuống và kéo đến sát kinh thành.
 
-Nó cũng chứng tỏ sức mạnh của tinh thần đoàn kết, từ vua tôi đến toàn dân.
+Vua Trần cho sứ giả sang trại giặc xin hòa, nhưng bị bác bỏ.
 
-Ba năm sau, quân Nguyên trở lại, và thất bại ở Bạch Đằng năm 1288.
+Giao tranh nổ ra, quân Trần rút xuôi theo dòng sông.
 
-Chương Dương, Hàm Tử năm 1285, trận phản công giành lại kinh thành.
+Thăng Long bỏ trống, và quân Nguyên vào thành.
+
+Họ chiếm được kinh đô, nhưng chưa bắt được triều đình.
+
+Ở phần sau, vua tôi nhà Trần sẽ phải đi qua những tháng ngày khó khăn nhất của cuộc chiến.

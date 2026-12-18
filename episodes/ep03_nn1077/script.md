@@ -1,87 +1,75 @@
-# NHƯ NGUYỆT 1077: DÒNG SÔNG CHẶN ĐỨNG QUÂN TỐNG
+# NHƯ NGUYỆT 1077, PHẦN 1: ĐÁNH TRƯỚC, RỒI ĐẠI QUÂN BÁO THÙ
 
 ## PHẦN 1 | Mở đầu
 
-Đầu năm 1077.
+Cuối năm 1075, ở biên giới phía bắc của Đại Việt, một cơn bão đang đến gần.
 
-Một đạo quân hùng hậu của nhà Tống đã tiến gần kinh thành Thăng Long.
+Bên kia biên giới, nhà Tống đóng thuyền, luyện thủy quân, chuẩn bị đánh xuống phương nam.
 
-Nhưng họ bị chặn lại, chỉ bởi một dòng sông.
+Người gánh vận nước lúc ấy là Thái úy Lý Thường Kiệt, và ông quyết định không ngồi chờ.
 
-Dòng sông ấy tên là Như Nguyệt, nay là một đoạn của sông Cầu.
+Đây là phần một của trận Như Nguyệt, kể từ lúc cuộc chiến bắt đầu.
 
-Người giữ chiến tuyến là Thái úy Lý Thường Kiệt.
+## PHẦN 2 | Hai nước bên bờ vực
 
-Và tương truyền, tại nơi này, đã vang lên một bài thơ khẳng định chủ quyền của nước Nam.
+Triều Lý lúc ấy do vua Lý Nhân Tông, lên ngôi từ năm 1072 khi còn nhỏ tuổi.
 
-Đây là trận Như Nguyệt năm 1077.
+Việc nước và việc binh nằm trong tay Thái úy Lý Thường Kiệt phò tá.
 
-## PHẦN 2 | Bối cảnh
+Vùng núi biên giới phía bắc lâu nay đầy tranh chấp.
 
-Cuối thế kỷ mười một, vua Lý Nhân Tông còn nhỏ tuổi, triều đình có Thái úy Lý Thường Kiệt phò tá.
+Các tù trưởng địa phương, như họ Nùng, khi theo nhà Lý, khi nghiêng về nhà Tống.
 
-Ở phương Bắc, nhà Tống đang chuẩn bị đem quân đánh Đại Việt.
+Về phía nhà Tống, tể tướng Vương An Thạch đang theo đuổi cải cách, và triều đình muốn mạnh tay với phương nam.
 
-Lý Thường Kiệt chọn cách đi trước một bước: tiên phát chế nhân, đánh trước để chặn thế giặc.
+Ở Quế Châu, thuộc Quảng Tây, các quan Tống là Thẩm Khởi và Lưu Di huy động lực lượng, đóng thuyền, huấn luyện thủy chiến.
 
-Cuối năm 1075, quân ta tiến vào đất Tống, hạ châu Khâm và châu Liêm. Rồi vây hãm thành Ung Châu, căn cứ tập kết quân của nhà Tống, hơn bốn mươi ngày.
+Lý Thường Kiệt nhìn những việc ấy và hiểu rằng, đó là sự chuẩn bị cho một cuộc tấn công vào Thăng Long.
 
-Kế hoạch xâm lược của Tống bị đảo lộn, quân ta chủ động rút về.
+## PHẦN 3 | Tiên phát chế nhân
 
-Nhà Tống nổi giận, cử Quách Quỳ làm chủ soái, Triệu Tiết làm phó, đem đại quân báo thù.
+Ông chọn cách đi trước một bước: tiên phát chế nhân, ra tay trước để chặn thế giặc.
 
-Đầu năm 1077, họ tiến vào Đại Việt.
+Cuối năm 1075, hai đạo quân tiến vào đất Tống.
 
-## PHẦN 3 | Kế hoạch của Lý Thường Kiệt
+Tông Đản, thủ lĩnh người Nùng, đem quân bộ đi từ biên giới.
 
-Lý Thường Kiệt hiểu rằng, đối đầu trực diện với đại quân Tống là rất bất lợi.
+Lý Thường Kiệt cầm quân thủy, đi đường biển.
 
-Ông chọn sông Như Nguyệt, con đường tất yếu để tiến về Thăng Long, làm nơi chặn giặc.
+Cuối năm 1075, quân ta hạ châu Khâm. Đầu năm 1076, hạ tiếp châu Liêm.
 
-Dọc bờ nam, quân ta đắp lũy đất, cắm cọc tre dày nhiều tầng. Dưới lòng sông, những hàng chông ngầm đã được chôn sẵn.
+Hai đạo hội lại, vây Ung Châu, nơi nhà Tống tập trung quân và lương thảo.
 
-Ngoài cửa sông Bạch Đằng, thủy quân ta chặn đánh thủy binh Tống.
+Viện binh của Trương Thủ Tiết bị đánh tan ở ải Côn Lôn, và ông bị chém ngay tại trận.
 
-Kế hoạch rất rõ ràng: giữ vững phòng tuyến, để quân giặc tự kiệt sức.
+Thành Ung Châu cố thủ hơn bốn mươi ngày.
 
-## PHẦN 4 | Diễn biến trận đánh
+Đầu tháng ba năm 1076, thành bị hạ, tri châu Tô Giám tự thiêu.
 
-Giữa tháng một năm 1077, quân Tống đến bờ bắc sông Như Nguyệt.
+Cuộc tiến công gây nhiều mất mát, cả với dân thường.
 
-Họ phải dừng lại trước dòng sông rộng và hàng lũy tre dày đặc.
+Rồi quân ta phá hủy kho tàng, và chủ động rút về nước, không ở lại chiếm đất.
 
-Quân Tống nhiều lần tìm cách vượt sông, bằng cầu phao và bè lớn. Nhưng lần nào cũng bị đánh bật, cầu phao bị phá, bè lớn bị đẩy lùi.
+## PHẦN 4 | Đại quân báo thù
 
-Đường tiếp tế quá dài, khí hậu nóng ẩm, bệnh tật lan ra trong doanh trại.
+Kế hoạch của nhà Tống bị đảo lộn, nhưng họ không bỏ ý định.
 
-Cuộc giằng co kéo dài nhiều tuần.
+Trong năm 1076, triều đình cử Quách Quỳ làm chiêu thảo sứ, Triệu Tiết làm phó, cùng chín tướng khác.
 
-Rồi vào một đêm, tương truyền, từ bờ nam vang lên giọng ngâm trầm hùng:
+Các nguồn sử lệch nhau về quân số, nhưng đều cho biết đại quân kéo theo hàng chục vạn dân phu để vận chuyển lương thực.
 
-Nam quốc sơn hà Nam đế cư,
+Lý Thường Kiệt không đem toàn lực ra biên giới đối đầu.
 
-Tiệt nhiên định phận tại thiên thư.
+Ông giao cho các tướng chặn giặc ở vùng núi Cao Bằng, Bắc Kạn, Lạng Sơn, đánh quấy rối, làm giặc mệt mỏi, tiêu hao dần.
 
-Như hà nghịch lỗ lai xâm phạm,
+Quân Tống vì thế phải đi chậm, qua những con đường hiểm.
 
-Nhữ đẳng hành khan thủ bại hư.
+Còn chính ông lui về phía nam sông Cầu, nơi sông chảy trước cửa ngõ Thăng Long.
 
-Tiếng thơ làm quân ta phấn chấn, quân Tống hoang mang.
+Ở đó, ông cho dựng một phòng tuyến để chặn đường tiến về kinh thành.
 
-Nắm đúng thời cơ, Lý Thường Kiệt tung quân vượt sông phản công vào các doanh trại Tống.
+## PHẦN 5 | Phần sau
 
-Quân Tống thiệt hại nặng nề, đành chuyển sang thế phòng thủ.
+Ở phần sau, đại quân Tống tiến đến bờ bắc sông Như Nguyệt, và phòng tuyến trên sông Cầu bắt đầu bị thử thách.
 
-## PHẦN 5 | Kết quả và dấu ấn
-
-Nhưng Lý Thường Kiệt không truy kích đến cùng.
-
-Ông chủ động giảng hòa, để chấm dứt chiến tranh và bảo toàn lực lượng.
-
-Quách Quỳ đồng ý rút quân về nước. Cuộc xâm lược lần này của nhà Tống đã thất bại.
-
-Bài thơ Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.
-
-Vừa đánh vừa đàm, biết tiến và biết dừng, đó là tầm nhìn của Lý Thường Kiệt.
-
-Sông Như Nguyệt năm 1077, nơi sông núi nước Nam được khẳng định.
+Sông Cầu, năm 1077.

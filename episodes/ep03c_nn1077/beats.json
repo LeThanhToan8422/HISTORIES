@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Tống nhiều lần vượt sông thất bại, và ngày một kiệt sức vì bệnh tật, thiếu lương.",
+  "tts": "Ở phần trước, quân Tống nhiều lần vượt sông thất bại, và ngày một kiệt sức vì bệnh tật, thiếu lương.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bên bờ nam sông Cầu, Lý Thường Kiệt chờ đến lúc đúng.",
+  "tts": "Bên bờ nam sông Cầu, Lý Thường Kiệt chờ đến lúc đúng.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Và rồi, trong một đêm, tương truyền, từ ngôi đền trên bờ sông vang lên một bài thơ.",
+  "tts": "Và rồi, trong một đêm, tương truyền, từ ngôi đền trên bờ sông vang lên một bài thơ.",
+  "words": 18
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Bài thơ ấy về sau được nhắc đến như một lời khẳng định chủ quyền của nước Nam.",
+  "tts": "Bài thơ ấy về sau được nhắc đến như một lời khẳng định chủ quyền của nước Nam.",
+  "words": 18
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo truyền thuyết, nơi vang lên bài thơ là đền thờ hai anh em Trương Hống, Trương Hát, trên bờ nam sông Như Nguyệt.",
+  "tts": "Theo truyền thuyết, nơi vang lên bài thơ là đền thờ hai anh em Trương Hống, Trương Hát, trên bờ nam sông Như Nguyệt.",
+  "words": 24
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 1,
+  "para_end": true,
+  "text": "Nam quốc sơn hà Nam đế cư,",
+  "tts": "Nam quốc sơn hà Nam đế cư,",
+  "words": 7
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 2,
+  "para_end": true,
+  "text": "Tiệt nhiên định phận tại thiên thư.",
+  "tts": "Tiệt nhiên định phận tại thiên thư.",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 3,
+  "para_end": true,
+  "text": "Như hà nghịch lỗ lai xâm phạm,",
+  "tts": "Như hà nghịch lỗ lai xâm phạm,",
+  "words": 7
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhữ đẳng hành khan thủ bại hư.",
+  "tts": "Nhữ đẳng hành khan thủ bại hư.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 5,
+  "para_end": false,
+  "text": "Nghĩa là: sông núi nước Nam, vua Nam ở.",
+  "tts": "Nghĩa là: sông núi nước Nam, vua Nam ở.",
+  "words": 9
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 5,
+  "para_end": true,
+  "text": "Điều ấy đã định rõ trong sách trời.",
+  "tts": "Điều ấy đã định rõ trong sách trời.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 6,
+  "para_end": false,
+  "text": "Sao kẻ nghịch lại đến xâm phạm?",
+  "tts": "Sao kẻ nghịch lại đến xâm phạm?",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 6,
+  "para_end": true,
+  "text": "Rồi các ngươi sẽ thấy, chuốc lấy thất bại.",
+  "tts": "Rồi các ngươi sẽ thấy, chuốc lấy thất bại.",
+  "words": 9
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 7,
+  "para_end": true,
+  "text": "Đại Việt sử ký toàn thư, bộ sử thế kỷ mười lăm, chép lại chuyện này.",
+  "tts": "Đại Việt sử ký toàn thư, bộ sử thế kỷ mười lăm, chép lại chuyện này.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhiều người nhận định, bài thơ nâng cao tinh thần quân ta, còn quân Tống thì hoang mang.",
+  "tts": "Nhiều người nhận định, bài thơ nâng cao tinh thần quân ta, còn quân Tống thì hoang mang.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Đêm thơ bên đền Trương Hát",
+  "para": 9,
+  "para_end": true,
+  "text": "Sử cũ không ghi tác giả; nhiều người cho là Lý Thường Kiệt, nhưng chưa được chứng minh.",
+  "tts": "Sử cũ không ghi tác giả; nhiều người cho là Lý Thường Kiệt, nhưng chưa được chứng minh.",
+  "words": 18
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau nhiều tuần giằng co, Lý Thường Kiệt quyết định chuyển sang tấn công.",
+  "tts": "Sau nhiều tuần giằng co, Lý Thường Kiệt quyết định chuyển sang tấn công.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chia quân làm hai cánh.",
+  "tts": "Ông chia quân làm hai cánh.",
+  "words": 6
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 2,
+  "para_end": true,
+  "text": "Một cánh theo đường thủy, đánh vào doanh trại Quách Quỳ, nhằm thu hút sự chú ý của địch.",
+  "tts": "Một cánh theo đường thủy, đánh vào doanh trại Quách Quỳ, nhằm thu hút sự chú ý của địch.",
+  "words": 19
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 3,
+  "para_end": true,
+  "text": "Cánh còn lại, do chính ông chỉ huy, vượt sông đánh vào doanh trại Triệu Tiết.",
+  "tts": "Cánh còn lại, do chính ông chỉ huy, vượt sông đánh vào doanh trại Triệu Tiết.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 4,
+  "para_end": true,
+  "text": "Đòn đánh vào Quách Quỳ gặp kháng cự mạnh, quân ta phải lùi, và hai tướng chỉ huy cánh thủy tử trận.",
+  "tts": "Đòn đánh vào Quách Quỳ gặp kháng cự mạnh, quân ta phải lùi, và hai tướng chỉ huy cánh thủy tử trận.",
+  "words": 22
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng theo sử Việt, đòn đánh vào doanh Triệu Tiết đạt kết quả nặng nề.",
+  "tts": "Nhưng theo sử Việt, đòn đánh vào doanh Triệu Tiết đạt kết quả nặng nề.",
+  "words": 15
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 6,
+  "para_end": true,
+  "text": "Doanh trại bị phá, quân Tống thương vong lớn.",
+  "tts": "Doanh trại bị phá, quân Tống thương vong lớn.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 7,
+  "para_end": true,
+  "text": "Sử gia đánh giá trận này không hoàn toàn giống nhau.",
+  "tts": "Sử gia đánh giá trận này không hoàn toàn giống nhau.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 8,
+  "para_end": true,
+  "text": "Sử Việt xem đó là chiến thắng của Đại Việt, còn một số nghiên cứu tiếng Anh cho rằng hai bên chưa phân thắng bại.",
+  "tts": "Sử Việt xem đó là chiến thắng của Đại Việt, còn một số nghiên cứu tiếng Anh cho rằng hai bên chưa phân thắng bại.",
+  "words": 25
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "Đòn phản công",
+  "para": 9,
+  "para_end": true,
+  "text": "Nhưng có một điều rõ ràng: quân Tống không còn đủ sức tiến lên Thăng Long.",
+  "tts": "Nhưng có một điều rõ ràng: quân Tống không còn đủ sức tiến lên Thăng Long.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 0,
+  "para_end": true,
+  "text": "Đúng lúc ấy, Lý Thường Kiệt sai sứ sang xin giảng hòa với Quách Quỳ.",
+  "tts": "Đúng lúc ấy, Lý Thường Kiệt sai sứ sang xin giảng hòa với Quách Quỳ.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông không truy kích đến cùng, để tránh một cuộc chiến kéo dài ngay sát kinh thành.",
+  "tts": "Ông không truy kích đến cùng, để tránh một cuộc chiến kéo dài ngay sát kinh thành.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 2,
+  "para_end": true,
+  "text": "Quách Quỳ chấp nhận, vì quân của ông đã kiệt quệ, và rút quân trong năm 1077.",
+  "tts": "Quách Quỳ chấp nhận, vì quân của ông đã kiệt quệ, và rút quân trong năm một nghìn không trăm bảy mươi bảy.",
+  "words": 17
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 3,
+  "para_end": true,
+  "text": "Trên đường về, quân Tống chiếm giữ năm châu vùng biên giới, nay thuộc Cao Bằng và Lạng Sơn.",
+  "tts": "Trên đường về, quân Tống chiếm giữ năm châu vùng biên giới, nay thuộc Cao Bằng và Lạng Sơn.",
+  "words": 19
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 4,
+  "para_end": true,
+  "text": "Những năm sau, qua các cuộc giao tranh nhỏ và đàm phán, đất đai và tù binh được trao trả dần.",
+  "tts": "Những năm sau, qua các cuộc giao tranh nhỏ và đàm phán, đất đai và tù binh được trao trả dần.",
+  "words": 21
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Giảng hòa",
+  "para": 5,
+  "para_end": true,
+  "text": "Đến năm 1084, hai bên họp bàn để định lại biên giới.",
+  "tts": "Đến năm một nghìn không trăm tám mươi bốn, hai bên họp bàn để định lại biên giới.",
+  "words": 12
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc kháng chiến 1075 đến 1077 chặn đứng ý đồ xâm lược của nhà Tống.",
+  "tts": "Cuộc kháng chiến một nghìn không trăm bảy mươi lăm đến một nghìn không trăm bảy mươi bảy chặn đứng ý đồ xâm lược của nhà Tống.",
+  "words": 15
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Lý Thường Kiệt đã kết hợp đánh trước ở Ung Châu, giữ vững ở sông Như Nguyệt, rồi biết dừng đúng lúc để đàm phán.",
+  "tts": "Lý Thường Kiệt đã kết hợp đánh trước ở Ung Châu, giữ vững ở sông Như Nguyệt, rồi biết dừng đúng lúc để đàm phán.",
+  "words": 25
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Bài Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
+  "tts": "Bài Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
+  "words": 19
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Sông Như Nguyệt năm 1077, nơi sông núi nước Nam được khẳng định.",
+  "tts": "Sông Như Nguyệt năm một nghìn không trăm bảy mươi bảy, nơi sông núi nước Nam được khẳng định.",
+  "words": 13
+ }
+]

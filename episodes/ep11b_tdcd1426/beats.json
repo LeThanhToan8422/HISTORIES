@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Vương Thông đã vào Đông Quan với quân mới, còn nghĩa quân Lam Sơn đã tiến ra sát cửa ngõ.",
+  "tts": "Ở phần trước, Vương Thông đã vào Đông Quan với quân mới, còn nghĩa quân Lam Sơn đã tiến ra sát cửa ngõ.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ là những ngày đầu tháng 11 năm 1426.",
+  "tts": "Giờ là những ngày đầu tháng mười một năm một nghìn bốn trăm hai mươi sáu.",
+  "words": 9
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Minh bắt đầu ra khỏi thành để tìm quân Lam Sơn.",
+  "tts": "Tướng Minh bắt đầu ra khỏi thành để tìm quân Lam Sơn.",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 5 tháng 11 dương lịch, Vương Thông chia quân làm ba đạo.",
+  "tts": "Ngày năm tháng mười một dương lịch, Vương Thông chia quân làm ba đạo.",
+  "words": 13
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 1,
+  "para_end": true,
+  "text": "Chính ông dẫn đạo chủ lực, đóng ở bến Cổ Sở trên sông Đáy, và cho bắc cầu phao qua sông.",
+  "tts": "Chính ông dẫn đạo chủ lực, đóng ở bến Cổ Sở trên sông Đáy, và cho bắc cầu phao qua sông.",
+  "words": 21
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 2,
+  "para_end": true,
+  "text": "Phương Chính đóng ở cầu Sa Đôi, trên sông Nhuệ.",
+  "tts": "Phương Chính đóng ở cầu Sa Đôi, trên sông Nhuệ.",
+  "words": 10
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 3,
+  "para_end": true,
+  "text": "Mã Kỳ và Sơn Thọ đóng ở cầu Thanh Oai.",
+  "tts": "Mã Kỳ và Sơn Thọ đóng ở cầu Thanh Oai.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 4,
+  "para_end": true,
+  "text": "Lý Triện không để ba đạo quân ấy yên.",
+  "tts": "Lý Triện không để ba đạo quân ấy yên.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông đặt phục binh ở đồng Cổ Lãm, rồi cho quân ra khiêu chiến và giả thua.",
+  "tts": "Ông đặt phục binh ở đồng Cổ Lãm, rồi cho quân ra khiêu chiến và giả thua.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Minh đuổi theo đến cầu Tam La, nơi ruộng sâu bùn lầy.",
+  "tts": "Quân Minh đuổi theo đến cầu Tam La, nơi ruộng sâu bùn lầy.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 7,
+  "para_end": true,
+  "text": "Phục binh đổ ra đánh.",
+  "tts": "Phục binh đổ ra đánh.",
+  "words": 5
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo sử cũ, hơn 1000 quân Minh bị chém, và hơn 500 người bị bắt sống ở cầu Nhân Mục.",
+  "tts": "Theo sử cũ, hơn một nghìn quân Minh bị chém, và hơn năm trăm người bị bắt sống ở cầu Nhân Mục.",
+  "words": 20
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Ba đạo quân ra khỏi thành",
+  "para": 9,
+  "para_end": true,
+  "text": "Đạo của Phương Chính thấy vậy liền rút về Đông Quan.",
+  "tts": "Đạo của Phương Chính thấy vậy liền rút về Đông Quan.",
+  "words": 11
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 0,
+  "para_end": true,
+  "text": "Hôm sau, Lý Triện và Đỗ Bí tiến đánh các trại ngoài của Vương Thông ở Cổ Sở.",
+  "tts": "Hôm sau, Lý Triện và Đỗ Bí tiến đánh các trại ngoài của Vương Thông ở Cổ Sở.",
+  "words": 18
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 1,
+  "para_end": true,
+  "text": "Lần này, quân Minh đã chuẩn bị sẵn.",
+  "tts": "Lần này, quân Minh đã chuẩn bị sẵn.",
+  "words": 8
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 2,
+  "para_end": true,
+  "text": "Chúng dùng khiên đan bằng tre, gài chông sắt bên trong, rồi giả vờ vứt khiên bỏ chạy.",
+  "tts": "Chúng dùng khiên đan bằng tre, gài chông sắt bên trong, rồi giả vờ vứt khiên bỏ chạy.",
+  "words": 18
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 3,
+  "para_end": true,
+  "text": "Voi chiến của nghĩa quân xông vào trại, giẫm phải chông và hoảng loạn.",
+  "tts": "Voi chiến của nghĩa quân xông vào trại, giẫm phải chông và hoảng loạn.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 4,
+  "para_end": true,
+  "text": "Nghĩa quân thất lợi và phải tạm lui.",
+  "tts": "Nghĩa quân thất lợi và phải tạm lui.",
+  "words": 8
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 5,
+  "para_end": true,
+  "text": "Đỗ Bí thấy khó chặn được địch.",
+  "tts": "Đỗ Bí thấy khó chặn được địch.",
+  "words": 7
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông phá doanh trại cũ, lui về giữ nơi hiểm yếu ở Cao Bộ, rồi cầu cứu Đinh Lễ, Nguyễn Xí và Trương Chiến.",
+  "tts": "Ông phá doanh trại cũ, lui về giữ nơi hiểm yếu ở Cao Bộ, rồi cầu cứu Đinh Lễ, Nguyễn Xí và Trương Chiến.",
+  "words": 24
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 7,
+  "para_end": true,
+  "text": "Ba tướng này đang đóng ở Thanh Đàm cùng đạo quân tinh nhuệ.",
+  "tts": "Ba tướng này đang đóng ở Thanh Đàm cùng đạo quân tinh nhuệ.",
+  "words": 13
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Chiếc khiên gài chông sắt",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, họ đem hơn 3000 quân và 2 thớt voi, kéo đến Cao Bộ ngay trong đêm.",
+  "tts": "Theo Đại Việt sử ký toàn thư, họ đem hơn ba nghìn quân và hai thớt voi, kéo đến Cao Bộ ngay trong đêm.",
+  "words": 23
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Lam Sơn bắt được một tên gián điệp của Minh.",
+  "tts": "Quân Lam Sơn bắt được một tên gián điệp của Minh.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Qua hắn, họ biết rõ kế hoạch của Vương Thông.",
+  "tts": "Qua hắn, họ biết rõ kế hoạch của Vương Thông.",
+  "words": 10
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Đạo chủ lực của Vương Thông sẽ vượt sông Đáy ở Ninh Kiều, rồi tiến về Cao Bộ.",
+  "tts": "Đạo chủ lực của Vương Thông sẽ vượt sông Đáy ở Ninh Kiều, rồi tiến về Cao Bộ.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Một đạo khác có kỵ binh và pháo sẽ đi vòng qua Tốt Động và Yên Duyệt, để đánh vào sau lưng nghĩa quân.",
+  "tts": "Một đạo khác có kỵ binh và pháo sẽ đi vòng qua Tốt Động và Yên Duyệt, để đánh vào sau lưng nghĩa quân.",
+  "words": 24
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai đạo hẹn nhau nghe tiếng pháo nổ thì cùng khép lại.",
+  "tts": "Hai đạo hẹn nhau nghe tiếng pháo nổ thì cùng khép lại.",
+  "words": 12
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 5,
+  "para_end": true,
+  "text": "Biết điều đó, Đinh Lễ, Lý Triện và các tướng quyết định giăng bẫy ở hai nơi.",
+  "tts": "Biết điều đó, Đinh Lễ, Lý Triện và các tướng quyết định giăng bẫy ở hai nơi.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 6,
+  "para_end": true,
+  "text": "Tốt Động là cánh đồng trũng, nhiều bùn và cói, chỉ có một con đường nhỏ dẫn đến Cao Bộ.",
+  "tts": "Tốt Động là cánh đồng trũng, nhiều bùn và cói, chỉ có một con đường nhỏ dẫn đến Cao Bộ.",
+  "words": 20
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 7,
+  "para_end": true,
+  "text": "Chỗ này ngựa khó chạy, và quân đông cũng bị kéo dài thành hàng dài.",
+  "tts": "Chỗ này ngựa khó chạy, và quân đông cũng bị kéo dài thành hàng dài.",
+  "words": 15
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 8,
+  "para_end": true,
+  "text": "Gò đống và cỏ cói rậm cho quân ta chỗ ẩn nấp.",
+  "tts": "Gò đống và cỏ cói rậm cho quân ta chỗ ẩn nấp.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 9,
+  "para_end": true,
+  "text": "Chúc Động nằm dưới chân núi Chúc Sơn, cách Tốt Động khoảng 6 cây số, gần Ninh Kiều.",
+  "tts": "Chúc Động nằm dưới chân núi Chúc Sơn, cách Tốt Động khoảng sáu cây số, gần Ninh Kiều.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 10,
+  "para_end": true,
+  "text": "Ở đây, quân ta chặn đường lui và đánh vào sau lưng địch.",
+  "tts": "Ở đây, quân ta chặn đường lui và đánh vào sau lưng địch.",
+  "words": 13
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 11,
+  "para_end": true,
+  "text": "Nghĩa quân chia thành những nhóm nhỏ, mang vũ khí nhẹ, nấp hai bên đường.",
+  "tts": "Nghĩa quân chia thành những nhóm nhỏ, mang vũ khí nhẹ, nấp hai bên đường.",
+  "words": 15
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 12,
+  "para_end": true,
+  "text": "Ở phần sau, tiếng pháo sẽ vang lên.",
+  "tts": "Ở phần sau, tiếng pháo sẽ vang lên.",
+  "words": 8
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Tên gián điệp lộ kế hoạch",
+  "para": 13,
+  "para_end": true,
+  "text": "Nhưng lần này, nó không còn là hiệu lệnh của quân Minh.",
+  "tts": "Nhưng lần này, nó không còn là hiệu lệnh của quân Minh.",
+  "words": 12
+ }
+]

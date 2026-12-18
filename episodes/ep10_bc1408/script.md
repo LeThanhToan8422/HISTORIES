@@ -1,67 +1,91 @@
-# BÔ CÔ 1408: HẬU TRẦN ĐẠI PHÁ QUÂN MINH
+# BÔ CÔ 1408: NGỌN CỜ HẬU TRẦN
 
 ## PHẦN 1 | Mở đầu
 
-Cuối năm 1408.
+Cuối năm 1407.
 
-Nhà Hồ đã sụp đổ, quân Minh đang chiếm đóng nước ta.
+Nhà Hồ vừa sụp đổ, quân Minh đã chiếm gần hết đất nước ta.
 
-Nhưng ở vùng Ninh Bình, một ngọn cờ khôi phục nhà Trần đã dựng lên.
+Vậy mà ở vùng Ninh Bình, một người họ Trần dám xưng vua, dựng cờ chống lại.
 
-Giản Định Đế cùng tướng Đặng Tất đánh bại quân Minh ngay trên sông.
+Ngọn cờ ấy mới dựng đã suýt tắt.
 
-Đây là trận Bô Cô năm 1408.
+Vì sao nó vẫn cháy tiếp được?
 
-## PHẦN 2 | Bối cảnh
+Đây là phần đầu tiên của chuỗi ba phần về trận Bô Cô năm 1408.
 
-Sau khi nhà Hồ sụp đổ, nhà Minh đặt ách cai trị khắp nước ta.
+## PHẦN 2 | Nhà Hồ sụp đổ
 
-Giản Định Đế, tức Trần Ngỗi, nhân danh nhà Trần, dấy binh chống Minh.
+Năm 1406, nhà Minh đem quân sang đánh nước Đại Ngu của nhà Hồ.
 
-Tướng Đặng Tất cầm quân ra trận, nhiều nghĩa sĩ nghe tin kéo về theo.
+Hai viên tướng chủ chốt của cuộc xâm lược là Trương Phụ và Mộc Thạnh.
 
-Quân Hậu Trần tiến ra phía bắc, hướng về thành Đông Quan, nơi quân Minh đóng giữ.
+Cuộc chiến ngã ngũ vào năm 1407.
 
-## PHẦN 3 | Kế hoạch
+Giữa năm ấy, Hồ Quý Ly cùng con là Hồ Hán Thương bị bắt ở vùng Hà Tĩnh ngày nay.
 
-Biết tin, nhà Minh vội cử Kiềm quốc công Mộc Thạnh, từ Vân Nam đem quân sang tiếp viện.
+Hai cha con bị giải sang Trung Quốc.
 
-Mộc Thạnh hợp với tướng Lữ Nghị ở bến Bô Cô, nay thuộc Nam Định.
+Nhà Minh không dừng lại ở đó.
 
-Quân Hậu Trần không né tránh, mà đón đánh ngay tại bến sông này.
+Họ đặt nước ta thành đất Giao Chỉ của họ, và gọi kinh thành Thăng Long cũ là Đông Quan.
 
-Hai bên đều chia quân thủy và quân bộ, giữ thế đối đầu trên sông.
+Lữ Nghị được giao đứng đầu quân sự, cùng Hoàng Phúc cai quản vùng đất mới.
 
-Một trận đánh lớn sắp nổ ra.
+Triều Minh còn lùng bắt con cháu họ Trần và những người có tài.
 
-## PHẦN 4 | Diễn biến trận đánh
+Tướng Mộc Thạnh, người cùng Trương Phụ đánh nhà Hồ, được phong Kiềm quốc công.
 
-Giản Định Đế đích thân cầm dùi, thúc trống cho quân xông lên.
+## PHẦN 3 | Ngọn cờ ở Mô Độ
 
-Đặng Tất chỉ huy quân tiến công, trận đánh kéo dài từ sáng đến chiều.
+Nhưng ở Mô Độ, thuộc châu Trường Yên, nay là vùng Yên Mô, Ninh Bình, có người chưa chịu khuất phục.
 
-Tiếng trống nổi lên, quân Hậu Trần dồn dập xông tới.
+Đó là Trần Ngỗi, con của vua Trần Nghệ Tông.
 
-Quân Minh bị đánh tan, nhiều tướng bị diệt, trong đó có Lữ Nghị.
+Bên cạnh ông có Trần Triệu Cơ, người đang gom quân chống Minh.
 
-Mộc Thạnh bỏ chạy vào thành Cổ Lộng.
+Ngày mồng 2 tháng 10 âm lịch năm 1407, Trần Ngỗi lên ngôi, tức Giản Định Đế.
 
-Viện binh Minh phải kéo đến đón ông ta về Đông Quan.
+Ông đặt niên hiệu là Hưng Khánh, mở đầu nhà Hậu Trần.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Quân Minh kéo đến đánh, và quân Hậu Trần mới tập hợp nên nhanh chóng tan vỡ.
 
-Bô Cô là một thắng lợi lớn của nhà Hậu Trần.
+Giản Định Đế phải rút vào Nghệ An.
 
-Nhưng sau trận, vua muốn đánh ngay Đông Quan, còn Đặng Tất muốn diệt hết tàn quân trước.
+Nhưng ở phương nam, đang có những người sẵn sàng giương ngọn cờ ấy lên lần nữa.
 
-Vua tôi bàn mãi không quyết, và cơ hội đã trôi qua.
+## PHẦN 4 | Đặng Tất và Nguyễn Cảnh Chân
 
-Đầu năm 1409, Giản Định Đế nghe lời gièm pha, giết Đặng Tất và Nguyễn Cảnh Chân.
+Một trong số đó là Đặng Tất, người xứ Nghệ.
 
-Đặng Dung và Nguyễn Cảnh Dị, con của hai ông, bất bình bỏ đi, rồi lập Trần Quý Khoáng làm vua, tức Trùng Quang Đế.
+Ông đỗ Thái học sinh thời Trần, rồi làm quan ở Hóa Châu thời nhà Hồ.
 
-Từ đó, nhà Hậu Trần mất đi hai viên tướng giỏi, và suy yếu dần.
+Khi nhà Hồ mất, ông giữ chức đại tri châu Hóa Châu dưới quyền quân Minh.
 
-Chiến thắng Bô Cô cho thấy sức mạnh của sự đồng lòng, và cái giá của sự chia rẽ.
+Nghe tin vua Trần dấy cờ, ông giết quan Minh ở đó, rồi đem quân ra Nghệ An theo vua.
 
-Bô Cô, năm 1408, trận thắng lớn của quân Hậu Trần.
+Giản Định Đế phong ông làm Quốc công.
+
+Cùng đến còn có Nguyễn Cảnh Chân, người đỗ Thái học sinh năm 1384, nổi tiếng mưu lược.
+
+Nhà vua phong ông làm Đồng tri khu mật.
+
+Từ đó, mỗi người một việc.
+
+Đặng Tất thường cầm quân nơi trận mạc.
+
+Nguyễn Cảnh Chân đảm nhận việc bày mưu tính kế.
+
+## PHẦN 5 | Hậu Trần trỗi dậy
+
+Có hai viên tướng giỏi, quân Hậu Trần mạnh dần.
+
+Giữa năm 1408, họ làm chủ cả vùng đất từ Nghệ An vào tới Thuận Hóa.
+
+Ngọn cờ khôi phục nhà Trần, từng suýt tắt ở Mô Độ, nay đã vững chân ở phương nam.
+
+Từ căn cứ ấy, vua tôi nhà Hậu Trần tính chuyện tiến ra bắc.
+
+Mục tiêu của họ là thành Đông Quan, nơi Lữ Nghị đang trấn giữ.
+
+Ở phần sau, Đặng Tất dẫn quân ra bắc, nhà Minh cử Mộc Thạnh sang cứu viện, và hai bên gặp nhau ở bến Bô Cô.

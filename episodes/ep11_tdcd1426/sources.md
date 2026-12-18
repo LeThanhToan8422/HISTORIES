@@ -1,20 +1,32 @@
-# Nguồn đã kiểm — Tốt Động – Chúc Động 1426
-Đã đọc (trang gốc qua WebFetch): en.wikipedia "Battle of Tốt Động – Chúc Động" (dẫn Toàn thư, Đại Việt thông sử, Lam Sơn thực lục, Sun Laichen, Taylor, Wade/Minh thực lục, Minh sử); tapchiqptd.vn (Tạp chí Quốc phòng toàn dân, bản EN) hai bài: "The art of deception and strategic positioning in Tốt Động – Chúc Động battle of 1426" (26252) và "The distinctive feature of ambushing in the battle of Tốt Động – Chúc Động in 1426" (8800, Viện Lịch sử quân sự VN); vi.wikisource "Bình Ngô đại cáo" (bản Hán Việt); kết quả tìm kiếm báo Pháp Luật ("Tài thao lược hai danh tướng nhà Lê"), en.wikipedia "Nguyễn Xí", "Lam Sơn uprising". vi.wikipedia không truy cập được.
-## Dùng (>=2 nguồn khớp)
-- 1418 Lê Lợi khởi nghĩa Lam Sơn; 1426 nghĩa quân làm chủ Nghệ An và phía nam rồi tiến ra bắc (en-wiki Lam Sơn/trận, tapchiqptd 26252).
-- Nhà Minh cử Vương Thông làm tổng chỉ huy, viện binh về Đông Quan (nay Hà Nội); phản công đánh vào Cao Bộ, nơi quân chủ lực Lam Sơn đóng (tapchiqptd 26252 + 8800, Pháp Luật, en-wiki).
-- Mai phục hai nơi Tốt Động (đồng lầy, đường tới Cao Bộ) và Chúc Động (sát chân núi, chặn đường lui về Đông Quan) (tapchiqptd x2, en-wiki).
-- Tướng ta nêu tên: Lý Triện, Đinh Lễ, Nguyễn Xí (en-wiki trận, en-wiki Nguyễn Xí, tapchiqptd 26252, Pháp Luật).
-- Bắt trinh sát địch, biết kế hoạch (en-wiki, tapchiqptd 26252, en-wiki Nguyễn Xí). Quân ta im lặng chờ (en-wiki, tapchiqptd 8800).
-- Vương Thông chia quân nhiều đạo; qua Ninh Kiều, vào Tốt Động; tiếng pháo (nghĩa quân bắn, giặc coi là tín hiệu) (tapchiqptd 26252 + 8800; en-wiki nói pháo hiệu). Bị phục kích bốn phía, sa lầy; kẻ chạy bị ổ phục kích thứ hai (chết đuối/bị giết) (tapchiqptd x2, en-wiki).
-- Vương Thông bị thương, chạy về Đông Quan; nghĩa quân vây Đông Quan (en-wiki/Minh sử, Pháp Luật, tapchiqptd 8800).
-- Thu nhiều ngựa, khí giới; thiệt hại "hàng vạn" (cả số VN 50.000 và Minh thực lục 20.000–30.000 đều ≥ hàng vạn).
-- Bình Ngô đại cáo nhắc Ninh Kiều, Tốt Động (wikisource Hán Việt: "Ninh Kiều chi huyết thành xuyên… Tốt Động chi thi tích dã…"; en-wiki; tapchiqptd 26252). Dùng bản dịch "máu chảy thành sông / thây chất đầy nội" (chỉ lấy hai vế, bỏ "tanh hôi / nhơ để ngàn năm" vì bản dịch lệch nhau).
-- Sau trận nhà Minh cử Liễu Thăng cứu Vương Thông (en-wiki) → nối sang tập 04.
-## BỎ (đơn nguồn/bất đồng)
-- NGÀY: en-wiki infobox 7/11/1426 nhưng thân bài mô tả đầu tháng 12 (và bản khác 4/12); Viện LSQS 7/11; vi-wiki (qua tìm kiếm) 5–7 tháng 10 âm (4–6/11). → chỉ nói "cuối năm 1426".
-- QUÂN SỐ: Minh 54.000 (en-wiki) vs hơn 90.000 (tapchiqptd 8800); ta 3.000/6.000/10.000; thương vong 50.000+10.000 bắt vs 20.000–30.000. → bỏ số.
-- Mưa lớn (chỉ tapchiqptd 26252), "cố ý để lộ thế trận" (chỉ 8800; Pháp Luật nói Lý Triện rút kín khỏi Cao Bộ), voi trận/cọc tre (chỉ en-wiki), Ma Ying/Mã Anh, Mã Kỳ, Sơn Thọ, Phương Chính, Lý An (không đủ nguồn về vai trò) → không nêu.
-- Lê Sát, Lưu Nhân Chú (Lê Nhân Chú), Lê Lễ, Lê Khôi: không nguồn nào ở trên đặt họ ở trận này → không nêu. Trần Trí không xuất hiện.
-- Vị trí Lê Lợi lúc diễn ra trận (không rõ) → chỉ nói "người đứng sau chiến thắng".
-- Tên nước: không dùng "Đại Việt" cho 1426; dùng "quân ta", "nghĩa quân Lam Sơn". Bản đồ trong video là sơ lược, vị trí các điểm chỉ mang tính tương đối.
+# Nguồn — Tốt Động – Chúc Động 1426, PHẦN 1 (ep11_tdcd1426: từ Nghệ An ra Bắc, ba đạo, Vương Thông vào Đông Quan)
+
+## Nguồn đã ĐỌC (trang thật)
+- vi.wikipedia "Trận Tốt Động – Chúc Động" (đọc lại 12/2026): https://vi.wikipedia.org/wiki/Trận_Tốt_Động_–_Chúc_Động
+- en.wikipedia "Battle of Tốt Động – Chúc Động" (đọc lại 12/2026; lưu ý ngày thân bài lệch infobox)
+- vi.wikipedia "Khởi nghĩa Lam Sơn" (100.000 ký tự đầu)
+- nguoikesu.com "Trận Tốt Động – Chúc Động": https://nguoikesu.com/tu-lieu/quan-su/tran-tot-dong-chuc-dong
+- nghiencuulichsu.com "Bình minh Lam Sơn – mười năm kháng chiến": https://nghiencuulichsu.com/2016/07/04/binh-minh-lam-son-muoi-nam-khang-chien/ (ngày âm đổi dương)
+- holevietnam.vn "Thời kỳ đầu cuộc khởi nghĩa Lam Sơn (Phần 1)": https://holevietnam.vn/thoi-ky-dau-cuoc-khoi-nghia-lam-son-danh-duoi-quan-minh-xam-luoc-phan-1/
+- tapchiqptd.vn (EN) Pham Huu An 2026 (26252) và Mai Văn Quang, Vũ Bình Tuyên (8800).
+- Chưa đọc được: Toàn thư/Cương mục/Minh thực lục gốc (dẫn qua các bài trên).
+
+## DÙNG (>=2 nguồn)
+- 1418 Lê Lợi dựng cờ Lam Sơn; cuối 1424 theo kế Nguyễn Chích vào Nghệ An; Khả Lưu–Bồ Ải Trần Trí rút về Nghệ An; vây Nghệ An từ đầu 1425; giữa 1425 Thanh Hóa, Diễn Châu; 8/1425 Trần Nguyên Hãn vào Tân Bình, Thuận Hóa (vi-wiki Lam Sơn, nghiencuulichsu, holevietnam).
+- Minh sai Vương Thông (Tổng binh), Mã Anh (Tham tướng), ~5 vạn quân 5000 ngựa (nguoikesu, nghiencuulichsu, vi-wiki, en-wiki).
+- Ba đạo Lam Sơn ra Bắc cuối 8–9/1426: Xảo–Triện–Khả–Bí (hướng tây, chặn Vân Nam); Nhân Chú–Bị (chặn viện binh Lưỡng Quảng; vi-wiki Lưu Nhân Chú, songdep); Đinh Lễ–Nguyễn Xí đi sau (nguoikesu, vi-wiki).
+- 20/10 Xảo–Khả đánh bại viện binh Vân Nam hơn 1 vạn do Vương An Lão (vi-wiki Lam Sơn, nghiencuulichsu). Vương Thông vào Đông Quan 31/10/1426 (vi-wiki, holevietnam).
+- Quân Minh ở Đông Quan: Toàn thư >10 vạn, tapchiqptd >9 vạn, Minh thực lục tổng 5,4 vạn (en-wiki) → nêu "từ khoảng 5 vạn đến hơn 10 vạn". Kế hoạch tự tin bắt gọn, tiến vào Cao Bộ (tapchiqptd).
+
+## BỎ / HEDGE (rà soát 12/2026)
+- Ninh Kiều: nghiencuulichsu/holevietnam 13/9/1426 (âm 12/8), vi-wiki Lam Sơn 12/10/1426 → ngày lệch → chỉ nói "mùa thu năm 1426", số "hơn 2000" khớp cả hai.
+- Vương Thông vào Đông Quan: 31/10 (vi-wiki, holevietnam); nghiencuulichsu tiêu đề 5/11 (âm 6/10) lệch → ghi "cuối tháng 10".
+- Bỏ: số quân Lam Sơn (3000/6000/10000 lệch); "13/9" và "31/10" dạng ngày cụ thể; Đa Căng; Cầm Bành/Trà Lân.
+- Không kể lại ep04 (vây thành, Mã Yên, Xương Giang), ep10 (Bô Cô).
+
+## Rà soát 12/2026
+- Sửa: Ninh Kiều "13 tháng 9" → "mùa thu"; "31 tháng 10" → "cuối tháng 10"; con số quân Minh mở rộng 5 vạn–10 vạn; nhãn TR "9 vạn/vài nghìn" → "SỬ MINH ~5 vạn / SỬ VIỆT >10 vạn"; thêm cảnh S (tự tin, ra khỏi thành) cho đa dạng.
+- Thứ tự: P1 (1418→cuối 10/1426) → P2 (5–6/11) → P3 (7/11, kết quả); câu "Ở phần sau" khớp P2.
+
+
+## Rà soát 12/2026 (đợt 3)
+- Thêm 'dương lịch' cho ngày 20/10 (theo vi-wiki).

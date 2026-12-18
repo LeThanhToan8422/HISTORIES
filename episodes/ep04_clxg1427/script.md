@@ -1,73 +1,74 @@
-# CHI LĂNG – XƯƠNG GIANG 1427: CẠM BẪY DIỆT VIỆN BINH NHÀ MINH
+# CHI LĂNG – XƯƠNG GIANG 1427 (PHẦN 1): VÂY THÀNH ĐỂ DIỆT VIỆN BINH
 
 ## PHẦN 1 | Mở đầu
 
-Năm 1427.
+Mùa thu năm 1427, hai đạo quân lớn của nhà Minh kéo vào nước ta.
 
-Hàng chục vạn quân viện binh của nhà Minh kéo vào nước ta, quyết cứu thành Đông Quan.
+Chúng đến để giải cứu một thành trì đang bị vây ngặt: thành Đông Quan.
 
-Nhưng chỉ trong một thời gian ngắn, đạo quân ấy đã tan vỡ.
+Nhưng nghĩa quân Lam Sơn đã chờ sẵn, và họ không định đánh thành, mà định diệt gọn đoàn viện binh.
 
-Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng nghĩa quân Lam Sơn.
+Đây là chiến dịch Chi Lăng, Xương Giang, kể theo thứ tự thời gian, qua ba phần.
 
-Đây là trận Chi Lăng, Xương Giang năm 1427.
+Phần đầu là chuyện những tháng chuẩn bị, trước khi tiếng trống trận nổ ra.
 
-## PHẦN 2 | Bối cảnh
+## PHẦN 2 | Thành Đông Quan bị vây
 
-Từ năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.
+Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, xưng là Bình Định vương.
 
-Sau nhiều năm gian khổ, quân Lam Sơn chuyển sang phản công. Cuối năm 1426, quân ta thắng lớn ở Tốt Động, Chúc Động.
+Cuối năm 1426, quân Lam Sơn đại thắng quân Minh ở Tốt Động và Chúc Động.
 
-Quân Minh co về thành Đông Quan, nay là Hà Nội, và bị vây hãm.
+Tướng Vương Thông phải lui về thành Đông Quan, nay là Hà Nội, và bị nghĩa quân vây chặt.
 
-Tướng Vương Thông chỉ còn biết trông chờ viện binh từ phương Bắc.
+Nhiều tướng của Lê Lợi muốn đánh thành ngay, để kết thúc chiến tranh cho sớm.
 
-Vua Minh sai Liễu Thăng dẫn đại quân qua Quảng Tây, tiến vào Lạng Sơn. Mộc Thạnh dẫn một đạo quân khác từ Vân Nam.
+Nhưng theo sử cũ, Lê Lợi cho rằng đánh thành là hạ sách.
 
-## PHẦN 3 | Kế hoạch của Lê Lợi
+Ông chọn cách khác: cứ vây thành, chờ viện binh nhà Minh kéo đến, rồi tiêu diệt chúng ở ngoài.
 
-Lê Lợi hiểu rằng, phải đánh bại viện binh trước khi chúng đến được Đông Quan.
 
-Ông chọn ải Chi Lăng, một thung lũng hiểm trở, nhiều đầm lầy, làm nơi chặn đánh.
+## PHẦN 3 | Hai đạo viện binh
 
-Lê Sát, Lưu Nhân Chú cùng các tướng đem quân tinh nhuệ mai phục từ trước.
+Triều Minh quả nhiên sai hai đạo quân sang cứu Vương Thông.
 
-Một cánh quân do Trần Lựu chỉ huy sẽ giả thua để dụ địch vào trận.
+Đạo thứ nhất do Liễu Thăng chỉ huy, đi từ Quảng Tây, vào nước ta qua ải Pha Lũy ở Lạng Sơn.
 
-## PHẦN 4 | Diễn biến trận đánh
+Đạo thứ hai do Mộc Thạnh chỉ huy, đi từ Vân Nam, theo hướng Lê Hoa và Tuyên Quang.
 
-Liễu Thăng cho quân tiến vào Lạng Sơn, đi đến đâu cũng thấy quân ta rút chạy.
+Theo Đại Việt sử ký toàn thư, hai đạo cộng lại khoảng mười lăm vạn người.
 
-Hắn chủ quan, càng thúc quân đuổi theo.
+Vì thế, Lê Lợi và Nguyễn Trãi, những người trực tiếp điều hành mặt trận, không chia sức đánh cả hai nơi cùng lúc.
 
-Cho đến khi đại quân Minh dồn vào cánh đồng lầy trước ải Chi Lăng.
+## PHẦN 4 | Chọn đối thủ, chọn chiến trường
 
-Phục binh từ bốn phía đồng loạt đổ ra.
+Quyết định then chốt là dồn sức đánh đạo quân của Liễu Thăng trước.
 
-Quân Minh sa lầy, hàng ngũ tan rã.
+Nếu đạo ấy bị đánh bại, Mộc Thạnh nhiều khả năng sẽ không dám tiến.
 
-Ngày 20 tháng 9 âm lịch năm 1427, Liễu Thăng bị chém ở núi Mã Yên.
+Với Mộc Thạnh, nghĩa quân chỉ để lực lượng nhỏ cầm chân ở phía Lê Hoa.
 
-Bình Ngô đại cáo của Nguyễn Trãi ghi lại:
+Chiến trường được chọn là ải Chi Lăng, ở Lạng Sơn.
 
-Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế;
+Đó là thung lũng hẹp giữa núi, có đầm lầy, nơi kỵ binh khó xoay trở.
 
-Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.
+Lê Sát, Lưu Nhân Chú, Đinh Liệt cùng các tướng khác được giao khoảng một vạn quân tinh nhuệ cùng 5 thớt voi, theo Toàn thư, mai phục từ trước.
 
-Mộc Thạnh nghe tin, hoảng sợ rút chạy.
+Phía sau, thành Xương Giang đã nằm trong tay nghĩa quân, chặn con đường tiến về Đông Quan.
 
-Quân Minh còn lại, do Thôi Tụ và Hoàng Phúc chỉ huy, tiếp tục bị vây đánh ở Xương Giang.
+## PHẦN 5 | Nhử địch vào sâu
 
-Hai tướng ấy bị bắt, đạo quân viện binh tan vỡ hoàn toàn.
+Phía trước thung lũng, ải Pha Lũy do Trần Lựu giữ.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Nhiệm vụ của ông không phải giữ đến cùng, mà là vừa đánh vừa lùi.
 
-Mất hết hy vọng, Vương Thông xin giảng hòa.
+Ông rút dần từ Pha Lũy về ải Lưu, rồi về phía Chi Lăng.
 
-Ngày 10 tháng 12 năm 1427, hội thề Đông Quan được tổ chức.
+Mỗi lần quân ta lùi, quân Minh lại càng tin rằng mình đang thắng.
 
-Lê Lợi đồng ý cho quân Minh rút về nước, để chấm dứt chiến tranh.
+Theo sử cũ, nghĩa quân còn gửi thư khuyên Liễu Thăng lui quân.
 
-Năm 1428, Lê Lợi lên ngôi, lập nên nhà Hậu Lê.
+Liễu Thăng không nghe.
 
-Chi Lăng, Xương Giang năm 1427, trận quyết định chấm dứt ách đô hộ của nhà Minh.
+Ngày 18 tháng 9 âm lịch năm 1427, tức khoảng ngày 8 tháng 10 dương lịch, Liễu Thăng cho quân vượt biên giới tiến vào Pha Lũy.
+
+Ở phần sau, Liễu Thăng sẽ đuổi theo quân ta đến tận thung lũng Chi Lăng, nơi phục binh đã chờ sẵn.

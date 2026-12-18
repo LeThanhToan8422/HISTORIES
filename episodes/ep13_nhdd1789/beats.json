@@ -5,9 +5,9 @@
   "part_title": "Mở đầu",
   "para": 0,
   "para_end": true,
-  "text": "Tết Kỷ Dậu, năm 1789.",
-  "tts": "Tết Kỷ Dậu, năm một nghìn bảy trăm tám mươi chín.",
-  "words": 5
+  "text": "Cuối năm 1788, đại quân nhà Thanh tiến vào Thăng Long.",
+  "tts": "Cuối năm một nghìn bảy trăm tám mươi tám, đại quân nhà Thanh tiến vào Thăng Long.",
+  "words": 11
  },
  {
   "id": 2,
@@ -15,9 +15,9 @@
   "part_title": "Mở đầu",
   "para": 1,
   "para_end": true,
-  "text": "Quân Thanh đang nghỉ ngơi ăn Tết ở Thăng Long, thì quân Tây Sơn bất ngờ ập đến.",
-  "tts": "Quân Thanh đang nghỉ ngơi ăn Tết ở Thăng Long, thì quân Tây Sơn bất ngờ ập đến.",
-  "words": 18
+  "text": "Họ tin rằng mọi việc đã xong.",
+  "tts": "Họ tin rằng mọi việc đã xong.",
+  "words": 7
  },
  {
   "id": 3,
@@ -25,9 +25,9 @@
   "part_title": "Mở đầu",
   "para": 2,
   "para_end": true,
-  "text": "Chỉ trong vài ngày, đạo quân của Tôn Sĩ Nghị tan vỡ.",
-  "tts": "Chỉ trong vài ngày, đạo quân của Tôn Sĩ Nghị tan vỡ.",
-  "words": 12
+  "text": "Vua Lê Chiêu Thống được đưa trở lại ngôi, còn quân Tây Sơn thì rút lui.",
+  "tts": "Vua Lê Chiêu Thống được đưa trở lại ngôi, còn quân Tây Sơn thì rút lui.",
+  "words": 16
  },
  {
   "id": 4,
@@ -35,9 +35,9 @@
   "part_title": "Mở đầu",
   "para": 3,
   "para_end": true,
-  "text": "Người cầm quân là Quang Trung, tức Nguyễn Huệ.",
-  "tts": "Người cầm quân là Quang Trung, tức Nguyễn Huệ.",
-  "words": 9
+  "text": "Nhưng ở tận phương nam, Nguyễn Huệ đã nhận được tin.",
+  "tts": "Nhưng ở tận phương nam, Nguyễn Huệ đã nhận được tin.",
+  "words": 11
  },
  {
   "id": 5,
@@ -45,248 +45,348 @@
   "part_title": "Mở đầu",
   "para": 4,
   "para_end": true,
-  "text": "Đây là trận Ngọc Hồi, Đống Đa năm 1789.",
-  "tts": "Đây là trận Ngọc Hồi, Đống Đa năm một nghìn bảy trăm tám mươi chín.",
-  "words": 9
+  "text": "Chỉ vài ngày sau, ông xưng hoàng đế và dẫn quân ra bắc.",
+  "tts": "Chỉ vài ngày sau, ông xưng hoàng đế và dẫn quân ra bắc.",
+  "words": 13
  },
  {
   "id": 6,
-  "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 0,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
   "para_end": true,
-  "text": "Cuối năm 1788, theo lời cầu viện của triều Lê, quân Thanh do Tôn Sĩ Nghị chỉ huy kéo vào nước ta, và chiếm Thăng Long.",
-  "tts": "Cuối năm một nghìn bảy trăm tám mươi tám, theo lời cầu viện của triều Lê, quân Thanh do Tôn Sĩ Nghị chỉ huy kéo vào nước ta, và chiếm Thăng Long.",
-  "words": 26
+  "text": "Đây là trận Ngọc Hồi, Đống Đa năm 1789, phần đầu tiên.",
+  "tts": "Đây là trận Ngọc Hồi, Đống Đa năm một nghìn bảy trăm tám mươi chín, phần đầu tiên.",
+  "words": 12
  },
  {
   "id": 7,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 1,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 0,
   "para_end": true,
-  "text": "Vua Lê Chiêu Thống được đưa trở lại ngôi vua.",
-  "tts": "Vua Lê Chiêu Thống được đưa trở lại ngôi vua.",
-  "words": 10
+  "text": "Từ năm 1786, Nguyễn Huệ đưa quân Tây Sơn ra Bắc Hà, đánh vào chính quyền chúa Trịnh.",
+  "tts": "Từ năm một nghìn bảy trăm tám mươi sáu, Nguyễn Huệ đưa quân Tây Sơn ra Bắc Hà, đánh vào chính quyền chúa Trịnh.",
+  "words": 18
  },
  {
   "id": 8,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 2,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 1,
   "para_end": true,
-  "text": "Quân Tây Sơn lui về giữ phòng tuyến Tam Điệp.",
-  "tts": "Quân Tây Sơn lui về giữ phòng tuyến Tam Điệp.",
-  "words": 10
+  "text": "Năm 1786, vua Lê Hiển Tông mất, cháu nội là Lê Chiêu Thống nối ngôi, nhưng đến cuối năm 1787 phải bỏ chạy khỏi Thăng Long.",
+  "tts": "Năm một nghìn bảy trăm tám mươi sáu, vua Lê Hiển Tông mất, cháu nội là Lê Chiêu Thống nối ngôi, nhưng đến cuối năm một nghìn bảy trăm tám mươi bảy phải bỏ chạy khỏi Thăng Long.",
+  "words": 26
  },
  {
   "id": 9,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 3,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 2,
   "para_end": true,
-  "text": "Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu Quang Trung, rồi dẫn quân ra bắc.",
-  "tts": "Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu Quang Trung, rồi dẫn quân ra bắc.",
-  "words": 15
+  "text": "Sang năm 1788, Nguyễn Huệ lại ra bắc.",
+  "tts": "Sang năm một nghìn bảy trăm tám mươi tám, Nguyễn Huệ lại ra bắc.",
+  "words": 8
  },
  {
   "id": 10,
   "part": 2,
-  "part_title": "Bối cảnh",
-  "para": 4,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 3,
   "para_end": true,
-  "text": "Còn Tôn Sĩ Nghị thắng dễ dàng, nên rất chủ quan.",
-  "tts": "Còn Tôn Sĩ Nghị thắng dễ dàng, nên rất chủ quan.",
-  "words": 11
+  "text": "Ông giao Ngô Văn Sở giữ Thăng Long, rồi quay về Phú Xuân.",
+  "tts": "Ông giao Ngô Văn Sở giữ Thăng Long, rồi quay về Phú Xuân.",
+  "words": 13
  },
  {
   "id": 11,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 0,
+  "part": 2,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 4,
   "para_end": true,
-  "text": "Từ Tam Điệp, Quang Trung quyết định tiến quân thần tốc, đánh vào lúc quân Thanh lơi lỏng nhất, đúng dịp Tết.",
-  "tts": "Từ Tam Điệp, Quang Trung quyết định tiến quân thần tốc, đánh vào lúc quân Thanh lơi lỏng nhất, đúng dịp Tết.",
-  "words": 22
+  "text": "Lê Chiêu Thống không chịu bó tay.",
+  "tts": "Lê Chiêu Thống không chịu bó tay.",
+  "words": 7
  },
  {
   "id": 12,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 1,
+  "part": 2,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 5,
   "para_end": true,
-  "text": "Theo sách, ông hẹn ba quân sẽ vào Thăng Long ăn Tết vào mồng bảy.",
-  "tts": "Theo sách, ông hẹn ba quân sẽ vào Thăng Long ăn Tết vào mồng bảy.",
+  "text": "Mẹ và con trai ông sang Long Châu, Quảng Tây, xin nhà Thanh giúp đỡ.",
+  "tts": "Mẹ và con trai ông sang Long Châu, Quảng Tây, xin nhà Thanh giúp đỡ.",
   "words": 15
  },
  {
   "id": 13,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 2,
+  "part": 2,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 6,
   "para_end": true,
-  "text": "Quân Tây Sơn chia thành nhiều đạo, tiến nhanh để địch không kịp trở tay.",
-  "tts": "Quân Tây Sơn chia thành nhiều đạo, tiến nhanh để địch không kịp trở tay.",
-  "words": 15
+  "text": "Vua Càn Long nhận lời, lấy danh nghĩa khôi phục nhà Lê.",
+  "tts": "Vua Càn Long nhận lời, lấy danh nghĩa khôi phục nhà Lê.",
+  "words": 12
  },
  {
   "id": 14,
-  "part": 3,
-  "part_title": "Kế hoạch",
-  "para": 3,
+  "part": 2,
+  "part_title": "Vì sao nhà Thanh vào nước ta",
+  "para": 7,
   "para_end": true,
-  "text": "Mũi chủ lực có voi chiến, cùng quân cầm mộc che đạn.",
-  "tts": "Mũi chủ lực có voi chiến, cùng quân cầm mộc che đạn.",
+  "text": "Tôn Sĩ Nghị, Tổng đốc Lưỡng Quảng, được giao đem quân sang.",
+  "tts": "Tôn Sĩ Nghị, Tổng đốc Lưỡng Quảng, được giao đem quân sang.",
   "words": 12
  },
  {
   "id": 15,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 0,
   "para_end": true,
-  "text": "Đêm Giao thừa, quân Tây Sơn rời Tam Điệp, tiến ra bắc.",
-  "tts": "Đêm Giao thừa, quân Tây Sơn rời Tam Điệp, tiến ra bắc.",
-  "words": 12
+  "text": "Cuối tháng 10 âm lịch năm Mậu Thân, tức cuối năm 1788, quân Thanh chia đường tiến vào.",
+  "tts": "Cuối tháng mười âm lịch năm Mậu Thân, tức cuối năm một nghìn bảy trăm tám mươi tám, quân Thanh chia đường tiến vào.",
+  "words": 18
  },
  {
   "id": 16,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 1,
   "para_end": true,
-  "text": "Đêm mồng ba Tết, họ vây chặt đồn Hà Hồi, rồi kêu gọi quân Thanh ra hàng.",
-  "tts": "Đêm mồng ba Tết, họ vây chặt đồn Hà Hồi, rồi kêu gọi quân Thanh ra hàng.",
-  "words": 17
+  "text": "Mũi chính do Tôn Sĩ Nghị chỉ huy, qua Nam Quan và Lạng Sơn.",
+  "tts": "Mũi chính do Tôn Sĩ Nghị chỉ huy, qua Nam Quan và Lạng Sơn.",
+  "words": 14
  },
  {
   "id": 17,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 2,
   "para_end": true,
-  "text": "Quân giữ đồn không kịp trở tay, đầu hàng gần như không đánh.",
-  "tts": "Quân giữ đồn không kịp trở tay, đầu hàng gần như không đánh.",
-  "words": 13
- },
- {
-  "id": 18,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 3,
-  "para_end": true,
-  "text": "Sáng mồng năm Tết, tức ngày 30 tháng 1 năm 1789, quân Tây Sơn tiến sát đồn Ngọc Hồi.",
-  "tts": "Sáng mồng năm Tết, tức ngày ba mươi tháng một năm một nghìn bảy trăm tám mươi chín, quân Tây Sơn tiến sát đồn Ngọc Hồi.",
+  "text": "Mưu sĩ Ngô Thì Nhậm khuyên không nên đánh ngay, mà nên lui binh, giữ sức chờ viện quân.",
+  "tts": "Mưu sĩ Ngô Thì Nhậm khuyên không nên đánh ngay, mà nên lui binh, giữ sức chờ viện quân.",
   "words": 19
  },
  {
+  "id": 18,
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Tây Sơn rút về Tam Điệp, nơi giáp ranh Ninh Bình và Thanh Hóa.",
+  "tts": "Quân Tây Sơn rút về Tam Điệp, nơi giáp ranh Ninh Bình và Thanh Hóa.",
+  "words": 15
+ },
+ {
   "id": 19,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 4,
   "para_end": true,
-  "text": "Theo sử cũ, họ dùng mộc phủ rơm ướt che đạn, voi chiến xông lên, ngựa quân Thanh hoảng sợ lùi lại.",
-  "tts": "Theo sử cũ, họ dùng mộc phủ rơm ướt che đạn, voi chiến xông lên, ngựa quân Thanh hoảng sợ lùi lại.",
-  "words": 22
+  "text": "Quân Thanh vào Thăng Long gần như không gặp cản trở.",
+  "tts": "Quân Thanh vào Thăng Long gần như không gặp cản trở.",
+  "words": 11
  },
  {
   "id": 20,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 5,
   "para_end": true,
-  "text": "Quang Trung cưỡi voi, đích thân đốc chiến.",
-  "tts": "Quang Trung cưỡi voi, đích thân đốc chiến.",
-  "words": 8
+  "text": "Tôn Sĩ Nghị làm lễ đưa Lê Chiêu Thống trở lại ngôi.",
+  "tts": "Tôn Sĩ Nghị làm lễ đưa Lê Chiêu Thống trở lại ngôi.",
+  "words": 12
  },
  {
   "id": 21,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 6,
   "para_end": true,
-  "text": "Đồn Ngọc Hồi bị phá.",
-  "tts": "Đồn Ngọc Hồi bị phá.",
-  "words": 5
+  "text": "Họ đóng nhiều đồn quanh kinh thành, trong đó có Hà Hồi, Ngọc Hồi và Khương Thượng.",
+  "tts": "Họ đóng nhiều đồn quanh kinh thành, trong đó có Hà Hồi, Ngọc Hồi và Khương Thượng.",
+  "words": 17
  },
  {
   "id": 22,
-  "part": 4,
-  "part_title": "Diễn biến trận đánh",
+  "part": 3,
+  "part_title": "Quân Thanh tràn xuống",
   "para": 7,
   "para_end": true,
-  "text": "Các đồn quanh Thăng Long, trong đó có Đống Đa, lần lượt tan vỡ.",
-  "tts": "Các đồn quanh Thăng Long, trong đó có Đống Đa, lần lượt tan vỡ.",
-  "words": 14
+  "text": "Theo sử cũ, họ định ăn Tết xong sẽ tiến vào phía nam.",
+  "tts": "Theo sử cũ, họ định ăn Tết xong sẽ tiến vào phía nam.",
+  "words": 13
  },
  {
   "id": 23,
   "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 8,
+  "part_title": "Quang Trung ra bắc",
+  "para": 0,
   "para_end": true,
-  "text": "Tôn Sĩ Nghị bỏ chạy về phía bắc.",
-  "tts": "Tôn Sĩ Nghị bỏ chạy về phía bắc.",
-  "words": 8
+  "text": "Ngày 24 tháng 11 âm lịch, tin dữ đến Phú Xuân.",
+  "tts": "Ngày hai mươi bốn tháng mười một âm lịch, tin dữ đến Phú Xuân.",
+  "words": 11
  },
  {
   "id": 24,
   "part": 4,
-  "part_title": "Diễn biến trận đánh",
-  "para": 9,
+  "part_title": "Quang Trung ra bắc",
+  "para": 1,
   "para_end": true,
-  "text": "Ngay trong ngày hôm đó, Quang Trung tiến vào Thăng Long.",
-  "tts": "Ngay trong ngày hôm đó, Quang Trung tiến vào Thăng Long.",
-  "words": 11
+  "text": "Hôm sau, ngày 22 tháng 12 năm 1788, Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu là Quang Trung.",
+  "tts": "Hôm sau, ngày hai mươi hai tháng mười hai năm một nghìn bảy trăm tám mươi tám, Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu là Quang Trung.",
+  "words": 19
  },
  {
   "id": 25,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 0,
+  "part": 4,
+  "part_title": "Quang Trung ra bắc",
+  "para": 2,
   "para_end": true,
-  "text": "Quân Thanh bị đánh bật khỏi Thăng Long, vua Lê Chiêu Thống chạy sang Trung Quốc.",
-  "tts": "Quân Thanh bị đánh bật khỏi Thăng Long, vua Lê Chiêu Thống chạy sang Trung Quốc.",
-  "words": 16
+  "text": "Ngay hôm đó, ông dẫn quân ra bắc.",
+  "tts": "Ngay hôm đó, ông dẫn quân ra bắc.",
+  "words": 8
  },
  {
   "id": 26,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 1,
+  "part": 4,
+  "part_title": "Quang Trung ra bắc",
+  "para": 3,
   "para_end": true,
-  "text": "Cuộc tiến quân chỉ kéo dài từ đêm Giao thừa đến mồng năm Tết.",
-  "tts": "Cuộc tiến quân chỉ kéo dài từ đêm Giao thừa đến mồng năm Tết.",
-  "words": 14
+  "text": "Đến Nghệ An, ông dừng lại hơn mười ngày để tuyển quân, và hỏi ý kiến La Sơn Phu Tử Nguyễn Thiếp.",
+  "tts": "Đến Nghệ An, ông dừng lại hơn mười ngày để tuyển quân, và hỏi ý kiến La Sơn Phu Tử Nguyễn Thiếp.",
+  "words": 22
  },
  {
   "id": 27,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 2,
+  "part": 4,
+  "part_title": "Quang Trung ra bắc",
+  "para": 4,
   "para_end": true,
-  "text": "Âm mưu đưa nhà Lê trở lại ngôi vua đã thất bại.",
-  "tts": "Âm mưu đưa nhà Lê trở lại ngôi vua đã thất bại.",
+  "text": "Theo sử cũ, quân đội lớn dần, lên đến khoảng 10 vạn.",
+  "tts": "Theo sử cũ, quân đội lớn dần, lên đến khoảng mười vạn.",
   "words": 12
  },
  {
   "id": 28,
-  "part": 5,
-  "part_title": "Kết quả và dấu ấn",
-  "para": 3,
+  "part": 4,
+  "part_title": "Quang Trung ra bắc",
+  "para": 5,
   "para_end": true,
-  "text": "Đến nay, mỗi dịp mồng năm Tết, người ta vẫn mở hội ở gò Đống Đa để tưởng nhớ chiến thắng ấy.",
-  "tts": "Đến nay, mỗi dịp mồng năm Tết, người ta vẫn mở hội ở gò Đống Đa để tưởng nhớ chiến thắng ấy.",
-  "words": 22
+  "text": "Ở Thanh Hóa, ông làm lễ thệ sư tại Thọ Hạc.",
+  "tts": "Ở Thanh Hóa, ông làm lễ thệ sư tại Thọ Hạc.",
+  "words": 11
  },
  {
   "id": 29,
+  "part": 4,
+  "part_title": "Quang Trung ra bắc",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo sử cũ, phía Tây Sơn còn gửi thư xin hòa, khiến viên tổng đốc càng chủ quan.",
+  "tts": "Theo sử cũ, phía Tây Sơn còn gửi thư xin hòa, khiến viên tổng đốc càng chủ quan.",
+  "words": 18
+ },
+ {
+  "id": 30,
   "part": 5,
-  "part_title": "Kết quả và dấu ấn",
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 20 tháng Chạp, tức ngày 15 tháng 1 năm 1789, Quang Trung tới Tam Điệp.",
+  "tts": "Ngày hai mươi tháng Chạp, tức ngày mười lăm tháng một năm một nghìn bảy trăm tám mươi chín, Quang Trung tới Tam Điệp.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông gặp Ngô Văn Sở và chấp nhận kế của Ngô Thì Nhậm.",
+  "tts": "Ông gặp Ngô Văn Sở và chấp nhận kế của Ngô Thì Nhậm.",
+  "words": 13
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 2,
+  "para_end": true,
+  "text": "Rồi ông chia quân thành 5 đạo.",
+  "tts": "Rồi ông chia quân thành năm đạo.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 3,
+  "para_end": true,
+  "text": "Đạo chủ lực do ông chỉ huy, đánh vào phía nam Thăng Long.",
+  "tts": "Đạo chủ lực do ông chỉ huy, đánh vào phía nam Thăng Long.",
+  "words": 13
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
   "para": 4,
   "para_end": true,
-  "text": "Ngọc Hồi, Đống Đa năm 1789, mùa xuân đại phá quân Thanh.",
-  "tts": "Ngọc Hồi, Đống Đa năm một nghìn bảy trăm tám mươi chín, mùa xuân đại phá quân Thanh.",
-  "words": 12
+  "text": "Hai đạo đi đường thủy, ra Hải Dương.",
+  "tts": "Hai đạo đi đường thủy, ra Hải Dương.",
+  "words": 8
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai đạo còn lại có kỵ binh và voi chiến, do các đô đốc Long và Bảo chỉ huy.",
+  "tts": "Hai đạo còn lại có kỵ binh và voi chiến, do các đô đốc Long và Bảo chỉ huy.",
+  "words": 19
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 6,
+  "para_end": true,
+  "text": "Tin báo cho biết quân Thanh định tiến về phương nam vào ngày mồng 6 tháng Giêng.",
+  "tts": "Tin báo cho biết quân Thanh định tiến về phương nam vào ngày mồng sáu tháng Giêng.",
+  "words": 17
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 7,
+  "para_end": true,
+  "text": "Quang Trung quyết định ra tay trước.",
+  "tts": "Quang Trung quyết định ra tay trước.",
+  "words": 7
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo sử cũ, ông cho quân ăn Tết sớm, và hẹn ba quân vào Thăng Long ăn Tết ngày mồng 7.",
+  "tts": "Theo sử cũ, ông cho quân ăn Tết sớm, và hẹn ba quân vào Thăng Long ăn Tết ngày mồng bảy.",
+  "words": 21
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Hội quân ở Tam Điệp",
+  "para": 9,
+  "para_end": true,
+  "text": "Ở phần sau, đêm Giao thừa, quân Tây Sơn rời Tam Điệp, và quân Thanh sẽ bị đánh úp ngay giữa những ngày Tết.",
+  "tts": "Ở phần sau, đêm Giao thừa, quân Tây Sơn rời Tam Điệp, và quân Thanh sẽ bị đánh úp ngay giữa những ngày Tết.",
+  "words": 24
  }
 ]

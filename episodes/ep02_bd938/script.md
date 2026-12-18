@@ -1,97 +1,71 @@
-# BẠCH ĐẰNG 938: TRẬN ĐÁNH MỞ RA KỶ NGUYÊN ĐỘC LẬP
+# BẠCH ĐẰNG 938: NHỮNG NĂM ĐI TÌM QUYỀN TỰ CHỦ
 
 ## PHẦN 1 | Mở đầu
 
-Hơn một nghìn năm Bắc thuộc.
+Cuối năm 938, một đạo thủy quân từ Quảng Đông vượt biển, tiến về cửa sông Bạch Đằng.
 
-Nhiều thế hệ người Việt đã sống dưới ách cai trị của các triều đại phương Bắc.
+Dưới mặt nước, những cọc gỗ bịt sắt đã nằm chờ sẵn.
 
-Nhưng năm 938, một vị tướng đã quyết định thay đổi tất cả.
+Nhưng để hiểu vì sao một vị tướng dám đặt cả vận mệnh vào một dòng sông, ta phải quay về hơn 30 năm trước.
 
-Ông không chọn đối đầu với quân thù giữa biển khơi.
+Đó là câu chuyện của những người đi tìm quyền tự chủ cho đất Tĩnh Hải quân, từng bước, qua từng đời.
 
-Ông đưa chúng đến một dòng sông, nơi thủy triều sẽ trở thành vũ khí hủy diệt.
+## PHẦN 2 | Họ Khúc dựng nền tự chủ
 
-Tên ông là Ngô Quyền.
+Hơn 1000 năm, đất Giao Châu nằm dưới quyền các triều đại phương Bắc.
 
-Và dòng sông ấy là Bạch Đằng!
+Năm 905, Tiết độ sứ Tĩnh Hải quân là Độc Cô Tổn bị triều đình giáng chức, đất này bỗng không có người đứng đầu.
 
-## PHẦN 2 | Bối cảnh
+Khúc Thừa Dụ nhân dịp ấy đem quân chiếm Đại La, thủ phủ của vùng.
 
-Năm 937, Dương Đình Nghệ bị Kiều Công Tiễn sát hại để đoạt quyền.
+Năm 906, ông được cử làm Tiết độ sứ, và triều Đường đang suy đã phải chấp nhận.
 
-Ngô Quyền, vừa là con rể, vừa là thuộc tướng của Dương Đình Nghệ, lập tức kéo quân từ Ái Châu ra Bắc.
+Khúc Thừa Dụ mất năm 907, con trai là Khúc Hạo nối quyền.
 
-Kiều Công Tiễn hoảng sợ, cầu cứu nhà Nam Hán.
+Khúc Hạo chia lại việc cai trị thành các cấp lộ, phủ, châu, giáp, xã.
 
-Vua Nam Hán liền điều quân xâm lược nước ta.
+Ông bình quân thuế ruộng, tha bỏ lực dịch, lập sổ hộ khẩu.
 
-Ngô Quyền diệt trừ kẻ phản bội, nhưng quân Nam Hán đã kéo tới.
+Khúc Hạo mất năm 917, con là Khúc Thừa Mỹ kế nghiệp.
 
-Một cánh quân thủy do Hoằng Tháo chỉ huy tiến vào sông Bạch Đằng.
+Nhưng ở Quảng Châu, nước Nam Hán đang lớn mạnh, và không muốn buông đất phía nam.
 
-Nếu để đạo quân này tiến sâu, vận mệnh đất nước sẽ một lần nữa rơi vào hiểm nguy.
+Theo sử Trung Quốc, năm 930 quân Nam Hán đánh Giao Châu, bắt Khúc Thừa Mỹ, còn sử Việt chép mốc này sớm hơn.
 
-## PHẦN 3 | Kế hoạch của Ngô Quyền
+Nam Hán đặt người cai trị ngay trong thành, đứng đầu là Lý Tiến.
 
-Ngô Quyền hiểu rằng: muốn thắng một đạo thủy quân mạnh, không nhất thiết phải đối đầu trực diện.
+## PHẦN 3 | Dương Đình Nghệ đòi lại Đại La
 
-Ông chọn sông Bạch Đằng làm chiến trường.
+Ở Ái Châu, nay thuộc Thanh Hóa, có một người từng làm tướng cho họ Khúc: Dương Đình Nghệ.
 
-Đây là vùng sông nước có thủy triều lên xuống mạnh, nhiều cửa lạch và địa hình phức tạp.
+Theo sử cũ, ông nuôi 3000 giả tử, tức con nuôi, và chiêu tập hào kiệt.
 
-Quân ta đóng những cọc gỗ lớn, đầu bịt sắt nhọn xuống lòng sông, tại những vị trí hiểm yếu.
+Năm 931, ông đem quân ra Bắc vây thành.
 
-Các bãi cọc được bố trí để phát huy tác dụng khi nước triều rút.
+Lý Tiến bỏ chạy về nước.
 
-Lực lượng mai phục cũng sẵn sàng chờ thời cơ phản công.
+Nam Hán sai Trần Bảo đem quân sang cứu, nhưng đến nơi thì thành đã mất.
 
-Một trận địa đã được chuẩn bị.
+Trần Bảo vây thành, và bị Dương Đình Nghệ đánh giết.
 
-Và đối phương vẫn chưa hề hay biết điều gì đang chờ phía trước.
+Dương Đình Nghệ tự xưng Tiết độ sứ, giữ quyền từ năm 931 đến năm 937.
 
-## PHẦN 4 | Diễn biến trận đánh
+Suốt 6 năm ấy, Nam Hán chưa thể đòi lại Đại La.
 
-Cuối năm 938, thủy quân Nam Hán tiến vào sông Bạch Đằng.
+## PHẦN 4 | Tháng ba năm 937
 
-Ngô Quyền cho thuyền nhẹ ra khiêu chiến, rồi giả vờ rút lui.
+Tháng ba năm 937, nha tướng Kiều Công Tiễn, người đất Phong Châu, giết Dương Đình Nghệ để đoạt chức Tiết độ sứ.
 
-Hoằng Tháo tưởng quân ta đang thất thế, liền thúc quân đuổi theo.
+Ở Ái Châu có một người không thể làm ngơ: Ngô Quyền.
 
-Những chiến thuyền Nam Hán tiến sâu vào khu vực đã được bố trí trận địa.
+Ông người Đường Lâm, là nha tướng của Dương Đình Nghệ, được gả con gái và giao giữ Ái Châu.
 
-Khi thủy triều bắt đầu rút...
+Nghe tin chủ tướng bị giết, ông chiêu mộ quân ở Ái Châu, chuẩn bị ra Bắc trừ kẻ phản bội.
 
-Mực nước hạ xuống.
+Còn Công Tiễn biết mình khó địch nổi, liền cầu cứu nhà Nam Hán.
 
-Những hàng cọc nhọn dần lộ ra, cản đường và đâm vào các chiến thuyền của đối phương.
+Nhiều sử gia Việt Nam về sau lên án hành động rước quân ngoại bang ấy.
 
-Đội hình thủy quân Nam Hán rối loạn.
+Ở phần sau, Ngô Quyền sẽ kéo quân ra Đại La, còn Nam Hán cử con trai nhà vua dẫn thủy quân vượt biển.
 
-Đúng lúc ấy, quân ta từ nhiều hướng đồng loạt phản công.
-
-Trên sông, thuyền chiến áp sát. Hai bên bờ, lực lượng mai phục cũng tiến công.
-
-Đạo thủy quân xâm lược rơi vào thế hỗn loạn.
-
-Hoằng Tháo tử trận.
-
-Thủy quân Nam Hán chịu thất bại nặng nề.
-
-## PHẦN 5 | Kết quả và dấu ấn
-
-Chiến thắng Bạch Đằng năm 938 đã đập tan cuộc xâm lược của nhà Nam Hán.
-
-Âm mưu đặt lại ách cai trị lên đất Việt bị đánh bại.
-
-Năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa.
-
-Đất nước bước vào kỷ nguyên độc lập, tự chủ, chấm dứt thời kỳ Bắc thuộc.
-
-Bạch Đằng không chỉ là một chiến thắng quân sự.
-
-Đó là dấu mốc chứng minh rằng:
-
-Dân tộc Việt Nam có thể tự quyết định vận mệnh của chính mình.
-
-Bạch Đằng năm 938, một dòng sông, một chiến thắng, mở ra kỷ nguyên độc lập.
+Hai bên sẽ gặp nhau ở cửa sông Bạch Đằng.

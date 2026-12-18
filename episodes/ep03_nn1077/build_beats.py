@@ -52,6 +52,7 @@ def tok(m):
         a, b = s.split(','); return num(int(a)) + ' phẩy ' + ' '.join(D[int(c)] for c in b)
     if len(s) > 1 and s[0] == '0': return ' '.join(D[int(c)] for c in s)
     return num(int(s))
+
 def tts_text(s):
     s = s.replace('"', '').replace('…', '.').replace('...', '.').replace(' – ', ', ').replace('–', ',')
     s = re.sub(r'\d+(?:,\d+)?', tok, s)

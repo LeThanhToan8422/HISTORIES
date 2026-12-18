@@ -1,0 +1,372 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Trần Khánh Dư xin hoãn vài ba ngày để chuộc tội, rồi giấu quân giữa các đảo chờ đoàn thuyền lương.",
+  "tts": "Ở phần trước, Trần Khánh Dư xin hoãn vài ba ngày để chuộc tội, rồi giấu quân giữa các đảo chờ đoàn thuyền lương.",
+  "words": 24
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ thì đoàn thuyền ấy đã lọt vào vòng vây.",
+  "tts": "Giờ thì đoàn thuyền ấy đã lọt vào vòng vây.",
+  "words": 10
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Vân Đồn bước vào giờ quyết định.",
+  "tts": "Vân Đồn bước vào giờ quyết định.",
+  "words": 7
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi thuyền lương vừa tiến vào Vân Đồn, quân ta từ các đảo xông ra đánh.",
+  "tts": "Khi thuyền lương vừa tiến vào Vân Đồn, quân ta từ các đảo xông ra đánh.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Nguyên sử, đoàn thuyền lương chạm trán khoảng 30 thuyền của Giao Chỉ.",
+  "tts": "Theo Nguyên sử, đoàn thuyền lương chạm trán khoảng ba mươi thuyền của Giao Chỉ.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 2,
+  "para_end": true,
+  "text": "Lúc đầu, hai bên thương vong ngang nhau.",
+  "tts": "Lúc đầu, hai bên thương vong ngang nhau.",
+  "words": 8
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng đoàn thuyền lương không có chiến thuyền hộ tống, nên nhanh chóng tan vỡ.",
+  "tts": "Nhưng đoàn thuyền lương không có chiến thuyền hộ tống, nên nhanh chóng tan vỡ.",
+  "words": 15
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân ta đuổi đánh hàng chục ki-lô-mét, tới tận vùng Cửa Lục.",
+  "tts": "Quân ta đuổi đánh hàng chục ki-lô-mét, tới tận vùng Cửa Lục.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo Nguyên sử, tới đây thuyền ta càng đông, còn thuyền lương nặng nề không đi nổi.",
+  "tts": "Theo Nguyên sử, tới đây thuyền ta càng đông, còn thuyền lương nặng nề không đi nổi.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 6,
+  "para_end": true,
+  "text": "Gạo bị đổ xuống biển, nhiều thuyền bị đánh đắm hoặc bị tiêu diệt.",
+  "tts": "Gạo bị đổ xuống biển, nhiều thuyền bị đánh đắm hoặc bị tiêu diệt.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 7,
+  "para_end": true,
+  "text": "Toàn thư chép rằng quân ta thu được lương thực, khí giới của giặc không xiết kể.",
+  "tts": "Toàn thư chép rằng quân ta thu được lương thực, khí giới của giặc không xiết kể.",
+  "words": 17
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Trận phục kích",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhiều quân giặc bị bắt sống, và lương thực của đại quân bị cắt ngang giữa đường.",
+  "tts": "Nhiều quân giặc bị bắt sống, và lương thực của đại quân bị cắt ngang giữa đường.",
+  "words": 17
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 0,
+  "para_end": true,
+  "text": "Trương Văn Hổ chỉ kịp lên một chiếc thuyền để thoát thân.",
+  "tts": "Trương Văn Hổ chỉ kịp lên một chiếc thuyền để thoát thân.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 1,
+  "para_end": true,
+  "text": "Các sách chép khác nhau về nơi ông chạy tới.",
+  "tts": "Các sách chép khác nhau về nơi ông chạy tới.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 2,
+  "para_end": true,
+  "text": "Nguyên sử chép là Quỳnh Châu, còn An Nam chí lược chép là Khâm Châu.",
+  "tts": "Nguyên sử chép là Quỳnh Châu, còn An Nam chí lược chép là Khâm Châu.",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 3,
+  "para_end": true,
+  "text": "Hai đoàn thuyền lương đi sau cũng không tới được Đại Việt.",
+  "tts": "Hai đoàn thuyền lương đi sau cũng không tới được Đại Việt.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 4,
+  "para_end": true,
+  "text": "Đoàn của Phí Củng Thìn gặp gió ngược, trôi tới Quỳnh Châu.",
+  "tts": "Đoàn của Phí Củng Thìn gặp gió ngược, trôi tới Quỳnh Châu.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 5,
+  "para_end": true,
+  "text": "Đoàn của Từ Khánh đi lạc tới tận Chiêm Thành, rồi quay về Quảng Đông.",
+  "tts": "Đoàn của Từ Khánh đi lạc tới tận Chiêm Thành, rồi quay về Quảng Đông.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 6,
+  "para_end": true,
+  "text": "Như vậy, lương thực dành cho quân Nguyên ở Đại Việt coi như mất sạch.",
+  "tts": "Như vậy, lương thực dành cho quân Nguyên ở Đại Việt coi như mất sạch.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 7,
+  "para_end": true,
+  "text": "Các nguồn không thống nhất về quy mô thiệt hại.",
+  "tts": "Các nguồn không thống nhất về quy mô thiệt hại.",
+  "words": 10
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Trương Văn Hổ bỏ chạy",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng cả sử Việt lẫn sử Nguyên đều thừa nhận đoàn thuyền lương đã tan vỡ.",
+  "tts": "Nhưng cả sử Việt lẫn sử Nguyên đều thừa nhận đoàn thuyền lương đã tan vỡ.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở Thăng Long, quân Nguyên chờ lương mà không thấy lương đến.",
+  "tts": "Ở Thăng Long, quân Nguyên chờ lương mà không thấy lương đến.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 1,
+  "para_end": true,
+  "text": "Thoát Hoan sai Ô Mã Nhi quay ra tìm đoàn thuyền lương.",
+  "tts": "Thoát Hoan sai Ô Mã Nhi quay ra tìm đoàn thuyền lương.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 2,
+  "para_end": true,
+  "text": "Ô Mã Nhi không tìm thấy gì.",
+  "tts": "Ô Mã Nhi không tìm thấy gì.",
+  "words": 7
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 3,
+  "para_end": true,
+  "text": "Thoát Hoan phải cho các tướng đi thu thóc gạo của dân.",
+  "tts": "Thoát Hoan phải cho các tướng đi thu thóc gạo của dân.",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 4,
+  "para_end": true,
+  "text": "Số lương kiếm được không đủ nuôi cả đại quân.",
+  "tts": "Số lương kiếm được không đủ nuôi cả đại quân.",
+  "words": 10
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 5,
+  "para_end": true,
+  "text": "Sách Cương mục nhận định quân Nguyên từ đó thiếu lương, không còn ý chí chiến đấu.",
+  "tts": "Sách Cương mục nhận định quân Nguyên từ đó thiếu lương, không còn ý chí chiến đấu.",
+  "words": 17
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 6,
+  "para_end": true,
+  "text": "Cuối tháng 3 năm 1288, các tướng nhà Nguyên bàn nhau rút quân.",
+  "tts": "Cuối tháng ba năm một nghìn hai trăm tám mươi tám, các tướng nhà Nguyên bàn nhau rút quân.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Quân Nguyên thiếu lương",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngày 9 tháng 4, thủy quân Nguyên bị đánh tan ở Bạch Đằng.",
+  "tts": "Ngày chín tháng bốn, thủy quân Nguyên bị đánh tan ở Bạch Đằng.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 0,
+  "para_end": true,
+  "text": "Còn Trần Khánh Dư, theo Toàn thư, ông được tha tội.",
+  "tts": "Còn Trần Khánh Dư, theo Toàn thư, ông được tha tội.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 1,
+  "para_end": true,
+  "text": "Một viên tướng từng bị đánh roi, bị tịch thu gia sản, đã chuộc lỗi bằng một trận đánh vào nguồn lương của giặc.",
+  "tts": "Một viên tướng từng bị đánh roi, bị tịch thu gia sản, đã chuộc lỗi bằng một trận đánh vào nguồn lương của giặc.",
+  "words": 24
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 2,
+  "para_end": true,
+  "text": "Về sau, ông viết lời tựa cho bộ Vạn Kiếp tông bí truyền thư của Trần Hưng Đạo.",
+  "tts": "Về sau, ông viết lời tựa cho bộ Vạn Kiếp tông bí truyền thư của Trần Hưng Đạo.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 3,
+  "para_end": true,
+  "text": "Toàn thư còn chép lại lời tựa ấy.",
+  "tts": "Toàn thư còn chép lại lời tựa ấy.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông mất năm 1339, ở trại An Trung do chính ông khai khẩn.",
+  "tts": "Ông mất năm một nghìn ba trăm ba mươi chín, ở trại An Trung do chính ông khai khẩn.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 5,
+  "para_end": true,
+  "text": "Vân Đồn không phải trận cuối của cuộc chiến năm 1288.",
+  "tts": "Vân Đồn không phải trận cuối của cuộc chiến năm một nghìn hai trăm tám mươi tám.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng nó cho thấy một đạo quân lớn có thể bị đánh bại ngay trên con đường tiếp tế.",
+  "tts": "Nhưng nó cho thấy một đạo quân lớn có thể bị đánh bại ngay trên con đường tiếp tế.",
+  "words": 19
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Dấu ấn Vân Đồn",
+  "para": 7,
+  "para_end": true,
+  "text": "Vân Đồn năm 1288, trận đánh cắt đứt bữa ăn của đạo quân xâm lược.",
+  "tts": "Vân Đồn năm một nghìn hai trăm tám mươi tám, trận đánh cắt đứt bữa ăn của đạo quân xâm lược.",
+  "words": 15
+ }
+]

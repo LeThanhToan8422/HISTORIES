@@ -1,69 +1,89 @@
-# NGỌC HỒI – ĐỐNG ĐA 1789: MÙA XUÂN ĐẠI PHÁ QUÂN THANH
+# NGỌC HỒI – ĐỐNG ĐA 1789 (PHẦN 1): QUÂN THANH TRÀN XUỐNG, QUANG TRUNG RA BẮC
 
 ## PHẦN 1 | Mở đầu
 
-Tết Kỷ Dậu, năm 1789.
+Cuối năm 1788, đại quân nhà Thanh tiến vào Thăng Long.
 
-Quân Thanh đang nghỉ ngơi ăn Tết ở Thăng Long, thì quân Tây Sơn bất ngờ ập đến.
+Họ tin rằng mọi việc đã xong.
 
-Chỉ trong vài ngày, đạo quân của Tôn Sĩ Nghị tan vỡ.
+Vua Lê Chiêu Thống được đưa trở lại ngôi, còn quân Tây Sơn thì rút lui.
 
-Người cầm quân là Quang Trung, tức Nguyễn Huệ.
+Nhưng ở tận phương nam, Nguyễn Huệ đã nhận được tin.
 
-Đây là trận Ngọc Hồi, Đống Đa năm 1789.
+Chỉ vài ngày sau, ông xưng hoàng đế và dẫn quân ra bắc.
 
-## PHẦN 2 | Bối cảnh
+Đây là trận Ngọc Hồi, Đống Đa năm 1789, phần đầu tiên.
 
-Cuối năm 1788, theo lời cầu viện của triều Lê, quân Thanh do Tôn Sĩ Nghị chỉ huy kéo vào nước ta, và chiếm Thăng Long.
+## PHẦN 2 | Vì sao nhà Thanh vào nước ta
 
-Vua Lê Chiêu Thống được đưa trở lại ngôi vua.
+Từ năm 1786, Nguyễn Huệ đưa quân Tây Sơn ra Bắc Hà, đánh vào chính quyền chúa Trịnh.
 
-Quân Tây Sơn lui về giữ phòng tuyến Tam Điệp.
+Năm 1786, vua Lê Hiển Tông mất, cháu nội là Lê Chiêu Thống nối ngôi, nhưng đến cuối năm 1787 phải bỏ chạy khỏi Thăng Long.
 
-Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu Quang Trung, rồi dẫn quân ra bắc.
+Sang năm 1788, Nguyễn Huệ lại ra bắc.
 
-Còn Tôn Sĩ Nghị thắng dễ dàng, nên rất chủ quan.
+Ông giao Ngô Văn Sở giữ Thăng Long, rồi quay về Phú Xuân.
 
-## PHẦN 3 | Kế hoạch
+Lê Chiêu Thống không chịu bó tay.
 
-Từ Tam Điệp, Quang Trung quyết định tiến quân thần tốc, đánh vào lúc quân Thanh lơi lỏng nhất, đúng dịp Tết.
+Mẹ và con trai ông sang Long Châu, Quảng Tây, xin nhà Thanh giúp đỡ.
 
-Theo sách, ông hẹn ba quân sẽ vào Thăng Long ăn Tết vào mồng bảy.
+Vua Càn Long nhận lời, lấy danh nghĩa khôi phục nhà Lê.
 
-Quân Tây Sơn chia thành nhiều đạo, tiến nhanh để địch không kịp trở tay.
+Tôn Sĩ Nghị, Tổng đốc Lưỡng Quảng, được giao đem quân sang.
 
-Mũi chủ lực có voi chiến, cùng quân cầm mộc che đạn.
+## PHẦN 3 | Quân Thanh tràn xuống
 
-## PHẦN 4 | Diễn biến trận đánh
+Cuối tháng 10 âm lịch năm Mậu Thân, tức cuối năm 1788, quân Thanh chia đường tiến vào.
 
-Đêm Giao thừa, quân Tây Sơn rời Tam Điệp, tiến ra bắc.
+Mũi chính do Tôn Sĩ Nghị chỉ huy, qua Nam Quan và Lạng Sơn.
 
-Đêm mồng ba Tết, họ vây chặt đồn Hà Hồi, rồi kêu gọi quân Thanh ra hàng.
+Mưu sĩ Ngô Thì Nhậm khuyên không nên đánh ngay, mà nên lui binh, giữ sức chờ viện quân.
 
-Quân giữ đồn không kịp trở tay, đầu hàng gần như không đánh.
+Quân Tây Sơn rút về Tam Điệp, nơi giáp ranh Ninh Bình và Thanh Hóa.
 
-Sáng mồng năm Tết, tức ngày 30 tháng 1 năm 1789, quân Tây Sơn tiến sát đồn Ngọc Hồi.
+Quân Thanh vào Thăng Long gần như không gặp cản trở.
 
-Theo sử cũ, họ dùng mộc phủ rơm ướt che đạn, voi chiến xông lên, ngựa quân Thanh hoảng sợ lùi lại.
+Tôn Sĩ Nghị làm lễ đưa Lê Chiêu Thống trở lại ngôi.
 
-Quang Trung cưỡi voi, đích thân đốc chiến.
+Họ đóng nhiều đồn quanh kinh thành, trong đó có Hà Hồi, Ngọc Hồi và Khương Thượng.
 
-Đồn Ngọc Hồi bị phá.
+Theo sử cũ, họ định ăn Tết xong sẽ tiến vào phía nam.
 
-Các đồn quanh Thăng Long, trong đó có Đống Đa, lần lượt tan vỡ.
+## PHẦN 4 | Quang Trung ra bắc
 
-Tôn Sĩ Nghị bỏ chạy về phía bắc.
+Ngày 24 tháng 11 âm lịch, tin dữ đến Phú Xuân.
 
-Ngay trong ngày hôm đó, Quang Trung tiến vào Thăng Long.
+Hôm sau, ngày 22 tháng 12 năm 1788, Nguyễn Huệ lên ngôi hoàng đế, lấy hiệu là Quang Trung.
 
-## PHẦN 5 | Kết quả và dấu ấn
+Ngay hôm đó, ông dẫn quân ra bắc.
 
-Quân Thanh bị đánh bật khỏi Thăng Long, vua Lê Chiêu Thống chạy sang Trung Quốc.
+Đến Nghệ An, ông dừng lại hơn mười ngày để tuyển quân, và hỏi ý kiến La Sơn Phu Tử Nguyễn Thiếp.
 
-Cuộc tiến quân chỉ kéo dài từ đêm Giao thừa đến mồng năm Tết.
+Theo sử cũ, quân đội lớn dần, lên đến khoảng 10 vạn.
 
-Âm mưu đưa nhà Lê trở lại ngôi vua đã thất bại.
+Ở Thanh Hóa, ông làm lễ thệ sư tại Thọ Hạc.
 
-Đến nay, mỗi dịp mồng năm Tết, người ta vẫn mở hội ở gò Đống Đa để tưởng nhớ chiến thắng ấy.
+Theo sử cũ, phía Tây Sơn còn gửi thư xin hòa, khiến viên tổng đốc càng chủ quan.
 
-Ngọc Hồi, Đống Đa năm 1789, mùa xuân đại phá quân Thanh.
+## PHẦN 5 | Hội quân ở Tam Điệp
+
+Ngày 20 tháng Chạp, tức ngày 15 tháng 1 năm 1789, Quang Trung tới Tam Điệp.
+
+Ông gặp Ngô Văn Sở và chấp nhận kế của Ngô Thì Nhậm.
+
+Rồi ông chia quân thành 5 đạo.
+
+Đạo chủ lực do ông chỉ huy, đánh vào phía nam Thăng Long.
+
+Hai đạo đi đường thủy, ra Hải Dương.
+
+Hai đạo còn lại có kỵ binh và voi chiến, do các đô đốc Long và Bảo chỉ huy.
+
+Tin báo cho biết quân Thanh định tiến về phương nam vào ngày mồng 6 tháng Giêng.
+
+Quang Trung quyết định ra tay trước.
+
+Theo sử cũ, ông cho quân ăn Tết sớm, và hẹn ba quân vào Thăng Long ăn Tết ngày mồng 7.
+
+Ở phần sau, đêm Giao thừa, quân Tây Sơn rời Tam Điệp, và quân Thanh sẽ bị đánh úp ngay giữa những ngày Tết.

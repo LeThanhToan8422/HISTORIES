@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, nhà Hậu Trần dựng cờ ở Ninh Bình, rồi nhờ Đặng Tất và Nguyễn Cảnh Chân mà làm chủ vùng đất từ Nghệ An đến Thuận Hóa.",
+  "tts": "Ở phần trước, nhà Hậu Trần dựng cờ ở Ninh Bình, rồi nhờ Đặng Tất và Nguyễn Cảnh Chân mà làm chủ vùng đất từ Nghệ An đến Thuận Hóa.",
+  "words": 30
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối tháng 12 năm 1408, họ kéo quân ra bắc.",
+  "tts": "Cuối tháng mười hai năm một nghìn bốn trăm linh tám, họ kéo quân ra bắc.",
+  "words": 10
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Trên một bến sông ở Nam Định, hai đạo quân sắp chạm trán.",
+  "tts": "Trên một bến sông ở Nam Định, hai đạo quân sắp chạm trán.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Một bên là quân Hậu Trần đang lên.",
+  "tts": "Một bên là quân Hậu Trần đang lên.",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Một bên là đại quân nhà Minh vừa sang cứu viện.",
+  "tts": "Một bên là đại quân nhà Minh vừa sang cứu viện.",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là phần hai, trận Bô Cô.",
+  "tts": "Đây là phần hai, trận Bô Cô.",
+  "words": 7
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Hậu Trần tiến ra bắc",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 12 năm 1408, theo lệnh Giản Định Đế, Đặng Tất điều quân từ nhiều đạo tiến ra bắc.",
+  "tts": "Tháng mười hai năm một nghìn bốn trăm linh tám, theo lệnh Giản Định Đế, Đặng Tất điều quân từ nhiều đạo tiến ra bắc.",
+  "words": 19
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Hậu Trần tiến ra bắc",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Hậu Trần đi qua Thanh Hóa, ra tới vùng Trường Yên, uy hiếp thành Đông Quan.",
+  "tts": "Quân Hậu Trần đi qua Thanh Hóa, ra tới vùng Trường Yên, uy hiếp thành Đông Quan.",
+  "words": 17
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Hậu Trần tiến ra bắc",
+  "para": 2,
+  "para_end": true,
+  "text": "Với nhà Minh, đây không còn là đám tàn quân ở xa.",
+  "tts": "Với nhà Minh, đây không còn là đám tàn quân ở xa.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Hậu Trần tiến ra bắc",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngọn cờ nhà Trần đã tiến sát trung tâm cai trị của họ.",
+  "tts": "Ngọn cờ nhà Trần đã tiến sát trung tâm cai trị của họ.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Hậu Trần tiến ra bắc",
+  "para": 4,
+  "para_end": true,
+  "text": "Lữ Nghị, người đứng đầu quân sự ở Giao Chỉ, vội lo đối phó.",
+  "tts": "Lữ Nghị, người đứng đầu quân sự ở Giao Chỉ, vội lo đối phó.",
+  "words": 14
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ Trung Quốc, vua Minh điều Mộc Thạnh sang tiếp viện.",
+  "tts": "Từ Trung Quốc, vua Minh điều Mộc Thạnh sang tiếp viện.",
+  "words": 11
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Minh thực lục, ngày 18 tháng 12 năm 1408, Mộc Thạnh tâu rằng ông đang đem quân sang Giao Chỉ để dẹp nốt phần còn lại của giặc.",
+  "tts": "Theo Minh thực lục, ngày mười tám tháng mười hai năm một nghìn bốn trăm linh tám, Mộc Thạnh tâu rằng ông đang đem quân sang Giao Chỉ để dẹp nốt phần còn lại của giặc.",
+  "words": 29
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 2,
+  "para_end": true,
+  "text": "Đi cùng ông có Lưu Tuấn, quan Bộ Binh, làm cố vấn quân sự.",
+  "tts": "Đi cùng ông có Lưu Tuấn, quan Bộ Binh, làm cố vấn quân sự.",
+  "words": 14
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 3,
+  "para_end": true,
+  "text": "Mộc Thạnh hợp quân với Lữ Nghị, rồi tiến đến bến Bô Cô, nay thuộc Nam Định.",
+  "tts": "Mộc Thạnh hợp quân với Lữ Nghị, rồi tiến đến bến Bô Cô, nay thuộc Nam Định.",
+  "words": 17
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai bên đều chia thủy quân và bộ quân.",
+  "tts": "Hai bên đều chia thủy quân và bộ quân.",
+  "words": 9
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân số mỗi sử chép một khác.",
+  "tts": "Quân số mỗi sử chép một khác.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nhà Minh cứu viện",
+  "para": 6,
+  "para_end": true,
+  "text": "Toàn thư chép quân Minh tới 10 vạn, còn Cương mục chép viện binh của Mộc Thạnh là 4 vạn.",
+  "tts": "Toàn thư chép quân Minh tới mười vạn, còn Cương mục chép viện binh của Mộc Thạnh là bốn vạn.",
+  "words": 20
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Thế trận trên sông",
+  "para": 0,
+  "para_end": true,
+  "text": "Giản Định Đế và Đặng Tất không né tránh.",
+  "tts": "Giản Định Đế và Đặng Tất không né tránh.",
+  "words": 9
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Thế trận trên sông",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ chọn đón đánh ngay tại bến Bô Cô.",
+  "tts": "Họ chọn đón đánh ngay tại bến Bô Cô.",
+  "words": 9
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Thế trận trên sông",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử cũ, quân Hậu Trần cho đóng cọc xuống sông và đắp lũy hai bên bờ.",
+  "tts": "Theo sử cũ, quân Hậu Trần cho đóng cọc xuống sông và đắp lũy hai bên bờ.",
+  "words": 17
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Thế trận trên sông",
+  "para": 3,
+  "para_end": true,
+  "text": "Mộc Thạnh phải chia quân chống đỡ cả hai cánh.",
+  "tts": "Mộc Thạnh phải chia quân chống đỡ cả hai cánh.",
+  "words": 10
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Thế trận trên sông",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngày 30 tháng 12 năm 1408, trận đánh bắt đầu.",
+  "tts": "Ngày ba mươi tháng mười hai năm một nghìn bốn trăm linh tám, trận đánh bắt đầu.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 0,
+  "para_end": true,
+  "text": "Giản Định Đế đích thân cầm dùi, đánh trống khích lệ tướng sĩ.",
+  "tts": "Giản Định Đế đích thân cầm dùi, đánh trống khích lệ tướng sĩ.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 1,
+  "para_end": true,
+  "text": "Đặng Tất chỉ huy quân xông lên.",
+  "tts": "Đặng Tất chỉ huy quân xông lên.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 2,
+  "para_end": true,
+  "text": "Trận đánh kéo dài nhiều giờ, trên sông và hai bên bờ.",
+  "tts": "Trận đánh kéo dài nhiều giờ, trên sông và hai bên bờ.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 3,
+  "para_end": true,
+  "text": "Rồi thế trận quân Minh vỡ ra.",
+  "tts": "Rồi thế trận quân Minh vỡ ra.",
+  "words": 7
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 4,
+  "para_end": true,
+  "text": "Lữ Nghị chết giữa trận, như sử Minh cũng ghi nhận.",
+  "tts": "Lữ Nghị chết giữa trận, như sử Minh cũng ghi nhận.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 5,
+  "para_end": true,
+  "text": "Lưu Tuấn bị vây và cũng mất mạng.",
+  "tts": "Lưu Tuấn bị vây và cũng mất mạng.",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 6,
+  "para_end": true,
+  "text": "Sử Việt chép ông bị chém, còn sử Trung Quốc chép ông tự vẫn.",
+  "tts": "Sử Việt chép ông bị chém, còn sử Trung Quốc chép ông tự vẫn.",
+  "words": 14
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 7,
+  "para_end": true,
+  "text": "Một viên quan Minh khác là Lưu Dục cũng chết trong trận.",
+  "tts": "Một viên quan Minh khác là Lưu Dục cũng chết trong trận.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 8,
+  "para_end": true,
+  "text": "Mộc Thạnh thua chạy, rút vào thành Cổ Lộng.",
+  "tts": "Mộc Thạnh thua chạy, rút vào thành Cổ Lộng.",
+  "words": 9
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Trận đánh ngày 30 tháng 12",
+  "para": 9,
+  "para_end": true,
+  "text": "Toàn thư chép quân Minh chết tới 10 vạn, con số nhiều nhà nghiên cứu cho là phóng đại.",
+  "tts": "Toàn thư chép quân Minh chết tới mười vạn, con số nhiều nhà nghiên cứu cho là phóng đại.",
+  "words": 19
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 0,
+  "para_end": true,
+  "text": "Bô Cô được xem là chiến thắng lớn nhất của nhà Hậu Trần.",
+  "tts": "Bô Cô được xem là chiến thắng lớn nhất của nhà Hậu Trần.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 1,
+  "para_end": true,
+  "text": "Từ Đông Quan, viện binh Minh kéo đến tiếp ứng, đón Mộc Thạnh về thành.",
+  "tts": "Từ Đông Quan, viện binh Minh kéo đến tiếp ứng, đón Mộc Thạnh về thành.",
+  "words": 15
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 2,
+  "para_end": true,
+  "text": "Giản Định Đế muốn thừa thắng đánh thẳng Đông Quan.",
+  "tts": "Giản Định Đế muốn thừa thắng đánh thẳng Đông Quan.",
+  "words": 10
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 3,
+  "para_end": true,
+  "text": "Đặng Tất lại muốn diệt nốt quân địch còn lại, rồi vây các thành trước.",
+  "tts": "Đặng Tất lại muốn diệt nốt quân địch còn lại, rồi vây các thành trước.",
+  "words": 15
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 4,
+  "para_end": true,
+  "text": "Vua tôi chưa quyết thì quân Minh đã kịp tiếp ứng.",
+  "tts": "Vua tôi chưa quyết thì quân Minh đã kịp tiếp ứng.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 5,
+  "para_end": true,
+  "text": "Bất đồng ấy để lại một vết nứt.",
+  "tts": "Bất đồng ấy để lại một vết nứt.",
+  "words": 8
+ },
+ {
+  "id": 40,
+  "part": 6,
+  "part_title": "Sau chiến thắng",
+  "para": 6,
+  "para_end": true,
+  "text": "Ở phần sau, vết nứt ấy sẽ đưa đến một quyết định làm nhà Hậu Trần đổ vỡ.",
+  "tts": "Ở phần sau, vết nứt ấy sẽ đưa đến một quyết định làm nhà Hậu Trần đổ vỡ.",
+  "words": 18
+ }
+]

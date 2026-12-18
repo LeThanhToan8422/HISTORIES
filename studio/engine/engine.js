@@ -1,6 +1,7 @@
 // Episode engine: layout (header / stage / captions / hosts / progress), background, segment scheduling.
 import { SCENES_WAR, labels, vign } from './scenes_war.js';
 import { wi } from './war.js';
+import { drawFront, drawFx, ENEMY_BY_NUM, ALLY_BY_NUM } from './front.js';
 const SCENES = { ...SCENES_WAR };
 import { C, T, R, ic, clamp, lerp, eo3, eio, FONT } from './lib.js';
 import { drawCharacter } from '../characters/rig.js';
@@ -24,6 +25,18 @@ if (BR.three) {
     return `<image href="${url}" x="0" y="0" width="1080" height="1000" preserveAspectRatio="none"/>` + vign(0.4) + labels(c, p);
   };
 }
+// ---- tiền tuyến (chiến trường phía dưới) + hiệu ứng điện ảnh, chỉ cho theme 'history'
+const FRONT_ON = BR.theme === 'history' && !BR.oldHosts;
+const NUM = +(((EP.match(/^ep(\d+)/) || [])[1]) || 0);
+const FCFG = { enemy: BR.enemy || ENEMY_BY_NUM[NUM] || 'mongol', ally: BR.ally || ALLY_BY_NUM[NUM] || 'viet' };
+const MOOD_I = { plot: [0.12, 0, 'plot'], scheme: [0.3, 0, 'scheme'], doom: [0.62, -0.6, 'doom'], crash: [1, 0.8, 'crash'], lose: [0.92, 1, 'lose'], grim: [0.5, 0, 'grim'] };
+const fm = s => MOOD_I[(s && s.mood) || 'plot'] || [0.1, 0, 'plot'];
+function frontState(t) {
+  const i = segs.indexOf(segAt(t)), sg = segs[i], pv = segs[Math.max(0, i - 1)], lt = t - sg.t0;
+  const a = fm(pv), b = fm(sg), k = eio(clamp(lt / 1.0));
+  return { I: lerp(a[0], b[0], k), push: lerp(a[1], b[1], k), kind: b[2], u: clamp(lt / (sg.t1 - sg.t0)), lt, t };
+}
+const frontEl = document.getElementById('front'), fxEl = document.getElementById('fx');
 const bg = document.getElementById('bg'), scene = document.getElementById('scene'), hud = document.getElementById('hud');
 const cap = document.getElementById('cap'), chars = document.getElementById('chars');
 
@@ -35,8 +48,8 @@ const partAt = t => { let p = TL.parts[0]; for (const x of TL.parts) if (t >= x.
 
 // ---- hosts (lower third characters)
 const HC = BR.hosts || { L: { cast: 'hungdao', label: 'ĐẠI VIỆT', col: '#f2c14e' }, R: { cast: 'omanhi', label: 'QUÂN XÂM LƯỢC', col: '#e59a8a' } };
-const HOSTS = { L: { cast: HC.L.cast, x: 90, facing: 0.45, flip: false }, R: { cast: HC.R.cast, x: 560, facing: -0.45, flip: false } };
-const hostDiv = {}; for (const k of ['L', 'R']) { const d = document.createElement('div'); d.style.cssText = 'position:absolute;width:440px;height:560px;bottom:-130px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))'; chars.appendChild(d); hostDiv[k] = d; }
+const HOSTS = { L: { cast: HC.L.cast, x: FRONT_ON ? -78 : 90, facing: 0.45, flip: false }, R: { cast: HC.R.cast, x: FRONT_ON ? 718 : 560, facing: -0.45, flip: false } };
+const hostDiv = {}; for (const k of ['L', 'R']) { const d = document.createElement('div'); d.style.cssText = 'position:absolute;width:440px;height:560px;bottom:-130px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))' + (FRONT_ON ? ';transform:scale(.7);transform-origin:50% 100%' : ''); chars.appendChild(d); hostDiv[k] = d; }
 const MOODS = { neutral: ['neutral', 'smug'], think: ['confused', 'suspicious'], shock: ['shock', 'shock'], happy: ['happy', 'proud'], worried: ['worried', 'scared'], serious: ['determined', 'determined'], tired: ['tired', 'worried'], hungry: ['smug', 'tired'],
   // series lịch sử: [chủ tướng Đại Việt, tướng địch]
   plot: ['determined', 'smug'], scheme: ['smug', 'neutral'], doom: ['determined', 'scared'], crash: ['proud', 'shock'], lose: ['happy', 'sad'], grim: ['determined', 'suspicious'] };
@@ -72,7 +85,8 @@ window.renderAt = (t) => {
   try { body = SCENES[sg.scene](ctx, sg.params || {}); let ui = ''; if (sg.cam) { body = body.replace(/<!--UI-->([\s\S]*?)<!--\/UI-->/g, (m, g) => { ui += g; return ''; }); }
     if (sg.cam) { const cm = sg.cam, e = eio(ctx.u), z0 = cm.z ? cm.z[0] + (cm.z[1] - cm.z[0]) * e : 1, pl = cm.pulse && ctx.lt >= (cm.pulse.from || 0) ? cm.pulse.amp * Math.exp(-(((ctx.lt - (cm.pulse.from || 0)) % cm.pulse.every)) * 9) : 0, z = z0 * (1 + pl), px = cm.x ? cm.x[0] + (cm.x[1] - cm.x[0]) * e : 0, py = cm.y ? cm.y[0] + (cm.y[1] - cm.y[0]) * e : 0, sk = cm.shake ? cm.shake * (cm.from == null || ctx.lt >= cm.from ? 1 : 0) : 0; body = `<g transform="translate(540 500) scale(${z}) translate(${-540 + px + Math.sin(t * 53) * sk} ${-500 + py + Math.cos(t * 47) * sk})">${body}</g>${ui}`; } } catch (e) { body = `<text x="40" y="80" fill="red" font-size="30">${sg.scene}: ${e.message}</text>`; console.log('scene error', sg.scene, e.message); }
   if (BR.bare) { document.getElementById('stage').style.background = '#000'; scene.innerHTML = `<g>${body}</g>`; hud.innerHTML = ''; cap.textContent = ''; for (const k of ['L', 'R']) hostDiv[k].style.display = 'none'; document.getElementById('stage').style.opacity = clamp((TL.total - t) / 0.4); return; }
-  scene.innerHTML = `<defs><clipPath id="stg"><rect width="1080" height="1000"/></clipPath></defs><g transform="translate(0 ${230 + (1 - enter) * 50})" opacity="${enter * (0.3 + 0.7 * leave)}"><g clip-path="url(#stg)">${body}</g></g>`;
+  const fs = FRONT_ON ? frontState(t) : null, pk = fs ? 1 + 0.045 * Math.exp(-lt * 9) : 1, punch = `translate(540 500) scale(${pk}) translate(-540 -500)`;
+  scene.innerHTML = `<defs><clipPath id="stg"><rect width="1080" height="1000"/></clipPath></defs><g transform="translate(0 ${230 + (1 - enter) * 50})" opacity="${enter * (0.3 + 0.7 * leave)}"><g clip-path="url(#stg)"><g transform="${punch}">${body}</g></g></g>`;
 
   // ---- HUD: header, segment tag, progress
   const part = partAt(t);
@@ -85,12 +99,19 @@ window.renderAt = (t) => {
   if (sg.tag) h += `<g transform="translate(1020 176)" opacity="${enter}"><rect x="${-(36 + sg.tag.length * 16)}" y="0" width="${36 + sg.tag.length * 16}" height="42" rx="21" fill="${C.coral}" stroke="${C.ink}" stroke-width="4"/>${T(-(18 + sg.tag.length * 8), 30, sg.tag, { size: 22, fill: C.navy, weight: 900, ls: 1 })}</g>`;
   hud.innerHTML = h;
 
+  if (FRONT_ON) {
+    frontEl.innerHTML = drawFront(t, fs, FCFG);
+    const sh = fs.I > 0.8 ? (fs.I - 0.8) / 0.2 : 0, dx = Math.sin(t * 53) * 5 * sh, dy = Math.cos(t * 47) * 4 * sh;
+    for (const el of [scene, frontEl, chars]) el.style.transform = sh ? `translate(${dx}px,${dy}px)` : '';
+    fxEl.innerHTML = drawFx(t, fs, sg, lt);
+  }
+
   // ---- hosts
   const mood = MOODS[sg.mood || 'neutral'] || MOODS.neutral, pose = POSE[sg.mood || 'neutral'] || POSE.neutral;
   for (const [k, i] of [['L', 0], ['R', 1]]) {
     if (sg.hosts === false || sg.hide) { hostDiv[k].style.display = 'none'; continue; }
     const H = HOSTS[k]; hostDiv[k].style.display = 'block'; hostDiv[k].style.left = H.x + 'px';
-    hostDiv[k].innerHTML = `<div style="position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:${HC[k].col};color:#0d1b36;font:900 26px 'Segoe UI Black',sans-serif;padding:4px 18px;border-radius:20px;border:4px solid #101010;white-space:nowrap">${HC[k].label}</div>` + drawCharacter(CAST[H.cast], { t: t + i * 0.9, expr: mood[i], pose: pose[i], facing: H.facing, flip: H.flip });
+    hostDiv[k].innerHTML = `<div style="position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:${HC[k].col};color:#0d1b36;font:900 24px/1.05 'Segoe UI Black',sans-serif;padding:4px 16px;border-radius:20px;border:4px solid #101010;max-width:400px;text-align:center">${HC[k].label}</div>` + drawCharacter(CAST[H.cast], { t: t + i * 0.9, expr: mood[i], pose: pose[i], facing: H.facing, flip: H.flip });
   }
 
   // ---- captions: 2-3 word chunks with pop
