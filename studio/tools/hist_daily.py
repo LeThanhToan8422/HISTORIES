@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publish as Y          # chdir về gốc repo
 import publish_tiktok as T   # Buffer + GitHub helper
 T.TAG = 'hist-media'
+T.REPO = os.environ.get('HIST_REPO') or os.environ.get('GITHUB_REPOSITORY') or (T.jload('.secrets/github.json') or {}).get('repo') or T.REPO  # repo chứa Release hist-media
 PLAN, STATE = 'publish/hist_plan.json', 'publish/hist_state.json'
 VN = dt.timezone(dt.timedelta(hours=7))
 PLATFORMS = ['youtube', 'tiktok', 'facebook', 'instagram']
