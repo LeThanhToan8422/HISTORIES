@@ -1,0 +1,9 @@
+# Nguồn — Điện Biên Phủ 1954, Phần 3 (đầu 4/1954 – 7/5/1954 và ý nghĩa)
+## Làm lại 12/2026
+ĐÃ ĐỌC: en.wikipedia Battle_of_Dien_Bien_Phu; tapchitoaan.vn "Ba đợt tấn công"; special.nhandan.vn/11-04-1954-doi-C-chia-doi/ (qua đọc tóm tắt) ; tien_cong_A1-tieu_diet_106 ; vietnamplus "Ngày 5/5/1954 ... đường hầm ... A1" ; special.nhandan.vn/ngay-6/5/1954-... ; vietnamplus "Ngày 7/5/1954: toàn bộ quân địch đầu hàng" ; kết quả tìm kiếm Nhân Dân/Lao Động/kienthuc về 17h30 7/5 ; Larousse (Geneva 20/7, vĩ tuyến 17).
+DÙNG: A1 chia đôi (đông ta, tây Pháp) (Nhân Dân); C1 phản kích 3 ngày đến 11/4, Trung đoàn 98, Đại đội 811 giữ 20 ngày, C1 chia đôi (Nhân Dân, tapchitoaan); A1 giằng co "nhiều tuần" (tapchitoaan nói 30 ngày; bỏ con số); đào hào/vây lấn từ đầu 4 (en-wiki 5/4; Nhân Dân Trung đoàn 36); cuối 4 sân bay gần như trong tầm kiểm soát, dù khó rơi đúng chỗ (en-wiki 22/4, tapchitoaan); hầm A1 đào từ đêm 20/4, xong 5/5, 15 ngày (vietnamplus, Nhân Dân), gần 1 tấn thuốc nổ (964/960/gần 1.000 kg: lệch → "gần một tấn"); 1/5 đợt ba, đêm 1 rạng 2/5 chiếm C1 và Dominique (tapchitoaan, en-wiki); 6/5 20h pháo, hỏa tiễn H6 lần đầu (Nhân Dân, en-wiki Katyusha), 20h30 nổ (vietnamplus, Nhân Dân, qdnd); rạng 7/5 A1 (vietnamplus 2h30); sáng 7/5 các đồi đông; chiều 7/5 vào hầm chỉ huy, de Castries ra hàng (Nhân Dân, vietnamplus, en-wiki; giờ 17h30 vs 16h30/17h lệch → chỉ nói "chiều"); đêm 7/5 Hồng Cúm (vietnamplus; en-wiki ~70 người thoát sang Lào, không nêu); 56 ngày đêm; 8/5 Geneva bàn Đông Dương (en-wiki); tháng 7/1954 hiệp định, vĩ tuyến 17 (en-wiki 21/7, Larousse 20/7 → chỉ nói "tháng 7").
+BỎ: tên người bắt de Castries (đơn nguồn trong nước); số bộ binh/tù binh/thương vong (lệch 11.721 vs 16.200...); chiều dài hầm (82 m vs 49 m); "Elian" ánh xạ tên Pháp; de Galard; viện trợ nước ngoài; 24/3.
+
+
+## Rà soát 12/2026 (đợt 2)
+- Đại đội 811 chỉ nói 'được tăng cường' (không gán tiểu đoàn/trung đoàn chưa kiểm). Bỏ tên Pháp 'Dominique' theo quy tắc chỉ dùng tên Việt.

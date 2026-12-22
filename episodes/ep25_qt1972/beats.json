@@ -1,0 +1,372 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ ngày 28 tháng 6 đến ngày 16 tháng 9 năm 1972, thị xã và Thành cổ Quảng Trị chìm trong bom đạn.",
+  "tts": "Từ ngày hai mươi tám tháng sáu đến ngày mười sáu tháng chín năm một nghìn chín trăm bảy mươi hai, thị xã và Thành cổ Quảng Trị chìm trong bom đạn.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Ở phần trước, Thủy quân lục chiến Sài Gòn đã tới chân thành và mở cuộc tấn công cuối cùng.",
+  "tts": "Ở phần trước, Thủy quân lục chiến Sài Gòn đã tới chân thành và mở cuộc tấn công cuối cùng.",
+  "words": 20
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần này nhìn trận đánh từ bên trong thành.",
+  "tts": "Phần này nhìn trận đánh từ bên trong thành.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là trận Thành cổ Quảng Trị, 81 ngày đêm.",
+  "tts": "Đây là trận Thành cổ Quảng Trị, tám mươi mốt ngày đêm.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 0,
+  "para_end": true,
+  "text": "Phía ta, nhiều đơn vị chủ lực giữ thị xã và Thành cổ.",
+  "tts": "Phía ta, nhiều đơn vị chủ lực giữ thị xã và Thành cổ.",
+  "words": 13
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong đó có Trung đoàn 48, thuộc Sư đoàn 320B.",
+  "tts": "Trong đó có Trung đoàn bốn mươi tám, thuộc Sư đoàn ba trăm hai mươiB.",
+  "words": 10
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 2,
+  "para_end": true,
+  "text": "Bom và pháo dội xuống Thành cổ ngày đêm.",
+  "tts": "Bom và pháo dội xuống Thành cổ ngày đêm.",
+  "words": 9
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo số liệu của Việt Nam, hơn 300 nghìn tấn bom đạn đã đổ xuống trong 81 ngày.",
+  "tts": "Theo số liệu của Việt Nam, hơn ba trăm nghìn tấn bom đạn đã đổ xuống trong tám mươi mốt ngày.",
+  "words": 18
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo cách tính của phía Việt Nam, sức công phá ấy tương đương bảy quả bom nguyên tử ném xuống Nhật Bản năm 1945.",
+  "tts": "Theo cách tính của phía Việt Nam, sức công phá ấy tương đương bảy quả bom nguyên tử ném xuống Nhật Bản năm một nghìn chín trăm bốn mươi lăm.",
+  "words": 24
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 5,
+  "para_end": true,
+  "text": "Thành cổ bị san phẳng, nhưng bộ đội vẫn bám trụ.",
+  "tts": "Thành cổ bị san phẳng, nhưng bộ đội vẫn bám trụ.",
+  "words": 11
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ giữ các chốt như Long Quang, nhà thờ Trí Bưu, ngã ba Long Hưng và ngã ba Cầu Ga.",
+  "tts": "Họ giữ các chốt như Long Quang, nhà thờ Trí Bưu, ngã ba Long Hưng và ngã ba Cầu Ga.",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Giữ thành",
+  "para": 7,
+  "para_end": true,
+  "text": "Có ngày, ta phải đánh lui tới năm đợt tiến công của bộ binh, xe tăng và máy bay.",
+  "tts": "Có ngày, ta phải đánh lui tới năm đợt tiến công của bộ binh, xe tăng và máy bay.",
+  "words": 19
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Qua sông",
+  "para": 0,
+  "para_end": true,
+  "text": "Muốn giữ thành, phải có người thay thế liên tục.",
+  "tts": "Muốn giữ thành, phải có người thay thế liên tục.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Qua sông",
+  "para": 1,
+  "para_end": true,
+  "text": "Mỗi ngày, một đại đội vượt sông Thạch Hãn vào thị xã.",
+  "tts": "Mỗi ngày, một đại đội vượt sông Thạch Hãn vào thị xã.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Qua sông",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo báo thời ấy, có đêm một đại đội vào thành, hôm sau chỉ còn vài người sống sót.",
+  "tts": "Theo báo thời ấy, có đêm một đại đội vào thành, hôm sau chỉ còn vài người sống sót.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Qua sông",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuối tháng 7, bão và lũ cũng làm ngập và sập nhiều hầm.",
+  "tts": "Cuối tháng bảy, bão và lũ cũng làm ngập và sập nhiều hầm.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Qua sông",
+  "para": 4,
+  "para_end": true,
+  "text": "Sông Thạch Hãn trở thành tuyến lửa.",
+  "tts": "Sông Thạch Hãn trở thành tuyến lửa.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 0,
+  "para_end": true,
+  "text": "Đầu tháng 9, Thủy quân lục chiến Sài Gòn từng bước tiến vào Thành cổ.",
+  "tts": "Đầu tháng chín, Thủy quân lục chiến Sài Gòn từng bước tiến vào Thành cổ.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 1,
+  "para_end": true,
+  "text": "Đêm 10 rạng ngày 11 tháng 9, họ chiếm được một đoạn chân tường thành.",
+  "tts": "Đêm mười rạng ngày mười một tháng chín, họ chiếm được một đoạn chân tường thành.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 15 tháng 9, Lữ đoàn 258 và Lữ đoàn 147 tổng công kích, cuối ngày kiểm soát các cổng phía nam và phía đông.",
+  "tts": "Ngày mười lăm tháng chín, Lữ đoàn hai trăm năm mươi tám và Lữ đoàn một trăm bốn mươi bảy tổng công kích, cuối ngày kiểm soát các cổng phía nam và phía đông.",
+  "words": 25
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 3,
+  "para_end": true,
+  "text": "Tối hôm ấy, bộ chỉ huy quyết định rút toàn bộ lực lượng sang bờ bắc sông Thạch Hãn.",
+  "tts": "Tối hôm ấy, bộ chỉ huy quyết định rút toàn bộ lực lượng sang bờ bắc sông Thạch Hãn.",
+  "words": 19
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo hồi ký, quân số còn rất ít, và lực lượng bổ sung chưa thể sang sông.",
+  "tts": "Theo hồi ký, quân số còn rất ít, và lực lượng bổ sung chưa thể sang sông.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 5,
+  "para_end": true,
+  "text": "Trưa ngày 16 tháng 9, cờ của Sài Gòn được kéo lên cổng tây.",
+  "tts": "Trưa ngày mười sáu tháng chín, cờ của Sài Gòn được kéo lên cổng tây.",
+  "words": 14
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 6,
+  "para_end": true,
+  "text": "Phía ta không giữ được Thành cổ.",
+  "tts": "Phía ta không giữ được Thành cổ.",
+  "words": 7
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngày 20 tháng 9, ông Thiệu đến thăm Sư đoàn Thủy quân lục chiến.",
+  "tts": "Ngày hai mươi tháng chín, ông Thiệu đến thăm Sư đoàn Thủy quân lục chiến.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 8,
+  "para_end": true,
+  "text": "Một số báo Mỹ khi ấy gọi đó là một chiến thắng phải trả giá đắt.",
+  "tts": "Một số báo Mỹ khi ấy gọi đó là một chiến thắng phải trả giá đắt.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo cách nhìn của phía Việt Nam, 81 ngày đêm ấy góp phần cho cuộc đàm phán ở Paris.",
+  "tts": "Theo cách nhìn của phía Việt Nam, tám mươi mốt ngày đêm ấy góp phần cho cuộc đàm phán ở Paris.",
+  "words": 19
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 27 tháng 1 năm 1973, Hiệp định Paris được ký kết.",
+  "tts": "Ngày hai mươi bảy tháng một năm một nghìn chín trăm bảy mươi ba, Hiệp định Paris được ký kết.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau hiệp định, sông Thạch Hãn trở thành ranh giới thực tế.",
+  "tts": "Sau hiệp định, sông Thạch Hãn trở thành ranh giới thực tế.",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 3,
+  "para_end": true,
+  "text": "Sau chiến tranh, chỉ còn một số đoạn tường gạch và các cổng thành.",
+  "tts": "Sau chiến tranh, chỉ còn một số đoạn tường gạch và các cổng thành.",
+  "words": 14
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 4,
+  "para_end": true,
+  "text": "Nơi đây được gọi là nghĩa trang không nấm mồ.",
+  "tts": "Nơi đây được gọi là nghĩa trang không nấm mồ.",
+  "words": 10
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 5,
+  "para_end": true,
+  "text": "Từ năm 1976, cựu chiến binh Lê Bá Dương bắt đầu thả hoa trên sông Thạch Hãn để tưởng nhớ đồng đội.",
+  "tts": "Từ năm một nghìn chín trăm bảy mươi sáu, cựu chiến binh Lê Bá Dương bắt đầu thả hoa trên sông Thạch Hãn để tưởng nhớ đồng đội.",
+  "words": 22
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngày 19 tháng 3 năm 1975, tỉnh Quảng Trị được giải phóng hoàn toàn.",
+  "tts": "Ngày mười chín tháng ba năm một nghìn chín trăm bảy mươi lăm, tỉnh Quảng Trị được giải phóng hoàn toàn.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 7,
+  "para_end": true,
+  "text": "Hải Lăng là huyện cuối cùng được giải phóng.",
+  "tts": "Hải Lăng là huyện cuối cùng được giải phóng.",
+  "words": 9
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 8,
+  "para_end": true,
+  "text": "Từ thập niên 1990, Thành cổ được trùng tu từng bước, với tượng đài và bảo tàng.",
+  "tts": "Từ thập niên một nghìn chín trăm chín mươi, Thành cổ được trùng tu từng bước, với tượng đài và bảo tàng.",
+  "words": 17
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 9,
+  "para_end": true,
+  "text": "Ngày nay, Thành cổ Quảng Trị là di tích quốc gia đặc biệt, từ năm 2013.",
+  "tts": "Ngày nay, Thành cổ Quảng Trị là di tích quốc gia đặc biệt, từ năm hai nghìn không trăm mười ba.",
+  "words": 16
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Kết quả và di sản",
+  "para": 10,
+  "para_end": true,
+  "text": "Thành cổ Quảng Trị, 81 ngày đêm năm 1972.",
+  "tts": "Thành cổ Quảng Trị, tám mươi mốt ngày đêm năm một nghìn chín trăm bảy mươi hai.",
+  "words": 9
+ }
+]

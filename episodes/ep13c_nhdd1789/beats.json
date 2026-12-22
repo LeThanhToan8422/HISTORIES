@@ -1,0 +1,382 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, đồn Ngọc Hồi bị phá, và các đồn quanh Thăng Long lần lượt tan vỡ.",
+  "tts": "Ở phần trước, đồn Ngọc Hồi bị phá, và các đồn quanh Thăng Long lần lượt tan vỡ.",
+  "words": 18
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ là ngày mồng 5 Tết Kỷ Dậu, tức ngày 30 tháng 1 năm 1789.",
+  "tts": "Giờ là ngày mồng năm Tết Kỷ Dậu, tức ngày ba mươi tháng một năm một nghìn bảy trăm tám mươi chín.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong thành Thăng Long, Tôn Sĩ Nghị nhận ra mình đã thua.",
+  "tts": "Trong thành Thăng Long, Tôn Sĩ Nghị nhận ra mình đã thua.",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 0,
+  "para_end": true,
+  "text": "Theo Hoàng Lê nhất thống chí, ông ta sợ mất mật, không kịp đóng yên ngựa, vội dẫn một số kỵ binh chạy về phía bắc.",
+  "tts": "Theo Hoàng Lê nhất thống chí, ông ta sợ mất mật, không kịp đóng yên ngựa, vội dẫn một số kỵ binh chạy về phía bắc.",
+  "words": 26
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Thanh đổ về sông Hồng, nơi có một chiếc cầu phao.",
+  "tts": "Quân Thanh đổ về sông Hồng, nơi có một chiếc cầu phao.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 2,
+  "para_end": true,
+  "text": "Sử Việt chép rằng quân lính chen nhau, khiến cầu đổ.",
+  "tts": "Sử Việt chép rằng quân lính chen nhau, khiến cầu đổ.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 3,
+  "para_end": true,
+  "text": "Sử Thanh lại chép chính Tôn Sĩ Nghị cho cắt cầu để cản quân đuổi theo.",
+  "tts": "Sử Thanh lại chép chính Tôn Sĩ Nghị cho cắt cầu để cản quân đuổi theo.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 4,
+  "para_end": true,
+  "text": "Dù nguồn nào, nhiều người đã chết đuối.",
+  "tts": "Dù nguồn nào, nhiều người đã chết đuối.",
+  "words": 8
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 5,
+  "para_end": true,
+  "text": "Một số tài liệu ghi hơn 1 vạn người, nhưng con số này không thống nhất.",
+  "tts": "Một số tài liệu ghi hơn một vạn người, nhưng con số này không thống nhất.",
+  "words": 16
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo nhiều nguồn, ông ta còn bỏ lại cả ấn tín.",
+  "tts": "Theo nhiều nguồn, ông ta còn bỏ lại cả ấn tín.",
+  "words": 11
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 7,
+  "para_end": true,
+  "text": "Lê Chiêu Thống cũng bỏ chạy theo quân Thanh sang Trung Quốc.",
+  "tts": "Lê Chiêu Thống cũng bỏ chạy theo quân Thanh sang Trung Quốc.",
+  "words": 12
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 8,
+  "para_end": true,
+  "text": "Triều Hậu Lê từ đó chấm dứt.",
+  "tts": "Triều Hậu Lê từ đó chấm dứt.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Tôn Sĩ Nghị tháo chạy",
+  "para": 9,
+  "para_end": true,
+  "text": "Còn đạo quân Vân Nam của Ô Đại Kinh rút về mà không đánh trận nào.",
+  "tts": "Còn đạo quân Vân Nam của Ô Đại Kinh rút về mà không đánh trận nào.",
+  "words": 16
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngay trong ngày mồng 5, Quang Trung tiến vào Thăng Long.",
+  "tts": "Ngay trong ngày mồng năm, Quang Trung tiến vào Thăng Long.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 1,
+  "para_end": true,
+  "text": "Voi chiến và quân Tây Sơn tiến qua những đồn vừa bị phá.",
+  "tts": "Voi chiến và quân Tây Sơn tiến qua những đồn vừa bị phá.",
+  "words": 13
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông ra lệnh đuổi theo quân Thanh, hy vọng bắt được Tôn Sĩ Nghị.",
+  "tts": "Ông ra lệnh đuổi theo quân Thanh, hy vọng bắt được Tôn Sĩ Nghị.",
+  "words": 14
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, ông hứa đối xử khoan hồng với những ai ra hàng.",
+  "tts": "Theo sử cũ, ông hứa đối xử khoan hồng với những ai ra hàng.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhiều người đã ra hàng.",
+  "tts": "Nhiều người đã ra hàng.",
+  "words": 5
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Tây Sơn vào thành từ chiều mồng 5, sớm hơn hai ngày so với lời hẹn ăn Tết ở Thăng Long.",
+  "tts": "Quân Tây Sơn vào thành từ chiều mồng năm, sớm hơn hai ngày so với lời hẹn ăn Tết ở Thăng Long.",
+  "words": 22
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Vào Thăng Long",
+  "para": 6,
+  "para_end": true,
+  "text": "Từ đêm Giao thừa đến mồng 5 Tết, chiến dịch chỉ kéo dài khoảng 5 ngày.",
+  "tts": "Từ đêm Giao thừa đến mồng năm Tết, chiến dịch chỉ kéo dài khoảng năm ngày.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Thanh thiệt hại bao nhiêu?",
+  "tts": "Quân Thanh thiệt hại bao nhiêu?",
+  "words": 6
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 1,
+  "para_end": true,
+  "text": "Sử nhà Thanh ghi gần 1 vạn 2 nghìn người được xét tuất, trong đó có 186 sĩ quan.",
+  "tts": "Sử nhà Thanh ghi gần một vạn hai nghìn người được xét tuất, trong đó có một trăm tám mươi sáu sĩ quan.",
+  "words": 19
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhiều sử gia cho rằng con số thật còn lớn hơn.",
+  "tts": "Nhiều sử gia cho rằng con số thật còn lớn hơn.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 3,
+  "para_end": true,
+  "text": "Các nguồn phương Tây thì ước từ 2 vạn đến 5 vạn người chết.",
+  "tts": "Các nguồn phương Tây thì ước từ hai vạn đến năm vạn người chết.",
+  "words": 14
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 4,
+  "para_end": true,
+  "text": "Về phía Tây Sơn, giáo sĩ phương Tây ở Thăng Long ước tính khoảng 8 nghìn người chết.",
+  "tts": "Về phía Tây Sơn, giáo sĩ phương Tây ở Thăng Long ước tính khoảng tám nghìn người chết.",
+  "words": 18
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì vậy các con số ấy chỉ nên coi là ước đoán.",
+  "tts": "Vì vậy các con số ấy chỉ nên coi là ước đoán.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Con số và tranh cãi",
+  "para": 6,
+  "para_end": true,
+  "text": "Điều chắc chắn là đạo quân Thanh đã bị đánh tan chỉ trong vài ngày.",
+  "tts": "Điều chắc chắn là đạo quân Thanh đã bị đánh tan chỉ trong vài ngày.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 0,
+  "para_end": true,
+  "text": "Vua Càn Long cử Phúc Khang An thay Tôn Sĩ Nghị, và ông này muốn tránh chiến tranh.",
+  "tts": "Vua Càn Long cử Phúc Khang An thay Tôn Sĩ Nghị, và ông này muốn tránh chiến tranh.",
+  "words": 18
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 1,
+  "para_end": true,
+  "text": "Quang Trung cho Ngô Thì Nhậm soạn thư gửi nhà Thanh, lời lẽ mềm mỏng nhưng giữ vững lập trường.",
+  "tts": "Quang Trung cho Ngô Thì Nhậm soạn thư gửi nhà Thanh, lời lẽ mềm mỏng nhưng giữ vững lập trường.",
+  "words": 20
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong năm 1789, nhà Thanh chấp nhận, và công nhận Quang Trung là An Nam quốc vương.",
+  "tts": "Trong năm một nghìn bảy trăm tám mươi chín, nhà Thanh chấp nhận, và công nhận Quang Trung là An Nam quốc vương.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 1790, vua Càn Long mừng thọ 80 tuổi.",
+  "tts": "Năm một nghìn bảy trăm chín mươi, vua Càn Long mừng thọ tám mươi tuổi.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo sử Việt, người sang Bắc Kinh dự lễ không phải chính Quang Trung mà là người thay thế.",
+  "tts": "Theo sử Việt, người sang Bắc Kinh dự lễ không phải chính Quang Trung mà là người thay thế.",
+  "words": 19
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Sau chiến thắng",
+  "para": 5,
+  "para_end": true,
+  "text": "Năm 1792, Quang Trung qua đời ở Phú Xuân.",
+  "tts": "Năm một nghìn bảy trăm chín mươi hai, Quang Trung qua đời ở Phú Xuân.",
+  "words": 9
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến thắng Ngọc Hồi, Đống Đa chấm dứt cuộc xâm lược của nhà Thanh.",
+  "tts": "Chiến thắng Ngọc Hồi, Đống Đa chấm dứt cuộc xâm lược của nhà Thanh.",
+  "words": 14
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Các sử gia thường nêu những lý do chính.",
+  "tts": "Các sử gia thường nêu những lý do chính.",
+  "words": 9
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Đó là bất ngờ về thời điểm, tập trung lực lượng, hành quân thần tốc, và lòng dân ủng hộ.",
+  "tts": "Đó là bất ngờ về thời điểm, tập trung lực lượng, hành quân thần tốc, và lòng dân ủng hộ.",
+  "words": 20
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày nay, mỗi dịp mồng 5 Tết, người Hà Nội vẫn mở hội ở gò Đống Đa để tưởng nhớ chiến thắng ấy.",
+  "tts": "Ngày nay, mỗi dịp mồng năm Tết, người Hà Nội vẫn mở hội ở gò Đống Đa để tưởng nhớ chiến thắng ấy.",
+  "words": 23
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngọc Hồi, Đống Đa năm 1789, mùa xuân đại phá quân Thanh.",
+  "tts": "Ngọc Hồi, Đống Đa năm một nghìn bảy trăm tám mươi chín, mùa xuân đại phá quân Thanh.",
+  "words": 12
+ }
+]

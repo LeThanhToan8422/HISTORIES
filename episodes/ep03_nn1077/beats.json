@@ -1,0 +1,332 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1075, ở biên giới phía bắc của Đại Việt, một cơn bão đang đến gần.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, ở biên giới phía bắc của Đại Việt, một cơn bão đang đến gần.",
+  "words": 17
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bên kia biên giới, nhà Tống đóng thuyền, luyện thủy quân, chuẩn bị đánh xuống phương nam.",
+  "tts": "Bên kia biên giới, nhà Tống đóng thuyền, luyện thủy quân, chuẩn bị đánh xuống phương nam.",
+  "words": 17
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Người gánh vận nước lúc ấy là Thái úy Lý Thường Kiệt, và ông quyết định không ngồi chờ.",
+  "tts": "Người gánh vận nước lúc ấy là Thái úy Lý Thường Kiệt, và ông quyết định không ngồi chờ.",
+  "words": 19
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là phần một của trận Như Nguyệt, kể từ lúc cuộc chiến bắt đầu.",
+  "tts": "Đây là phần một của trận Như Nguyệt, kể từ lúc cuộc chiến bắt đầu.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều Lý lúc ấy do vua Lý Nhân Tông, lên ngôi từ năm 1072 khi còn nhỏ tuổi.",
+  "tts": "Triều Lý lúc ấy do vua Lý Nhân Tông, lên ngôi từ năm một nghìn không trăm bảy mươi hai khi còn nhỏ tuổi.",
+  "words": 18
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 1,
+  "para_end": true,
+  "text": "Việc nước và việc binh nằm trong tay Thái úy Lý Thường Kiệt phò tá.",
+  "tts": "Việc nước và việc binh nằm trong tay Thái úy Lý Thường Kiệt phò tá.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 2,
+  "para_end": true,
+  "text": "Vùng núi biên giới phía bắc lâu nay đầy tranh chấp.",
+  "tts": "Vùng núi biên giới phía bắc lâu nay đầy tranh chấp.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 3,
+  "para_end": true,
+  "text": "Các tù trưởng địa phương, như họ Nùng, khi theo nhà Lý, khi nghiêng về nhà Tống.",
+  "tts": "Các tù trưởng địa phương, như họ Nùng, khi theo nhà Lý, khi nghiêng về nhà Tống.",
+  "words": 17
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 4,
+  "para_end": true,
+  "text": "Về phía nhà Tống, tể tướng Vương An Thạch đang theo đuổi cải cách, và triều đình muốn mạnh tay với phương nam.",
+  "tts": "Về phía nhà Tống, tể tướng Vương An Thạch đang theo đuổi cải cách, và triều đình muốn mạnh tay với phương nam.",
+  "words": 23
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở Quế Châu, thuộc Quảng Tây, các quan Tống là Thẩm Khởi và Lưu Di huy động lực lượng, đóng thuyền, huấn luyện thủy chiến.",
+  "tts": "Ở Quế Châu, thuộc Quảng Tây, các quan Tống là Thẩm Khởi và Lưu Di huy động lực lượng, đóng thuyền, huấn luyện thủy chiến.",
+  "words": 25
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Hai nước bên bờ vực",
+  "para": 6,
+  "para_end": true,
+  "text": "Lý Thường Kiệt nhìn những việc ấy và hiểu rằng, đó là sự chuẩn bị cho một cuộc tấn công vào Thăng Long.",
+  "tts": "Lý Thường Kiệt nhìn những việc ấy và hiểu rằng, đó là sự chuẩn bị cho một cuộc tấn công vào Thăng Long.",
+  "words": 23
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 0,
+  "para_end": true,
+  "text": "Ông chọn cách đi trước một bước: tiên phát chế nhân, ra tay trước để chặn thế giặc.",
+  "tts": "Ông chọn cách đi trước một bước: tiên phát chế nhân, ra tay trước để chặn thế giặc.",
+  "words": 18
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối năm 1075, hai đạo quân tiến vào đất Tống.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, hai đạo quân tiến vào đất Tống.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 2,
+  "para_end": true,
+  "text": "Tông Đản, thủ lĩnh người Nùng, đem quân bộ đi từ biên giới.",
+  "tts": "Tông Đản, thủ lĩnh người Nùng, đem quân bộ đi từ biên giới.",
+  "words": 13
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 3,
+  "para_end": true,
+  "text": "Lý Thường Kiệt cầm quân thủy, đi đường biển.",
+  "tts": "Lý Thường Kiệt cầm quân thủy, đi đường biển.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 4,
+  "para_end": false,
+  "text": "Cuối năm 1075, quân ta hạ châu Khâm.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, quân ta hạ châu Khâm.",
+  "words": 8
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 4,
+  "para_end": true,
+  "text": "Đầu năm 1076, hạ tiếp châu Liêm.",
+  "tts": "Đầu năm một nghìn không trăm bảy mươi sáu, hạ tiếp châu Liêm.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai đạo hội lại, vây Ung Châu, nơi nhà Tống tập trung quân và lương thảo.",
+  "tts": "Hai đạo hội lại, vây Ung Châu, nơi nhà Tống tập trung quân và lương thảo.",
+  "words": 16
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 6,
+  "para_end": true,
+  "text": "Viện binh của Trương Thủ Tiết bị đánh tan ở ải Côn Lôn, và ông bị chém ngay tại trận.",
+  "tts": "Viện binh của Trương Thủ Tiết bị đánh tan ở ải Côn Lôn, và ông bị chém ngay tại trận.",
+  "words": 20
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 7,
+  "para_end": true,
+  "text": "Thành Ung Châu cố thủ hơn bốn mươi ngày.",
+  "tts": "Thành Ung Châu cố thủ hơn bốn mươi ngày.",
+  "words": 9
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 8,
+  "para_end": true,
+  "text": "Đầu tháng ba năm 1076, thành bị hạ, tri châu Tô Giám tự thiêu.",
+  "tts": "Đầu tháng ba năm một nghìn không trăm bảy mươi sáu, thành bị hạ, tri châu Tô Giám tự thiêu.",
+  "words": 14
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 9,
+  "para_end": true,
+  "text": "Cuộc tiến công gây nhiều mất mát, cả với dân thường.",
+  "tts": "Cuộc tiến công gây nhiều mất mát, cả với dân thường.",
+  "words": 11
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Tiên phát chế nhân",
+  "para": 10,
+  "para_end": true,
+  "text": "Rồi quân ta phá hủy kho tàng, và chủ động rút về nước, không ở lại chiếm đất.",
+  "tts": "Rồi quân ta phá hủy kho tàng, và chủ động rút về nước, không ở lại chiếm đất.",
+  "words": 18
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 0,
+  "para_end": true,
+  "text": "Kế hoạch của nhà Tống bị đảo lộn, nhưng họ không bỏ ý định.",
+  "tts": "Kế hoạch của nhà Tống bị đảo lộn, nhưng họ không bỏ ý định.",
+  "words": 14
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong năm 1076, triều đình cử Quách Quỳ làm chiêu thảo sứ, Triệu Tiết làm phó, cùng chín tướng khác.",
+  "tts": "Trong năm một nghìn không trăm bảy mươi sáu, triều đình cử Quách Quỳ làm chiêu thảo sứ, Triệu Tiết làm phó, cùng chín tướng khác.",
+  "words": 20
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 2,
+  "para_end": true,
+  "text": "Các nguồn sử lệch nhau về quân số, nhưng đều cho biết đại quân kéo theo hàng chục vạn dân phu để vận chuyển lương thực.",
+  "tts": "Các nguồn sử lệch nhau về quân số, nhưng đều cho biết đại quân kéo theo hàng chục vạn dân phu để vận chuyển lương thực.",
+  "words": 26
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 3,
+  "para_end": true,
+  "text": "Lý Thường Kiệt không đem toàn lực ra biên giới đối đầu.",
+  "tts": "Lý Thường Kiệt không đem toàn lực ra biên giới đối đầu.",
+  "words": 12
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông giao cho các tướng chặn giặc ở vùng núi Cao Bằng, Bắc Kạn, Lạng Sơn, đánh quấy rối, làm giặc mệt mỏi, tiêu hao dần.",
+  "tts": "Ông giao cho các tướng chặn giặc ở vùng núi Cao Bằng, Bắc Kạn, Lạng Sơn, đánh quấy rối, làm giặc mệt mỏi, tiêu hao dần.",
+  "words": 26
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Tống vì thế phải đi chậm, qua những con đường hiểm.",
+  "tts": "Quân Tống vì thế phải đi chậm, qua những con đường hiểm.",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn chính ông lui về phía nam sông Cầu, nơi sông chảy trước cửa ngõ Thăng Long.",
+  "tts": "Còn chính ông lui về phía nam sông Cầu, nơi sông chảy trước cửa ngõ Thăng Long.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Đại quân báo thù",
+  "para": 7,
+  "para_end": true,
+  "text": "Ở đó, ông cho dựng một phòng tuyến để chặn đường tiến về kinh thành.",
+  "tts": "Ở đó, ông cho dựng một phòng tuyến để chặn đường tiến về kinh thành.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Phần sau",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần sau, đại quân Tống tiến đến bờ bắc sông Như Nguyệt, và phòng tuyến trên sông Cầu bắt đầu bị thử thách.",
+  "tts": "Ở phần sau, đại quân Tống tiến đến bờ bắc sông Như Nguyệt, và phòng tuyến trên sông Cầu bắt đầu bị thử thách.",
+  "words": 24
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Phần sau",
+  "para": 1,
+  "para_end": true,
+  "text": "Sông Cầu, năm 1077.",
+  "tts": "Sông Cầu, năm một nghìn không trăm bảy mươi bảy.",
+  "words": 4
+ }
+]

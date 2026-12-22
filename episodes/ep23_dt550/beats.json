@@ -1,0 +1,432 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Giữa thế kỷ sáu, trong đầm Dạ Trạch, một đạo quân biến mất.",
+  "tts": "Giữa thế kỷ sáu, trong đầm Dạ Trạch, một đạo quân biến mất.",
+  "words": 13
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Ban ngày, không một làn khói.",
+  "tts": "Ban ngày, không một làn khói.",
+  "words": 6
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Ban đêm, thuyền độc mộc lao ra đánh úp.",
+  "tts": "Ban đêm, thuyền độc mộc lao ra đánh úp.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là cuộc chiến của Triệu Quang Phục chống quân Lương.",
+  "tts": "Đó là cuộc chiến của Triệu Quang Phục chống quân Lương.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng để hiểu vì sao họ phải trốn vào đầm, phải bắt đầu từ một vị vua vừa dựng nước.",
+  "tts": "Nhưng để hiểu vì sao họ phải trốn vào đầm, phải bắt đầu từ một vị vua vừa dựng nước.",
+  "words": 20
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 0,
+  "para_end": true,
+  "text": "Những năm 540, Lý Bí nổi dậy chống chính quyền nhà Lương, đuổi thứ sử Tiêu Tư.",
+  "tts": "Những năm năm trăm bốn mươi, Lý Bí nổi dậy chống chính quyền nhà Lương, đuổi thứ sử Tiêu Tư.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 1,
+  "para_end": true,
+  "text": "Trước đó, ông từng làm quan cho nhà Lương rồi trở về quê.",
+  "tts": "Trước đó, ông từng làm quan cho nhà Lương rồi trở về quê.",
+  "words": 13
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 2,
+  "para_end": true,
+  "text": "Triệu Túc, một tướng người Chu Diên, cùng con là Triệu Quang Phục theo ông.",
+  "tts": "Triệu Túc, một tướng người Chu Diên, cùng con là Triệu Quang Phục theo ông.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 544, Lý Bí xưng đế, đặt niên hiệu Thiên Đức, lập trăm quan.",
+  "tts": "Năm năm trăm bốn mươi bốn, Lý Bí xưng đế, đặt niên hiệu Thiên Đức, lập trăm quan.",
+  "words": 14
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông đặt tên nước là Vạn Xuân.",
+  "tts": "Ông đặt tên nước là Vạn Xuân.",
+  "words": 7
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 5,
+  "para_end": true,
+  "text": "Sử gọi ông là Lý Nam Đế.",
+  "tts": "Sử gọi ông là Lý Nam Đế.",
+  "words": 7
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Vạn Xuân",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhà Lương không chịu bỏ qua.",
+  "tts": "Nhà Lương không chịu bỏ qua.",
+  "words": 6
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 545, quân Lương kéo sang đánh, do Dương Phiêu chỉ huy.",
+  "tts": "Năm năm trăm bốn mươi lăm, quân Lương kéo sang đánh, do Dương Phiêu chỉ huy.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 1,
+  "para_end": true,
+  "text": "Trần Bá Tiên giữ chức tư mã, đi tiên phong.",
+  "tts": "Trần Bá Tiên giữ chức tư mã, đi tiên phong.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 2,
+  "para_end": true,
+  "text": "Lý Nam Đế đem ba vạn quân ra đánh ở Chu Diên, nhưng thất bại.",
+  "tts": "Lý Nam Đế đem ba vạn quân ra đánh ở Chu Diên, nhưng thất bại.",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân ông lại thua ở cửa sông Tô Lịch.",
+  "tts": "Quân ông lại thua ở cửa sông Tô Lịch.",
+  "words": 9
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông lui về giữ thành Gia Ninh.",
+  "tts": "Ông lui về giữ thành Gia Ninh.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 5,
+  "para_end": true,
+  "text": "Tháng giêng năm 546, Trần Bá Tiên hạ được thành Gia Ninh.",
+  "tts": "Tháng giêng năm năm trăm bốn mươi sáu, Trần Bá Tiên hạ được thành Gia Ninh.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Quân Lương kéo sang",
+  "para": 6,
+  "para_end": true,
+  "text": "Lý Nam Đế phải chạy vào vùng người Lạo ở Tân Xương.",
+  "tts": "Lý Nam Đế phải chạy vào vùng người Lạo ở Tân Xương.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng tám năm ấy, ông lại đem hai vạn quân ra đóng ở hồ Điển Triệt.",
+  "tts": "Tháng tám năm ấy, ông lại đem hai vạn quân ra đóng ở hồ Điển Triệt.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 1,
+  "para_end": true,
+  "text": "Thuyền đậu nhiều trên mặt hồ, quân Lương không dám vào.",
+  "tts": "Thuyền đậu nhiều trên mặt hồ, quân Lương không dám vào.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng đêm đó, nước sông dâng cao bảy thước, đổ vào hồ.",
+  "tts": "Nhưng đêm đó, nước sông dâng cao bảy thước, đổ vào hồ.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 3,
+  "para_end": true,
+  "text": "Trần Bá Tiên thừa thế tiến quân theo dòng nước.",
+  "tts": "Trần Bá Tiên thừa thế tiến quân theo dòng nước.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Vạn Xuân không kịp phòng bị, tan vỡ.",
+  "tts": "Quân Vạn Xuân không kịp phòng bị, tan vỡ.",
+  "words": 9
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 5,
+  "para_end": true,
+  "text": "Lý Nam Đế lui vào động Khuất Lão.",
+  "tts": "Lý Nam Đế lui vào động Khuất Lão.",
+  "words": 8
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Hồ Điển Triệt",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông giao việc giữ nước cho đại tướng Triệu Quang Phục, và sai điều quân đánh Trần Bá Tiên.",
+  "tts": "Ông giao việc giữ nước cho đại tướng Triệu Quang Phục, và sai điều quân đánh Trần Bá Tiên.",
+  "words": 19
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Triệu Quang Phục thuộc đường đi lối lại ở quê mình.",
+  "tts": "Triệu Quang Phục thuộc đường đi lối lại ở quê mình.",
+  "words": 11
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông đem hơn hai vạn người lui vào đầm Dạ Trạch, ở vùng Chu Diên.",
+  "tts": "Ông đem hơn hai vạn người lui vào đầm Dạ Trạch, ở vùng Chu Diên.",
+  "words": 15
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo Toàn thư, đầm rộng mênh mông, không ai biết chu vi.",
+  "tts": "Theo Toàn thư, đầm rộng mênh mông, không ai biết chu vi.",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Giữa đầm có nền đất cao, đủ chỗ đóng quân.",
+  "tts": "Giữa đầm có nền đất cao, đủ chỗ đóng quân.",
+  "words": 10
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 4,
+  "para_end": true,
+  "text": "Quanh đó toàn bùn lầy và lau sậy, chỉ đi được bằng thuyền độc mộc.",
+  "tts": "Quanh đó toàn bùn lầy và lau sậy, chỉ đi được bằng thuyền độc mộc.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Đầm Dạ Trạch",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Lương muốn vào đầm đánh, nhưng không có đường đi.",
+  "tts": "Quân Lương muốn vào đầm đánh, nhưng không có đường đi.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 0,
+  "para_end": true,
+  "text": "Ban ngày, quân của ông tuyệt không để khói lửa, không để dấu người.",
+  "tts": "Ban ngày, quân của ông tuyệt không để khói lửa, không để dấu người.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 1,
+  "para_end": true,
+  "text": "Ban đêm, họ chèo thuyền độc mộc ra đánh doanh trại Trần Bá Tiên.",
+  "tts": "Ban đêm, họ chèo thuyền độc mộc ra đánh doanh trại Trần Bá Tiên.",
+  "words": 14
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Lương bị đánh liên tục mà không biết quân địch ở đâu.",
+  "tts": "Quân Lương bị đánh liên tục mà không biết quân địch ở đâu.",
+  "words": 13
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 3,
+  "para_end": true,
+  "text": "Triệu Quang Phục đã chuẩn bị lương thực để cầm cự lâu dài.",
+  "tts": "Triệu Quang Phục đã chuẩn bị lương thực để cầm cự lâu dài.",
+  "words": 13
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 4,
+  "para_end": true,
+  "text": "Trần Bá Tiên đánh nhiều lần nhưng không chiếm được đầm.",
+  "tts": "Trần Bá Tiên đánh nhiều lần nhưng không chiếm được đầm.",
+  "words": 11
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 5,
+  "para_end": true,
+  "text": "Trần Bá Tiên bèn tính vây lâu ngày, để quân trong đầm hết lương rồi mới phá.",
+  "tts": "Trần Bá Tiên bèn tính vây lâu ngày, để quân trong đầm hết lương rồi mới phá.",
+  "words": 17
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Đánh ban đêm",
+  "para": 6,
+  "para_end": true,
+  "text": "Người dân gọi Triệu Quang Phục là Dạ Trạch Vương.",
+  "tts": "Người dân gọi Triệu Quang Phục là Dạ Trạch Vương.",
+  "words": 10
+ },
+ {
+  "id": 40,
+  "part": 7,
+  "part_title": "Người giữ đầm",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 548, Lý Nam Đế qua đời trong động Khuất Lão, vì bệnh.",
+  "tts": "Năm năm trăm bốn mươi tám, Lý Nam Đế qua đời trong động Khuất Lão, vì bệnh.",
+  "words": 13
+ },
+ {
+  "id": 41,
+  "part": 7,
+  "part_title": "Người giữ đầm",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, Triệu Quang Phục xưng vương, sử gọi ông là Triệu Việt Vương.",
+  "tts": "Theo Đại Việt sử ký toàn thư, Triệu Quang Phục xưng vương, sử gọi ông là Triệu Việt Vương.",
+  "words": 19
+ },
+ {
+  "id": 42,
+  "part": 7,
+  "part_title": "Người giữ đầm",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông chỉ có đầm lầy, thuyền độc mộc và bóng đêm.",
+  "tts": "Ông chỉ có đầm lầy, thuyền độc mộc và bóng đêm.",
+  "words": 11
+ },
+ {
+  "id": 43,
+  "part": 7,
+  "part_title": "Người giữ đầm",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở phần sau, một biến loạn bên nước Lương sẽ phá vỡ thế giằng co ấy, và họ Lý trở lại trên đất Vạn Xuân.",
+  "tts": "Ở phần sau, một biến loạn bên nước Lương sẽ phá vỡ thế giằng co ấy, và họ Lý trở lại trên đất Vạn Xuân.",
+  "words": 25
+ }
+]

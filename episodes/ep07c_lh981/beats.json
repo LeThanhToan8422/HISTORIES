@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Tống bị chia cắt, bị cầm chân suốt hai tháng trên đất Đại Cồ Việt.",
+  "tts": "Ở phần trước, quân Tống bị chia cắt, bị cầm chân suốt hai tháng trên đất Đại Cồ Việt.",
+  "words": 19
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối tháng 4 năm 981, Lê Hoàn ra tay.",
+  "tts": "Cuối tháng bốn năm chín trăm tám mươi mốt, Lê Hoàn ra tay.",
+  "words": 9
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Đòn quyết định của ông không đến từ một trận đánh lớn, mà từ một mưu kế.",
+  "tts": "Đòn quyết định của ông không đến từ một trận đánh lớn, mà từ một mưu kế.",
+  "words": 17
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc giằng co đã kéo dài hơn hai tháng.",
+  "tts": "Cuộc giằng co đã kéo dài hơn hai tháng.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử Việt và cả sử Tống, Lê Hoàn giả vờ xin hàng để dụ Hầu Nhân Bảo.",
+  "tts": "Theo sử Việt và cả sử Tống, Lê Hoàn giả vờ xin hàng để dụ Hầu Nhân Bảo.",
+  "words": 18
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 2,
+  "para_end": true,
+  "text": "Hầu Nhân Bảo mắc mưu, tiến vào trận địa đã chuẩn bị sẵn.",
+  "tts": "Hầu Nhân Bảo mắc mưu, tiến vào trận địa đã chuẩn bị sẵn.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông bị giết.",
+  "tts": "Ông bị giết.",
+  "words": 3
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 4,
+  "para_end": true,
+  "text": "Nơi ông ngã xuống thì các sách chép không giống nhau.",
+  "tts": "Nơi ông ngã xuống thì các sách chép không giống nhau.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 5,
+  "para_end": true,
+  "text": "Toàn thư chép ở sông Chi Lăng.",
+  "tts": "Toàn thư chép ở sông Chi Lăng.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 6,
+  "para_end": true,
+  "text": "Việt sử lược chép ở thành Bình Lỗ.",
+  "tts": "Việt sử lược chép ở thành Bình Lỗ.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 7,
+  "para_end": true,
+  "text": "Một số nghiên cứu mới cho rằng ở sông Bạch Đằng.",
+  "tts": "Một số nghiên cứu mới cho rằng ở sông Bạch Đằng.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 8,
+  "para_end": true,
+  "text": "Dù ở đâu, các sách đều chép chủ tướng Tống chết vì mưu của Lê Hoàn.",
+  "tts": "Dù ở đâu, các sách đều chép chủ tướng Tống chết vì mưu của Lê Hoàn.",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Trận quyết định",
+  "para": 9,
+  "para_end": true,
+  "text": "Các nghiên cứu hiện nay thường đặt trận quyết định vào ngày 28 tháng 4 năm 981.",
+  "tts": "Các nghiên cứu hiện nay thường đặt trận quyết định vào ngày hai mươi tám tháng bốn năm chín trăm tám mươi mốt.",
+  "words": 17
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 0,
+  "para_end": true,
+  "text": "Mất chủ tướng, quân Tống mất chỗ dựa.",
+  "tts": "Mất chủ tướng, quân Tống mất chỗ dựa.",
+  "words": 8
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 1,
+  "para_end": true,
+  "text": "Lưu Trừng, tướng thủy quân, tháo chạy ra biển.",
+  "tts": "Lưu Trừng, tướng thủy quân, tháo chạy ra biển.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 2,
+  "para_end": true,
+  "text": "Tôn Toàn Hưng cũng bỏ chạy.",
+  "tts": "Tôn Toàn Hưng cũng bỏ chạy.",
+  "words": 6
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 3,
+  "para_end": true,
+  "text": "Đạo quân của Trần Khâm Tộ ở Tây Kết nghe tin chủ tướng bị giết thì vội rút lui.",
+  "tts": "Đạo quân của Trần Khâm Tộ ở Tây Kết nghe tin chủ tướng bị giết thì vội rút lui.",
+  "words": 19
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân ta đuổi theo, đánh tan đạo quân ấy.",
+  "tts": "Quân ta đuổi theo, đánh tan đạo quân ấy.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 5,
+  "para_end": true,
+  "text": "Các sách ước tính quá nửa số quân đạo này bị diệt.",
+  "tts": "Các sách ước tính quá nửa số quân đạo này bị diệt.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 6,
+  "para_end": true,
+  "text": "Hai tướng Quách Quân Biện và Triệu Phụng Huân bị bắt sống.",
+  "tts": "Hai tướng Quách Quân Biện và Triệu Phụng Huân bị bắt sống.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 7,
+  "para_end": true,
+  "text": "Họ được đưa về Hoa Lư.",
+  "tts": "Họ được đưa về Hoa Lư.",
+  "words": 6
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 8,
+  "para_end": true,
+  "text": "Nơi Quách Quân Biện bị bắt, sử cũ và các nghiên cứu mới ghi khác nhau.",
+  "tts": "Nơi Quách Quân Biện bị bắt, sử cũ và các nghiên cứu mới ghi khác nhau.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Quân Tống tan vỡ",
+  "para": 9,
+  "para_end": true,
+  "text": "Còn con số thương vong toàn cuộc, sử liệu không cho phép nêu chính xác.",
+  "tts": "Còn con số thương vong toàn cuộc, sử liệu không cho phép nêu chính xác.",
+  "words": 15
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc xâm lược của nhà Tống thất bại hoàn toàn.",
+  "tts": "Cuộc xâm lược của nhà Tống thất bại hoàn toàn.",
+  "words": 10
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong nước Tống, các tướng phải trả giá.",
+  "tts": "Trong nước Tống, các tướng phải trả giá.",
+  "words": 8
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử cũ, Lưu Trừng và Giả Thực bị xử tội nặng.",
+  "tts": "Theo sử cũ, Lưu Trừng và Giả Thực bị xử tội nặng.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 3,
+  "para_end": true,
+  "text": "Tôn Toàn Hưng bị bắt giam rồi bị xử tội chết.",
+  "tts": "Tôn Toàn Hưng bị bắt giam rồi bị xử tội chết.",
+  "words": 11
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 4,
+  "para_end": true,
+  "text": "Trần Khâm Tộ và vài tướng khác bị khiển trách, giáng chức.",
+  "tts": "Trần Khâm Tộ và vài tướng khác bị khiển trách, giáng chức.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 5,
+  "para_end": true,
+  "text": "Còn Lê Hoàn xử lý khéo léo.",
+  "tts": "Còn Lê Hoàn xử lý khéo léo.",
+  "words": 7
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông giữ hai tướng Tống bị bắt trong nhiều năm.",
+  "tts": "Ông giữ hai tướng Tống bị bắt trong nhiều năm.",
+  "words": 10
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 7,
+  "para_end": true,
+  "text": "Đến tháng 10 âm lịch năm 986, ông trao trả Quách Quân Biện và Triệu Phụng Huân về nhà Tống.",
+  "tts": "Đến tháng mười âm lịch năm chín trăm tám mươi sáu, ông trao trả Quách Quân Biện và Triệu Phụng Huân về nhà Tống.",
+  "words": 20
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 8,
+  "para_end": true,
+  "text": "Cùng năm ấy, Tống Thái Tông chính thức công nhận ông là người cai trị Đại Cồ Việt.",
+  "tts": "Cùng năm ấy, Tống Thái Tông chính thức công nhận ông là người cai trị Đại Cồ Việt.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 9,
+  "para_end": true,
+  "text": "Hai nước lại giao hảo, theo lệ triều cống định kỳ.",
+  "tts": "Hai nước lại giao hảo, theo lệ triều cống định kỳ.",
+  "words": 11
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 10,
+  "para_end": true,
+  "text": "Năm 990, sứ nhà Tống sang gia phong cho ông.",
+  "tts": "Năm chín trăm chín mươi, sứ nhà Tống sang gia phong cho ông.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 11,
+  "para_end": true,
+  "text": "Theo sử cũ, Lê Hoàn tiếp sứ sơ sài, không hành lễ nhận chế thư.",
+  "tts": "Theo sử cũ, Lê Hoàn tiếp sứ sơ sài, không hành lễ nhận chế thư.",
+  "words": 15
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Cái giá của kẻ thua",
+  "para": 12,
+  "para_end": true,
+  "text": "Ông đề nghị từ nay thư từ chỉ giao nhận tại biên giới, và nhà Tống chấp nhận.",
+  "tts": "Ông đề nghị từ nay thư từ chỉ giao nhận tại biên giới, và nhà Tống chấp nhận.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến thắng năm 981 giữ vững nền độc lập mà nhà Đinh vừa dựng lên.",
+  "tts": "Chiến thắng năm chín trăm tám mươi mốt giữ vững nền độc lập mà nhà Đinh vừa dựng lên.",
+  "words": 15
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó chứng tỏ một nước nhỏ, đang rối ren, vẫn có thể đứng vững trước một đạo quân lớn từ phương Bắc.",
+  "tts": "Nó chứng tỏ một nước nhỏ, đang rối ren, vẫn có thể đứng vững trước một đạo quân lớn từ phương Bắc.",
+  "words": 22
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông dùng sông ngòi, đóng cọc, chia cắt địch và chờ thời cơ.",
+  "tts": "Ông dùng sông ngòi, đóng cọc, chia cắt địch và chờ thời cơ.",
+  "words": 13
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Sau chiến thắng, ông còn giữ được thế tự chủ trong quan hệ với nhà Tống.",
+  "tts": "Sau chiến thắng, ông còn giữ được thế tự chủ trong quan hệ với nhà Tống.",
+  "words": 16
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Cùng một dòng Bạch Đằng, đã có ba thời, ba người chống giặc: Ngô Quyền năm 938, Lê Hoàn năm 981, Trần Hưng Đạo năm 1288.",
+  "tts": "Cùng một dòng Bạch Đằng, đã có ba thời, ba người chống giặc: Ngô Quyền năm chín trăm ba mươi tám, Lê Hoàn năm chín trăm tám mươi mốt, Trần Hưng Đạo năm một nghìn hai trăm tám mươi tám.",
+  "words": 26
+ },
+ {
+  "id": 42,
+  "part": 5,
+  "part_title": "Ý nghĩa",
+  "para": 5,
+  "para_end": true,
+  "text": "Lê Hoàn năm 981, trận đại phá quân Tống, giữ vững nền độc lập.",
+  "tts": "Lê Hoàn năm chín trăm tám mươi mốt, trận đại phá quân Tống, giữ vững nền độc lập.",
+  "words": 14
+ }
+]

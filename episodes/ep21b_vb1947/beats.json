@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, lính dù Pháp đã nhảy xuống Bắc Kạn ngày 7 tháng 10 năm 1947, mở đầu một gọng kìm lớn.",
+  "tts": "Ở phần trước, lính dù Pháp đã nhảy xuống Bắc Kạn ngày bảy tháng mười năm một nghìn chín trăm bốn mươi bảy, mở đầu một gọng kìm lớn.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Vì sao cuộc tiến công ấy vấp ngã ngay từ những tuần đầu?",
+  "tts": "Vì sao cuộc tiến công ấy vấp ngã ngay từ những tuần đầu?",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Một phần câu trả lời nằm trong một chiếc máy bay bị bắn rơi.",
+  "tts": "Một phần câu trả lời nằm trong một chiếc máy bay bị bắn rơi.",
+  "words": 14
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 9 tháng 10, một máy bay Pháp bị bắn rơi ở Cao Bằng.",
+  "tts": "Ngày chín tháng mười, một máy bay Pháp bị bắn rơi ở Cao Bằng.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên máy bay có bản kế hoạch tiến công Việt Bắc của quân Pháp.",
+  "tts": "Trên máy bay có bản kế hoạch tiến công Việt Bắc của quân Pháp.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 13 tháng 10, Bộ Tổng chỉ huy nhận được bản kế hoạch ấy.",
+  "tts": "Ngày mười ba tháng mười, Bộ Tổng chỉ huy nhận được bản kế hoạch ấy.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhờ đó, Bộ Tổng chỉ huy nắm rõ Pháp định đánh những hướng nào.",
+  "tts": "Nhờ đó, Bộ Tổng chỉ huy nắm rõ Pháp định đánh những hướng nào.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 4,
+  "para_end": true,
+  "text": "Bộ Tổng chỉ huy điều chỉnh phương án tác chiến.",
+  "tts": "Bộ Tổng chỉ huy điều chỉnh phương án tác chiến.",
+  "words": 10
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 5,
+  "para_end": true,
+  "text": "Các đại đội độc lập được đưa về địa phương để phát động chiến tranh du kích.",
+  "tts": "Các đại đội độc lập được đưa về địa phương để phát động chiến tranh du kích.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 6,
+  "para_end": true,
+  "text": "Cách đánh chủ yếu là phục kích, tiêu hao và tiêu diệt từng bộ phận quân cơ động của địch.",
+  "tts": "Cách đánh chủ yếu là phục kích, tiêu hao và tiêu diệt từng bộ phận quân cơ động của địch.",
+  "words": 20
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 7,
+  "para_end": true,
+  "text": "Lực lượng được chia lại thành ba mặt trận.",
+  "tts": "Lực lượng được chia lại thành ba mặt trận.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 8,
+  "para_end": true,
+  "text": "Một là mặt trận sông Lô và Đường số 2.",
+  "tts": "Một là mặt trận sông Lô và Đường số hai.",
+  "words": 10
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 9,
+  "para_end": true,
+  "text": "Hai là mặt trận Bắc Kạn và Đường số 3.",
+  "tts": "Hai là mặt trận Bắc Kạn và Đường số ba.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Bản kế hoạch từ bầu trời",
+  "para": 10,
+  "para_end": true,
+  "text": "Ba là mặt trận Cao Bằng và Đường số 4.",
+  "tts": "Ba là mặt trận Cao Bằng và Đường số bốn.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 0,
+  "para_end": true,
+  "text": "Giữa tháng 10, Thường vụ Trung ương Đảng ra một chỉ thị mang nhan đề Phải phá tan cuộc tiến công mùa đông của giặc Pháp.",
+  "tts": "Giữa tháng mười, Thường vụ Trung ương Đảng ra một chỉ thị mang nhan đề Phải phá tan cuộc tiến công mùa đông của giặc Pháp.",
+  "words": 26
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 1,
+  "para_end": true,
+  "text": "Chỉ thị nêu phương hướng rõ ràng.",
+  "tts": "Chỉ thị nêu phương hướng rõ ràng.",
+  "words": 7
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 2,
+  "para_end": true,
+  "text": "Giam chân địch trong những căn cứ vừa chiếm.",
+  "tts": "Giam chân địch trong những căn cứ vừa chiếm.",
+  "words": 9
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 3,
+  "para_end": true,
+  "text": "Thực hiện vườn không nhà trống.",
+  "tts": "Thực hiện vườn không nhà trống.",
+  "words": 6
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 4,
+  "para_end": true,
+  "text": "Chặt đứt giao thông và liên lạc của địch.",
+  "tts": "Chặt đứt giao thông và liên lạc của địch.",
+  "words": 9
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 5,
+  "para_end": true,
+  "text": "Bảo toàn chủ lực, chỉ đánh vào những điểm yếu.",
+  "tts": "Bảo toàn chủ lực, chỉ đánh vào những điểm yếu.",
+  "words": 10
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngày 21 tháng 10, ta tấn công vào vị trí Pháp đang chiếm giữ ở Chợ Đồn.",
+  "tts": "Ngày hai mươi mốt tháng mười, ta tấn công vào vị trí Pháp đang chiếm giữ ở Chợ Đồn.",
+  "words": 17
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Chỉ thị giữa tháng 10",
+  "para": 7,
+  "para_end": true,
+  "text": "Những đòn đánh ngay trong vùng Pháp vừa chiếm ngày một nhiều hơn.",
+  "tts": "Những đòn đánh ngay trong vùng Pháp vừa chiếm ngày một nhiều hơn.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 0,
+  "para_end": true,
+  "text": "Gọng kìm thứ hai của Pháp đi bằng đường sông, ngược sông Lô lên Tuyên Quang và Chiêm Hóa.",
+  "tts": "Gọng kìm thứ hai của Pháp đi bằng đường sông, ngược sông Lô lên Tuyên Quang và Chiêm Hóa.",
+  "words": 19
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 1,
+  "para_end": true,
+  "text": "Cánh quân này đã chiếm được hai nơi ấy.",
+  "tts": "Cánh quân này đã chiếm được hai nơi ấy.",
+  "words": 9
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 24 tháng 10, đoàn tàu Pháp từ Tuyên Quang đi xuôi, đến địa phận xã Chí Đám, huyện Đoan Hùng.",
+  "tts": "Ngày hai mươi bốn tháng mười, đoàn tàu Pháp từ Tuyên Quang đi xuôi, đến địa phận xã Chí Đám, huyện Đoan Hùng.",
+  "words": 21
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 3,
+  "para_end": true,
+  "text": "Pháo binh của ta đã đặt trận địa sát bờ sông.",
+  "tts": "Pháo binh của ta đã đặt trận địa sát bờ sông.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 4,
+  "para_end": true,
+  "text": "Pháo nổ súng, bắn chìm hai tàu và làm hai tàu khác bị hư hại.",
+  "tts": "Pháo nổ súng, bắn chìm hai tàu và làm hai tàu khác bị hư hại.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 5,
+  "para_end": true,
+  "text": "Chiến thắng này phá vỡ bước đầu âm mưu của Pháp trong chiến dịch thu đông.",
+  "tts": "Chiến thắng này phá vỡ bước đầu âm mưu của Pháp trong chiến dịch thu đông.",
+  "words": 16
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Sông Lô",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhạc sĩ Văn Cao sau đó viết Trường ca Sông Lô để ngợi ca chiến thắng ấy.",
+  "tts": "Nhạc sĩ Văn Cao sau đó viết Trường ca Sông Lô để ngợi ca chiến thắng ấy.",
+  "words": 17
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 0,
+  "para_end": true,
+  "text": "Các mũi quân Pháp không thể gặp nhau đúng như kế hoạch.",
+  "tts": "Các mũi quân Pháp không thể gặp nhau đúng như kế hoạch.",
+  "words": 12
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 28 tháng 10, quân Pháp phải rút khỏi Bản Thi và Yên Thịnh.",
+  "tts": "Ngày hai mươi tám tháng mười, quân Pháp phải rút khỏi Bản Thi và Yên Thịnh.",
+  "words": 14
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ một bản kế hoạch thu được, một chỉ thị kịp thời và những trận đánh trên đường tiếp tế, thế trận đã đổi chiều.",
+  "tts": "Từ một bản kế hoạch thu được, một chỉ thị kịp thời và những trận đánh trên đường tiếp tế, thế trận đã đổi chiều.",
+  "words": 25
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng Pháp chưa bỏ cuộc.",
+  "tts": "Nhưng Pháp chưa bỏ cuộc.",
+  "words": 5
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 4,
+  "para_end": false,
+  "text": "Ở phần sau, trận phục kích ở đèo Bông Lau trên Đường số 4, ngày Pháp bỏ Chợ Đồn,",
+  "tts": "Ở phần sau, trận phục kích ở đèo Bông Lau trên Đường số bốn, ngày Pháp bỏ Chợ Đồn,",
+  "words": 19
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Các mũi quân không gặp nhau",
+  "para": 4,
+  "para_end": true,
+  "text": "và ngày cuối cùng của cuộc tiến công, khi Pháp rút khỏi Việt Bắc.",
+  "tts": "và ngày cuối cùng của cuộc tiến công, khi Pháp rút khỏi Việt Bắc.",
+  "words": 14
+ }
+]

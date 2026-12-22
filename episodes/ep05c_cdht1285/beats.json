@@ -1,0 +1,372 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Nguyên kéo về Thăng Long hội quân, còn nhà Trần quyết ngăn họ lại.",
+  "tts": "Ở phần trước, quân Nguyên kéo về Thăng Long hội quân, còn nhà Trần quyết ngăn họ lại.",
+  "words": 18
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bây giờ, cuộc phản công bắt đầu.",
+  "tts": "Bây giờ, cuộc phản công bắt đầu.",
+  "words": 7
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau nhiều tuần chịu lui, quân Trần đã gom đủ sức để đánh trả.",
+  "tts": "Sau nhiều tuần chịu lui, quân Trần đã gom đủ sức để đánh trả.",
+  "words": 14
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ cửa Hàm Tử đến bến Chương Dương, thế trận đảo ngược.",
+  "tts": "Từ cửa Hàm Tử đến bến Chương Dương, thế trận đảo ngược.",
+  "words": 12
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 0,
+  "para_end": true,
+  "text": "Khoảng giữa năm 1285, theo âm lịch là tháng tư hoặc tháng năm, Trần Nhật Duật đón đánh Toa Đô ở Hàm Tử, thuộc Khoái Châu, Hưng Yên.",
+  "tts": "Khoảng giữa năm một nghìn hai trăm tám mươi lăm, theo âm lịch là tháng tư hoặc tháng năm, Trần Nhật Duật đón đánh Toa Đô ở Hàm Tử, thuộc Khoái Châu, Hưng Yên.",
+  "words": 28
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 1,
+  "para_end": true,
+  "text": "Sử sách còn bất đồng về ngày đúng của trận này.",
+  "tts": "Sử sách còn bất đồng về ngày đúng của trận này.",
+  "words": 11
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Nguyên vừa trải qua một chặng hành quân dài.",
+  "tts": "Quân Nguyên vừa trải qua một chặng hành quân dài.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Trần dùng cả tên bắn vào trại giặc, kèm lời nhắn rằng họ chỉ đánh người Mông Cổ, không đánh người Hán.",
+  "tts": "Quân Trần dùng cả tên bắn vào trại giặc, kèm lời nhắn rằng họ chỉ đánh người Mông Cổ, không đánh người Hán.",
+  "words": 23
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhiều binh sĩ người Hán trong hàng ngũ địch vì thế do dự, có người đã đầu hàng.",
+  "tts": "Nhiều binh sĩ người Hán trong hàng ngũ địch vì thế do dự, có người đã đầu hàng.",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Trần thắng lớn.",
+  "tts": "Quân Trần thắng lớn.",
+  "words": 4
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 6,
+  "para_end": true,
+  "text": "Nguyễn Khoái cùng quân của mình tham gia trận đánh.",
+  "tts": "Nguyễn Khoái cùng quân của mình tham gia trận đánh.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Hàm Tử",
+  "para": 7,
+  "para_end": true,
+  "text": "Đạo quân của Toa Đô bị đánh bại.",
+  "tts": "Đạo quân của Toa Đô bị đánh bại.",
+  "words": 8
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 0,
+  "para_end": true,
+  "text": "Tiếp đó là bến Chương Dương, trên sông Hồng, ngay phía nam Thăng Long.",
+  "tts": "Tiếp đó là bến Chương Dương, trên sông Hồng, ngay phía nam Thăng Long.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 1,
+  "para_end": true,
+  "text": "Đây là tiền đồn giữ cửa ngõ kinh thành.",
+  "tts": "Đây là tiền đồn giữ cửa ngõ kinh thành.",
+  "words": 9
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo một số tài liệu, bên Nguyên lập hai căn cứ liền nhau là Hàm Tử và Chương Dương.",
+  "tts": "Theo một số tài liệu, bên Nguyên lập hai căn cứ liền nhau là Hàm Tử và Chương Dương.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 3,
+  "para_end": true,
+  "text": "Mất Chương Dương, Thoát Hoan sẽ hoàn toàn bị cô lập, không thể hợp quân với Toa Đô.",
+  "tts": "Mất Chương Dương, Thoát Hoan sẽ hoàn toàn bị cô lập, không thể hợp quân với Toa Đô.",
+  "words": 18
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 4,
+  "para_end": true,
+  "text": "Trần Quang Khải chỉ huy quân chủ lực, cùng Trần Quốc Toản, theo kế của Trần Quốc Tuấn.",
+  "tts": "Trần Quang Khải chỉ huy quân chủ lực, cùng Trần Quốc Toản, theo kế của Trần Quốc Tuấn.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Trần đánh bất ngờ vào bến Chương Dương.",
+  "tts": "Quân Trần đánh bất ngờ vào bến Chương Dương.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Nguyên mỏi mệt, đạo quân Toa Đô thiếu lương từ lâu.",
+  "tts": "Quân Nguyên mỏi mệt, đạo quân Toa Đô thiếu lương từ lâu.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo Nguyên sử, quân Trần đánh vào đại doanh cả thủy lẫn bộ, và nhiều chiến thuyền Nguyên bị đốt hoặc đánh chìm.",
+  "tts": "Theo Nguyên sử, quân Trần đánh vào đại doanh cả thủy lẫn bộ, và nhiều chiến thuyền Nguyên bị đốt hoặc đánh chìm.",
+  "words": 23
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Chương Dương",
+  "para": 8,
+  "para_end": true,
+  "text": "Quân Nguyên mất thế chủ động ở cửa ngõ kinh thành.",
+  "tts": "Quân Nguyên mất thế chủ động ở cửa ngõ kinh thành.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau Chương Dương, quân Trần tiến về Thăng Long.",
+  "tts": "Sau Chương Dương, quân Trần tiến về Thăng Long.",
+  "words": 9
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Nguyên bỏ kinh thành, rút sang bờ bắc sông Hồng.",
+  "tts": "Quân Nguyên bỏ kinh thành, rút sang bờ bắc sông Hồng.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Trần chiếm lại kinh đô, nơi họ đã rời đi gần bốn tháng trước.",
+  "tts": "Quân Trần chiếm lại kinh đô, nơi họ đã rời đi gần bốn tháng trước.",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 3,
+  "para_end": true,
+  "text": "Vào mùa hè năm ấy, nhà vua và triều đình trở về.",
+  "tts": "Vào mùa hè năm ấy, nhà vua và triều đình trở về.",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 4,
+  "para_end": true,
+  "text": "Tương truyền, Trần Quang Khải làm hai câu thơ.",
+  "tts": "Tương truyền, Trần Quang Khải làm hai câu thơ.",
+  "words": 9
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Thăng Long được giành lại",
+  "para": 5,
+  "para_end": true,
+  "text": "Chương Dương cướp giáo giặc, Hàm Tử bắt quân thù.",
+  "tts": "Chương Dương cướp giáo giặc, Hàm Tử bắt quân thù.",
+  "words": 10
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 0,
+  "para_end": true,
+  "text": "Toa Đô, hay tin Thoát Hoan đã bỏ Thăng Long, lui về vùng Thiên Mạc rồi Tây Kết.",
+  "tts": "Toa Đô, hay tin Thoát Hoan đã bỏ Thăng Long, lui về vùng Thiên Mạc rồi Tây Kết.",
+  "words": 18
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 1,
+  "para_end": true,
+  "text": "Ở Tây Kết, quân Trần đánh tan nốt đạo quân ấy.",
+  "tts": "Ở Tây Kết, quân Trần đánh tan nốt đạo quân ấy.",
+  "words": 11
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 2,
+  "para_end": true,
+  "text": "Toa Đô bị giết, còn Ô Mã Nhi thoát đi bằng thuyền nhỏ.",
+  "tts": "Toa Đô bị giết, còn Ô Mã Nhi thoát đi bằng thuyền nhỏ.",
+  "words": 13
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 3,
+  "para_end": true,
+  "text": "Sử sách chép chưa thống nhất về nơi Toa Đô tử trận: Toàn thư ghi Tây Kết, còn Nguyên sử chép ở sông Càn Mãn.",
+  "tts": "Sử sách chép chưa thống nhất về nơi Toa Đô tử trận: Toàn thư ghi Tây Kết, còn Nguyên sử chép ở sông Càn Mãn.",
+  "words": 25
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 4,
+  "para_end": true,
+  "text": "Thoát Hoan rút lui về phía biên giới.",
+  "tts": "Thoát Hoan rút lui về phía biên giới.",
+  "words": 8
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 5,
+  "para_end": true,
+  "text": "Tương truyền, quân Nguyên phải giấu ông trong một chiếc thùng đồng để chạy trốn.",
+  "tts": "Tương truyền, quân Nguyên phải giấu ông trong một chiếc thùng đồng để chạy trốn.",
+  "words": 15
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Trần đuổi theo, đánh tan các đạo quân Nguyên rút chạy.",
+  "tts": "Quân Trần đuổi theo, đánh tan các đạo quân Nguyên rút chạy.",
+  "words": 12
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 7,
+  "para_end": true,
+  "text": "Cuộc xâm lược lần thứ hai kết thúc sau chưa đầy sáu tháng.",
+  "tts": "Cuộc xâm lược lần thứ hai kết thúc sau chưa đầy sáu tháng.",
+  "words": 13
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 8,
+  "para_end": true,
+  "text": "Hai chiến thắng Hàm Tử và Chương Dương cho thấy vua tôi và toàn dân cùng một lòng.",
+  "tts": "Hai chiến thắng Hàm Tử và Chương Dương cho thấy vua tôi và toàn dân cùng một lòng.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Tây Kết và cuộc rút lui",
+  "para": 9,
+  "para_end": true,
+  "text": "Ba năm sau, quân Nguyên trở lại và gặp thất bại lớn ở Bạch Đằng, năm 1288.",
+  "tts": "Ba năm sau, quân Nguyên trở lại và gặp thất bại lớn ở Bạch Đằng, năm một nghìn hai trăm tám mươi tám.",
+  "words": 17
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, thủy quân Nguyên đã bị tiêu diệt trên sông Bạch Đằng, và hai tướng Ô Mã Nhi, Phàn Tiếp bị bắt.",
+  "tts": "Ở phần trước, thủy quân Nguyên đã bị tiêu diệt trên sông Bạch Đằng, và hai tướng Ô Mã Nhi, Phàn Tiếp bị bắt.",
+  "words": 24
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Còn đạo quân bộ của Thoát Hoan thì sao?",
+  "tts": "Còn đạo quân bộ của Thoát Hoan thì sao?",
+  "words": 9
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Và chiến thắng ấy đã để lại điều gì?",
+  "tts": "Và chiến thắng ấy đã để lại điều gì?",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi hạm đội thất bại, quân bộ của Thoát Hoan vẫn đang trên đường rút về phía Lạng Sơn.",
+  "tts": "Khi hạm đội thất bại, quân bộ của Thoát Hoan vẫn đang trên đường rút về phía Lạng Sơn.",
+  "words": 19
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau đó, ở cửa ải Nội Bàng, họ rơi vào một trận phục kích của quân nhà Trần.",
+  "tts": "Sau đó, ở cửa ải Nội Bàng, họ rơi vào một trận phục kích của quân nhà Trần.",
+  "words": 18
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân bộ thiệt hại nặng, tướng A Bát Xích trúng tên độc, theo một số nguồn đã chết trên đường rút.",
+  "tts": "Quân bộ thiệt hại nặng, tướng A Bát Xích trúng tên độc, theo một số nguồn đã chết trên đường rút.",
+  "words": 21
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 19 tháng 4 năm 1288, Thoát Hoan mới thoát khỏi biên giới, về đến Tư Minh.",
+  "tts": "Ngày mười chín tháng bốn năm một nghìn hai trăm tám mươi tám, Thoát Hoan mới thoát khỏi biên giới, về đến Tư Minh.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 4,
+  "para_end": true,
+  "text": "Đạo quân ấy tan rã trên đường rút, chỉ còn lại tàn quân.",
+  "tts": "Đạo quân ấy tan rã trên đường rút, chỉ còn lại tàn quân.",
+  "words": 13
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo Nguyên sử, quân còn bị dịch bệnh hoành hành.",
+  "tts": "Theo Nguyên sử, quân còn bị dịch bệnh hoành hành.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 6,
+  "para_end": true,
+  "text": "Tin dữ truyền về triều đình nhà Nguyên.",
+  "tts": "Tin dữ truyền về triều đình nhà Nguyên.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 7,
+  "para_end": true,
+  "text": "Hốt Tất Liệt giận dữ.",
+  "tts": "Hốt Tất Liệt giận dữ.",
+  "words": 5
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Đường về biên giới",
+  "para": 8,
+  "para_end": true,
+  "text": "Ông đày Thoát Hoan đến Dương Châu.",
+  "tts": "Ông đày Thoát Hoan đến Dương Châu.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 0,
+  "para_end": true,
+  "text": "Sang năm 1289, hai bên bàn chuyện trao trả tù binh.",
+  "tts": "Sang năm một nghìn hai trăm tám mươi chín, hai bên bàn chuyện trao trả tù binh.",
+  "words": 11
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 1,
+  "para_end": true,
+  "text": "Đại Việt cho một số tù binh Mông Cổ trở về.",
+  "tts": "Đại Việt cho một số tù binh Mông Cổ trở về.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 2,
+  "para_end": true,
+  "text": "Hốt Tất Liệt đặc biệt đòi lại Ô Mã Nhi.",
+  "tts": "Hốt Tất Liệt đặc biệt đòi lại Ô Mã Nhi.",
+  "words": 10
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo Toàn thư, mùa xuân năm ấy, triều Trần sai người đưa ông về nước.",
+  "tts": "Theo Toàn thư, mùa xuân năm ấy, triều Trần sai người đưa ông về nước.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng thuyền chở ông bị chìm giữa đường, và ông chết đuối.",
+  "tts": "Nhưng thuyền chở ông bị chìm giữa đường, và ông chết đuối.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 5,
+  "para_end": true,
+  "text": "Toàn thư chép đó là kế của Trần Hưng Đạo, dùng người giỏi bơi lặn làm phu thuyền, ban đêm đục thuyền cho đắm.",
+  "tts": "Toàn thư chép đó là kế của Trần Hưng Đạo, dùng người giỏi bơi lặn làm phu thuyền, ban đêm đục thuyền cho đắm.",
+  "words": 24
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 6,
+  "para_end": true,
+  "text": "Các sử liệu không hoàn toàn thống nhất về chi tiết này.",
+  "tts": "Các sử liệu không hoàn toàn thống nhất về chi tiết này.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 7,
+  "para_end": true,
+  "text": "Nên ta nói thận trọng.",
+  "tts": "Nên ta nói thận trọng.",
+  "words": 5
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Những người bị bắt",
+  "para": 8,
+  "para_end": true,
+  "text": "Điều chắc chắn là Ô Mã Nhi không bao giờ trở về.",
+  "tts": "Điều chắc chắn là Ô Mã Nhi không bao giờ trở về.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 0,
+  "para_end": true,
+  "text": "Hốt Tất Liệt vẫn muốn khuất phục Đại Việt.",
+  "tts": "Hốt Tất Liệt vẫn muốn khuất phục Đại Việt.",
+  "words": 9
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm 1292, một sứ đoàn nhà Nguyên do Trương Lập Đạo dẫn đầu đến Đại Việt.",
+  "tts": "Năm một nghìn hai trăm chín mươi hai, một sứ đoàn nhà Nguyên do Trương Lập Đạo dẫn đầu đến Đại Việt.",
+  "words": 16
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 2,
+  "para_end": true,
+  "text": "Vua Trần Nhân Tông không sang Trung Quốc.",
+  "tts": "Vua Trần Nhân Tông không sang Trung Quốc.",
+  "words": 8
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông gửi một pho tượng bằng vàng, kèm lời tạ lỗi.",
+  "tts": "Ông gửi một pho tượng bằng vàng, kèm lời tạ lỗi.",
+  "words": 11
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhà Nguyên còn chuẩn bị chiến dịch thứ tư, và bàn kế hoạch với Trần Ích Tắc, người đã theo về phía họ.",
+  "tts": "Nhà Nguyên còn chuẩn bị chiến dịch thứ tư, và bàn kế hoạch với Trần Ích Tắc, người đã theo về phía họ.",
+  "words": 23
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng đầu năm 1294, Hốt Tất Liệt qua đời.",
+  "tts": "Nhưng đầu năm một nghìn hai trăm chín mươi bốn, Hốt Tất Liệt qua đời.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 6,
+  "para_end": true,
+  "text": "Người kế vị là Thiết Mộc Nhĩ chấm dứt cuộc chiến và khôi phục quan hệ.",
+  "tts": "Người kế vị là Thiết Mộc Nhĩ chấm dứt cuộc chiến và khôi phục quan hệ.",
+  "words": 16
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 7,
+  "para_end": true,
+  "text": "Đại Việt vẫn giữ quan hệ triều cống với nhà Nguyên.",
+  "tts": "Đại Việt vẫn giữ quan hệ triều cống với nhà Nguyên.",
+  "words": 11
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Nhà Nguyên chưa bỏ cuộc",
+  "para": 8,
+  "para_end": true,
+  "text": "Đó là cách hai bên chọn để giữ hòa bình.",
+  "tts": "Đó là cách hai bên chọn để giữ hòa bình.",
+  "words": 10
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Bạch Đằng 1288 được xem là một trong những chiến thắng tiêu biểu nhất của ba lần kháng chiến chống Nguyên Mông.",
+  "tts": "Bạch Đằng một nghìn hai trăm tám mươi tám được xem là một trong những chiến thắng tiêu biểu nhất của ba lần kháng chiến chống Nguyên Mông.",
+  "words": 22
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó đánh dấu thất bại của cuộc xâm lược lần thứ ba của nhà Nguyên.",
+  "tts": "Nó đánh dấu thất bại của cuộc xâm lược lần thứ ba của nhà Nguyên.",
+  "words": 15
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Những người đời sau còn nhắc đến nó qua thơ.",
+  "tts": "Những người đời sau còn nhắc đến nó qua thơ.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Vua Trần Minh Tông, Phạm Sư Mạnh và Nguyễn Trãi đều để lại thơ viết về dòng sông này.",
+  "tts": "Vua Trần Minh Tông, Phạm Sư Mạnh và Nguyễn Trãi đều để lại thơ viết về dòng sông này.",
+  "words": 19
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Các nhà khảo cổ đã tìm thấy nhiều bãi cọc ở vùng cửa sông.",
+  "tts": "Các nhà khảo cổ đã tìm thấy nhiều bãi cọc ở vùng cửa sông.",
+  "words": 14
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng bãi cọc chính của năm 1288 nằm ở đâu, và các cọc thuộc niên đại nào, vẫn còn được nghiên cứu.",
+  "tts": "Nhưng bãi cọc chính của năm một nghìn hai trăm tám mươi tám nằm ở đâu, và các cọc thuộc niên đại nào, vẫn còn được nghiên cứu.",
+  "words": 22
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Trần Hưng Đạo mất năm 1300.",
+  "tts": "Trần Hưng Đạo mất năm một nghìn ba trăm.",
+  "words": 6
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo Toàn thư, ông dặn hỏa táng, chôn kín ở vườn An Lạc, san đất trồng cây như cũ để không ai biết chỗ.",
+  "tts": "Theo Toàn thư, ông dặn hỏa táng, chôn kín ở vườn An Lạc, san đất trồng cây như cũ để không ai biết chỗ.",
+  "words": 24
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 8,
+  "para_end": true,
+  "text": "Về sau, người Việt tôn ông là Đức Thánh Trần.",
+  "tts": "Về sau, người Việt tôn ông là Đức Thánh Trần.",
+  "words": 10
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Dấu ấn",
+  "para": 9,
+  "para_end": true,
+  "text": "Ba lần kháng chiến, một dòng sông, và một cái tên được nhớ mãi.",
+  "tts": "Ba lần kháng chiến, một dòng sông, và một cái tên được nhớ mãi.",
+  "words": 14
+ }
+]

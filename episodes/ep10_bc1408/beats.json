@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1407.",
+  "tts": "Cuối năm một nghìn bốn trăm linh bảy.",
+  "words": 3
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhà Hồ vừa sụp đổ, quân Minh đã chiếm gần hết đất nước ta.",
+  "tts": "Nhà Hồ vừa sụp đổ, quân Minh đã chiếm gần hết đất nước ta.",
+  "words": 14
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Vậy mà ở vùng Ninh Bình, một người họ Trần dám xưng vua, dựng cờ chống lại.",
+  "tts": "Vậy mà ở vùng Ninh Bình, một người họ Trần dám xưng vua, dựng cờ chống lại.",
+  "words": 17
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngọn cờ ấy mới dựng đã suýt tắt.",
+  "tts": "Ngọn cờ ấy mới dựng đã suýt tắt.",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Vì sao nó vẫn cháy tiếp được?",
+  "tts": "Vì sao nó vẫn cháy tiếp được?",
+  "words": 7
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là phần đầu tiên của chuỗi ba phần về trận Bô Cô năm 1408.",
+  "tts": "Đây là phần đầu tiên của chuỗi ba phần về trận Bô Cô năm một nghìn bốn trăm linh tám.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1406, nhà Minh đem quân sang đánh nước Đại Ngu của nhà Hồ.",
+  "tts": "Năm một nghìn bốn trăm linh sáu, nhà Minh đem quân sang đánh nước Đại Ngu của nhà Hồ.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 1,
+  "para_end": true,
+  "text": "Hai viên tướng chủ chốt của cuộc xâm lược là Trương Phụ và Mộc Thạnh.",
+  "tts": "Hai viên tướng chủ chốt của cuộc xâm lược là Trương Phụ và Mộc Thạnh.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuộc chiến ngã ngũ vào năm 1407.",
+  "tts": "Cuộc chiến ngã ngũ vào năm một nghìn bốn trăm linh bảy.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 3,
+  "para_end": true,
+  "text": "Giữa năm ấy, Hồ Quý Ly cùng con là Hồ Hán Thương bị bắt ở vùng Hà Tĩnh ngày nay.",
+  "tts": "Giữa năm ấy, Hồ Quý Ly cùng con là Hồ Hán Thương bị bắt ở vùng Hà Tĩnh ngày nay.",
+  "words": 20
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai cha con bị giải sang Trung Quốc.",
+  "tts": "Hai cha con bị giải sang Trung Quốc.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhà Minh không dừng lại ở đó.",
+  "tts": "Nhà Minh không dừng lại ở đó.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ đặt nước ta thành đất Giao Chỉ của họ, và gọi kinh thành Thăng Long cũ là Đông Quan.",
+  "tts": "Họ đặt nước ta thành đất Giao Chỉ của họ, và gọi kinh thành Thăng Long cũ là Đông Quan.",
+  "words": 20
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 7,
+  "para_end": true,
+  "text": "Lữ Nghị được giao đứng đầu quân sự, cùng Hoàng Phúc cai quản vùng đất mới.",
+  "tts": "Lữ Nghị được giao đứng đầu quân sự, cùng Hoàng Phúc cai quản vùng đất mới.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 8,
+  "para_end": true,
+  "text": "Triều Minh còn lùng bắt con cháu họ Trần và những người có tài.",
+  "tts": "Triều Minh còn lùng bắt con cháu họ Trần và những người có tài.",
+  "words": 14
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "Nhà Hồ sụp đổ",
+  "para": 9,
+  "para_end": true,
+  "text": "Tướng Mộc Thạnh, người cùng Trương Phụ đánh nhà Hồ, được phong Kiềm quốc công.",
+  "tts": "Tướng Mộc Thạnh, người cùng Trương Phụ đánh nhà Hồ, được phong Kiềm quốc công.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhưng ở Mô Độ, thuộc châu Trường Yên, nay là vùng Yên Mô, Ninh Bình, có người chưa chịu khuất phục.",
+  "tts": "Nhưng ở Mô Độ, thuộc châu Trường Yên, nay là vùng Yên Mô, Ninh Bình, có người chưa chịu khuất phục.",
+  "words": 21
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 1,
+  "para_end": true,
+  "text": "Đó là Trần Ngỗi, con của vua Trần Nghệ Tông.",
+  "tts": "Đó là Trần Ngỗi, con của vua Trần Nghệ Tông.",
+  "words": 10
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 2,
+  "para_end": true,
+  "text": "Bên cạnh ông có Trần Triệu Cơ, người đang gom quân chống Minh.",
+  "tts": "Bên cạnh ông có Trần Triệu Cơ, người đang gom quân chống Minh.",
+  "words": 13
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày mồng 2 tháng 10 âm lịch năm 1407, Trần Ngỗi lên ngôi, tức Giản Định Đế.",
+  "tts": "Ngày mồng hai tháng mười âm lịch năm một nghìn bốn trăm linh bảy, Trần Ngỗi lên ngôi, tức Giản Định Đế.",
+  "words": 17
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông đặt niên hiệu là Hưng Khánh, mở đầu nhà Hậu Trần.",
+  "tts": "Ông đặt niên hiệu là Hưng Khánh, mở đầu nhà Hậu Trần.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Minh kéo đến đánh, và quân Hậu Trần mới tập hợp nên nhanh chóng tan vỡ.",
+  "tts": "Quân Minh kéo đến đánh, và quân Hậu Trần mới tập hợp nên nhanh chóng tan vỡ.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 6,
+  "para_end": true,
+  "text": "Giản Định Đế phải rút vào Nghệ An.",
+  "tts": "Giản Định Đế phải rút vào Nghệ An.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Ngọn cờ ở Mô Độ",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng ở phương nam, đang có những người sẵn sàng giương ngọn cờ ấy lên lần nữa.",
+  "tts": "Nhưng ở phương nam, đang có những người sẵn sàng giương ngọn cờ ấy lên lần nữa.",
+  "words": 17
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 0,
+  "para_end": true,
+  "text": "Một trong số đó là Đặng Tất, người xứ Nghệ.",
+  "tts": "Một trong số đó là Đặng Tất, người xứ Nghệ.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông đỗ Thái học sinh thời Trần, rồi làm quan ở Hóa Châu thời nhà Hồ.",
+  "tts": "Ông đỗ Thái học sinh thời Trần, rồi làm quan ở Hóa Châu thời nhà Hồ.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 2,
+  "para_end": true,
+  "text": "Khi nhà Hồ mất, ông giữ chức đại tri châu Hóa Châu dưới quyền quân Minh.",
+  "tts": "Khi nhà Hồ mất, ông giữ chức đại tri châu Hóa Châu dưới quyền quân Minh.",
+  "words": 16
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 3,
+  "para_end": true,
+  "text": "Nghe tin vua Trần dấy cờ, ông giết quan Minh ở đó, rồi đem quân ra Nghệ An theo vua.",
+  "tts": "Nghe tin vua Trần dấy cờ, ông giết quan Minh ở đó, rồi đem quân ra Nghệ An theo vua.",
+  "words": 20
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 4,
+  "para_end": true,
+  "text": "Giản Định Đế phong ông làm Quốc công.",
+  "tts": "Giản Định Đế phong ông làm Quốc công.",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 5,
+  "para_end": true,
+  "text": "Cùng đến còn có Nguyễn Cảnh Chân, người đỗ Thái học sinh năm 1384, nổi tiếng mưu lược.",
+  "tts": "Cùng đến còn có Nguyễn Cảnh Chân, người đỗ Thái học sinh năm một nghìn ba trăm tám mươi bốn, nổi tiếng mưu lược.",
+  "words": 18
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhà vua phong ông làm Đồng tri khu mật.",
+  "tts": "Nhà vua phong ông làm Đồng tri khu mật.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 7,
+  "para_end": true,
+  "text": "Từ đó, mỗi người một việc.",
+  "tts": "Từ đó, mỗi người một việc.",
+  "words": 6
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 8,
+  "para_end": true,
+  "text": "Đặng Tất thường cầm quân nơi trận mạc.",
+  "tts": "Đặng Tất thường cầm quân nơi trận mạc.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Đặng Tất và Nguyễn Cảnh Chân",
+  "para": 9,
+  "para_end": true,
+  "text": "Nguyễn Cảnh Chân đảm nhận việc bày mưu tính kế.",
+  "tts": "Nguyễn Cảnh Chân đảm nhận việc bày mưu tính kế.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 0,
+  "para_end": true,
+  "text": "Có hai viên tướng giỏi, quân Hậu Trần mạnh dần.",
+  "tts": "Có hai viên tướng giỏi, quân Hậu Trần mạnh dần.",
+  "words": 10
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 1,
+  "para_end": true,
+  "text": "Giữa năm 1408, họ làm chủ cả vùng đất từ Nghệ An vào tới Thuận Hóa.",
+  "tts": "Giữa năm một nghìn bốn trăm linh tám, họ làm chủ cả vùng đất từ Nghệ An vào tới Thuận Hóa.",
+  "words": 16
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngọn cờ khôi phục nhà Trần, từng suýt tắt ở Mô Độ, nay đã vững chân ở phương nam.",
+  "tts": "Ngọn cờ khôi phục nhà Trần, từng suýt tắt ở Mô Độ, nay đã vững chân ở phương nam.",
+  "words": 19
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ căn cứ ấy, vua tôi nhà Hậu Trần tính chuyện tiến ra bắc.",
+  "tts": "Từ căn cứ ấy, vua tôi nhà Hậu Trần tính chuyện tiến ra bắc.",
+  "words": 14
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 4,
+  "para_end": true,
+  "text": "Mục tiêu của họ là thành Đông Quan, nơi Lữ Nghị đang trấn giữ.",
+  "tts": "Mục tiêu của họ là thành Đông Quan, nơi Lữ Nghị đang trấn giữ.",
+  "words": 14
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Hậu Trần trỗi dậy",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở phần sau, Đặng Tất dẫn quân ra bắc, nhà Minh cử Mộc Thạnh sang cứu viện, và hai bên gặp nhau ở bến Bô Cô.",
+  "tts": "Ở phần sau, Đặng Tất dẫn quân ra bắc, nhà Minh cử Mộc Thạnh sang cứu viện, và hai bên gặp nhau ở bến Bô Cô.",
+  "words": 26
+ }
+]

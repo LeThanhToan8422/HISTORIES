@@ -1,0 +1,412 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi tiếng súng ở Ấp Bắc ngừng, một cuộc tranh luận khác bắt đầu.",
+  "tts": "Khi tiếng súng ở Ấp Bắc ngừng, một cuộc tranh luận khác bắt đầu.",
+  "words": 14
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Cùng một trận đánh, nhưng mỗi bên kể một khác.",
+  "tts": "Cùng một trận đánh, nhưng mỗi bên kể một khác.",
+  "words": 10
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở phần trước, trận đánh kết thúc khi Quân Giải phóng rút đi trong đêm.",
+  "tts": "Ở phần trước, trận đánh kết thúc khi Quân Giải phóng rút đi trong đêm.",
+  "words": 15
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần này nói về những gì đến sau.",
+  "tts": "Phần này nói về những gì đến sau.",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Báo chí, các sĩ quan Mỹ và phong trào lan ra khắp miền Nam.",
+  "tts": "Báo chí, các sĩ quan Mỹ và phong trào lan ra khắp miền Nam.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 0,
+  "para_end": true,
+  "text": "Sáng hôm sau, các phóng viên Mỹ có mặt tại Ấp Bắc.",
+  "tts": "Sáng hôm sau, các phóng viên Mỹ có mặt tại Ấp Bắc.",
+  "words": 12
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong số đó có Neil Sheehan của hãng UPI.",
+  "tts": "Trong số đó có Niu Si-han của hãng U P I.",
+  "words": 9
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 2,
+  "para_end": true,
+  "text": "Hình ảnh trực thăng bị bắn hỏng nhanh chóng đến với báo chí thế giới.",
+  "tts": "Hình ảnh trực thăng bị bắn hỏng nhanh chóng đến với báo chí thế giới.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 3,
+  "para_end": true,
+  "text": "Vann nói chuyện với phóng viên, và chỉ trích nặng nề cách đánh của quân Sài Gòn.",
+  "tts": "Van nói chuyện với phóng viên, và chỉ trích nặng nề cách đánh của quân Sài Gòn.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 4,
+  "para_end": true,
+  "text": "Neil Sheehan và David Halberstam của tờ New York Times viết bài về trận đánh.",
+  "tts": "Niu Si-han và Đây-vít Hôn-bơ-xtam của tờ Niu Yoóc Taimz viết bài về trận đánh.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ cho thấy một khoảng cách giữa báo cáo chính thức và điều xảy ra trên chiến trường.",
+  "tts": "Họ cho thấy một khoảng cách giữa báo cáo chính thức và điều xảy ra trên chiến trường.",
+  "words": 18
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Báo chí đến hiện trường",
+  "para": 6,
+  "para_end": true,
+  "text": "Câu chuyện làm lung lay hình ảnh lạc quan trong các báo cáo chính thức.",
+  "tts": "Câu chuyện làm lung lay hình ảnh lạc quan trong các báo cáo chính thức.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 0,
+  "para_end": true,
+  "text": "Tướng Harkins, chỉ huy MACV, coi đây là một thành công.",
+  "tts": "Tướng Hác-kin, chỉ huy em ây xi vê, coi đây là một thành công.",
+  "words": 11
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 1,
+  "para_end": true,
+  "text": "Lý do là quân Sài Gòn đã chiếm lại khu ấp.",
+  "tts": "Lý do là quân Sài Gòn đã chiếm lại khu ấp.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 2,
+  "para_end": true,
+  "text": "Vann thì cho đó là một thất bại.",
+  "tts": "Van thì cho đó là một thất bại.",
+  "words": 8
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông bực bội vì Quân Giải phóng đã rút được.",
+  "tts": "Ông bực bội vì Quân Giải phóng đã rút được.",
+  "words": 10
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 4,
+  "para_end": true,
+  "text": "Về sau, một số nhà nghiên cứu như Mark Moyar cho rằng Vann kể lại một chiều.",
+  "tts": "Về sau, một số nhà nghiên cứu như Mác Mô-i-a cho rằng Van kể lại một chiều.",
+  "words": 17
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ nói ông che đi những sai sót của chính phía Mỹ.",
+  "tts": "Họ nói ông che đi những sai sót của chính phía Mỹ.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 6,
+  "para_end": true,
+  "text": "Đến nay, giới sử học vẫn tranh luận về điều đó.",
+  "tts": "Đến nay, giới sử học vẫn tranh luận về điều đó.",
+  "words": 11
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 7,
+  "para_end": true,
+  "text": "Số quân và thương vong ở hai phía cũng chênh lệch rất xa giữa các nguồn.",
+  "tts": "Số quân và thương vong ở hai phía cũng chênh lệch rất xa giữa các nguồn.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Hai cách đánh giá",
+  "para": 8,
+  "para_end": true,
+  "text": "Vì vậy, đây là điều chưa thể kết luận chắc chắn.",
+  "tts": "Vì vậy, đây là điều chưa thể kết luận chắc chắn.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 0,
+  "para_end": true,
+  "text": "Vann kết thúc nhiệm kỳ ở Việt Nam vào tháng 3 năm 1963.",
+  "tts": "Van kết thúc nhiệm kỳ ở Việt Nam vào tháng ba năm một nghìn chín trăm sáu mươi ba.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông rời quân ngũ vào mùa hè năm đó.",
+  "tts": "Ông rời quân ngũ vào mùa hè năm đó.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông quay lại Việt Nam tháng 3 năm 1965 với tư cách dân sự.",
+  "tts": "Ông quay lại Việt Nam tháng ba năm một nghìn chín trăm sáu mươi lăm với tư cách dân sự.",
+  "words": 14
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngày 9 tháng 6 năm 1972, ông chết trong một vụ rơi trực thăng ở Tây Nguyên.",
+  "tts": "Ngày chín tháng sáu năm một nghìn chín trăm bảy mươi hai, ông chết trong một vụ rơi trực thăng ở Tây Nguyên.",
+  "words": 17
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 4,
+  "para_end": true,
+  "text": "Năm 1988, Neil Sheehan xuất bản cuốn sách về cuộc đời ông, mang tên A Bright Shining Lie.",
+  "tts": "Năm một nghìn chín trăm tám mươi tám, Niu Si-han xuất bản cuốn sách về cuộc đời ông, mang tên Ơ Brai Sai-ning Lai.",
+  "words": 18
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 5,
+  "para_end": true,
+  "text": "Cuốn sách được trao giải Pulitzer năm 1989.",
+  "tts": "Cuốn sách được trao giải Piu-lit-xơ năm một nghìn chín trăm tám mươi chín.",
+  "words": 8
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Số phận những người trong cuộc",
+  "para": 6,
+  "para_end": true,
+  "text": "Ấp Bắc là một chương quan trọng trong cuốn sách ấy.",
+  "tts": "Ấp Bắc là một chương quan trọng trong cuốn sách ấy.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Sử liệu Việt Nam nhấn mạnh một điều.",
+  "tts": "Sử liệu Việt Nam nhấn mạnh một điều.",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ nhấn mạnh quy mô tương đối lớn của trận đánh so với các trận trước.",
+  "tts": "Họ nhấn mạnh quy mô tương đối lớn của trận đánh so với các trận trước.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Và việc lực lượng tại chỗ trụ lại đánh thắng trên đồng bằng sông nước.",
+  "tts": "Và việc lực lượng tại chỗ trụ lại đánh thắng trên đồng bằng sông nước.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo họ, đối thủ đông hơn nhiều lần.",
+  "tts": "Theo họ, đối thủ đông hơn nhiều lần.",
+  "words": 8
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Trận đánh được xem là cú đánh vào chiến thuật trực thăng vận và thiết xa vận.",
+  "tts": "Trận đánh được xem là cú đánh vào chiến thuật trực thăng vận và thiết xa vận.",
+  "words": 17
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Nó cũng nâng cao tinh thần và uy tín của Quân Giải phóng ở địa phương.",
+  "tts": "Nó cũng nâng cao tinh thần và uy tín của Quân Giải phóng ở địa phương.",
+  "words": 16
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Sau trận, phong trào Thi đua Ấp Bắc, giết giặc lập công lan ra miền Nam.",
+  "tts": "Sau trận, phong trào Thi đua Ấp Bắc, giết giặc lập công lan ra miền Nam.",
+  "words": 16
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 7,
+  "para_end": true,
+  "text": "Chiến sĩ được khuyến khích đánh máy bay lên thẳng và xe M113.",
+  "tts": "Chiến sĩ được khuyến khích đánh máy bay lên thẳng và xe M một trăm mười ba.",
+  "words": 13
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo sử liệu Việt Nam, đơn vị Mỹ Tho đã đánh trận này sau đó được mang tên tiểu đoàn Ấp Bắc.",
+  "tts": "Theo sử liệu Việt Nam, đơn vị Mỹ Tho đã đánh trận này sau đó được mang tên tiểu đoàn Ấp Bắc.",
+  "words": 22
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 9,
+  "para_end": true,
+  "text": "Còn chính quyền Sài Gòn thì bị sức ép lớn hơn.",
+  "tts": "Còn chính quyền Sài Gòn thì bị sức ép lớn hơn.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 10,
+  "para_end": true,
+  "text": "Tháng 11 năm 1963, Tổng thống Ngô Đình Diệm bị lật đổ.",
+  "tts": "Tháng mười một năm một nghìn chín trăm sáu mươi ba, Tổng thống Ngô Đình Diệm bị lật đổ.",
+  "words": 12
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 11,
+  "para_end": true,
+  "text": "Ngày 8 tháng 3 năm 1965, lính thủy đánh bộ Mỹ đổ bộ xuống Đà Nẵng.",
+  "tts": "Ngày tám tháng ba năm một nghìn chín trăm sáu mươi lăm, lính thủy đánh bộ Mỹ đổ bộ xuống Đà Nẵng.",
+  "words": 16
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Phía Việt Nam và dấu ấn",
+  "para": 12,
+  "para_end": true,
+  "text": "Ấp Bắc 1963, một trận đánh, hai cách kể.",
+  "tts": "Ấp Bắc một nghìn chín trăm sáu mươi ba, một trận đánh, hai cách kể.",
+  "words": 9
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 17 tháng 1 năm 1258.",
+  "tts": "Ngày mười bảy tháng một năm một nghìn hai trăm năm mươi tám.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bên sông Cà Lồ, vua Trần Thái Tông đích thân cầm quân đối mặt với đạo quân Mông Cổ.",
+  "tts": "Bên sông Cà Lồ, vua Trần Thái Tông đích thân cầm quân đối mặt với đạo quân Mông Cổ.",
+  "words": 19
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Đây là trận đánh lớn đầu tiên của cuộc chiến.",
+  "tts": "Đây là trận đánh lớn đầu tiên của cuộc chiến.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng kết cục của nó không phải là chiến thắng.",
+  "tts": "Nhưng kết cục của nó không phải là chiến thắng.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Vì sao vua Trần vẫn quyết định lui khỏi kinh thành?",
+  "tts": "Vì sao vua Trần vẫn quyết định lui khỏi kinh thành?",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, phần thứ hai.",
+  "tts": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, phần thứ hai.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân Mông Cổ vượt biên giới sau khi sứ giả của họ bị nhà Trần giam giữ.",
+  "tts": "Ở phần trước, quân Mông Cổ vượt biên giới sau khi sứ giả của họ bị nhà Trần giam giữ.",
+  "words": 20
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 1,
+  "para_end": true,
+  "text": "Đầu tháng 1 năm 1258, quân Trần lập tuyến phòng ngự ở Bình Lệ Nguyên, nay thuộc Vĩnh Phúc.",
+  "tts": "Đầu tháng một năm một nghìn hai trăm năm mươi tám, quân Trần lập tuyến phòng ngự ở Bình Lệ Nguyên, nay thuộc Vĩnh Phúc.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 2,
+  "para_end": true,
+  "text": "Lực lượng gồm bộ binh, kỵ binh, tượng binh, và chiến thuyền đậu sát bờ.",
+  "tts": "Lực lượng gồm bộ binh, kỵ binh, tượng binh, và chiến thuyền đậu sát bờ.",
+  "words": 15
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 3,
+  "para_end": true,
+  "text": "Vua Trần Thái Tông trực tiếp chỉ huy.",
+  "tts": "Vua Trần Thái Tông trực tiếp chỉ huy.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 4,
+  "para_end": true,
+  "text": "Tướng Lê Tần làm tiên phong.",
+  "tts": "Tướng Lê Tần làm tiên phong.",
+  "words": 6
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Mông Cổ đến nơi vào ngày 17 tháng 1.",
+  "tts": "Quân Mông Cổ đến nơi vào ngày mười bảy tháng một.",
+  "words": 10
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ chia làm ba đội để vượt sông.",
+  "tts": "Họ chia làm ba đội để vượt sông.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Nối tiếp phần trước",
+  "para": 7,
+  "para_end": true,
+  "text": "Đội tiên phong của giặc vừa tới bờ đã bị quân Trần đánh.",
+  "tts": "Đội tiên phong của giặc vừa tới bờ đã bị quân Trần đánh.",
+  "words": 13
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhưng đây là vùng đất bằng phẳng, thuận lợi cho kỵ binh của giặc.",
+  "tts": "Nhưng đây là vùng đất bằng phẳng, thuận lợi cho kỵ binh của giặc.",
+  "words": 14
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử Việt, quân Trần dần mất trận địa.",
+  "tts": "Theo sử Việt, quân Trần dần mất trận địa.",
+  "words": 9
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 2,
+  "para_end": true,
+  "text": "Các nghiên cứu hiện đại cho biết thêm, tướng A Truật ra lệnh bắn tên vào chân voi chiến của quân Trần.",
+  "tts": "Các nghiên cứu hiện đại cho biết thêm, tướng A Truật ra lệnh bắn tên vào chân voi chiến của quân Trần.",
+  "words": 22
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 3,
+  "para_end": true,
+  "text": "Đàn voi hoảng sợ, quay đầu giẫm lên quân mình.",
+  "tts": "Đàn voi hoảng sợ, quay đầu giẫm lên quân mình.",
+  "words": 10
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 4,
+  "para_end": true,
+  "text": "Hàng ngũ quân Trần rối loạn.",
+  "tts": "Hàng ngũ quân Trần rối loạn.",
+  "words": 6
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 5,
+  "para_end": true,
+  "text": "Tướng tiên phong Lê Tần khuyên vua rút lui, để bảo toàn lực lượng và tính kế lâu dài.",
+  "tts": "Tướng tiên phong Lê Tần khuyên vua rút lui, để bảo toàn lực lượng và tính kế lâu dài.",
+  "words": 19
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 6,
+  "para_end": true,
+  "text": "Vua nghe theo, rút xuống thuyền theo sông Cà Lồ.",
+  "tts": "Vua nghe theo, rút xuống thuyền theo sông Cà Lồ.",
+  "words": 10
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo Nguyên sử, tướng Triệt Triệt Đô bị Ngột Lương Hợp Thai quở trách vì đánh trái lệnh, rồi uống thuốc độc tự sát.",
+  "tts": "Theo Nguyên sử, tướng Triệt Triệt Đô bị Ngột Lương Hợp Thai quở trách vì đánh trái lệnh, rồi uống thuốc độc tự sát.",
+  "words": 24
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 8,
+  "para_end": true,
+  "text": "Hôm sau, 18 tháng 1, quân Trần lui đến Phù Lỗ.",
+  "tts": "Hôm sau, mười tám tháng một, quân Trần lui đến Phù Lỗ.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 9,
+  "para_end": true,
+  "text": "Theo sử Việt, họ phá cầu, lập thế trận bên bờ phải, buộc giặc phải tìm chỗ nông để lội qua.",
+  "tts": "Theo sử Việt, họ phá cầu, lập thế trận bên bờ phải, buộc giặc phải tìm chỗ nông để lội qua.",
+  "words": 21
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 10,
+  "para_end": true,
+  "text": "Một số nghiên cứu phương Tây thì cho rằng ở Phù Lỗ, quân Trần cũng bị thất bại nặng.",
+  "tts": "Một số nghiên cứu phương Tây thì cho rằng ở Phù Lỗ, quân Trần cũng bị thất bại nặng.",
+  "words": 19
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "Trận Bình Lệ Nguyên",
+  "para": 11,
+  "para_end": true,
+  "text": "Dù thế nào, đường tới Thăng Long đã mở.",
+  "tts": "Dù thế nào, đường tới Thăng Long đã mở.",
+  "words": 9
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều đình quyết định rời kinh đô.",
+  "tts": "Triều đình quyết định rời kinh đô.",
+  "words": 7
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử Việt, vua tôi theo sông Hồng về bãi Thiên Mạc bên sông Hồng để củng cố lực lượng.",
+  "tts": "Theo sử Việt, vua tôi theo sông Hồng về bãi Thiên Mạc bên sông Hồng để củng cố lực lượng.",
+  "words": 20
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 2,
+  "para_end": true,
+  "text": "Có nghiên cứu phương Tây lại cho rằng nhà vua lánh ra một hòn đảo ngoài khơi.",
+  "tts": "Có nghiên cứu phương Tây lại cho rằng nhà vua lánh ra một hòn đảo ngoài khơi.",
+  "words": 17
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 3,
+  "para_end": true,
+  "text": "Sử cũ chép rằng, trong lúc nguy nan, Thái sư Trần Thủ Độ tâu với vua rằng, đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+  "tts": "Sử cũ chép rằng, trong lúc nguy nan, Thái sư Trần Thủ Độ tâu với vua rằng, đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+  "words": 28
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 4,
+  "para_end": true,
+  "text": "Ít ngày sau trận Bình Lệ Nguyên, quân Mông Cổ tiến vào Thăng Long.",
+  "tts": "Ít ngày sau trận Bình Lệ Nguyên, quân Mông Cổ tiến vào Thăng Long.",
+  "words": 14
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ chỉ thấy một kinh thành vắng người.",
+  "tts": "Họ chỉ thấy một kinh thành vắng người.",
+  "words": 8
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 6,
+  "para_end": true,
+  "text": "Dân đã đi sơ tán, lương thực không còn.",
+  "tts": "Dân đã đi sơ tán, lương thực không còn.",
+  "words": 9
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 7,
+  "para_end": true,
+  "text": "Trong ngục, giặc tìm thấy các sứ giả của mình.",
+  "tts": "Trong ngục, giặc tìm thấy các sứ giả của mình.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 8,
+  "para_end": true,
+  "text": "Họ bị trói bằng dây tre, siết sâu vào da thịt.",
+  "tts": "Họ bị trói bằng dây tre, siết sâu vào da thịt.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 9,
+  "para_end": true,
+  "text": "Khi được cởi trói, có một người đã chết.",
+  "tts": "Khi được cởi trói, có một người đã chết.",
+  "words": 9
+ },
+ {
+  "id": 37,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 10,
+  "para_end": true,
+  "text": "Giận dữ, quân Mông Cổ cướp phá kinh thành để trả thù.",
+  "tts": "Giận dữ, quân Mông Cổ cướp phá kinh thành để trả thù.",
+  "words": 12
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 11,
+  "para_end": true,
+  "text": "Thế nhưng chiếm được thành không có nghĩa là thắng.",
+  "tts": "Thế nhưng chiếm được thành không có nghĩa là thắng.",
+  "words": 10
+ },
+ {
+  "id": 39,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 12,
+  "para_end": true,
+  "text": "Sau gần một tháng hành quân, quân giặc thiếu lương, ốm đau và kiệt sức.",
+  "tts": "Sau gần một tháng hành quân, quân giặc thiếu lương, ốm đau và kiệt sức.",
+  "words": 15
+ },
+ {
+  "id": 40,
+  "part": 4,
+  "part_title": "Kinh thành bỏ ngỏ",
+  "para": 13,
+  "para_end": true,
+  "text": "Ở phần sau, quân Mông Cổ đóng trại ở bến Đông Bộ Đầu, còn vua tôi nhà Trần chuẩn bị đòn phản công trong đêm.",
+  "tts": "Ở phần sau, quân Mông Cổ đóng trại ở bến Đông Bộ Đầu, còn vua tôi nhà Trần chuẩn bị đòn phản công trong đêm.",
+  "words": 25
+ }
+]

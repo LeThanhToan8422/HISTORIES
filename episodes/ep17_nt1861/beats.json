@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 10 tháng 12 năm 1861, trên sông Vàm Cỏ Đông, tại cửa sông Nhật Tảo.",
+  "tts": "Ngày mười tháng mười hai năm một nghìn tám trăm sáu mươi mốt, trên sông Vàm Cỏ Đông, tại cửa sông Nhật Tảo.",
+  "words": 16
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Một chiếc tàu chiến nhỏ của Pháp đang neo giữ cửa sông.",
+  "tts": "Một chiếc tàu chiến nhỏ của Pháp đang neo giữ cửa sông.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nó mang tên Hy Vọng, tiếng Pháp là L'Espérance.",
+  "tts": "Nó mang tên Hy Vọng, tiếng Pháp là Lê-xpê-ra-nxơ.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong ngày hôm ấy, con tàu chìm trong biển lửa.",
+  "tts": "Trong ngày hôm ấy, con tàu chìm trong biển lửa.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đứng sau ngọn lửa ấy là Nguyễn Trung Trực.",
+  "tts": "Đứng sau ngọn lửa ấy là Nguyễn Trung Trực.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là trận Nhật Tảo, chương đầu trong câu chuyện của người dân chài ấy.",
+  "tts": "Đây là trận Nhật Tảo, chương đầu trong câu chuyện của người dân chài ấy.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 2 năm 1859, quân Pháp đánh chiếm thành Gia Định.",
+  "tts": "Tháng hai năm một nghìn tám trăm năm mươi chín, quân Pháp đánh chiếm thành Gia Định.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 25 tháng 2 năm 1861, đại đồn Chí Hòa, thành lũy lớn bảo vệ Gia Định, thất thủ.",
+  "tts": "Ngày hai mươi lăm tháng hai năm một nghìn tám trăm sáu mươi mốt, đại đồn Chí Hòa, thành lũy lớn bảo vệ Gia Định, thất thủ.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tháng 4 năm 1861, Mỹ Tho cũng rơi vào tay Pháp.",
+  "tts": "Tháng bốn năm một nghìn tám trăm sáu mươi mốt, Mỹ Tho cũng rơi vào tay Pháp.",
+  "words": 11
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhiều nơi ở Nam Kỳ lần lượt nằm dưới quyền kiểm soát của quân Pháp.",
+  "tts": "Nhiều nơi ở Nam Kỳ lần lượt nằm dưới quyền kiểm soát của quân Pháp.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng không phải ai cũng chịu khuất phục.",
+  "tts": "Nhưng không phải ai cũng chịu khuất phục.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở các vùng sông nước, nhiều toán nghĩa binh vẫn kiên trì chống lại quân xâm lược.",
+  "tts": "Ở các vùng sông nước, nhiều toán nghĩa binh vẫn kiên trì chống lại quân xâm lược.",
+  "words": 17
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 0,
+  "para_end": true,
+  "text": "Người đứng đầu các toán nghĩa binh ở vùng Gò Công là Trương Định.",
+  "tts": "Người đứng đầu các toán nghĩa binh ở vùng Gò Công là Trương Định.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi đại đồn Chí Hòa thất thủ, ông lui về Gò Công.",
+  "tts": "Khi đại đồn Chí Hòa thất thủ, ông lui về Gò Công.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 1861, lực lượng của ông lên tới khoảng 6000 người.",
+  "tts": "Năm một nghìn tám trăm sáu mươi mốt, lực lượng của ông lên tới khoảng sáu nghìn người.",
+  "words": 11
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 3,
+  "para_end": true,
+  "text": "Triều đình Huế phong cho ông chức quan để tiếp tục kháng chiến.",
+  "tts": "Triều đình Huế phong cho ông chức quan để tiếp tục kháng chiến.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngày 22 tháng 6 năm 1861, nghĩa quân tấn công đồn Pháp ở Gò Công, nhưng không thành.",
+  "tts": "Ngày hai mươi hai tháng sáu năm một nghìn tám trăm sáu mươi mốt, nghĩa quân tấn công đồn Pháp ở Gò Công, nhưng không thành.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 5,
+  "para_end": true,
+  "text": "Dù vậy, họ vẫn không chịu buông cờ.",
+  "tts": "Dù vậy, họ vẫn không chịu buông cờ.",
+  "words": 8
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Trương Định",
+  "para": 6,
+  "para_end": true,
+  "text": "Dưới ngọn cờ ấy có một người trẻ tuổi tên là Nguyễn Trung Trực.",
+  "tts": "Dưới ngọn cờ ấy có một người trẻ tuổi tên là Nguyễn Trung Trực.",
+  "words": 14
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 0,
+  "para_end": true,
+  "text": "Nguyễn Trung Trực sinh năm 1838, trong một gia đình làm nghề chài lưới.",
+  "tts": "Nguyễn Trung Trực sinh năm một nghìn tám trăm ba mươi tám, trong một gia đình làm nghề chài lưới.",
+  "words": 14
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo nhiều tài liệu, tổ tiên ông gốc Bình Định, nhưng ông lớn lên ở vùng Tân An.",
+  "tts": "Theo nhiều tài liệu, tổ tiên ông gốc Bình Định, nhưng ông lớn lên ở vùng Tân An.",
+  "words": 18
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 2,
+  "para_end": true,
+  "text": "Tên thật của ông là Nguyễn Văn Lịch, người ta còn gọi ông là Quản Lịch.",
+  "tts": "Tên thật của ông là Nguyễn Văn Lịch, người ta còn gọi ông là Quản Lịch.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông tham gia nghĩa binh chống Pháp, dưới quyền Trương Định.",
+  "tts": "Ông tham gia nghĩa binh chống Pháp, dưới quyền Trương Định.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 4,
+  "para_end": true,
+  "text": "Phía bên kia là tàu Hy Vọng, một chiếc tàu nhỏ chạy bằng hơi nước và có trang bị pháo.",
+  "tts": "Phía bên kia là tàu Hy Vọng, một chiếc tàu nhỏ chạy bằng hơi nước và có trang bị pháo.",
+  "words": 20
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Pháp dùng nó để chốt giữ cửa sông Nhật Tảo.",
+  "tts": "Quân Pháp dùng nó để chốt giữ cửa sông Nhật Tảo.",
+  "words": 11
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 6,
+  "para_end": true,
+  "text": "Nghĩa quân chỉ có gươm, giáo và đuốc.",
+  "tts": "Nghĩa quân chỉ có gươm, giáo và đuốc.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Hai phe",
+  "para": 7,
+  "para_end": true,
+  "text": "Muốn thắng một con tàu như thế, họ cần một cách đánh thật bất ngờ.",
+  "tts": "Muốn thắng một con tàu như thế, họ cần một cách đánh thật bất ngờ.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 0,
+  "para_end": true,
+  "text": "Nguyễn Trung Trực chọn cách đánh từ bên trong, thay vì đối đầu từ xa.",
+  "tts": "Nguyễn Trung Trực chọn cách đánh từ bên trong, thay vì đối đầu từ xa.",
+  "words": 15
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chuẩn bị một nhóm nghĩa quân, cùng những thanh gươm, ngọn giáo và đuốc.",
+  "tts": "Ông chuẩn bị một nhóm nghĩa quân, cùng những thanh gươm, ngọn giáo và đuốc.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 2,
+  "para_end": true,
+  "text": "Một số người cải trang thành dân thường, chèo thuyền từ từ tiến lại gần tàu giặc.",
+  "tts": "Một số người cải trang thành dân thường, chèo thuyền từ từ tiến lại gần tàu giặc.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 3,
+  "para_end": true,
+  "text": "Số còn lại mai phục sẵn trên bờ.",
+  "tts": "Số còn lại mai phục sẵn trên bờ.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 4,
+  "para_end": true,
+  "text": "Khi thuyền áp sát, nghĩa quân bất ngờ nhảy lên tàu.",
+  "tts": "Khi thuyền áp sát, nghĩa quân bất ngờ nhảy lên tàu.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ giáp chiến với lính trên tàu bằng gươm và giáo.",
+  "tts": "Họ giáp chiến với lính trên tàu bằng gươm và giáo.",
+  "words": 11
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 6,
+  "para_end": true,
+  "text": "Viên chỉ huy tàu là Parfait lúc đó không có mặt.",
+  "tts": "Viên chỉ huy tàu là Pác-phê lúc đó không có mặt.",
+  "words": 11
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 7,
+  "para_end": true,
+  "text": "Rồi nghĩa quân châm lửa.",
+  "tts": "Rồi nghĩa quân châm lửa.",
+  "words": 5
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 8,
+  "para_end": true,
+  "text": "Tàu Hy Vọng bốc cháy dữ dội và chìm xuống dòng sông.",
+  "tts": "Tàu Hy Vọng bốc cháy dữ dội và chìm xuống dòng sông.",
+  "words": 12
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Diễn biến",
+  "para": 9,
+  "para_end": true,
+  "text": "Phần lớn thủy thủ đoàn bị tiêu diệt.",
+  "tts": "Phần lớn thủy thủ đoàn bị tiêu diệt.",
+  "words": 8
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Kết quả",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau trận đánh, Parfait mang quân đến trả đũa, đốt nhà dân ở làng Nhật Tảo.",
+  "tts": "Sau trận đánh, Pác-phê mang quân đến trả đũa, đốt nhà dân ở làng Nhật Tảo.",
+  "words": 16
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Kết quả",
+  "para": 1,
+  "para_end": true,
+  "text": "Dù vậy, chiến công trên sông Vàm Cỏ vang dội khắp Nam Kỳ.",
+  "tts": "Dù vậy, chiến công trên sông Vàm Cỏ vang dội khắp Nam Kỳ.",
+  "words": 13
+ },
+ {
+  "id": 40,
+  "part": 6,
+  "part_title": "Kết quả",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng quân Pháp vẫn chưa rời Nam Kỳ.",
+  "tts": "Nhưng quân Pháp vẫn chưa rời Nam Kỳ.",
+  "words": 8
+ },
+ {
+  "id": 41,
+  "part": 6,
+  "part_title": "Kết quả",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở phần sau, một bản hòa ước sẽ đổi thay vận mệnh ba tỉnh miền Đông, và buộc Trương Định phải chọn con đường của mình.",
+  "tts": "Ở phần sau, một bản hòa ước sẽ đổi thay vận mệnh ba tỉnh miền Đông, và buộc Trương Định phải chọn con đường của mình.",
+  "words": 26
+ },
+ {
+  "id": 42,
+  "part": 6,
+  "part_title": "Kết quả",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhật Tảo 1861, ngọn lửa trên sông Vàm Cỏ.",
+  "tts": "Nhật Tảo một nghìn tám trăm sáu mươi mốt, ngọn lửa trên sông Vàm Cỏ.",
+  "words": 9
+ }
+]

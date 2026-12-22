@@ -1,0 +1,322 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, ta đã kể vì sao B-52 đến Hà Nội, và đêm bom Khâm Thiên ngày 26 tháng 12.",
+  "tts": "Ở phần trước, ta đã kể vì sao B năm mươi hai đến Hà Nội, và đêm bom Khâm Thiên ngày hai mươi sáu tháng mười hai.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Phần này theo những đêm cuối của chiến dịch, rồi đến bản hiệp định ra đời sau đó.",
+  "tts": "Phần này theo những đêm cuối của chiến dịch, rồi đến bản hiệp định ra đời sau đó.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Đây là Hà Nội 1972, phần hai.",
+  "tts": "Đây là Hà Nội một nghìn chín trăm bảy mươi hai, phần hai.",
+  "words": 7
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 27 tháng 12, một chiếc B-52 rơi xuống hồ Hữu Tiệp, bị tên lửa phòng không bắn hạ.",
+  "tts": "Đêm hai mươi bảy tháng mười hai, một chiếc B năm mươi hai rơi xuống hồ Hữu Tiệp, bị tên lửa phòng không bắn hạ.",
+  "words": 19
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 1,
+  "para_end": true,
+  "text": "Đến nay, phần xác máy bay vẫn còn trong lòng hồ.",
+  "tts": "Đến nay, phần xác máy bay vẫn còn trong lòng hồ.",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 2,
+  "para_end": true,
+  "text": "Cũng đêm ấy, phi công Phạm Tuân nhận lệnh cất cánh từ sân bay Yên Bái.",
+  "tts": "Cũng đêm ấy, phi công Phạm Tuân nhận lệnh cất cánh từ sân bay Yên Bái.",
+  "words": 16
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông phải tránh các tốp F-4 của Mỹ, rồi áp sát B-52 và phóng hai quả tên lửa.",
+  "tts": "Ông phải tránh các tốp ép bốn của Mỹ, rồi áp sát B năm mươi hai và phóng hai quả tên lửa.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 4,
+  "para_end": true,
+  "text": "Phía Việt Nam ghi nhận đây là chiếc B-52 đầu tiên bị MiG-21 bắn hạ.",
+  "tts": "Phía Việt Nam ghi nhận đây là chiếc B năm mươi hai đầu tiên bị Mích hai mươi mốt bắn hạ.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 5,
+  "para_end": true,
+  "text": "Phía Mỹ không xác nhận các vụ máy bay MiG bắn rơi B-52.",
+  "tts": "Phía Mỹ không xác nhận các vụ máy bay MiG bắn rơi B năm mươi hai.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 6,
+  "para_end": true,
+  "text": "Năm 1980, ông trở thành người Việt Nam đầu tiên bay vào vũ trụ.",
+  "tts": "Năm một nghìn chín trăm tám mươi, ông trở thành người Việt Nam đầu tiên bay vào vũ trụ.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 7,
+  "para_end": true,
+  "text": "Đêm 28 tháng 12, phi công Vũ Xuân Thiều xuất kích từ sân bay Cẩm Thủy, hướng về vùng Mộc Châu, Sơn La.",
+  "tts": "Đêm hai mươi tám tháng mười hai, phi công Vũ Xuân Thiều xuất kích từ sân bay Cẩm Thủy, hướng về vùng Mộc Châu, Sơn La.",
+  "words": 23
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Trên không và dưới đất",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo các nguồn Việt Nam, máy bay của ông lao vào đội hình B-52, và ông hy sinh.",
+  "tts": "Theo các nguồn Việt Nam, máy bay của ông lao vào đội hình B năm mươi hai, và ông hy sinh.",
+  "words": 18
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Đêm cuối cùng",
+  "para": 0,
+  "para_end": true,
+  "text": "Đêm 29 tháng 12 là đêm cuối cùng của các đợt bom.",
+  "tts": "Đêm hai mươi chín tháng mười hai là đêm cuối cùng của các đợt bom.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Đêm cuối cùng",
+  "para": 1,
+  "para_end": true,
+  "text": "Cũng ngày 29 tháng 12, theo chính Báo Nhân Dân, tờ báo lần đầu dùng cái tên Điện Biên Phủ trên không.",
+  "tts": "Cũng ngày hai mươi chín tháng mười hai, theo chính Báo Nhân Dân, tờ báo lần đầu dùng cái tên Điện Biên Phủ trên không.",
+  "words": 22
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Đêm cuối cùng",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 30 tháng 12, Nixon ra lệnh ngừng ném bom từ vĩ tuyến 20 trở ra phía bắc.",
+  "tts": "Ngày ba mươi tháng mười hai, Níc-xơn ra lệnh ngừng ném bom từ vĩ tuyến hai mươi trở ra phía bắc.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Đêm cuối cùng",
+  "para": 3,
+  "para_end": true,
+  "text": "Phía Mỹ tính chiến dịch kéo dài mười một ngày ném bom, còn phía Việt Nam gọi đó là mười hai ngày đêm.",
+  "tts": "Phía Mỹ tính chiến dịch kéo dài mười một ngày ném bom, còn phía Việt Nam gọi đó là mười hai ngày đêm.",
+  "words": 23
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Đêm cuối cùng",
+  "para": 4,
+  "para_end": true,
+  "text": "Con số mười một khớp với việc Mỹ ngừng ném bom ngày Giáng sinh, còn hai bên đều tính từ tối ngày 18 tháng 12.",
+  "tts": "Con số mười một khớp với việc Mỹ ngừng ném bom ngày Giáng sinh, còn hai bên đều tính từ tối ngày mười tám tháng mười hai.",
+  "words": 25
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Những con số",
+  "para": 0,
+  "para_end": true,
+  "text": "Mỹ thừa nhận mất từ mười lăm đến mười sáu chiếc B-52.",
+  "tts": "Mỹ thừa nhận mất từ mười lăm đến mười sáu chiếc B năm mươi hai.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Những con số",
+  "para": 1,
+  "para_end": true,
+  "text": "Phía Việt Nam ghi nhận đã bắn rơi ba mươi bốn chiếc.",
+  "tts": "Phía Việt Nam ghi nhận đã bắn rơi ba mươi bốn chiếc.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Những con số",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai con số khác nhau, nhưng cả hai bên đều thừa nhận tổn thất rất nặng.",
+  "tts": "Hai con số khác nhau, nhưng cả hai bên đều thừa nhận tổn thất rất nặng.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Những con số",
+  "para": 3,
+  "para_end": true,
+  "text": "Phía Mỹ ghi nhận 43 phi công và tổ bay thiệt mạng, 49 người bị bắt trong chiến dịch.",
+  "tts": "Phía Mỹ ghi nhận bốn mươi ba phi công và tổ bay thiệt mạng, bốn mươi chín người bị bắt trong chiến dịch.",
+  "words": 19
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Những con số",
+  "para": 4,
+  "para_end": true,
+  "text": "Về thường dân, con số 1.624 người chết ở Hà Nội và Hải Phòng thường được dẫn, còn nhiều nguồn Việt Nam nêu hơn 2.300 người.",
+  "tts": "Về thường dân, con số một.sáu trăm hai mươi bốn người chết ở Hà Nội và Hải Phòng thường được dẫn, còn nhiều nguồn Việt Nam nêu hơn hai.ba trăm người.",
+  "words": 26
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 8 tháng 1 năm 1973, đàm phán nối lại ở Paris.",
+  "tts": "Ngày tám tháng một năm một nghìn chín trăm bảy mươi ba, đàm phán nối lại ở Pa-ri.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 1,
+  "para_end": true,
+  "text": "Văn bản cuối cùng gần như giống dự thảo tháng 10.",
+  "tts": "Văn bản cuối cùng gần như giống dự thảo tháng mười.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 27 tháng 1 năm 1973, Hiệp định Paris được ký.",
+  "tts": "Ngày hai mươi bảy tháng một năm một nghìn chín trăm bảy mươi ba, Hiệp định Pa-ri được ký.",
+  "words": 11
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 3,
+  "para_end": true,
+  "text": "Mỹ phải rút quân trong vòng 60 ngày, và hai bên trao trả tù binh.",
+  "tts": "Mỹ phải rút quân trong vòng sáu mươi ngày, và hai bên trao trả tù binh.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 4,
+  "para_end": true,
+  "text": "Người lính Mỹ cuối cùng rời Việt Nam ngày 29 tháng 3 năm 1973.",
+  "tts": "Người lính Mỹ cuối cùng rời Việt Nam ngày hai mươi chín tháng ba năm một nghìn chín trăm bảy mươi ba.",
+  "words": 14
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân đội miền Bắc vẫn ở lại miền Nam.",
+  "tts": "Quân đội miền Bắc vẫn ở lại miền Nam.",
+  "words": 9
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 6,
+  "para_end": true,
+  "text": "Các nhà sử học còn tranh luận liệu bom B-52 có buộc Hà Nội quay lại bàn đàm phán hay không.",
+  "tts": "Các nhà sử học còn tranh luận liệu bom B năm mươi hai có buộc Hà Nội quay lại bàn đàm phán hay không.",
+  "words": 21
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 7,
+  "para_end": true,
+  "text": "Phía Việt Nam phủ nhận rằng bom đạn là lý do khiến họ trở lại bàn đàm phán.",
+  "tts": "Phía Việt Nam phủ nhận rằng bom đạn là lý do khiến họ trở lại bàn đàm phán.",
+  "words": 18
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 8,
+  "para_end": true,
+  "text": "Cả hai phía về sau đều tuyên bố mình đã giành thắng lợi.",
+  "tts": "Cả hai phía về sau đều tuyên bố mình đã giành thắng lợi.",
+  "words": 13
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Hiệp định Paris",
+  "para": 9,
+  "para_end": true,
+  "text": "Hà Nội 1972, phần hai: một bản hiệp định gần như cũ, sau mười hai ngày đêm rất nặng nề.",
+  "tts": "Hà Nội một nghìn chín trăm bảy mươi hai, phần hai: một bản hiệp định gần như cũ, sau mười hai ngày đêm rất nặng nề.",
+  "words": 20
+ }
+]

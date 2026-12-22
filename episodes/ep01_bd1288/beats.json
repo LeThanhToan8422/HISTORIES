@@ -1,0 +1,432 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Đầu năm 1288, quân Nguyên tiến vào Thăng Long.",
+  "tts": "Đầu năm một nghìn hai trăm tám mươi tám, quân Nguyên tiến vào Thăng Long.",
+  "words": 9
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ gặp một kinh thành bỏ trống.",
+  "tts": "Họ gặp một kinh thành bỏ trống.",
+  "words": 7
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Vị tướng giữ trọng trách chống giặc, Quốc công Tiết chế Trần Hưng Đạo, đang chờ họ ở một nơi khác.",
+  "tts": "Vị tướng giữ trọng trách chống giặc, Quốc công Tiết chế Trần Hưng Đạo, đang chờ họ ở một nơi khác.",
+  "words": 21
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là một con sông.",
+  "tts": "Đó là một con sông.",
+  "words": 5
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Bạch Đằng năm 1288, phần đầu tiên.",
+  "tts": "Đây là trận Bạch Đằng năm một nghìn hai trăm tám mươi tám, phần đầu tiên.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 0,
+  "para_end": true,
+  "text": "Đây là lần thứ ba nhà Nguyên đưa quân sang đánh Đại Việt.",
+  "tts": "Đây là lần thứ ba nhà Nguyên đưa quân sang đánh Đại Việt.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ chiếm được Thăng Long, nhưng quân đội nhà Trần vẫn còn nguyên.",
+  "tts": "Họ chiếm được Thăng Long, nhưng quân đội nhà Trần vẫn còn nguyên.",
+  "words": 13
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 2,
+  "para_end": true,
+  "text": "Triều đình rút lui, thực hiện kế sách vườn không nhà trống.",
+  "tts": "Triều đình rút lui, thực hiện kế sách vườn không nhà trống.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Nguyên đóng giữa một vùng đất thiếu người, thiếu kho lương.",
+  "tts": "Quân Nguyên đóng giữa một vùng đất thiếu người, thiếu kho lương.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 4,
+  "para_end": true,
+  "text": "Trần Hưng Đạo từng chỉ huy quân dân nhà Trần đánh thắng cuộc xâm lược năm 1285.",
+  "tts": "Trần Hưng Đạo từng chỉ huy quân dân nhà Trần đánh thắng cuộc xâm lược năm một nghìn hai trăm tám mươi lăm.",
+  "words": 17
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông biết một đạo quân lớn ở xa nhà cần nhất là lương thực.",
+  "tts": "Ông biết một đạo quân lớn ở xa nhà cần nhất là lương thực.",
+  "words": 14
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Kinh thành bỏ trống",
+  "para": 6,
+  "para_end": true,
+  "text": "Cắt nguồn tiếp tế, sớm muộn đạo quân ấy sẽ phải rút.",
+  "tts": "Cắt nguồn tiếp tế, sớm muộn đạo quân ấy sẽ phải rút.",
+  "words": 12
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 0,
+  "para_end": true,
+  "text": "Cùng thời gian ấy, quân Nguyên cho một đoàn thuyền chở lương đi tiếp tế cho đạo quân ở Đại Việt.",
+  "tts": "Cùng thời gian ấy, quân Nguyên cho một đoàn thuyền chở lương đi tiếp tế cho đạo quân ở Đại Việt.",
+  "words": 21
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 1,
+  "para_end": true,
+  "text": "Chỉ huy đoàn thuyền ấy là Trương Văn Hổ.",
+  "tts": "Chỉ huy đoàn thuyền ấy là Trương Văn Hổ.",
+  "words": 9
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở vùng biển Vân Đồn, họ bị thủy quân nhà Trần do Trần Khánh Dư chỉ huy đánh tan.",
+  "tts": "Ở vùng biển Vân Đồn, họ bị thủy quân nhà Trần do Trần Khánh Dư chỉ huy đánh tan.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở Thăng Long, quân Nguyên chờ lương mà không thấy lương đến.",
+  "tts": "Ở Thăng Long, quân Nguyên chờ lương mà không thấy lương đến.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 4,
+  "para_end": true,
+  "text": "Thoát Hoan, chủ soái đạo quân, phải lui về căn cứ Vạn Kiếp, rồi tính chuyện rút về nước.",
+  "tts": "Thoát Hoan, chủ soái đạo quân, phải lui về căn cứ Vạn Kiếp, rồi tính chuyện rút về nước.",
+  "words": 19
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Nguyên rút theo hai đường.",
+  "tts": "Quân Nguyên rút theo hai đường.",
+  "words": 6
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 6,
+  "para_end": true,
+  "text": "Bộ binh đi đường bộ về phía Lạng Sơn.",
+  "tts": "Bộ binh đi đường bộ về phía Lạng Sơn.",
+  "words": 9
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 7,
+  "para_end": true,
+  "text": "Thủy quân của Ô Mã Nhi đi theo đường sông.",
+  "tts": "Thủy quân của Ô Mã Nhi đi theo đường sông.",
+  "words": 10
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Đoàn thuyền lương bị chặn",
+  "para": 8,
+  "para_end": true,
+  "text": "Đường sông thì sao?",
+  "tts": "Đường sông thì sao?",
+  "words": 4
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 0,
+  "para_end": true,
+  "text": "Sông Bạch Đằng chảy ra biển ở vùng ngày nay thuộc Quảng Ninh và Hải Phòng.",
+  "tts": "Sông Bạch Đằng chảy ra biển ở vùng ngày nay thuộc Quảng Ninh và Hải Phòng.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 1,
+  "para_end": true,
+  "text": "Từ cửa sông ấy, thuyền có thể đi ngược vào nội địa.",
+  "tts": "Từ cửa sông ấy, thuyền có thể đi ngược vào nội địa.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử cũ, đường biển đã bị thủy quân nhà Trần phong tỏa.",
+  "tts": "Theo sử cũ, đường biển đã bị thủy quân nhà Trần phong tỏa.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 3,
+  "para_end": true,
+  "text": "Vậy nên Ô Mã Nhi chọn đi đường sông.",
+  "tts": "Vậy nên Ô Mã Nhi chọn đi đường sông.",
+  "words": 9
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 4,
+  "para_end": true,
+  "text": "Năm 938, Ngô Quyền đã đánh thắng quân Nam Hán ngay trên dòng sông này.",
+  "tts": "Năm chín trăm ba mươi tám, Ngô Quyền đã đánh thắng quân Nam Hán ngay trên dòng sông này.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông dùng cọc gỗ cắm dưới lòng sông, chờ nước triều lên rồi rút.",
+  "tts": "Ông dùng cọc gỗ cắm dưới lòng sông, chờ nước triều lên rồi rút.",
+  "words": 14
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 6,
+  "para_end": true,
+  "text": "Hơn ba trăm năm sau, Trần Hưng Đạo dùng lại chính kế ấy.",
+  "tts": "Hơn ba trăm năm sau, Trần Hưng Đạo dùng lại chính kế ấy.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 7,
+  "para_end": true,
+  "text": "Gỗ lim được chặt ở rừng, vót nhọn đầu, rồi cắm xuống lòng sông.",
+  "tts": "Gỗ lim được chặt ở rừng, vót nhọn đầu, rồi cắm xuống lòng sông.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Vì sao là Bạch Đằng",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo một số tài liệu, đầu cọc còn được bịt sắt.",
+  "tts": "Theo một số tài liệu, đầu cọc còn được bịt sắt.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 0,
+  "para_end": true,
+  "text": "Cọc chỉ là một nửa của cái bẫy.",
+  "tts": "Cọc chỉ là một nửa của cái bẫy.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 1,
+  "para_end": true,
+  "text": "Nửa còn lại là con người.",
+  "tts": "Nửa còn lại là con người.",
+  "words": 6
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo một công trình nghiên cứu gần đây, quân nhà Trần chia làm ba cánh.",
+  "tts": "Theo một công trình nghiên cứu gần đây, quân nhà Trần chia làm ba cánh.",
+  "words": 15
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 3,
+  "para_end": true,
+  "text": "Cánh thứ nhất, do chính Trần Hưng Đạo chỉ huy, dồn thuyền giặc vào bãi cọc khi nước rút.",
+  "tts": "Cánh thứ nhất, do chính Trần Hưng Đạo chỉ huy, dồn thuyền giặc vào bãi cọc khi nước rút.",
+  "words": 19
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 4,
+  "para_end": true,
+  "text": "Cánh thứ hai, do Nguyễn Khoái chỉ huy, nhử địch vào bãi cọc rồi chặn đường lui ra biển.",
+  "tts": "Cánh thứ hai, do Nguyễn Khoái chỉ huy, nhử địch vào bãi cọc rồi chặn đường lui ra biển.",
+  "words": 19
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 5,
+  "para_end": true,
+  "text": "Cánh thứ ba gồm thuyền của hai vua, Thượng hoàng và vua Trần Nhân Tông, đánh vào phía sau đội hình địch.",
+  "tts": "Cánh thứ ba gồm thuyền của hai vua, Thượng hoàng và vua Trần Nhân Tông, đánh vào phía sau đội hình địch.",
+  "words": 22
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 6,
+  "para_end": true,
+  "text": "Trên bờ, bộ binh mai phục sẵn.",
+  "tts": "Trên bờ, bộ binh mai phục sẵn.",
+  "words": 7
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 7,
+  "para_end": true,
+  "text": "Giặc mà bỏ thuyền lên bờ sẽ gặp quân phục kích.",
+  "tts": "Giặc mà bỏ thuyền lên bờ sẽ gặp quân phục kích.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 8,
+  "para_end": true,
+  "text": "Tất cả đều chờ một thứ.",
+  "tts": "Tất cả đều chờ một thứ.",
+  "words": 6
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 9,
+  "para_end": true,
+  "text": "Nước triều.",
+  "tts": "Nước triều.",
+  "words": 2
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 10,
+  "para_end": true,
+  "text": "Khi nước lớn, bãi cọc chìm dưới mặt sông, thuyền giặc có thể đi qua.",
+  "tts": "Khi nước lớn, bãi cọc chìm dưới mặt sông, thuyền giặc có thể đi qua.",
+  "words": 15
+ },
+ {
+  "id": 42,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 11,
+  "para_end": true,
+  "text": "Khi nước rút, cọc nhô lên, chiến thuyền lớn nặng nề sẽ mắc kẹt.",
+  "tts": "Khi nước rút, cọc nhô lên, chiến thuyền lớn nặng nề sẽ mắc kẹt.",
+  "words": 14
+ },
+ {
+  "id": 43,
+  "part": 5,
+  "part_title": "Trận địa",
+  "para": 12,
+  "para_end": true,
+  "text": "Ở phần sau, Ô Mã Nhi dẫn đoàn thuyền vào sông Bạch Đằng, và cái bẫy khép lại.",
+  "tts": "Ở phần sau, Ô Mã Nhi dẫn đoàn thuyền vào sông Bạch Đằng, và cái bẫy khép lại.",
+  "words": 18
+ }
+]

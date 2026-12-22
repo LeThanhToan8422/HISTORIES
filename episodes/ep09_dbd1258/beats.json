@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa thu năm 1257.",
+  "tts": "Mùa thu năm một nghìn hai trăm năm mươi bảy.",
+  "words": 4
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong ngục ở Thăng Long, có những sứ giả Mông Cổ đang bị giam.",
+  "tts": "Trong ngục ở Thăng Long, có những sứ giả Mông Cổ đang bị giam.",
+  "words": 14
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ đến để đòi nhà Trần cho quân Mông Cổ mượn đường.",
+  "tts": "Họ đến để đòi nhà Trần cho quân Mông Cổ mượn đường.",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhà Trần từ chối, và đó là khởi đầu của một cuộc chiến.",
+  "tts": "Nhà Trần từ chối, và đó là khởi đầu của một cuộc chiến.",
+  "words": 13
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Vì sao một lời đòi mượn đường lại kéo theo cả một đạo quân tiến vào Đại Việt?",
+  "tts": "Vì sao một lời đòi mượn đường lại kéo theo cả một đạo quân tiến vào Đại Việt?",
+  "words": 18
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, năm 1258, phần đầu tiên.",
+  "tts": "Đây là cuộc kháng chiến chống Mông Cổ lần thứ nhất, năm một nghìn hai trăm năm mươi tám, phần đầu tiên.",
+  "words": 16
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ đầu thế kỷ 13, đế quốc Mông Cổ lớn mạnh, từ thảo nguyên vươn ra khắp châu Á.",
+  "tts": "Từ đầu thế kỷ mười ba, đế quốc Mông Cổ lớn mạnh, từ thảo nguyên vươn ra khắp châu Á.",
+  "words": 19
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm 1253, quân Mông Cổ chiếm vương quốc Đại Lý, ở vùng Vân Nam.",
+  "tts": "Năm một nghìn hai trăm năm mươi ba, quân Mông Cổ chiếm vương quốc Đại Lý, ở vùng Vân Nam.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 2,
+  "para_end": true,
+  "text": "Tham gia chiến dịch ấy có Hốt Tất Liệt, và tướng Ngột Lương Hợp Thai, con trai danh tướng Tốc Bất Đài.",
+  "tts": "Tham gia chiến dịch ấy có Hốt Tất Liệt, và tướng Ngột Lương Hợp Thai, con trai danh tướng Tốc Bất Đài.",
+  "words": 22
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 3,
+  "para_end": true,
+  "text": "Vào những năm 1250, Đại hãn Mông Kha quyết định tiến đánh nước Tống, theo kế hoạch đánh từ nhiều hướng cùng lúc.",
+  "tts": "Vào những năm một nghìn hai trăm năm mươi, Đại hãn Mông Kha quyết định tiến đánh nước Tống, theo kế hoạch đánh từ nhiều hướng cùng lúc.",
+  "words": 23
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngột Lương Hợp Thai, từ Vân Nam, sẽ là mũi kiếm đâm vào sườn phía nam của quân Tống.",
+  "tts": "Ngột Lương Hợp Thai, từ Vân Nam, sẽ là mũi kiếm đâm vào sườn phía nam của quân Tống.",
+  "words": 19
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Đế quốc từ thảo nguyên",
+  "para": 5,
+  "para_end": true,
+  "text": "Mà con đường từ Vân Nam xuống phía nam Trung Hoa lại đi qua đất Đại Việt.",
+  "tts": "Mà con đường từ Vân Nam xuống phía nam Trung Hoa lại đi qua đất Đại Việt.",
+  "words": 17
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 0,
+  "para_end": true,
+  "text": "Lúc ấy, Đại Việt do vua Trần Thái Tông cai trị, nhà Trần lập ngôi mới hơn ba mươi năm.",
+  "tts": "Lúc ấy, Đại Việt do vua Trần Thái Tông cai trị, nhà Trần lập ngôi mới hơn ba mươi năm.",
+  "words": 20
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 1,
+  "para_end": true,
+  "text": "Thái sư Trần Thủ Độ nắm việc quân dân trong triều.",
+  "tts": "Thái sư Trần Thủ Độ nắm việc quân dân trong triều.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 2,
+  "para_end": true,
+  "text": "Mùa thu năm 1257, Ngột Lương Hợp Thai cử sứ sang Thăng Long.",
+  "tts": "Mùa thu năm một nghìn hai trăm năm mươi bảy, Ngột Lương Hợp Thai cử sứ sang Thăng Long.",
+  "words": 13
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử Việt, sứ giả đòi mượn đường để đánh vào các châu Ung và Quế của nhà Tống.",
+  "tts": "Theo sử Việt, sứ giả đòi mượn đường để đánh vào các châu Ung và Quế của nhà Tống.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 4,
+  "para_end": true,
+  "text": "Một số nghiên cứu hiện đại cho biết, ông ta gửi tới ba bức thư, và ba đoàn sứ lần lượt bị giam.",
+  "tts": "Một số nghiên cứu hiện đại cho biết, ông ta gửi tới ba bức thư, và ba đoàn sứ lần lượt bị giam.",
+  "words": 23
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 5,
+  "para_end": true,
+  "text": "Vua Trần không đồng ý cho một đạo quân ngoại bang đi qua đất nước mình.",
+  "tts": "Vua Trần không đồng ý cho một đạo quân ngoại bang đi qua đất nước mình.",
+  "words": 16
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông cho giam sứ giả, không cho về.",
+  "tts": "Ông cho giam sứ giả, không cho về.",
+  "words": 8
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Nhà Trần và lời đòi mượn đường",
+  "para": 7,
+  "para_end": true,
+  "text": "Cũng theo các nghiên cứu ấy, nhà Trần còn chuẩn bị tượng binh, những đàn voi chiến.",
+  "tts": "Cũng theo các nghiên cứu ấy, nhà Trần còn chuẩn bị tượng binh, những đàn voi chiến.",
+  "words": 17
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 12 năm 1257, Ngột Lương Hợp Thai cho quân tập trung sát biên giới.",
+  "tts": "Tháng mười hai năm một nghìn hai trăm năm mươi bảy, Ngột Lương Hợp Thai cho quân tập trung sát biên giới.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 1,
+  "para_end": true,
+  "text": "Đạo quân gồm kỵ binh Mông Cổ, và kỵ binh Lô Lô, người dân tộc ở Vân Nam.",
+  "tts": "Đạo quân gồm kỵ binh Mông Cổ, và kỵ binh Lô Lô, người dân tộc ở Vân Nam.",
+  "words": 18
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 2,
+  "para_end": true,
+  "text": "Sử Việt chép là khoảng ba vạn quân.",
+  "tts": "Sử Việt chép là khoảng ba vạn quân.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 3,
+  "para_end": true,
+  "text": "Các nhà nghiên cứu hiện đại thì cho rằng số quân Mông Cổ ít hơn nhiều.",
+  "tts": "Các nhà nghiên cứu hiện đại thì cho rằng số quân Mông Cổ ít hơn nhiều.",
+  "words": 16
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân giặc vượt biên giới, theo hai đường bộ, dọc hai bờ sông Thao.",
+  "tts": "Quân giặc vượt biên giới, theo hai đường bộ, dọc hai bờ sông Thao.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo sử Việt, tướng Triệt Triệt Đô chỉ huy đội tiên phong.",
+  "tts": "Theo sử Việt, tướng Triệt Triệt Đô chỉ huy đội tiên phong.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 6,
+  "para_end": true,
+  "text": "A Truật, con trai Ngột Lương Hợp Thai, đi sau để tiếp ứng và dò xét thế phòng thủ của ta.",
+  "tts": "A Truật, con trai Ngột Lương Hợp Thai, đi sau để tiếp ứng và dò xét thế phòng thủ của ta.",
+  "words": 21
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 7,
+  "para_end": true,
+  "text": "Phía nhà Trần, theo sử Việt, kế hoạch là không đón đánh quyết liệt ở biên giới.",
+  "tts": "Phía nhà Trần, theo sử Việt, kế hoạch là không đón đánh quyết liệt ở biên giới.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 8,
+  "para_end": true,
+  "text": "Họ để giặc tiến vào sâu, kéo dài đường tiếp tế, đánh tiêu hao dọc đường.",
+  "tts": "Họ để giặc tiến vào sâu, kéo dài đường tiếp tế, đánh tiêu hao dọc đường.",
+  "words": 16
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 9,
+  "para_end": true,
+  "text": "Dân được sơ tán, lương thực không để lọt vào tay giặc.",
+  "tts": "Dân được sơ tán, lương thực không để lọt vào tay giặc.",
+  "words": 12
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 10,
+  "para_end": true,
+  "text": "Đó là cách mà người Việt gọi là vườn không nhà trống.",
+  "tts": "Đó là cách mà người Việt gọi là vườn không nhà trống.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhưng trước khi lui, nhà Trần vẫn phải chặn giặc một trận, để biết sức giặc đến đâu.",
+  "tts": "Nhưng trước khi lui, nhà Trần vẫn phải chặn giặc một trận, để biết sức giặc đến đâu.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 12,
+  "para_end": true,
+  "text": "Nơi ấy là Bình Lệ Nguyên, bên sông Cà Lồ, nay thuộc Vĩnh Phúc.",
+  "tts": "Nơi ấy là Bình Lệ Nguyên, bên sông Cà Lồ, nay thuộc Vĩnh Phúc.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Mông Cổ tập kết, nhà Trần chuẩn bị",
+  "para": 13,
+  "para_end": true,
+  "text": "Ở phần sau, quân Mông Cổ tiến đến Bình Lệ Nguyên, nơi vua Trần đích thân cầm quân, và Thăng Long sẽ phải đối diện với thử thách đầu tiên.",
+  "tts": "Ở phần sau, quân Mông Cổ tiến đến Bình Lệ Nguyên, nơi vua Trần đích thân cầm quân, và Thăng Long sẽ phải đối diện với thử thách đầu tiên.",
+  "words": 30
+ }
+]

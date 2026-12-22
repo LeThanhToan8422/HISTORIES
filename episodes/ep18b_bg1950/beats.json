@@ -1,0 +1,412 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân ta đã chuẩn bị xong cho chiến dịch Biên giới.",
+  "tts": "Ở phần trước, quân ta đã chuẩn bị xong cho chiến dịch Biên giới.",
+  "words": 14
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Cứ điểm Đông Khê được chọn làm trận mở màn.",
+  "tts": "Cứ điểm Đông Khê được chọn làm trận mở màn.",
+  "words": 10
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nếu nó thất thủ, Đường số 4 sẽ bị cắt làm đôi.",
+  "tts": "Nếu nó thất thủ, Đường số bốn sẽ bị cắt làm đôi.",
+  "words": 12
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Giờ nổ súng đã đến.",
+  "tts": "Giờ nổ súng đã đến.",
+  "words": 5
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận đầu tiên của cả chiến dịch.",
+  "tts": "Đây là trận đầu tiên của cả chiến dịch.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 0,
+  "para_end": true,
+  "text": "Đồn Đông Khê có hai đại đội lê dương, khoảng ba trăm lính.",
+  "tts": "Đồn Đông Khê có hai đại đội lê dương, khoảng ba trăm lính.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ giữ cứ điểm trên đồi, giữa con đường hẹp dưới chân núi đá vôi.",
+  "tts": "Họ giữ cứ điểm trên đồi, giữa con đường hẹp dưới chân núi đá vôi.",
+  "words": 15
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 2,
+  "para_end": true,
+  "text": "Đúng năm giờ sáng ngày 16 tháng 9, quân ta nổ súng tiến công.",
+  "tts": "Đúng năm giờ sáng ngày mười sáu tháng chín, quân ta nổ súng tiến công.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 3,
+  "para_end": true,
+  "text": "Trung đoàn 174 và Trung đoàn 209 là hai đơn vị tiến đánh.",
+  "tts": "Trung đoàn một trăm bảy mươi bốn và Trung đoàn hai trăm linh chín là hai đơn vị tiến đánh.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 4,
+  "para_end": true,
+  "text": "Trận đánh mở màn bằng pháo, rồi bộ binh xung phong vào cứ điểm.",
+  "tts": "Trận đánh mở màn bằng pháo, rồi bộ binh xung phong vào cứ điểm.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Pháp có không quân yểm trợ, nhưng không cứu nổi đồn.",
+  "tts": "Quân Pháp có không quân yểm trợ, nhưng không cứu nổi đồn.",
+  "words": 12
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 6,
+  "para_end": true,
+  "text": "Sáng ngày 18 tháng 9, sau hơn hai ngày đêm, Đông Khê thất thủ.",
+  "tts": "Sáng ngày mười tám tháng chín, sau hơn hai ngày đêm, Đông Khê thất thủ.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Đông Khê",
+  "para": 7,
+  "para_end": true,
+  "text": "Chỉ một số ít lính trong đồn thoát được vào rừng.",
+  "tts": "Chỉ một số ít lính trong đồn thoát được vào rừng.",
+  "words": 11
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ khoảnh khắc ấy, Đường số 4 bị cắt làm đôi.",
+  "tts": "Từ khoảnh khắc ấy, Đường số bốn bị cắt làm đôi.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 1,
+  "para_end": true,
+  "text": "Đông Khê nằm giữa hai nơi ấy, nên khi nó mất, chúng không còn nối được với nhau.",
+  "tts": "Đông Khê nằm giữa hai nơi ấy, nên khi nó mất, chúng không còn nối được với nhau.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 2,
+  "para_end": true,
+  "text": "Cao Bằng ở phía bắc bị tách khỏi Thất Khê ở phía nam.",
+  "tts": "Cao Bằng ở phía bắc bị tách khỏi Thất Khê ở phía nam.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 3,
+  "para_end": true,
+  "text": "Cao Bằng không còn đường lui an toàn.",
+  "tts": "Cao Bằng không còn đường lui an toàn.",
+  "words": 8
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 4,
+  "para_end": true,
+  "text": "Với Pháp, giữ Cao Bằng giờ chỉ còn là một canh bạc.",
+  "tts": "Với Pháp, giữ Cao Bằng giờ chỉ còn là một canh bạc.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 5,
+  "para_end": true,
+  "text": "Bộ chỉ huy Pháp quyết định rút khỏi Cao Bằng.",
+  "tts": "Bộ chỉ huy Pháp quyết định rút khỏi Cao Bằng.",
+  "words": 10
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ tính một hành quân kép.",
+  "tts": "Họ tính một hành quân kép.",
+  "words": 6
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 7,
+  "para_end": true,
+  "text": "Một đạo quân từ Cao Bằng đi xuống, một đạo quân từ Thất Khê đi lên.",
+  "tts": "Một đạo quân từ Cao Bằng đi xuống, một đạo quân từ Thất Khê đi lên.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 8,
+  "para_end": true,
+  "text": "Hai đạo sẽ gặp nhau ở Đông Khê, rồi cùng rút về phía nam.",
+  "tts": "Hai đạo sẽ gặp nhau ở Đông Khê, rồi cùng rút về phía nam.",
+  "words": 14
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Đường số 4 bị cắt đôi",
+  "para": 9,
+  "para_end": true,
+  "text": "Như vậy, nơi vừa thất thủ lại trở thành điểm hẹn của cuộc rút lui.",
+  "tts": "Như vậy, nơi vừa thất thủ lại trở thành điểm hẹn của cuộc rút lui.",
+  "words": 15
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 0,
+  "para_end": true,
+  "text": "Đạo quân Cao Bằng do Charton chỉ huy.",
+  "tts": "Đạo quân Cao Bằng do Sác-tông chỉ huy.",
+  "words": 8
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông được lệnh phá bỏ pháo và xe nặng trước khi đi.",
+  "tts": "Ông được lệnh phá bỏ pháo và xe nặng trước khi đi.",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng đoàn quân vẫn mang theo các thứ ấy trên con đường hẹp.",
+  "tts": "Nhưng đoàn quân vẫn mang theo các thứ ấy trên con đường hẹp.",
+  "words": 13
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 3,
+  "para_end": true,
+  "text": "Cùng đi còn có khoảng năm trăm thường dân.",
+  "tts": "Cùng đi còn có khoảng năm trăm thường dân.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 4,
+  "para_end": true,
+  "text": "Một đoàn quân nặng nề như vậy sẽ đi rất chậm.",
+  "tts": "Một đoàn quân nặng nề như vậy sẽ đi rất chậm.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 5,
+  "para_end": true,
+  "text": "Pháp còn mở một cuộc hành quân lên Thái Nguyên.",
+  "tts": "Pháp còn mở một cuộc hành quân lên Thái Nguyên.",
+  "words": 10
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 6,
+  "para_end": true,
+  "text": "Mục đích là đánh lạc hướng, che giấu việc rút khỏi Cao Bằng.",
+  "tts": "Mục đích là đánh lạc hướng, che giấu việc rút khỏi Cao Bằng.",
+  "words": 13
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 7,
+  "para_end": true,
+  "text": "Họ muốn kéo sự chú ý của quân ta về phía Thái Nguyên, xa hẳn Đường số 4.",
+  "tts": "Họ muốn kéo sự chú ý của quân ta về phía Thái Nguyên, xa hẳn Đường số bốn.",
+  "words": 18
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 8,
+  "para_end": true,
+  "text": "Đạo quân thứ hai do Le Page chỉ huy.",
+  "tts": "Đạo quân thứ hai do Lơ Pa-giơ chỉ huy.",
+  "words": 9
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 9,
+  "para_end": true,
+  "text": "Đêm ngày 30 tháng 9, đạo quân của Le Page rời Thất Khê, tiến lên theo Đường số 4.",
+  "tts": "Đêm ngày ba mươi tháng chín, đạo quân của Lơ Pa-giơ rời Thất Khê, tiến lên theo Đường số bốn.",
+  "words": 19
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 10,
+  "para_end": true,
+  "text": "Họ muốn chiếm lại Đông Khê để mở đường cho Charton.",
+  "tts": "Họ muốn chiếm lại Đông Khê để mở đường cho Sác-tông.",
+  "words": 11
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhưng việc ấy không thành.",
+  "tts": "Nhưng việc ấy không thành.",
+  "words": 5
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 12,
+  "para_end": true,
+  "text": "Ngày 2 tháng 10, quân ta giao chiến với đạo quân này ở vùng Đông Khê.",
+  "tts": "Ngày hai tháng mười, quân ta giao chiến với đạo quân này ở vùng Đông Khê.",
+  "words": 16
+ },
+ {
+  "id": 37,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 13,
+  "para_end": true,
+  "text": "Le Page bị chặn lại, không thể tiến thêm.",
+  "tts": "Lơ Pa-giơ bị chặn lại, không thể tiến thêm.",
+  "words": 9
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "Cuộc rút lui",
+  "para": 14,
+  "para_end": true,
+  "text": "Cuộc hội quân đã vỡ ngay từ bước đầu.",
+  "tts": "Cuộc hội quân đã vỡ ngay từ bước đầu.",
+  "words": 9
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 0,
+  "para_end": true,
+  "text": "Con đường Pháp từng coi là mạch sống, nay trở thành cái bẫy.",
+  "tts": "Con đường Pháp từng coi là mạch sống, nay trở thành cái bẫy.",
+  "words": 13
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 1,
+  "para_end": true,
+  "text": "Một đạo quân bị chặn ở phía nam, một đạo quân nặng nề còn đang lê bước từ phía bắc.",
+  "tts": "Một đạo quân bị chặn ở phía nam, một đạo quân nặng nề còn đang lê bước từ phía bắc.",
+  "words": 20
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Kết",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở phần sau, ta sẽ đến Cốc Xá, nơi hai đạo quân ấy gặp nhau lần cuối.",
+  "tts": "Ở phần sau, ta sẽ đến Cốc Xá, nơi hai đạo quân ấy gặp nhau lần cuối.",
+  "words": 17
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa thu năm 1427, hai đạo quân lớn của nhà Minh kéo vào nước ta.",
+  "tts": "Mùa thu năm một nghìn bốn trăm hai mươi bảy, hai đạo quân lớn của nhà Minh kéo vào nước ta.",
+  "words": 15
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Chúng đến để giải cứu một thành trì đang bị vây ngặt: thành Đông Quan.",
+  "tts": "Chúng đến để giải cứu một thành trì đang bị vây ngặt: thành Đông Quan.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng nghĩa quân Lam Sơn đã chờ sẵn, và họ không định đánh thành, mà định diệt gọn đoàn viện binh.",
+  "tts": "Nhưng nghĩa quân Lam Sơn đã chờ sẵn, và họ không định đánh thành, mà định diệt gọn đoàn viện binh.",
+  "words": 21
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là chiến dịch Chi Lăng, Xương Giang, kể theo thứ tự thời gian, qua ba phần.",
+  "tts": "Đây là chiến dịch Chi Lăng, Xương Giang, kể theo thứ tự thời gian, qua ba phần.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Phần đầu là chuyện những tháng chuẩn bị, trước khi tiếng trống trận nổ ra.",
+  "tts": "Phần đầu là chuyện những tháng chuẩn bị, trước khi tiếng trống trận nổ ra.",
+  "words": 15
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, xưng là Bình Định vương.",
+  "tts": "Năm một nghìn bốn trăm mười tám, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, xưng là Bình Định vương.",
+  "words": 16
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối năm 1426, quân Lam Sơn đại thắng quân Minh ở Tốt Động và Chúc Động.",
+  "tts": "Cuối năm một nghìn bốn trăm hai mươi sáu, quân Lam Sơn đại thắng quân Minh ở Tốt Động và Chúc Động.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Vương Thông phải lui về thành Đông Quan, nay là Hà Nội, và bị nghĩa quân vây chặt.",
+  "tts": "Tướng Vương Thông phải lui về thành Đông Quan, nay là Hà Nội, và bị nghĩa quân vây chặt.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhiều tướng của Lê Lợi muốn đánh thành ngay, để kết thúc chiến tranh cho sớm.",
+  "tts": "Nhiều tướng của Lê Lợi muốn đánh thành ngay, để kết thúc chiến tranh cho sớm.",
+  "words": 16
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng theo sử cũ, Lê Lợi cho rằng đánh thành là hạ sách.",
+  "tts": "Nhưng theo sử cũ, Lê Lợi cho rằng đánh thành là hạ sách.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Thành Đông Quan bị vây",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông chọn cách khác: cứ vây thành, chờ viện binh nhà Minh kéo đến, rồi tiêu diệt chúng ở ngoài.",
+  "tts": "Ông chọn cách khác: cứ vây thành, chờ viện binh nhà Minh kéo đến, rồi tiêu diệt chúng ở ngoài.",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Hai đạo viện binh",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều Minh quả nhiên sai hai đạo quân sang cứu Vương Thông.",
+  "tts": "Triều Minh quả nhiên sai hai đạo quân sang cứu Vương Thông.",
+  "words": 12
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Hai đạo viện binh",
+  "para": 1,
+  "para_end": true,
+  "text": "Đạo thứ nhất do Liễu Thăng chỉ huy, đi từ Quảng Tây, vào nước ta qua ải Pha Lũy ở Lạng Sơn.",
+  "tts": "Đạo thứ nhất do Liễu Thăng chỉ huy, đi từ Quảng Tây, vào nước ta qua ải Pha Lũy ở Lạng Sơn.",
+  "words": 22
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Hai đạo viện binh",
+  "para": 2,
+  "para_end": true,
+  "text": "Đạo thứ hai do Mộc Thạnh chỉ huy, đi từ Vân Nam, theo hướng Lê Hoa và Tuyên Quang.",
+  "tts": "Đạo thứ hai do Mộc Thạnh chỉ huy, đi từ Vân Nam, theo hướng Lê Hoa và Tuyên Quang.",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Hai đạo viện binh",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, hai đạo cộng lại khoảng mười lăm vạn người.",
+  "tts": "Theo Đại Việt sử ký toàn thư, hai đạo cộng lại khoảng mười lăm vạn người.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Hai đạo viện binh",
+  "para": 4,
+  "para_end": true,
+  "text": "Vì thế, Lê Lợi và Nguyễn Trãi, những người trực tiếp điều hành mặt trận, không chia sức đánh cả hai nơi cùng lúc.",
+  "tts": "Vì thế, Lê Lợi và Nguyễn Trãi, những người trực tiếp điều hành mặt trận, không chia sức đánh cả hai nơi cùng lúc.",
+  "words": 24
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 0,
+  "para_end": true,
+  "text": "Quyết định then chốt là dồn sức đánh đạo quân của Liễu Thăng trước.",
+  "tts": "Quyết định then chốt là dồn sức đánh đạo quân của Liễu Thăng trước.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu đạo ấy bị đánh bại, Mộc Thạnh nhiều khả năng sẽ không dám tiến.",
+  "tts": "Nếu đạo ấy bị đánh bại, Mộc Thạnh nhiều khả năng sẽ không dám tiến.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 2,
+  "para_end": true,
+  "text": "Với Mộc Thạnh, nghĩa quân chỉ để lực lượng nhỏ cầm chân ở phía Lê Hoa.",
+  "tts": "Với Mộc Thạnh, nghĩa quân chỉ để lực lượng nhỏ cầm chân ở phía Lê Hoa.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 3,
+  "para_end": true,
+  "text": "Chiến trường được chọn là ải Chi Lăng, ở Lạng Sơn.",
+  "tts": "Chiến trường được chọn là ải Chi Lăng, ở Lạng Sơn.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó là thung lũng hẹp giữa núi, có đầm lầy, nơi kỵ binh khó xoay trở.",
+  "tts": "Đó là thung lũng hẹp giữa núi, có đầm lầy, nơi kỵ binh khó xoay trở.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 5,
+  "para_end": true,
+  "text": "Lê Sát, Lưu Nhân Chú, Đinh Liệt cùng các tướng khác được giao khoảng một vạn quân tinh nhuệ cùng 5 thớt voi, theo Toàn thư, mai phục từ trước.",
+  "tts": "Lê Sát, Lưu Nhân Chú, Đinh Liệt cùng các tướng khác được giao khoảng một vạn quân tinh nhuệ cùng năm thớt voi, theo Toàn thư, mai phục từ trước.",
+  "words": 30
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Chọn đối thủ, chọn chiến trường",
+  "para": 6,
+  "para_end": true,
+  "text": "Phía sau, thành Xương Giang đã nằm trong tay nghĩa quân, chặn con đường tiến về Đông Quan.",
+  "tts": "Phía sau, thành Xương Giang đã nằm trong tay nghĩa quân, chặn con đường tiến về Đông Quan.",
+  "words": 18
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 0,
+  "para_end": true,
+  "text": "Phía trước thung lũng, ải Pha Lũy do Trần Lựu giữ.",
+  "tts": "Phía trước thung lũng, ải Pha Lũy do Trần Lựu giữ.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhiệm vụ của ông không phải giữ đến cùng, mà là vừa đánh vừa lùi.",
+  "tts": "Nhiệm vụ của ông không phải giữ đến cùng, mà là vừa đánh vừa lùi.",
+  "words": 15
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông rút dần từ Pha Lũy về ải Lưu, rồi về phía Chi Lăng.",
+  "tts": "Ông rút dần từ Pha Lũy về ải Lưu, rồi về phía Chi Lăng.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 3,
+  "para_end": true,
+  "text": "Mỗi lần quân ta lùi, quân Minh lại càng tin rằng mình đang thắng.",
+  "tts": "Mỗi lần quân ta lùi, quân Minh lại càng tin rằng mình đang thắng.",
+  "words": 14
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo sử cũ, nghĩa quân còn gửi thư khuyên Liễu Thăng lui quân.",
+  "tts": "Theo sử cũ, nghĩa quân còn gửi thư khuyên Liễu Thăng lui quân.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 5,
+  "para_end": true,
+  "text": "Liễu Thăng không nghe.",
+  "tts": "Liễu Thăng không nghe.",
+  "words": 4
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngày 18 tháng 9 âm lịch năm 1427, tức khoảng ngày 8 tháng 10 dương lịch, Liễu Thăng cho quân vượt biên giới tiến vào Pha Lũy.",
+  "tts": "Ngày mười tám tháng chín âm lịch năm một nghìn bốn trăm hai mươi bảy, tức khoảng ngày tám tháng mười dương lịch, Liễu Thăng cho quân vượt biên giới tiến vào Pha Lũy.",
+  "words": 27
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Nhử địch vào sâu",
+  "para": 7,
+  "para_end": true,
+  "text": "Ở phần sau, Liễu Thăng sẽ đuổi theo quân ta đến tận thung lũng Chi Lăng, nơi phục binh đã chờ sẵn.",
+  "tts": "Ở phần sau, Liễu Thăng sẽ đuổi theo quân ta đến tận thung lũng Chi Lăng, nơi phục binh đã chờ sẵn.",
+  "words": 22
+ }
+]

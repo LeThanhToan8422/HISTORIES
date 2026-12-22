@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Liễu Thăng, Lương Minh và Lý Khánh lần lượt chết, và tàn quân Minh chạy về phía thành Xương Giang.",
+  "tts": "Ở phần trước, Liễu Thăng, Lương Minh và Lý Khánh lần lượt chết, và tàn quân Minh chạy về phía thành Xương Giang.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ đến nơi mà họ tin là chỗ dựa cuối cùng.",
+  "tts": "Họ đến nơi mà họ tin là chỗ dựa cuối cùng.",
+  "words": 11
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng thành ấy đã không còn thuộc về họ.",
+  "tts": "Nhưng thành ấy đã không còn thuộc về họ.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 0,
+  "para_end": true,
+  "text": "Thôi Tụ và Hoàng Phúc đến Xương Giang, và thấy thành đã nằm trong tay nghĩa quân.",
+  "tts": "Thôi Tụ và Hoàng Phúc đến Xương Giang, và thấy thành đã nằm trong tay nghĩa quân.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ đóng quân trên khoảng đất trống ở phía bắc thành, đắp lũy, bắn pháo hiệu để gọi quân Đông Quan ra cứu.",
+  "tts": "Họ đóng quân trên khoảng đất trống ở phía bắc thành, đắp lũy, bắn pháo hiệu để gọi quân Đông Quan ra cứu.",
+  "words": 23
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng quân Đông Quan đã bị vây chặt, không thể ra cứu.",
+  "tts": "Nhưng quân Đông Quan đã bị vây chặt, không thể ra cứu.",
+  "words": 12
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 3,
+  "para_end": true,
+  "text": "Lê Lợi cho chặn các ải phía sau, cắt đường lương và đường rút của họ.",
+  "tts": "Lê Lợi cho chặn các ải phía sau, cắt đường lương và đường rút của họ.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 4,
+  "para_end": true,
+  "text": "Nghĩa quân vây bốn mặt, siết dần vòng vây.",
+  "tts": "Nghĩa quân vây bốn mặt, siết dần vòng vây.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo sử cũ, Thôi Tụ và Hoàng Phúc còn giả vờ xin hòa, mong chạy thoát.",
+  "tts": "Theo sử cũ, Thôi Tụ và Hoàng Phúc còn giả vờ xin hòa, mong chạy thoát.",
+  "words": 16
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 6,
+  "para_end": true,
+  "text": "Lê Lợi không chấp nhận.",
+  "tts": "Lê Lợi không chấp nhận.",
+  "words": 5
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngày 15 tháng 10 âm lịch năm 1427, tức ngày 3 tháng 11 dương lịch, nghĩa quân tổng tiến công.",
+  "tts": "Ngày mười lăm tháng mười âm lịch năm một nghìn bốn trăm hai mươi bảy, tức ngày ba tháng mười một dương lịch, nghĩa quân tổng tiến công.",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 8,
+  "para_end": true,
+  "text": "Quân Minh tan vỡ.",
+  "tts": "Quân Minh tan vỡ.",
+  "words": 4
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 9,
+  "para_end": true,
+  "text": "Theo sử cũ, hơn năm vạn quân bị giết, và hàng vạn người bị bắt, trong đó có Thôi Tụ và Hoàng Phúc.",
+  "tts": "Theo sử cũ, hơn năm vạn quân bị giết, và hàng vạn người bị bắt, trong đó có Thôi Tụ và Hoàng Phúc.",
+  "words": 23
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Trận Xương Giang",
+  "para": 10,
+  "para_end": true,
+  "text": "Bình Ngô đại cáo viết: Đô đốc Thôi Tụ lê gối dâng tờ tạ tội, Thượng thư Hoàng Phúc trói tay để tự xin hàng.",
+  "tts": "Bình Ngô đại cáo viết: Đô đốc Thôi Tụ lê gối dâng tờ tạ tội, Thượng thư Hoàng Phúc trói tay để tự xin hàng.",
+  "words": 25
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong lúc ấy, Mộc Thạnh vẫn đóng quân ở phía Lê Hoa, chờ xem Liễu Thăng thắng hay thua.",
+  "tts": "Trong lúc ấy, Mộc Thạnh vẫn đóng quân ở phía Lê Hoa, chờ xem Liễu Thăng thắng hay thua.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 1,
+  "para_end": true,
+  "text": "Lê Lợi đoán trước điều đó, nên dặn các tướng cứ mai phục chứ chưa giao chiến.",
+  "tts": "Lê Lợi đoán trước điều đó, nên dặn các tướng cứ mai phục chứ chưa giao chiến.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau khi Liễu Thăng bại trận, Lê Lợi cho gửi sang trại Mộc Thạnh những tù binh cùng ấn tín và sắc thư của Liễu Thăng.",
+  "tts": "Sau khi Liễu Thăng bại trận, Lê Lợi cho gửi sang trại Mộc Thạnh những tù binh cùng ấn tín và sắc thư của Liễu Thăng.",
+  "words": 26
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 3,
+  "para_end": true,
+  "text": "Mộc Thạnh kinh hoàng, và ra lệnh rút quân.",
+  "tts": "Mộc Thạnh kinh hoàng, và ra lệnh rút quân.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 4,
+  "para_end": true,
+  "text": "Phạm Văn Xảo và Trịnh Khả truy kích, đánh tan quân của hắn ở Lãnh Câu và Đan Xá.",
+  "tts": "Phạm Văn Xảo và Trịnh Khả truy kích, đánh tan quân của hắn ở Lãnh Câu và Đan Xá.",
+  "words": 19
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Mộc Thạnh bỏ chạy",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo sử cũ, Mộc Thạnh chỉ còn một mình một ngựa chạy thoát về Vân Nam.",
+  "tts": "Theo sử cũ, Mộc Thạnh chỉ còn một mình một ngựa chạy thoát về Vân Nam.",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong thành Đông Quan, Vương Thông không còn hy vọng nào.",
+  "tts": "Trong thành Đông Quan, Vương Thông không còn hy vọng nào.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông không thể thắng, và cũng không thể giữ thành.",
+  "tts": "Ông không thể thắng, và cũng không thể giữ thành.",
+  "words": 10
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông cho người mang thư xin cầu hòa, xin được mở đường rút về nước.",
+  "tts": "Ông cho người mang thư xin cầu hòa, xin được mở đường rút về nước.",
+  "words": 15
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, Lê Lợi đồng ý, để tránh đổ thêm máu.",
+  "tts": "Theo sử cũ, Lê Lợi đồng ý, để tránh đổ thêm máu.",
+  "words": 12
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 4,
+  "para_end": true,
+  "text": "Hoàng Phúc, người vừa bị bắt, được Lê Lợi đưa đến Đông Quan.",
+  "tts": "Hoàng Phúc, người vừa bị bắt, được Lê Lợi đưa đến Đông Quan.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngày 10 tháng 12 năm 1427, tức 22 tháng 11 âm lịch, hội thề Đông Quan được tổ chức ở phía nam thành.",
+  "tts": "Ngày mười tháng mười hai năm một nghìn bốn trăm hai mươi bảy, tức hai mươi hai tháng mười một âm lịch, hội thề Đông Quan được tổ chức ở phía nam thành.",
+  "words": 23
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Minh rút khỏi các thành trì, trở về phương Bắc.",
+  "tts": "Quân Minh rút khỏi các thành trì, trở về phương Bắc.",
+  "words": 11
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Hội thề Đông Quan",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo sử cũ, Vương Thông rút quân khi chưa được triều Minh cho phép.",
+  "tts": "Theo sử cũ, Vương Thông rút quân khi chưa được triều Minh cho phép.",
+  "words": 14
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 0,
+  "para_end": true,
+  "text": "Bình Ngô đại cáo tổng kết chiến thắng:",
+  "tts": "Bình Ngô đại cáo tổng kết chiến thắng:",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 1,
+  "para_end": true,
+  "text": "Đánh một trận, sạch không kình ngạc;",
+  "tts": "Đánh một trận, sạch không kình ngạc;",
+  "words": 7
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 2,
+  "para_end": true,
+  "text": "Đánh hai trận, tan tác chim muông.",
+  "tts": "Đánh hai trận, tan tác chim muông.",
+  "words": 7
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 3,
+  "para_end": true,
+  "text": "Chỉ trong chưa đầy một tháng, đạo viện binh của Liễu Thăng gần như bị diệt hoàn toàn.",
+  "tts": "Chỉ trong chưa đầy một tháng, đạo viện binh của Liễu Thăng gần như bị diệt hoàn toàn.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuộc chiến mười năm, bắt đầu từ Lam Sơn năm 1418, chấm dứt bằng một chiến dịch được chuẩn bị bằng trí tuệ nhiều hơn bằng sức mạnh.",
+  "tts": "Cuộc chiến mười năm, bắt đầu từ Lam Sơn năm một nghìn bốn trăm mười tám, chấm dứt bằng một chiến dịch được chuẩn bị bằng trí tuệ nhiều hơn bằng sức mạnh.",
+  "words": 28
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 5,
+  "para_end": true,
+  "text": "Năm 1428, Lê Lợi lên ngôi hoàng đế, lập nên nhà Hậu Lê.",
+  "tts": "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi hoàng đế, lập nên nhà Hậu Lê.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Kết quả và ý nghĩa",
+  "para": 6,
+  "para_end": true,
+  "text": "Chi Lăng, Xương Giang năm 1427 là chiến thắng quyết định, mở ra một thời kỳ độc lập mới của Đại Việt.",
+  "tts": "Chi Lăng, Xương Giang năm một nghìn bốn trăm hai mươi bảy là chiến thắng quyết định, mở ra một thời kỳ độc lập mới của Đại Việt.",
+  "words": 22
+ }
+]

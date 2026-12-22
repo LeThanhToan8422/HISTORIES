@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 30 tháng 3 năm 1972, giữa trưa, pháo nổ trên vùng Trị Thiên.",
+  "tts": "Ngày ba mươi tháng ba năm một nghìn chín trăm bảy mươi hai, giữa trưa, pháo nổ trên vùng Trị Thiên.",
+  "words": 14
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Chỉ hơn một tháng sau, gần như cả tỉnh Quảng Trị đổi chủ.",
+  "tts": "Chỉ hơn một tháng sau, gần như cả tỉnh Quảng Trị đổi chủ.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Đây là chiến dịch Trị Thiên năm 1972, chương đầu của một trận đánh kéo dài suốt mùa hè.",
+  "tts": "Đây là chiến dịch Trị Thiên năm một nghìn chín trăm bảy mươi hai, chương đầu của một trận đánh kéo dài suốt mùa hè.",
+  "words": 19
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau Hiệp định Genève ngày 20 tháng 7 năm 1954, vĩ tuyến 17 chia đôi đất nước.",
+  "tts": "Sau Hiệp định Giơ ne vơ ngày hai mươi tháng bảy năm một nghìn chín trăm năm mươi bốn, vĩ tuyến mười bảy chia đôi đất nước.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 1,
+  "para_end": true,
+  "text": "Quảng Trị là tỉnh nằm sát giới tuyến, ngay phía nam sông Bến Hải.",
+  "tts": "Quảng Trị là tỉnh nằm sát giới tuyến, ngay phía nam sông Bến Hải.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ năm 1971, Quân ủy Trung ương chuẩn bị một cuộc tiến công chiến lược ở miền Nam.",
+  "tts": "Từ năm một nghìn chín trăm bảy mươi mốt, Quân ủy Trung ương chuẩn bị một cuộc tiến công chiến lược ở miền Nam.",
+  "words": 18
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 3,
+  "para_end": true,
+  "text": "Lúc đầu, hướng chính được dự kiến ở Đông Nam Bộ.",
+  "tts": "Lúc đầu, hướng chính được dự kiến ở Đông Nam Bộ.",
+  "words": 11
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 4,
+  "para_end": true,
+  "text": "Đến tháng 3 năm 1972, hướng chính được chuyển ra Trị Thiên.",
+  "tts": "Đến tháng ba năm một nghìn chín trăm bảy mươi hai, hướng chính được chuyển ra Trị Thiên.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 5,
+  "para_end": true,
+  "text": "Lý do là việc chuẩn bị ở Đông Nam Bộ chưa đủ, còn Trị Thiên lại ở sát hậu phương miền Bắc.",
+  "tts": "Lý do là việc chuẩn bị ở Đông Nam Bộ chưa đủ, còn Trị Thiên lại ở sát hậu phương miền Bắc.",
+  "words": 22
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 6,
+  "para_end": true,
+  "text": "Lê Trọng Tấn làm tư lệnh chiến dịch, Lê Quang Đạo làm chính ủy.",
+  "tts": "Lê Trọng Tấn làm tư lệnh chiến dịch, Lê Quang Đạo làm chính ủy.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 7,
+  "para_end": true,
+  "text": "Phía Sài Gòn không đoán được hướng đánh chính.",
+  "tts": "Phía Sài Gòn không đoán được hướng đánh chính.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Quyết định chuyển hướng",
+  "para": 8,
+  "para_end": true,
+  "text": "Một số đơn vị của Sư đoàn 3 còn đang luân phiên đóng quân.",
+  "tts": "Một số đơn vị của Sư đoàn ba còn đang luân phiên đóng quân.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Trưa ngày 30 tháng 3, pháo binh bắn vào các căn cứ, rồi xe tăng và bộ binh tiến lên.",
+  "tts": "Trưa ngày ba mươi tháng ba, pháo binh bắn vào các căn cứ, rồi xe tăng và bộ binh tiến lên.",
+  "words": 20
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 2 tháng 4, căn cứ Carroll bị bao vây.",
+  "tts": "Ngày hai tháng bốn, căn cứ Ca rôn bị bao vây.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Trung tá Phạm Văn Đính, chỉ huy Trung đoàn 56, ra đầu hàng cùng đơn vị.",
+  "tts": "Trung tá Phạm Văn Đính, chỉ huy Trung đoàn năm mươi sáu, ra đầu hàng cùng đơn vị.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Mất Carroll, phòng tuyến phía tây của Sài Gòn bị xé vỡ.",
+  "tts": "Mất Ca rôn, phòng tuyến phía tây của Sài Gòn bị xé vỡ.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Căn cứ Mai Lộc cũng mất ngay sau đó.",
+  "tts": "Căn cứ Mai Lộc cũng mất ngay sau đó.",
+  "words": 9
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Trong những ngày đầu tháng 4, hai huyện Gio Linh và Cam Lộ được giải phóng hoàn toàn.",
+  "tts": "Trong những ngày đầu tháng bốn, hai huyện Gio Linh và Cam Lộ được giải phóng hoàn toàn.",
+  "words": 18
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Không quân và hải quân Mỹ vẫn yểm trợ cho quân Sài Gòn, kể cả máy bay B-52.",
+  "tts": "Không quân và hải quân Mỹ vẫn yểm trợ cho quân Sài Gòn, kể cả máy bay B năm mươi hai.",
+  "words": 18
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngay trong tháng 4, các cuộc tiến công cũng nổ ra ở Tây Nguyên và Đông Nam Bộ.",
+  "tts": "Ngay trong tháng bốn, các cuộc tiến công cũng nổ ra ở Tây Nguyên và Đông Nam Bộ.",
+  "words": 18
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Những ngày đầu",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng sức nặng của chiến dịch vẫn dồn về Quảng Trị.",
+  "tts": "Nhưng sức nặng của chiến dịch vẫn dồn về Quảng Trị.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 0,
+  "para_end": true,
+  "text": "Đến ngày 28 tháng 4, quân giải phóng làm chủ hoàn toàn khu vực Đông Hà.",
+  "tts": "Đến ngày hai mươi tám tháng bốn, quân giải phóng làm chủ hoàn toàn khu vực Đông Hà.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân giải phóng tiến tiếp về phía Ái Tử, cửa ngõ của thị xã Quảng Trị.",
+  "tts": "Quân giải phóng tiến tiếp về phía Ái Tử, cửa ngõ của thị xã Quảng Trị.",
+  "words": 16
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày 1 tháng 5, tướng Vũ Văn Giai, tư lệnh Sư đoàn 3, ra lệnh rút khỏi thị xã.",
+  "tts": "Ngày một tháng năm, tướng Vũ Văn Giai, tư lệnh Sư đoàn ba, ra lệnh rút khỏi thị xã.",
+  "words": 19
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Sài Gòn lùi về tuyến sông Mỹ Chánh, ở phía nam.",
+  "tts": "Quân Sài Gòn lùi về tuyến sông Mỹ Chánh, ở phía nam.",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 4,
+  "para_end": true,
+  "text": "Thành cổ lần đầu nằm trong tay quân giải phóng.",
+  "tts": "Thành cổ lần đầu nằm trong tay quân giải phóng.",
+  "words": 10
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 5,
+  "para_end": true,
+  "text": "Đầu tháng 5, phía Việt Nam tuyên bố giải phóng tỉnh Quảng Trị, trừ huyện Hải Lăng ở phía nam.",
+  "tts": "Đầu tháng năm, phía Việt Nam tuyên bố giải phóng tỉnh Quảng Trị, trừ huyện Hải Lăng ở phía nam.",
+  "words": 20
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 6,
+  "para_end": true,
+  "text": "Các nguồn của Việt Nam ghi ngày 1 hoặc ngày 2 tháng 5.",
+  "tts": "Các nguồn của Việt Nam ghi ngày một hoặc ngày hai tháng năm.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Từ Đông Hà đến thị xã",
+  "para": 7,
+  "para_end": true,
+  "text": "Đây là tỉnh đầu tiên ở miền Nam được giải phóng gần trọn.",
+  "tts": "Đây là tỉnh đầu tiên ở miền Nam được giải phóng gần trọn.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau thất bại ở Quảng Trị, Sài Gòn thay người chỉ huy Quân đoàn 1.",
+  "tts": "Sau thất bại ở Quảng Trị, Sài Gòn thay người chỉ huy Quân đoàn một.",
+  "words": 15
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Trung tướng Ngô Quang Trưởng được đưa lên thay.",
+  "tts": "Trung tướng Ngô Quang Trưởng được đưa lên thay.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Sư đoàn Dù và Sư đoàn Thủy quân lục chiến được điều ra lập tuyến phòng thủ mới.",
+  "tts": "Sư đoàn Dù và Sư đoàn Thủy quân lục chiến được điều ra lập tuyến phòng thủ mới.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Phía ta tiếp tục đánh xuống phía nam, nhưng đến cuối tháng 6, tuyến Mỹ Chánh chặn đà tiến của ta.",
+  "tts": "Phía ta tiếp tục đánh xuống phía nam, nhưng đến cuối tháng sáu, tuyến Mỹ Chánh chặn đà tiến của ta.",
+  "words": 21
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Ta chuyển sang giữ vùng đã giải phóng.",
+  "tts": "Ta chuyển sang giữ vùng đã giải phóng.",
+  "words": 8
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở phần sau, Sài Gòn dồn Sư đoàn Dù và Thủy quân lục chiến vào cuộc phản công Lam Sơn 72, để chiếm lại Quảng Trị.",
+  "tts": "Ở phần sau, Sài Gòn dồn Sư đoàn Dù và Thủy quân lục chiến vào cuộc phản công Lam Sơn bảy mươi hai, để chiếm lại Quảng Trị.",
+  "words": 26
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Phản ứng và dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Quảng Trị 1972, mùa xuân đổi chủ gần cả một tỉnh.",
+  "tts": "Quảng Trị một nghìn chín trăm bảy mươi hai, mùa xuân đổi chủ gần cả một tỉnh.",
+  "words": 11
+ }
+]

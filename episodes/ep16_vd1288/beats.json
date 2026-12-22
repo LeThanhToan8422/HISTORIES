@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một viên tướng từng bị đánh 100 roi, bị tịch thu gia sản, rồi phải sống bằng nghề than củi.",
+  "tts": "Có một viên tướng từng bị đánh một trăm roi, bị tịch thu gia sản, rồi phải sống bằng nghề than củi.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi giặc kéo tới cuối năm 1287, chính người ấy đang giữ cửa biển phía đông bắc của Đại Việt.",
+  "tts": "Khi giặc kéo tới cuối năm một nghìn hai trăm tám mươi bảy, chính người ấy đang giữ cửa biển phía đông bắc của Đại Việt.",
+  "words": 20
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ phương bắc, một đạo thủy quân lớn của nhà Nguyên đang kéo tới.",
+  "tts": "Từ phương bắc, một đạo thủy quân lớn của nhà Nguyên đang kéo tới.",
+  "words": 14
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sau chúng là cả một đoàn thuyền chở đầy lương thực.",
+  "tts": "Theo sau chúng là cả một đoàn thuyền chở đầy lương thực.",
+  "words": 12
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Ai giữ được cửa biển ấy sẽ nắm lấy cái bụng của đạo quân xâm lược.",
+  "tts": "Ai giữ được cửa biển ấy sẽ nắm lấy cái bụng của đạo quân xâm lược.",
+  "words": 16
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là trận Vân Đồn, phần đầu tiên.",
+  "tts": "Đây là trận Vân Đồn, phần đầu tiên.",
+  "words": 8
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 0,
+  "para_end": true,
+  "text": "Vân Đồn không phải một con sông, mà là cả một vùng đảo ở vịnh Bái Tử Long, thuộc Quảng Ninh ngày nay.",
+  "tts": "Vân Đồn không phải một con sông, mà là cả một vùng đảo ở vịnh Bái Tử Long, thuộc Quảng Ninh ngày nay.",
+  "words": 23
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm 1149, dưới thời vua Lý Anh Tông, thuyền buôn từ Trảo Oa, Xiêm La và Lộ Lạc xin ở lại buôn bán ở vùng biển này.",
+  "tts": "Năm một nghìn một trăm bốn mươi chín, dưới thời vua Lý Anh Tông, thuyền buôn từ Trảo Oa, Xiêm La và Lộ Lạc xin ở lại buôn bán ở vùng biển này.",
+  "words": 27
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhà vua cho lập một trang buôn bán trên đảo, gọi là Vân Đồn.",
+  "tts": "Nhà vua cho lập một trang buôn bán trên đảo, gọi là Vân Đồn.",
+  "words": 14
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ đó, nơi đây thành thương cảng với cả hệ thống bến thuyền trên các đảo, tồn tại gần bảy thế kỷ.",
+  "tts": "Từ đó, nơi đây thành thương cảng với cả hệ thống bến thuyền trên các đảo, tồn tại gần bảy thế kỷ.",
+  "words": 22
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 4,
+  "para_end": true,
+  "text": "Vân Đồn còn là vị trí canh giữ cửa ngõ đông bắc của Đại Việt trước các cuộc xâm lược từ phương bắc.",
+  "tts": "Vân Đồn còn là vị trí canh giữ cửa ngõ đông bắc của Đại Việt trước các cuộc xâm lược từ phương bắc.",
+  "words": 23
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Cửa ngõ đông bắc",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhà Trần giao việc trấn giữ nơi này cho các thân vương và đại thần.",
+  "tts": "Nhà Trần giao việc trấn giữ nơi này cho các thân vương và đại thần.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 0,
+  "para_end": true,
+  "text": "Trần Khánh Dư quê ở Chí Linh, con của Trần Phó Duyệt, một người trong hoàng tộc nhà Trần, và được vua Trần Thánh Tông nhận làm con nuôi.",
+  "tts": "Trần Khánh Dư quê ở Chí Linh, con của Trần Phó Duyệt, một người trong hoàng tộc nhà Trần, và được vua Trần Thánh Tông nhận làm con nuôi.",
+  "words": 29
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng theo Toàn thư, ông có quan hệ bất chính với công chúa Thiên Thụy.",
+  "tts": "Nhưng theo Toàn thư, ông có quan hệ bất chính với công chúa Thiên Thụy.",
+  "words": 15
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông bị đánh 100 roi, bị tước binh quyền, bị tịch thu gia sản, rồi phải về Chí Linh sống bằng nghề than củi.",
+  "tts": "Ông bị đánh một trăm roi, bị tước binh quyền, bị tịch thu gia sản, rồi phải về Chí Linh sống bằng nghề than củi.",
+  "words": 24
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 1282, trước nguy cơ giặc Nguyên trở lại, nhà vua gọi ông về Bình Than để bàn việc chống giặc.",
+  "tts": "Năm một nghìn hai trăm tám mươi hai, trước nguy cơ giặc Nguyên trở lại, nhà vua gọi ông về Bình Than để bàn việc chống giặc.",
+  "words": 21
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 4,
+  "para_end": true,
+  "text": "Sau đó ông được dùng lại và giao trấn giữ Vân Đồn.",
+  "tts": "Sau đó ông được dùng lại và giao trấn giữ Vân Đồn.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Viên tướng bị cách chức",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông cũng nổi tiếng là người giỏi buôn bán, và bị người đời chê là tham lợi.",
+  "tts": "Ông cũng nổi tiếng là người giỏi buôn bán, và bị người đời chê là tham lợi.",
+  "words": 17
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau thất bại năm 1285, nhà Nguyên chuẩn bị đánh Đại Việt lần thứ ba.",
+  "tts": "Sau thất bại năm một nghìn hai trăm tám mươi lăm, nhà Nguyên chuẩn bị đánh Đại Việt lần thứ ba.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 1,
+  "para_end": true,
+  "text": "Thoát Hoan chỉ huy đại quân đi đường bộ, còn Ô Mã Nhi chỉ huy thủy quân đi đường biển.",
+  "tts": "Thoát Hoan chỉ huy đại quân đi đường bộ, còn Ô Mã Nhi chỉ huy thủy quân đi đường biển.",
+  "words": 20
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 2,
+  "para_end": true,
+  "text": "Nuôi một đạo quân lớn ở xa nhà là bài toán rất khó.",
+  "tts": "Nuôi một đạo quân lớn ở xa nhà là bài toán rất khó.",
+  "words": 13
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì vậy nhà Nguyên cho một phần lương đi theo đường biển.",
+  "tts": "Vì vậy nhà Nguyên cho một phần lương đi theo đường biển.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 4,
+  "para_end": true,
+  "text": "Trương Văn Hổ chỉ huy đoàn thuyền lương đi theo thủy quân.",
+  "tts": "Trương Văn Hổ chỉ huy đoàn thuyền lương đi theo thủy quân.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai đoàn khác, của Phí Củng Thìn và Từ Khánh, đi sau để tiếp vận.",
+  "tts": "Hai đoàn khác, của Phí Củng Thìn và Từ Khánh, đi sau để tiếp vận.",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo sử cũ, đoàn của Trương Văn Hổ chở khoảng 17 vạn thạch lương.",
+  "tts": "Theo sử cũ, đoàn của Trương Văn Hổ chở khoảng mười bảy vạn thạch lương.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 7,
+  "para_end": true,
+  "text": "Số thuyền và số lương, các sách chép không thống nhất.",
+  "tts": "Số thuyền và số lương, các sách chép không thống nhất.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Bài toán lương thực",
+  "para": 8,
+  "para_end": true,
+  "text": "Cuối năm 1287, Ô Mã Nhi xuất phát từ Khâm Châu rồi tách khỏi đoàn thuyền lương, tiến vào vùng biển Đại Việt.",
+  "tts": "Cuối năm một nghìn hai trăm tám mươi bảy, Ô Mã Nhi xuất phát từ Khâm Châu rồi tách khỏi đoàn thuyền lương, tiến vào vùng biển Đại Việt.",
+  "words": 23
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Phía trước",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở cuối con đường biển ấy là vùng đảo Vân Đồn.",
+  "tts": "Ở cuối con đường biển ấy là vùng đảo Vân Đồn.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Phía trước",
+  "para": 1,
+  "para_end": true,
+  "text": "Thủy quân Ô Mã Nhi sẽ đến đó trước, còn đoàn thuyền lương thì chưa.",
+  "tts": "Thủy quân Ô Mã Nhi sẽ đến đó trước, còn đoàn thuyền lương thì chưa.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Phía trước",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở phần sau, thủy quân Nguyên áp sát Vân Đồn, và Trần Khánh Dư gặp thử thách đầu tiên.",
+  "tts": "Ở phần sau, thủy quân Nguyên áp sát Vân Đồn, và Trần Khánh Dư gặp thử thách đầu tiên.",
+  "words": 19
+ }
+]

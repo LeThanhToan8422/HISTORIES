@@ -1,0 +1,462 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, quân nhà Trần đã cắm cọc, bố trí ba cánh quân và chờ nước triều trên sông Bạch Đằng.",
+  "tts": "Ở phần trước, quân nhà Trần đã cắm cọc, bố trí ba cánh quân và chờ nước triều trên sông Bạch Đằng.",
+  "words": 22
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Sáng ngày 9 tháng 4 năm 1288, tức mồng 8 tháng 3 âm lịch, sự chờ đợi chấm dứt.",
+  "tts": "Sáng ngày chín tháng bốn năm một nghìn hai trăm tám mươi tám, tức mồng tám tháng ba âm lịch, sự chờ đợi chấm dứt.",
+  "words": 19
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Một đoàn thuyền lớn xuất hiện ở cửa sông.",
+  "tts": "Một đoàn thuyền lớn xuất hiện ở cửa sông.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 0,
+  "para_end": true,
+  "text": "Đoàn thuyền ấy do Ô Mã Nhi chỉ huy, có tướng Phàn Tiếp đi cùng.",
+  "tts": "Đoàn thuyền ấy do Ô Mã Nhi chỉ huy, có tướng Phàn Tiếp đi cùng.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 1,
+  "para_end": true,
+  "text": "Đến đây, Ô Mã Nhi đưa thuyền vào sông.",
+  "tts": "Đến đây, Ô Mã Nhi đưa thuyền vào sông.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo Nguyên sử, họ đang đưa quân thủy trở về thì bị chặn đánh.",
+  "tts": "Theo Nguyên sử, họ đang đưa quân thủy trở về thì bị chặn đánh.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ không ngờ cái bẫy đã giăng sẵn phía trước.",
+  "tts": "Họ không ngờ cái bẫy đã giăng sẵn phía trước.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ vào sông lúc con nước còn cao.",
+  "tts": "Họ vào sông lúc con nước còn cao.",
+  "words": 8
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 5,
+  "para_end": true,
+  "text": "Lúc ấy, những hàng cọc nằm im dưới mặt nước, không ai nhìn thấy.",
+  "tts": "Lúc ấy, những hàng cọc nằm im dưới mặt nước, không ai nhìn thấy.",
+  "words": 14
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân nhà Trần cho thuyền ra giao chiến.",
+  "tts": "Quân nhà Trần cho thuyền ra giao chiến.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 7,
+  "para_end": true,
+  "text": "Rồi họ giả thua, lui dần vào sâu trong sông.",
+  "tts": "Rồi họ giả thua, lui dần vào sâu trong sông.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 8,
+  "para_end": true,
+  "text": "Theo một số sách sử, Ô Mã Nhi trúng kế khích tướng và thúc quân đuổi theo.",
+  "tts": "Theo một số sách sử, Ô Mã Nhi trúng kế khích tướng và thúc quân đuổi theo.",
+  "words": 17
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 9,
+  "para_end": true,
+  "text": "Nguyễn Khoái, chỉ huy quân Thánh Dực, cũng ra khiêu chiến, nhử thuyền địch tiến vào khúc sông đã cắm cọc.",
+  "tts": "Nguyễn Khoái, chỉ huy quân Thánh Dực, cũng ra khiêu chiến, nhử thuyền địch tiến vào khúc sông đã cắm cọc.",
+  "words": 21
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Thuyền Nguyên vào sông",
+  "para": 10,
+  "para_end": true,
+  "text": "Đoàn thuyền Nguyên càng lúc càng đi sâu vào khu vực trận địa.",
+  "tts": "Đoàn thuyền Nguyên càng lúc càng đi sâu vào khu vực trận địa.",
+  "words": 13
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 0,
+  "para_end": true,
+  "text": "Rồi thủy triều đổi chiều.",
+  "tts": "Rồi thủy triều đổi chiều.",
+  "words": 5
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 1,
+  "para_end": true,
+  "text": "Nước sông rút dần.",
+  "tts": "Nước sông rút dần.",
+  "words": 4
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 2,
+  "para_end": true,
+  "text": "Những ngọn cọc nhô lên, ngay dưới những chiếc thuyền chiến lớn.",
+  "tts": "Những ngọn cọc nhô lên, ngay dưới những chiếc thuyền chiến lớn.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 3,
+  "para_end": true,
+  "text": "Thuyền Nguyên mắc lại ở khúc sông có cọc.",
+  "tts": "Thuyền Nguyên mắc lại ở khúc sông có cọc.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 4,
+  "para_end": true,
+  "text": "Đội hình tan loạn.",
+  "tts": "Đội hình tan loạn.",
+  "words": 4
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 5,
+  "para_end": true,
+  "text": "Đúng lúc ấy, quân nhà Trần quay lại, đánh thẳng vào đội hình đối phương.",
+  "tts": "Đúng lúc ấy, quân nhà Trần quay lại, đánh thẳng vào đội hình đối phương.",
+  "words": 15
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 6,
+  "para_end": true,
+  "text": "Thuyền của họ nhỏ và nhẹ, nên vẫn xoay trở được giữa những hàng cọc.",
+  "tts": "Thuyền của họ nhỏ và nhẹ, nên vẫn xoay trở được giữa những hàng cọc.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo các sách sử, thủy quân nhà Trần kéo ra từ nhiều nhánh sông để chặn đầu thuyền địch.",
+  "tts": "Theo các sách sử, thủy quân nhà Trần kéo ra từ nhiều nhánh sông để chặn đầu thuyền địch.",
+  "words": 19
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 8,
+  "para_end": true,
+  "text": "Thuyền của hai vua theo con nước rút, đánh vào phía sau đội hình địch.",
+  "tts": "Thuyền của hai vua theo con nước rút, đánh vào phía sau đội hình địch.",
+  "words": 15
+ },
+ {
+  "id": 24,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 9,
+  "para_end": true,
+  "text": "Nhiều thuyền Nguyên bốc cháy.",
+  "tts": "Nhiều thuyền Nguyên bốc cháy.",
+  "words": 5
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "Nước rút",
+  "para": 10,
+  "para_end": true,
+  "text": "Lửa lan trên mặt sông, giữa những chiếc thuyền không thể rời chỗ.",
+  "tts": "Lửa lan trên mặt sông, giữa những chiếc thuyền không thể rời chỗ.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 0,
+  "para_end": true,
+  "text": "Có những toán quân bỏ thuyền lên bờ để thoát thân.",
+  "tts": "Có những toán quân bỏ thuyền lên bờ để thoát thân.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên bờ, quân nhà Trần đã mai phục sẵn.",
+  "tts": "Trên bờ, quân nhà Trần đã mai phục sẵn.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 2,
+  "para_end": true,
+  "text": "Cái bẫy không chỉ ở dưới nước.",
+  "tts": "Cái bẫy không chỉ ở dưới nước.",
+  "words": 7
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo Nguyên sử, Phàn Tiếp chiến đấu từ giờ mão đến giờ dậu.",
+  "tts": "Theo Nguyên sử, Phàn Tiếp chiến đấu từ giờ mão đến giờ dậu.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 4,
+  "para_end": true,
+  "text": "Tức là từ sáng sớm đến chiều tối.",
+  "tts": "Tức là từ sáng sớm đến chiều tối.",
+  "words": 8
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 5,
+  "para_end": true,
+  "text": "Thuyền của ông mắc cạn khi nước rút.",
+  "tts": "Thuyền của ông mắc cạn khi nước rút.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông bị thương và bị bắt.",
+  "tts": "Ông bị thương và bị bắt.",
+  "words": 6
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 7,
+  "para_end": true,
+  "text": "Còn Ô Mã Nhi bị quân nhà Trần bắt sống.",
+  "tts": "Còn Ô Mã Nhi bị quân nhà Trần bắt sống.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 8,
+  "para_end": true,
+  "text": "Ông bị dẫn đến trước Thượng hoàng.",
+  "tts": "Ông bị dẫn đến trước Thượng hoàng.",
+  "words": 7
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 9,
+  "para_end": true,
+  "text": "Thoát Hoan không đến được để cứu viện.",
+  "tts": "Thoát Hoan không đến được để cứu viện.",
+  "words": 8
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Hai bờ sông",
+  "para": 10,
+  "para_end": true,
+  "text": "Đạo thủy quân ấy đã bị đánh tan.",
+  "tts": "Đạo thủy quân ấy đã bị đánh tan.",
+  "words": 8
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 0,
+  "para_end": true,
+  "text": "Sử cũ chép quân nhà Trần bắt được hơn bốn trăm chiến thuyền của quân Nguyên.",
+  "tts": "Sử cũ chép quân nhà Trần bắt được hơn bốn trăm chiến thuyền của quân Nguyên.",
+  "words": 16
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 1,
+  "para_end": true,
+  "text": "Số quân bị giết và bị bắt thì mỗi nguồn ghi một khác, từ hơn bốn vạn đến khoảng tám vạn.",
+  "tts": "Số quân bị giết và bị bắt thì mỗi nguồn ghi một khác, từ hơn bốn vạn đến khoảng tám vạn.",
+  "words": 21
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 2,
+  "para_end": true,
+  "text": "Vì vậy, người viết sử thường chỉ nói chắc một điều.",
+  "tts": "Vì vậy, người viết sử thường chỉ nói chắc một điều.",
+  "words": 11
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 3,
+  "para_end": true,
+  "text": "Thủy quân Nguyên đã bị tiêu diệt ngay trên sông Bạch Đằng.",
+  "tts": "Thủy quân Nguyên đã bị tiêu diệt ngay trên sông Bạch Đằng.",
+  "words": 12
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhiều sử gia xem đây là một trong những trận thủy chiến lớn nhất lịch sử Việt Nam.",
+  "tts": "Nhiều sử gia xem đây là một trong những trận thủy chiến lớn nhất lịch sử Việt Nam.",
+  "words": 18
+ },
+ {
+  "id": 42,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng chiến thắng trên sông chưa phải là hồi kết.",
+  "tts": "Nhưng chiến thắng trên sông chưa phải là hồi kết.",
+  "words": 10
+ },
+ {
+  "id": 43,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 6,
+  "para_end": true,
+  "text": "Đạo quân bộ của Thoát Hoan vẫn đang tìm đường về phía biên giới.",
+  "tts": "Đạo quân bộ của Thoát Hoan vẫn đang tìm đường về phía biên giới.",
+  "words": 14
+ },
+ {
+  "id": 44,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 7,
+  "para_end": true,
+  "text": "Ô Mã Nhi và Phàn Tiếp thì còn đang bị giam giữ.",
+  "tts": "Ô Mã Nhi và Phàn Tiếp thì còn đang bị giam giữ.",
+  "words": 12
+ },
+ {
+  "id": 45,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 8,
+  "para_end": true,
+  "text": "Số phận của họ ra sao?",
+  "tts": "Số phận của họ ra sao?",
+  "words": 6
+ },
+ {
+  "id": 46,
+  "part": 5,
+  "part_title": "Chiều tối ngày 9 tháng 4",
+  "para": 9,
+  "para_end": true,
+  "text": "Ở phần sau, ta sẽ đi tiếp qua những ngày và những năm sau trận đánh.",
+  "tts": "Ở phần sau, ta sẽ đi tiếp qua những ngày và những năm sau trận đánh.",
+  "words": 16
+ }
+]

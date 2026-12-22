@@ -1,0 +1,21 @@
+# Nguồn đã kiểm — Dạ Trạch / Triệu Quang Phục (tập 23)
+Đã đọc: vi.wikipedia "Triệu Việt Vương" (= Triệu Quang Phục), en.wikipedia "Triệu Việt Vương", en.wikipedia "Early Lý dynasty", zh.wikisource Đại Việt sử ký toàn thư Ngoại kỷ quyển 4 (chữ Hán). Chưa đọc công trình học thuật riêng (Phan Huy Lê); nguồn wiki cùng dựa Toàn thư.
+## Dùng
+- "Giữa thế kỷ 6"; Lý Nam Đế dựng Vạn Xuân; Trần Bá Tiên (tướng Lương) tiến đánh; Lý Nam Đế rút lui giao việc quân cho Triệu Quang Phục; rút vào đầm Dạ Trạch có nền đất cao; ban ngày giấu khói lửa, ban đêm dùng thuyền độc mộc ra đánh doanh trại Trần Bá Tiên (thuyền độc mộc: Toàn thư + vi.wiki, đơn gốc); danh hiệu Dạ Trạch Vương; Trần Bá Tiên rút do loạn bên Lương (không nêu năm); xưng Triệu Việt Vương; năm 571 thua Lý Phật Tử (4 nguồn).
+## BỎ
+- Mọi năm 545/546/548/550/555/557 (lệch); nguyên nhân và năm Lý Nam Đế mất; truyền thuyết móng rồng và hôn nhân Nhã Lang–Cảo Nương (huyền thoại); quan hệ Lý Phật Tử–Lý Thiên Bảo; hướng chia lãnh thổ; "kinh đô bị đốt" (chỉ en.wiki); nơi mất (Đại Nha) bỏ vì không cần.
+
+## Mở rộng 12/2026
+Đã đọc: vi.wikipedia "Lý Nam Đế", "Triệu Quang Phục", Toàn thư Ngoại kỷ 4 (zh.wikisource), Tư trị thông giám quyển 159, en.wikipedia "Early Lý dynasty". Chưa đọc Taylor, Phan Huy Lê, Britannica.
+- DÙNG (>=2 nguồn): Lý Bí nổi dậy đuổi Tiêu Tư (không nêu năm); 544 xưng đế, nước Vạn Xuân; 545 Dương Phiêu chỉ huy, Trần Bá Tiên phó tướng; thua Chu Diên (3 vạn quân) và cửa sông Tô Lịch; tháng giêng 546 Gia Ninh thất thủ; lui động Khuất Lão giao việc quân cho Triệu Quang Phục; cha Triệu Túc người Chu Diên; Dạ Trạch ở vùng Chu Diên; ban ngày giấu khói/đêm thuyền độc mộc; Dạ Trạch Vương; 548 Lý Nam Đế mất vì bệnh (Toàn thư + vi.wiki); 548 Triệu xưng vương (Toàn thư, nói "theo Toàn thư"); 550 loạn Hầu Cảnh, Trần Bá Tiên bị gọi về (Toàn thư + vi.wiki); 571 thua Lý Phật Tử, tự vẫn ở Đại Nha (theo Toàn thư; vi.wiki còn nêu cửa Đáy).
+- BỎ: năm khởi nghĩa của Lý Bí (541/542/543); 557 (en.wiki) cho việc Trần Bá Tiên rút; kinh đô (Long Biên/Tô Lịch) và "Khai Quốc"; Phạm Tu/Lý Phục Man 543; truyền thuyết móng rồng, Nhã Lang–Cảo Nương; quan hệ Lý Phật Tử–Lý Thiên Bảo; cái chết "bị Lạo giết"; thuộc năm Lý Nam Đế mất theo en.wiki (547).
+
+## Phân phần lại 12/2026
+Trục: Phần 1 = Lý Bí/Vạn Xuân -> quân Lương 545 -> Gia Ninh 1.546 -> Điển Triệt (8.546) -> Khuất Lão, giao việc cho Triệu Quang Phục -> Dạ Trạch, du kích, thế giằng co -> 548 Lý Nam Đế mất, Triệu xưng vương. KHÔNG kể Hầu Cảnh/Dương Sàn/571 (sang Phần 2, ep23b). Đoạn "Giằng co" + Điển Triệt chuyển từ ep23b sang đây.
+Đã ĐỌC lại (12/2026): vi.wikipedia "Lý Nam Đế", "Triệu Việt Vương", "Trần Bá Tiên"; zh.wikisource Toàn thư Ngoại kỷ q.4 (nguyên văn 甲子...建國號曰萬春; 帝率眾三萬拒之，敗於朱鳶，又敗於蘇歷江口; 覇先等克嘉寧城。帝入新昌獠中; 秋八月...率二萬屯典澈湖; 江水暴漲七尺; 委大將趙光復守國，調兵擊覇先; 周廻不知里數，草木榛莽; 率二萬餘人屯澤中址; 晝則泯絶煙火人跡，夜則以獨木船出兵擊覇先營; 覇先...竟不能得; 南帝...薨。乃稱王).
+- DÙNG mới (Toàn thư + vi.wiki): niên hiệu Thiên Đức, lập trăm quan (544); Triệu Túc/Quang Phục theo Lý Bí; Bá Tiên giữ chức TƯ MÃ (vi.wiki Trần Bá Tiên + Lý Nam Đế; sửa "phó tướng" cũ); Gia Ninh hạ 1.546 -> Tân Xương (người Lạo); Điển Triệt tháng 8, 2 vạn quân, nước dâng 7 thước, Bá Tiên theo dòng; Khuất Lão, giao "đại tướng" Quang Phục; hơn 2 vạn người vào đầm, đầm rộng không biết chu vi (Toàn thư gốc); thứ tự Gia Ninh -> Điển Triệt -> giao việc -> Dạ Trạch (Toàn thư + vi.wiki Lý Nam Đế).
+- BỎ/hedge: "Đầu thế kỷ sáu" đổi thành "Những năm 540" (khởi nghĩa 541/542/543 lệch); Tinh Thiều/Phạm Tu tử trận ở Tô Lịch (chỉ vi.wiki, Toàn thư không có); Hợp Phố 542, Lâm Ấp 543; rắn độc/lạc đường trong đầm (đơn nguồn); "cướp lương địch" (vi.wiki, Toàn thư không rõ: chỉ giữ "chuẩn bị lương thực"); Tả tướng quân (vi.wiki) dùng "đại tướng" theo Toàn thư; địa danh bãi Màn Trò/Hưng Yên (vi.wiki, đơn nguồn); ngày mất 13/4/548 dương lịch và "lam chướng" (đơn nguồn, chỉ "vì bệnh"); năm Trần Bá Tiên rút (548 vs 550 lệch): không nêu năm trong Phần 1.
+- Vấn đề: tên "Dương Sàn/Sàn" (vi.wiki Triệu Việt Vương viết Sàn): giữ "Sân" như ep23b.
+
+## Rà soát 12/2026
+Đã đọc lại: Toàn thư Ngoại kỷ q.4, vi.wiki "Lý Nam Đế". Xác nhận: 544 Thiên Đức/Vạn Xuân; Dương Phiêu làm thứ sử Giao Châu, Bá Tiên tư mã (545); Gia Ninh 1.546; Điển Triệt tháng 8; Khuất Lão; Nam Đế mất 548. Tên tì tướng đúng là Dương SÀN (xem ep23b), không còn dùng "Sân". Sửa lời: "Ông tính vây" mơ hồ chủ ngữ thành "Trần Bá Tiên bèn tính vây".

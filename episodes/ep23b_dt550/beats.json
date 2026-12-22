@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Triệu Quang Phục giữ vững đầm Dạ Trạch trước quân Lương, trong lúc Trần Bá Tiên chờ quân ông hết lương.",
+  "tts": "Ở phần trước, Triệu Quang Phục giữ vững đầm Dạ Trạch trước quân Lương, trong lúc Trần Bá Tiên chờ quân ông hết lương.",
+  "words": 24
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng giữ được đầm chưa có nghĩa là giữ được nước.",
+  "tts": "Nhưng giữ được đầm chưa có nghĩa là giữ được nước.",
+  "words": 11
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần này kể chuyện sau Dạ Trạch.",
+  "tts": "Phần này kể chuyện sau Dạ Trạch.",
+  "words": 7
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Một cuộc loạn ở phương Bắc, một cuộc giảng hòa, và một lời hứa bị phá bỏ.",
+  "tts": "Một cuộc loạn ở phương Bắc, một cuộc giảng hòa, và một lời hứa bị phá bỏ.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 548, bên nước Lương, tướng Hầu Cảnh nổi loạn.",
+  "tts": "Năm năm trăm bốn mươi tám, bên nước Lương, tướng Hầu Cảnh nổi loạn.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông ta kéo quân đến kinh đô Kiến Khang.",
+  "tts": "Ông ta kéo quân đến kinh đô Kiến Khang.",
+  "words": 9
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 549, Hầu Cảnh chiếm được Đài Thành, và Lương Vũ Đế qua đời.",
+  "tts": "Năm năm trăm bốn mươi chín, Hầu Cảnh chiếm được Đài Thành, và Lương Vũ Đế qua đời.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 550, theo Toàn thư, nhà Lương gọi Trần Bá Tiên về, để lại tì tướng Dương Sàn đánh Triệu Quang Phục.",
+  "tts": "Năm năm trăm năm mươi, theo Toàn thư, nhà Lương gọi Trần Bá Tiên về, để lại tì tướng Dương Sàn đánh Triệu Quang Phục.",
+  "words": 22
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Triệu Quang Phục cho quân phản công.",
+  "tts": "Triệu Quang Phục cho quân phản công.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Dương Sàn chống cự, thua và tử trận.",
+  "tts": "Dương Sàn chống cự, thua và tử trận.",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 6,
+  "para_end": true,
+  "text": "Quân Lương tan vỡ, chạy về phía bắc.",
+  "tts": "Quân Lương tan vỡ, chạy về phía bắc.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 7,
+  "para_end": true,
+  "text": "Triệu Việt Vương vào ở thành Long Biên.",
+  "tts": "Triệu Việt Vương vào ở thành Long Biên.",
+  "words": 8
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 8,
+  "para_end": true,
+  "text": "Còn Trần Bá Tiên, về đến Trung Hoa, góp công dẹp Hầu Cảnh.",
+  "tts": "Còn Trần Bá Tiên, về đến Trung Hoa, góp công dẹp Hầu Cảnh.",
+  "words": 13
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Loạn Hầu Cảnh",
+  "para": 9,
+  "para_end": true,
+  "text": "Năm 552, Hầu Cảnh bị giết.",
+  "tts": "Năm năm trăm năm mươi hai, Hầu Cảnh bị giết.",
+  "words": 6
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 0,
+  "para_end": true,
+  "text": "Lúc này, Lý Thiên Bảo, người cùng họ với Lý Nam Đế, đang ở vùng người Di Lạo.",
+  "tts": "Lúc này, Lý Thiên Bảo, người cùng họ với Lý Nam Đế, đang ở vùng người Di Lạo.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông xưng là Đào Lang Vương, lập nước Dã Năng.",
+  "tts": "Ông xưng là Đào Lang Vương, lập nước Dã Năng.",
+  "words": 10
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 555, Lý Thiên Bảo mất mà không có con nối dõi.",
+  "tts": "Năm năm trăm năm mươi lăm, Lý Thiên Bảo mất mà không có con nối dõi.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 3,
+  "para_end": true,
+  "text": "Mọi người tôn Lý Phật Tử, một tướng cùng họ, lên thay.",
+  "tts": "Mọi người tôn Lý Phật Tử, một tướng cùng họ, lên thay.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo Toàn thư, Lý Phật Tử đem quân xuống phía đông đánh Triệu Việt Vương ở huyện Thái Bình.",
+  "tts": "Theo Toàn thư, Lý Phật Tử đem quân xuống phía đông đánh Triệu Việt Vương ở huyện Thái Bình.",
+  "words": 19
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhiều trận diễn ra, không bên nào phân được thắng bại.",
+  "tts": "Nhiều trận diễn ra, không bên nào phân được thắng bại.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 6,
+  "para_end": true,
+  "text": "Hai bên giảng hòa, chia địa giới ở châu Quân Thần.",
+  "tts": "Hai bên giảng hòa, chia địa giới ở châu Quân Thần.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 7,
+  "para_end": true,
+  "text": "Lý Phật Tử lui về thành Ô Diên.",
+  "tts": "Lý Phật Tử lui về thành Ô Diên.",
+  "words": 8
+ },
+ {
+  "id": 23,
+  "part": 3,
+  "part_title": "Họ Lý trở lại",
+  "para": 8,
+  "para_end": true,
+  "text": "Về sau, con trai Lý Phật Tử cầu hôn con gái Triệu Việt Vương, và hai nhà kết thành thông gia.",
+  "tts": "Về sau, con trai Lý Phật Tử cầu hôn con gái Triệu Việt Vương, và hai nhà kết thành thông gia.",
+  "words": 21
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 0,
+  "para_end": true,
+  "text": "Rồi đến năm 571.",
+  "tts": "Rồi đến năm năm trăm bảy mươi mốt.",
+  "words": 4
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Toàn thư, Lý Phật Tử bội ước, cất quân đánh úp Triệu Việt Vương.",
+  "tts": "Theo Toàn thư, Lý Phật Tử bội ước, cất quân đánh úp Triệu Việt Vương.",
+  "words": 15
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông thúc ngựa chạy đến cửa biển Đại Nha, bị nước chắn lối.",
+  "tts": "Ông thúc ngựa chạy đến cửa biển Đại Nha, bị nước chắn lối.",
+  "words": 13
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 3,
+  "para_end": true,
+  "text": "Toàn thư chép ông than rằng mình đã cùng đường, rồi gieo mình xuống biển.",
+  "tts": "Toàn thư chép ông than rằng mình đã cùng đường, rồi gieo mình xuống biển.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ Triệu mất nước từ đó.",
+  "tts": "Họ Triệu mất nước từ đó.",
+  "words": 6
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 5,
+  "para_end": true,
+  "text": "Lý Phật Tử xưng là Nam Đế, đóng đô ở Ô Diên, rồi dời lên Phong Châu.",
+  "tts": "Lý Phật Tử xưng là Nam Đế, đóng đô ở Ô Diên, rồi dời lên Phong Châu.",
+  "words": 17
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Năm 571",
+  "para": 6,
+  "para_end": true,
+  "text": "Đời sau gọi ông là Hậu Lý Nam Đế.",
+  "tts": "Đời sau gọi ông là Hậu Lý Nam Đế.",
+  "words": 9
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 589, nhà Tùy diệt nhà Trần, thống nhất Trung Hoa.",
+  "tts": "Năm năm trăm tám mươi chín, nhà Tùy diệt nhà Trần, thống nhất Trung Hoa.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhà Trần ấy do Trần Bá Tiên lập nên năm 557, sau khi ông phế vua Lương.",
+  "tts": "Nhà Trần ấy do Trần Bá Tiên lập nên năm năm trăm năm mươi bảy, sau khi ông phế vua Lương.",
+  "words": 17
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Chính ông là người từng không hạ nổi đầm Dạ Trạch.",
+  "tts": "Chính ông là người từng không hạ nổi đầm Dạ Trạch.",
+  "words": 11
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ năm 571, Lý Phật Tử cai trị Vạn Xuân suốt ba mươi mốt năm.",
+  "tts": "Từ năm năm trăm bảy mươi mốt, Lý Phật Tử cai trị Vạn Xuân suốt ba mươi mốt năm.",
+  "words": 15
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Năm 602, nhà Tùy sai Lưu Phương đem quân sang đánh Vạn Xuân.",
+  "tts": "Năm sáu trăm linh hai, nhà Tùy sai Lưu Phương đem quân sang đánh Vạn Xuân.",
+  "words": 13
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Lý Phật Tử đầu hàng.",
+  "tts": "Lý Phật Tử đầu hàng.",
+  "words": 5
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Nhà Tùy sang đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Nước Vạn Xuân chấm dứt, đất này lại bị phương Bắc cai trị.",
+  "tts": "Nước Vạn Xuân chấm dứt, đất này lại bị phương Bắc cai trị.",
+  "words": 13
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Dạ Trạch thắng được giặc ngoài.",
+  "tts": "Dạ Trạch thắng được giặc ngoài.",
+  "words": 6
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng Vạn Xuân không vượt qua được cuộc tranh giành bên trong.",
+  "tts": "Nhưng Vạn Xuân không vượt qua được cuộc tranh giành bên trong.",
+  "words": 12
+ },
+ {
+  "id": 40,
+  "part": 6,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Một chiến thắng bằng đầm lầy và bóng đêm giữ được đất trong vài chục năm.",
+  "tts": "Một chiến thắng bằng đầm lầy và bóng đêm giữ được đất trong vài chục năm.",
+  "words": 16
+ },
+ {
+  "id": 41,
+  "part": 6,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Cái giá của nội chiến là cả một nước.",
+  "tts": "Cái giá của nội chiến là cả một nước.",
+  "words": 9
+ },
+ {
+  "id": 42,
+  "part": 6,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Đầm lầy Dạ Trạch, nơi một chiến thắng không đủ cứu cả một nước.",
+  "tts": "Đầm lầy Dạ Trạch, nơi một chiến thắng không đủ cứu cả một nước.",
+  "words": 14
+ }
+]

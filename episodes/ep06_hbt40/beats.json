@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa xuân năm 40, ở vùng đồng bằng sông Hồng, một người phụ nữ dựng cờ khởi nghĩa.",
+  "tts": "Mùa xuân năm bốn mươi, ở vùng đồng bằng sông Hồng, một người phụ nữ dựng cờ khởi nghĩa.",
+  "words": 18
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": false,
+  "text": "Bà tên là Trưng Trắc.",
+  "tts": "Bà tên là Trưng Trắc.",
+  "words": 5
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bên bà là người em gái, Trưng Nhị.",
+  "tts": "Bên bà là người em gái, Trưng Nhị.",
+  "words": 8
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Chẳng bao lâu, thái thú nhà Hán phải bỏ chạy, hàng chục thành ấp rơi vào tay nghĩa quân.",
+  "tts": "Chẳng bao lâu, thái thú nhà Hán phải bỏ chạy, hàng chục thành ấp rơi vào tay nghĩa quân.",
+  "words": 19
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì sao hai người phụ nữ làm nên chuyện lớn như vậy?",
+  "tts": "Vì sao hai người phụ nữ làm nên chuyện lớn như vậy?",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Câu trả lời bắt đầu từ khoảng một thế kỷ rưỡi trước đó.",
+  "tts": "Câu trả lời bắt đầu từ khoảng một thế kỷ rưỡi trước đó.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 111 trước Công nguyên, nhà Tây Hán diệt nước Nam Việt, rồi đặt đất này thành quận Giao Chỉ.",
+  "tts": "Năm một trăm mười một trước Công nguyên, nhà Tây Hán diệt nước Nam Việt, rồi đặt đất này thành quận Giao Chỉ.",
+  "words": 20
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối đời Tây Hán, Tích Quang làm thái thú Giao Chỉ; đầu đời Đông Hán, Nhâm Diên làm thái thú Cửu Chân.",
+  "tts": "Cuối đời Tây Hán, Tích Quang làm thái thú Giao Chỉ; đầu đời Đông Hán, Nhâm Diên làm thái thú Cửu Chân.",
+  "words": 22
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai người này đem lễ nghĩa và phong tục Hán vào đất Việt, từ chuyện hôn nhân đến cách ăn mặc.",
+  "tts": "Hai người này đem lễ nghĩa và phong tục Hán vào đất Việt, từ chuyện hôn nhân đến cách ăn mặc.",
+  "words": 21
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 3,
+  "para_end": true,
+  "text": "Với người Lạc Việt, đó là nguy cơ mất đi cách sống riêng của mình.",
+  "tts": "Với người Lạc Việt, đó là nguy cơ mất đi cách sống riêng của mình.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 4,
+  "para_end": true,
+  "text": "Rồi Tô Định sang làm thái thú Giao Chỉ.",
+  "tts": "Rồi Tô Định sang làm thái thú Giao Chỉ.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 5,
+  "para_end": false,
+  "text": "Sử cũ chép ông ta tham lam, tàn bạo.",
+  "tts": "Sử cũ chép ông ta tham lam, tàn bạo.",
+  "words": 9
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 5,
+  "para_end": true,
+  "text": "Thuế khóa và phu dịch ngày càng nặng.",
+  "tts": "Thuế khóa và phu dịch ngày càng nặng.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Giao Chỉ dưới ách đô hộ",
+  "para": 6,
+  "para_end": true,
+  "text": "Dùng luật nhà Hán, Tô Định trói buộc người Việt, có thủ lĩnh bị giết hại.",
+  "tts": "Dùng luật nhà Hán, Tô Định trói buộc người Việt, có thủ lĩnh bị giết hại.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Người cầm cờ",
+  "para": 0,
+  "para_end": true,
+  "text": "Trưng Trắc và Trưng Nhị là con gái một gia đình lạc tướng ở Mê Linh.",
+  "tts": "Trưng Trắc và Trưng Nhị là con gái một gia đình lạc tướng ở Mê Linh.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Người cầm cờ",
+  "para": 1,
+  "para_end": true,
+  "text": "Chồng Trưng Trắc là Thi Sách, thuộc dòng lạc tướng vùng Chu Diên.",
+  "tts": "Chồng Trưng Trắc là Thi Sách, thuộc dòng lạc tướng vùng Chu Diên.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Người cầm cờ",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhiều sử sách chép rằng Tô Định đã giết Thi Sách.",
+  "tts": "Nhiều sử sách chép rằng Tô Định đã giết Thi Sách.",
+  "words": 11
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Người cầm cờ",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng các nguồn khác kể không giống nhau, và điều họ đều nhắc tới là ách cai trị nặng nề.",
+  "tts": "Nhưng các nguồn khác kể không giống nhau, và điều họ đều nhắc tới là ách cai trị nặng nề.",
+  "words": 20
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Người cầm cờ",
+  "para": 4,
+  "para_end": true,
+  "text": "Tương truyền, Hai Bà làm lễ thề ở cửa sông Hát, tại Hát Môn.",
+  "tts": "Tương truyền, Hai Bà làm lễ thề ở cửa sông Hát, tại Hát Môn.",
+  "words": 14
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 0,
+  "para_end": true,
+  "text": "Sử nhà Hán chép rằng vào tháng 2 năm 40, Trưng Trắc nổi dậy và chiếm được các thành ấp.",
+  "tts": "Sử nhà Hán chép rằng vào tháng hai năm bốn mươi, Trưng Trắc nổi dậy và chiếm được các thành ấp.",
+  "words": 20
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 1,
+  "para_end": true,
+  "text": "Các thủ lĩnh người Lạc Việt khắp nơi nô nức hưởng ứng.",
+  "tts": "Các thủ lĩnh người Lạc Việt khắp nơi nô nức hưởng ứng.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuộc nổi dậy lan sang Cửu Chân, Nhật Nam, và cả vùng Hợp Phố, nay thuộc Quảng Tây và Quảng Đông.",
+  "tts": "Cuộc nổi dậy lan sang Cửu Chân, Nhật Nam, và cả vùng Hợp Phố, nay thuộc Quảng Tây và Quảng Đông.",
+  "words": 21
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 3,
+  "para_end": true,
+  "text": "Tô Định không giữ nổi quận, phải bỏ chạy về Nam Hải.",
+  "tts": "Tô Định không giữ nổi quận, phải bỏ chạy về Nam Hải.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo các bộ sử xưa, nghĩa quân lấy được 65 thành.",
+  "tts": "Theo các bộ sử xưa, nghĩa quân lấy được sáu mươi lăm thành.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 5,
+  "para_end": false,
+  "text": "Con số này còn tranh cãi.",
+  "tts": "Con số này còn tranh cãi.",
+  "words": 6
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngô Thì Sĩ đếm lại từng thành và chỉ được 56.",
+  "tts": "Ngô Thì Sĩ đếm lại từng thành và chỉ được năm mươi sáu.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 6,
+  "para_end": true,
+  "text": "Dù con số là bao nhiêu, đây vẫn là một cuộc nổi dậy rất rộng.",
+  "tts": "Dù con số là bao nhiêu, đây vẫn là một cuộc nổi dậy rất rộng.",
+  "words": 15
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Mùa xuân năm 40",
+  "para": 7,
+  "para_end": true,
+  "text": "Tương truyền, bên cạnh Hai Bà có nhiều nữ tướng cùng cầm quân.",
+  "tts": "Tương truyền, bên cạnh Hai Bà có nhiều nữ tướng cùng cầm quân.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau chiến thắng, Trưng Trắc được tôn làm vua.",
+  "tts": "Sau chiến thắng, Trưng Trắc được tôn làm vua.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử cũ, bà xưng là Trưng Vương và đóng đô ở Mê Linh, quê hương của mình.",
+  "tts": "Theo sử cũ, bà xưng là Trưng Vương và đóng đô ở Mê Linh, quê hương của mình.",
+  "words": 18
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 2,
+  "para_end": true,
+  "text": "Hiện còn rất ít ghi chép về cách bà cai quản đất nước.",
+  "tts": "Hiện còn rất ít ghi chép về cách bà cai quản đất nước.",
+  "words": 13
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 3,
+  "para_end": true,
+  "text": "Lần đầu tiên sau khoảng một thế kỷ rưỡi dưới ách đô hộ, người Việt tự đứng đầu quê hương mình.",
+  "tts": "Lần đầu tiên sau khoảng một thế kỷ rưỡi dưới ách đô hộ, người Việt tự đứng đầu quê hương mình.",
+  "words": 21
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng ở Lạc Dương, vua Hán Quang Vũ không chịu để mất Giao Chỉ.",
+  "tts": "Nhưng ở Lạc Dương, vua Hán Quang Vũ không chịu để mất Giao Chỉ.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 5,
+  "para_end": true,
+  "text": "Triều đình bắt đầu chuẩn bị một cuộc viễn chinh, và chọn một lão tướng dày dạn trận mạc, Mã Viện.",
+  "tts": "Triều đình bắt đầu chuẩn bị một cuộc viễn chinh, và chọn một lão tướng dày dạn trận mạc, Mã Viện.",
+  "words": 21
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Nước của Trưng Vương",
+  "para": 6,
+  "para_end": true,
+  "text": "Ở phần sau, đại quân nhà Hán kéo xuống phương nam, và Hai Bà phải đối mặt thử thách lớn nhất.",
+  "tts": "Ở phần sau, đại quân nhà Hán kéo xuống phương nam, và Hai Bà phải đối mặt thử thách lớn nhất.",
+  "words": 21
+ }
+]

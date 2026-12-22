@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa thu năm 1075, ở vùng biên giới phía bắc Đại Việt, một cuộc hành quân bắt đầu.",
+  "tts": "Mùa thu năm một nghìn không trăm bảy mươi lăm, ở vùng biên giới phía bắc Đại Việt, một cuộc hành quân bắt đầu.",
+  "words": 18
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Đại Việt không chờ giặc, mà tiến sang đất nhà Tống, nơi một đạo quân lớn đang được dồn lại để đánh xuống phương Nam.",
+  "tts": "Quân Đại Việt không chờ giặc, mà tiến sang đất nhà Tống, nơi một đạo quân lớn đang được dồn lại để đánh xuống phương Nam.",
+  "words": 26
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Người cầm quân là Thái úy Lý Thường Kiệt.",
+  "tts": "Người cầm quân là Thái úy Lý Thường Kiệt.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là cuộc tiến công Ung Châu, phần đầu tiên.",
+  "tts": "Đây là cuộc tiến công Ung Châu, phần đầu tiên.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Triều đình trẻ tuổi",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1072, vua Lý Thánh Tông qua đời, Lý Nhân Tông lên ngôi khi còn rất nhỏ.",
+  "tts": "Năm một nghìn không trăm bảy mươi hai, vua Lý Thánh Tông qua đời, Lý Nhân Tông lên ngôi khi còn rất nhỏ.",
+  "words": 17
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Triều đình trẻ tuổi",
+  "para": 1,
+  "para_end": true,
+  "text": "Việc nước do Thái phi Ỷ Lan nhiếp chính, với sự phò tá của Lý Thường Kiệt và Lý Đạo Thành.",
+  "tts": "Việc nước do Thái phi Ỷ Lan nhiếp chính, với sự phò tá của Lý Thường Kiệt và Lý Đạo Thành.",
+  "words": 21
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Triều đình trẻ tuổi",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhà Tống phải đối phó với nước Liêu và nước Tây Hạ, mất đất và phải nộp tiền của để giữ hòa bình.",
+  "tts": "Nhà Tống phải đối phó với nước Liêu và nước Tây Hạ, mất đất và phải nộp tiền của để giữ hòa bình.",
+  "words": 23
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Triều đình trẻ tuổi",
+  "para": 3,
+  "para_end": true,
+  "text": "Triều đình Tống, dưới ảnh hưởng của cải cách Vương An Thạch, nghĩ đến việc đánh các nước phía Nam để lấy lại thế mạnh.",
+  "tts": "Triều đình Tống, dưới ảnh hưởng của cải cách Vương An Thạch, nghĩ đến việc đánh các nước phía Nam để lấy lại thế mạnh.",
+  "words": 25
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Triều đình trẻ tuổi",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, Vương An Thạch cho rằng Đại Việt đang yếu.",
+  "tts": "Theo Đại Việt sử ký toàn thư, Vương An Thạch cho rằng Đại Việt đang yếu.",
+  "words": 16
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 0,
+  "para_end": true,
+  "text": "Việc chuẩn bị diễn ra ngay ở vùng Quảng Tây.",
+  "tts": "Việc chuẩn bị diễn ra ngay ở vùng Quảng Tây.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 1,
+  "para_end": true,
+  "text": "Thẩm Khởi, rồi Lưu Di, được giao phụ trách Quế Châu.",
+  "tts": "Thẩm Khởi, rồi Lưu Di, được giao phụ trách Quế Châu.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ huy động lực lượng địa phương, luyện quân, đóng thuyền, huấn luyện thủy chiến.",
+  "tts": "Họ huy động lực lượng địa phương, luyện quân, đóng thuyền, huấn luyện thủy chiến.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ còn hạn chế việc buôn bán của người Đại Việt trên đất Tống.",
+  "tts": "Họ còn hạn chế việc buôn bán của người Đại Việt trên đất Tống.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 4,
+  "para_end": true,
+  "text": "Ung Châu, nay là thành phố Nam Ninh, trở thành căn cứ xuất phát, nơi tập trung lương thảo và binh khí.",
+  "tts": "Ung Châu, nay là thành phố Nam Ninh, trở thành căn cứ xuất phát, nơi tập trung lương thảo và binh khí.",
+  "words": 22
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 5,
+  "para_end": true,
+  "text": "Chỉ huy ở đó là tri châu Tô Giám.",
+  "tts": "Chỉ huy ở đó là tri châu Tô Giám.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo các nghiên cứu, khoảng 10 vạn quân mới được dồn về Ung, Khâm và Liêm.",
+  "tts": "Theo các nghiên cứu, khoảng mười vạn quân mới được dồn về Ung, Khâm và Liêm.",
+  "words": 16
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng đa số vẫn là tân binh, còn lực lượng thiện chiến từ phương Bắc chưa kịp điều xuống đủ.",
+  "tts": "Nhưng đa số vẫn là tân binh, còn lực lượng thiện chiến từ phương Bắc chưa kịp điều xuống đủ.",
+  "words": 20
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Nhà Tống chuẩn bị",
+  "para": 8,
+  "para_end": true,
+  "text": "Triều đình nhà Lý sớm biết rõ những động thái ấy.",
+  "tts": "Triều đình nhà Lý sớm biết rõ những động thái ấy.",
+  "words": 11
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 0,
+  "para_end": true,
+  "text": "Lý Thường Kiệt đứng trước hai lựa chọn.",
+  "tts": "Lý Thường Kiệt đứng trước hai lựa chọn.",
+  "words": 8
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 1,
+  "para_end": true,
+  "text": "Một là chờ giặc vào rồi mới đánh.",
+  "tts": "Một là chờ giặc vào rồi mới đánh.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai là ra tay trước, phá thế chuẩn bị của giặc ngay trên đất của chúng.",
+  "tts": "Hai là ra tay trước, phá thế chuẩn bị của giặc ngay trên đất của chúng.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử sách, ông nói: ngồi yên đợi giặc, không bằng đem quân ra trước để chặn thế mạnh của giặc.",
+  "tts": "Theo sử sách, ông nói: ngồi yên đợi giặc, không bằng đem quân ra trước để chặn thế mạnh của giặc.",
+  "words": 21
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 4,
+  "para_end": true,
+  "text": "Chủ trương ấy gọi là tiên phát chế nhân.",
+  "tts": "Chủ trương ấy gọi là tiên phát chế nhân.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 5,
+  "para_end": true,
+  "text": "Triều đình đã đồng ý.",
+  "tts": "Triều đình đã đồng ý.",
+  "words": 5
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Tiên phát chế nhân",
+  "para": 6,
+  "para_end": true,
+  "text": "Điều quan trọng là phải đánh khi quân Tống chưa kịp tập hợp.",
+  "tts": "Điều quan trọng là phải đánh khi quân Tống chưa kịp tập hợp.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 0,
+  "para_end": true,
+  "text": "Ông chia quân làm hai đạo.",
+  "tts": "Ông chia quân làm hai đạo.",
+  "words": 6
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 1,
+  "para_end": true,
+  "text": "Đạo bộ binh gồm quân các châu động vùng biên giới, dưới quyền các thủ lĩnh như Tông Đản, Lưu Kỷ và Hoàng Kim Mãn.",
+  "tts": "Đạo bộ binh gồm quân các châu động vùng biên giới, dưới quyền các thủ lĩnh như Tông Đản, Lưu Kỷ và Hoàng Kim Mãn.",
+  "words": 25
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 2,
+  "para_end": true,
+  "text": "Tông Đản là tù trưởng người Nùng, thông thuộc rừng núi, nhiều năm giao tranh với quan quân Tống ở vùng biên giới.",
+  "tts": "Tông Đản là tù trưởng người Nùng, thông thuộc rừng núi, nhiều năm giao tranh với quan quân Tống ở vùng biên giới.",
+  "words": 23
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 3,
+  "para_end": true,
+  "text": "Đạo này đánh các trại biên giới, kéo quân Tống về hướng tây.",
+  "tts": "Đạo này đánh các trại biên giới, kéo quân Tống về hướng tây.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 4,
+  "para_end": true,
+  "text": "Đạo chính do Lý Thường Kiệt chỉ huy, theo đường biển từ châu Vĩnh An, nay thuộc Quảng Ninh.",
+  "tts": "Đạo chính do Lý Thường Kiệt chỉ huy, theo đường biển từ châu Vĩnh An, nay thuộc Quảng Ninh.",
+  "words": 19
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 5,
+  "para_end": true,
+  "text": "Khi quân Tống bị kéo lên phía tây, các châu ven biển sẽ trở nên trống trải.",
+  "tts": "Khi quân Tống bị kéo lên phía tây, các châu ven biển sẽ trở nên trống trải.",
+  "words": 17
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông còn cho soạn bài Phạt Tống lộ bố văn.",
+  "tts": "Ông còn cho soạn bài Phạt Tống lộ bố văn.",
+  "words": 10
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 7,
+  "para_end": true,
+  "text": "Theo sử sách, bài văn nói rõ việc xuất quân là để phá âm mưu xâm lược của nhà Tống, nhắm vào triều đình chứ không nhắm vào dân thường.",
+  "tts": "Theo sử sách, bài văn nói rõ việc xuất quân là để phá âm mưu xâm lược của nhà Tống, nhắm vào triều đình chứ không nhắm vào dân thường.",
+  "words": 30
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Hai đạo quân",
+  "para": 8,
+  "para_end": true,
+  "text": "Ở phần sau, hai đạo quân ấy bắt đầu hành quân: từ trại Cổ Vạn đến hai châu Khâm và Liêm.",
+  "tts": "Ở phần sau, hai đạo quân ấy bắt đầu hành quân: từ trại Cổ Vạn đến hai châu Khâm và Liêm.",
+  "words": 21
+ }
+]

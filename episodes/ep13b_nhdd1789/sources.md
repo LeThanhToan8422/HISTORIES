@@ -1,0 +1,9 @@
+# Nguồn đã kiểm — Ngọc Hồi – Đống Đa 1789, Phần 2 (làm lại 12/2026)
+Nguồn đã ĐỌC: như Phần 1 (vi-wiki, en-wiki, historynet, giaoduc, znews [Đại Nam liệt truyện, Thanh sử cảo, Quân doanh kỷ lược]).
+## Phân phần: Giao thừa (25/1/1789) → hết mồng 5 (30/1)
+DÙNG: rời Tam Điệp đêm Giao thừa, hạ Gián Khẩu (vi-wiki, giaoduc, historynet, en-wiki); Nguyệt Quyết, Nhật Tảo (vi-wiki, giaoduc); tướng Thanh yến tiệc → "theo sử cũ" (giaoduc [Lê quý kỷ sự/Hoàng Lê], historynet, znews "attack came during a Qing feast"); Hà Hồi đêm mồng 3 = 28/1, ~20 km, kêu hàng, đầu hàng gần như không đánh, thu khí giới lương thực (giaoduc, vi-wiki, historynet, en-wiki); mồng 4 Nghị nghe tin, cho viện binh ra Ngọc Hồi (vi-wiki, giaoduc); Bảo tới Đại Áng (giaoduc, vi-wiki); Ngọc Hồi kiên cố, hào/chông/hố bẫy/mìn (historynet, vi-wiki [Đại Nam liệt truyện]); đạo Long đánh Khương Thượng đêm mồng 4, voi kéo đại bác (vi-wiki, historynet, giaoduc, znews); Sầm Nghi Đống chết (tự vẫn hoặc tử trận: nguồn lệch, nêu cả hai); mồng 5 = 30/1, mộc ván phủ rơm ướt (vi-wiki, en-wiki, historynet "water-soaked planks", znews "wooden shields") → "theo sử cũ"; voi xông, ngựa Thanh lùi, Quang Trung cưỡi voi (vi-wiki, en-wiki, znews, historynet); giáp lá cà (historynet); quân Thanh giẫm mìn, Hứa Thế Hanh, Trương Triều Long, Thượng Duy Thăng bị giết → ghi "theo Đại Nam liệt truyện" vì Thanh sử cảo nói hai người này ở bờ bắc sông; Văn Điển, Yên Quyết (znews, en-wiki); Đầm Mực, Quỳnh Đô, Bảo mai phục, voi giẫm (vi-wiki, giaoduc, historynet); đạo Long đánh bản doanh (vi-wiki, historynet, en-wiki).
+HEDGE "tương truyền": xác quân Thanh chôn thành gò Đống Đa (chỉ vi-wiki). BỎ: 600 quân cảm tử và 20 mộc (một nguồn), số voi/quân/thương vong, số đạo theo Ngô Thì Nhậm, mức "12 gò", giờ giấc chi tiết, loa. Chưa đọc: bản gốc sử cũ.
+
+
+## Rà soát 12/2026 (đợt 1)
+- Voi 'kéo' đại bác (khớp vi-wiki/historynet/giaoduc), bỏ gán Thánh vũ ký vì sources.md không có.

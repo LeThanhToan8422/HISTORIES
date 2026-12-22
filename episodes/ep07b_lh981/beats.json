@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, Lê Hoàn lên ngôi giữa lúc quân Tống chia hai đạo thủy bộ tiến vào Đại Cồ Việt.",
+  "tts": "Ở phần trước, Lê Hoàn lên ngôi giữa lúc quân Tống chia hai đạo thủy bộ tiến vào Đại Cồ Việt.",
+  "words": 21
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Bước sang đầu năm 981, hai bên bắt đầu giáp mặt.",
+  "tts": "Bước sang đầu năm chín trăm tám mươi mốt, hai bên bắt đầu giáp mặt.",
+  "words": 11
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Trận đầu tiên diễn ra ngay trên sông Bạch Đằng.",
+  "tts": "Trận đầu tiên diễn ra ngay trên sông Bạch Đằng.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 1 năm 981, quân Tống vào cửa sông Bạch Đằng.",
+  "tts": "Tháng một năm chín trăm tám mươi mốt, quân Tống vào cửa sông Bạch Đằng.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân ta ra chặn đánh trên sông.",
+  "tts": "Quân ta ra chặn đánh trên sông.",
+  "words": 7
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 2,
+  "para_end": true,
+  "text": "Các sách chép kết quả không giống nhau: có sách nói quân ta thắng, nhiều sách khác nói quân ta bất lợi và mất khoảng hai trăm thuyền.",
+  "tts": "Các sách chép kết quả không giống nhau: có sách nói quân ta thắng, nhiều sách khác nói quân ta bất lợi và mất khoảng hai trăm thuyền.",
+  "words": 28
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 3,
+  "para_end": true,
+  "text": "Sử Tống cũng ghi họ thu được hai trăm chiến thuyền, có sách ghi thêm hơn một nghìn quân ta bị giết.",
+  "tts": "Sử Tống cũng ghi họ thu được hai trăm chiến thuyền, có sách ghi thêm hơn một nghìn quân ta bị giết.",
+  "words": 22
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 4,
+  "para_end": true,
+  "text": "Dù thế nào, trận này không quyết định cả cuộc chiến.",
+  "tts": "Dù thế nào, trận này không quyết định cả cuộc chiến.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 5,
+  "para_end": true,
+  "text": "Lê Hoàn không dốc cả lực lượng vào một trận để ăn thua.",
+  "tts": "Lê Hoàn không dốc cả lực lượng vào một trận để ăn thua.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Cửa sông Bạch Đằng",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông lui quân, giữ lực lượng và tìm cách đánh khác.",
+  "tts": "Ông lui quân, giữ lực lượng và tìm cách đánh khác.",
+  "words": 11
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Tống có đông người, nhưng bị chia làm nhiều đạo.",
+  "tts": "Quân Tống có đông người, nhưng bị chia làm nhiều đạo.",
+  "words": 11
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 1,
+  "para_end": true,
+  "text": "Hầu Nhân Bảo là tổng chỉ huy, Tôn Toàn Hưng giữ chức phó, còn mỗi đạo lại do một tướng dẫn đầu.",
+  "tts": "Hầu Nhân Bảo là tổng chỉ huy, Tôn Toàn Hưng giữ chức phó, còn mỗi đạo lại do một tướng dẫn đầu.",
+  "words": 22
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 2,
+  "para_end": true,
+  "text": "Đạo bộ của Tôn Toàn Hưng bị quân ta chặn đánh trên đường tiến.",
+  "tts": "Đạo bộ của Tôn Toàn Hưng bị quân ta chặn đánh trên đường tiến.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 3,
+  "para_end": true,
+  "text": "Theo sử cũ, đạo bộ ấy không liên lạc được với các đạo còn lại.",
+  "tts": "Theo sử cũ, đạo bộ ấy không liên lạc được với các đạo còn lại.",
+  "words": 15
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 4,
+  "para_end": true,
+  "text": "Thủy quân ở Bạch Đằng cũng không phối hợp được với đạo bộ.",
+  "tts": "Thủy quân ở Bạch Đằng cũng không phối hợp được với đạo bộ.",
+  "words": 13
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai đạo Tống bị tách nhau.",
+  "tts": "Hai đạo Tống bị tách nhau.",
+  "words": 6
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 6,
+  "para_end": true,
+  "text": "Từ đó, quân ta quấy rối, chặn đường và cầm chân quân Tống suốt hơn hai tháng.",
+  "tts": "Từ đó, quân ta quấy rối, chặn đường và cầm chân quân Tống suốt hơn hai tháng.",
+  "words": 17
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Hai đạo quân lạc nhau",
+  "para": 7,
+  "para_end": true,
+  "text": "Cuộc chiến kéo dài qua tháng 2, tháng 3 và sang tháng 4.",
+  "tts": "Cuộc chiến kéo dài qua tháng hai, tháng ba và sang tháng bốn.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 0,
+  "para_end": true,
+  "text": "Các sử gia cũng chưa thống nhất đường tiến của từng đạo.",
+  "tts": "Các sử gia cũng chưa thống nhất đường tiến của từng đạo.",
+  "words": 12
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 1,
+  "para_end": true,
+  "text": "Sử cũ chép quân bộ Tống vào Lạng Sơn rồi tiến xuống vùng Chi Lăng.",
+  "tts": "Sử cũ chép quân bộ Tống vào Lạng Sơn rồi tiến xuống vùng Chi Lăng.",
+  "words": 15
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 2,
+  "para_end": true,
+  "text": "Một số nghiên cứu mới lại cho rằng họ đi theo đường ven biển Quảng Ninh.",
+  "tts": "Một số nghiên cứu mới lại cho rằng họ đi theo đường ven biển Quảng Ninh.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 3,
+  "para_end": true,
+  "text": "Dù đi đường nào, họ cũng phải xuyên qua vùng sông ngòi chằng chịt, nơi quân ta thuộc từng bến nước.",
+  "tts": "Dù đi đường nào, họ cũng phải xuyên qua vùng sông ngòi chằng chịt, nơi quân ta thuộc từng bến nước.",
+  "words": 21
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong khi đó, đạo của Trần Khâm Tộ tiến đến Tây Kết bên sông Hồng, nay thuộc Khoái Châu, Hưng Yên.",
+  "tts": "Trong khi đó, đạo của Trần Khâm Tộ tiến đến Tây Kết bên sông Hồng, nay thuộc Khoái Châu, Hưng Yên.",
+  "words": 21
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 5,
+  "para_end": true,
+  "text": "Đạo quân ấy đi càng sâu, càng xa các đạo kia.",
+  "tts": "Đạo quân ấy đi càng sâu, càng xa các đạo kia.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 6,
+  "para_end": true,
+  "text": "Các đạo Tống tản ra, khó chi viện cho nhau.",
+  "tts": "Các đạo Tống tản ra, khó chi viện cho nhau.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 7,
+  "para_end": true,
+  "text": "Điều đó mở ra thời cơ cho Lê Hoàn.",
+  "tts": "Điều đó mở ra thời cơ cho Lê Hoàn.",
+  "words": 9
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 8,
+  "para_end": true,
+  "text": "Ông không đuổi theo từng đạo.",
+  "tts": "Ông không đuổi theo từng đạo.",
+  "words": 6
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Ba đạo, ba hướng",
+  "para": 9,
+  "para_end": true,
+  "text": "Ông chờ dịp đánh vào chỗ yếu nhất.",
+  "tts": "Ông chờ dịp đánh vào chỗ yếu nhất.",
+  "words": 8
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 0,
+  "para_end": true,
+  "text": "Phạm Cự Lạng được sử cũ nhắc đến là đại tướng giúp vua cầm quân.",
+  "tts": "Phạm Cự Lạng được sử cũ nhắc đến là đại tướng giúp vua cầm quân.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân ta quen đất, quen sông, nên có thể chặn đường và rút đi đúng lúc.",
+  "tts": "Quân ta quen đất, quen sông, nên có thể chặn đường và rút đi đúng lúc.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Tống thì đứng giữa đất lạ, các đạo cách xa nhau.",
+  "tts": "Quân Tống thì đứng giữa đất lạ, các đạo cách xa nhau.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuộc chiến bước vào những ngày cuối tháng 4 năm 981.",
+  "tts": "Cuộc chiến bước vào những ngày cuối tháng bốn năm chín trăm tám mươi mốt.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 4,
+  "para_end": true,
+  "text": "Chủ tướng Tống là Hầu Nhân Bảo đứng trước một tình thế khó.",
+  "tts": "Chủ tướng Tống là Hầu Nhân Bảo đứng trước một tình thế khó.",
+  "words": 13
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Chờ thời cơ",
+  "para": 5,
+  "para_end": true,
+  "text": "Ở phần sau, Lê Hoàn tung đòn quyết định, quân Tống tan vỡ, và hai tướng Tống bị bắt về Hoa Lư.",
+  "tts": "Ở phần sau, Lê Hoàn tung đòn quyết định, quân Tống tan vỡ, và hai tướng Tống bị bắt về Hoa Lư.",
+  "words": 22
+ }
+]

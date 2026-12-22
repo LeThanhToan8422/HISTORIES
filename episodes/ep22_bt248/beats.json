@@ -1,0 +1,442 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 248, ở quận Cửu Chân, một người phụ nữ đứng lên chống quân Đông Ngô.",
+  "tts": "Năm hai trăm bốn mươi tám, ở quận Cửu Chân, một người phụ nữ đứng lên chống quân Đông Ngô.",
+  "words": 16
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Sử cũ ghi bà là Triệu Ẩu, người đời sau gọi là Bà Triệu.",
+  "tts": "Sử cũ ghi bà là Triệu Ẩu, người đời sau gọi là Bà Triệu.",
+  "words": 14
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Hình ảnh người phụ nữ cưỡi voi ra trận đã đi vào sử sách.",
+  "tts": "Hình ảnh người phụ nữ cưỡi voi ra trận đã đi vào sử sách.",
+  "words": 14
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng ngọn lửa ấy không bùng lên từ khoảng trống.",
+  "tts": "Nhưng ngọn lửa ấy không bùng lên từ khoảng trống.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy lùi lại hơn hai mươi năm, đến lúc Giao Châu đổi chủ.",
+  "tts": "Hãy lùi lại hơn hai mươi năm, đến lúc Giao Châu đổi chủ.",
+  "words": 13
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 0,
+  "para_end": true,
+  "text": "Giao Châu nằm trong tay Sĩ Nhiếp nhiều năm.",
+  "tts": "Giao Châu nằm trong tay Sĩ Nhiếp nhiều năm.",
+  "words": 9
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm 226, Sĩ Nhiếp qua đời.",
+  "tts": "Năm hai trăm hai mươi sáu, Sĩ Nhiếp qua đời.",
+  "words": 6
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 2,
+  "para_end": true,
+  "text": "Vua Đông Ngô liền chia Giao Châu, lấy Hợp Phố làm ranh giới, giao Đới Lương cai phần phía nam, Lữ Đại phần phía bắc.",
+  "tts": "Vua Đông Ngô liền chia Giao Châu, lấy Hợp Phố làm ranh giới, giao Đới Lương cai phần phía nam, Lữ Đại phần phía bắc.",
+  "words": 25
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 3,
+  "para_end": true,
+  "text": "Con Sĩ Nhiếp là Sĩ Huy tự nắm quyền thái thú Giao Chỉ, không chờ triều đình cho phép.",
+  "tts": "Con Sĩ Nhiếp là Sĩ Huy tự nắm quyền thái thú Giao Chỉ, không chờ triều đình cho phép.",
+  "words": 19
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 4,
+  "para_end": true,
+  "text": "Vua Ngô sai Lữ Đại đem quân vào Giao Chỉ.",
+  "tts": "Vua Ngô sai Lữ Đại đem quân vào Giao Chỉ.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 5,
+  "para_end": true,
+  "text": "Sĩ Huy ra hàng, nhưng Lữ Đại vẫn chém ông.",
+  "tts": "Sĩ Huy ra hàng, nhưng Lữ Đại vẫn chém ông.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Họ Sĩ và Lữ Đại",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngô Sĩ Liên chê việc ấy là bất nghĩa.",
+  "tts": "Ngô Sĩ Liên chê việc ấy là bất nghĩa.",
+  "words": 9
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 0,
+  "para_end": true,
+  "text": "Dẹp xong họ Sĩ, Lữ Đại tiến vào Cửu Chân.",
+  "tts": "Dẹp xong họ Sĩ, Lữ Đại tiến vào Cửu Chân.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 1,
+  "para_end": true,
+  "text": "Toàn thư chép quân Ngô giết và bắt hàng vạn người.",
+  "tts": "Toàn thư chép quân Ngô giết và bắt hàng vạn người.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ năm 227, Đông Ngô nắm quyền cai quản trực tiếp vùng đất này.",
+  "tts": "Từ năm hai trăm hai mươi bảy, Đông Ngô nắm quyền cai quản trực tiếp vùng đất này.",
+  "words": 14
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 231, Lữ Đại được triệu về, vì vua Ngô cho rằng phương nam đã yên hẳn.",
+  "tts": "Năm hai trăm ba mươi mốt, Lữ Đại được triệu về, vì vua Ngô cho rằng phương nam đã yên hẳn.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 4,
+  "para_end": true,
+  "text": "Mười bảy năm sau, thành trì ở Cửu Chân lại bị đánh phá.",
+  "tts": "Mười bảy năm sau, thành trì ở Cửu Chân lại bị đánh phá.",
+  "words": 13
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Cửu Chân bị đàn áp",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó là năm 248.",
+  "tts": "Đó là năm hai trăm bốn mươi tám.",
+  "words": 4
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 0,
+  "para_end": true,
+  "text": "Sử Trung Quốc chỉ ghi chung rằng ở Giao Chỉ và Cửu Chân có người nổi dậy, đánh chiếm các thành.",
+  "tts": "Sử Trung Quốc chỉ ghi chung rằng ở Giao Chỉ và Cửu Chân có người nổi dậy, đánh chiếm các thành.",
+  "words": 21
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 1,
+  "para_end": true,
+  "text": "Tên của bà chủ yếu được ghi lại trong sử sách của người Việt.",
+  "tts": "Tên của bà chủ yếu được ghi lại trong sử sách của người Việt.",
+  "words": 14
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo sử sách, bà là người quận Cửu Chân, tên là Triệu Ẩu.",
+  "tts": "Theo sử sách, bà là người quận Cửu Chân, tên là Triệu Ẩu.",
+  "words": 13
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 3,
+  "para_end": true,
+  "text": "Bà tập hợp những người theo mình, đánh phá các quận huyện.",
+  "tts": "Bà tập hợp những người theo mình, đánh phá các quận huyện.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo Đại Việt sử ký toàn thư, Triệu Ẩu thường cưỡi voi ra trận.",
+  "tts": "Theo Đại Việt sử ký toàn thư, Triệu Ẩu thường cưỡi voi ra trận.",
+  "words": 14
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Triệu Ẩu nổi dậy",
+  "para": 5,
+  "para_end": true,
+  "text": "Phía Đông Ngô, vua cử Lục Dận làm thứ sử Giao Châu, kiêm chức hiệu úy.",
+  "tts": "Phía Đông Ngô, vua cử Lục Dận làm thứ sử Giao Châu, kiêm chức hiệu úy.",
+  "words": 16
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 0,
+  "para_end": true,
+  "text": "Hai bên giao tranh trong nhiều tháng.",
+  "tts": "Hai bên giao tranh trong nhiều tháng.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 1,
+  "para_end": true,
+  "text": "Lục Dận vừa đánh, vừa dùng cách chiêu dụ.",
+  "tts": "Lục Dận vừa đánh, vừa dùng cách chiêu dụ.",
+  "words": 9
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông công bố chính sách ân tín, cho tiền của để lấy lòng các thủ lĩnh.",
+  "tts": "Ông công bố chính sách ân tín, cho tiền của để lấy lòng các thủ lĩnh.",
+  "words": 16
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 3,
+  "para_end": true,
+  "text": "Toàn thư chép hơn ba vạn hộ ra hàng.",
+  "tts": "Toàn thư chép hơn ba vạn hộ ra hàng.",
+  "words": 9
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 4,
+  "para_end": true,
+  "text": "Tam quốc chí chép hơn một trăm thủ lĩnh đem hơn năm vạn hộ ra hàng.",
+  "tts": "Tam quốc chí chép hơn một trăm thủ lĩnh đem hơn năm vạn hộ ra hàng.",
+  "words": 16
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai sách nêu số khác nhau, nên chỉ nên hiểu đó là một làn sóng lớn.",
+  "tts": "Hai sách nêu số khác nhau, nên chỉ nên hiểu đó là một làn sóng lớn.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhiều thủ lĩnh quy phục, nghĩa quân suy yếu dần.",
+  "tts": "Nhiều thủ lĩnh quy phục, nghĩa quân suy yếu dần.",
+  "words": 10
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Lục Dận chiêu dụ",
+  "para": 7,
+  "para_end": true,
+  "text": "Cương mục chép Triệu Ẩu bị Lục Dận đánh dẹp.",
+  "tts": "Cương mục chép Triệu Ẩu bị Lục Dận đánh dẹp.",
+  "words": 10
+ },
+ {
+  "id": 33,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuộc khởi nghĩa thất bại.",
+  "tts": "Cuộc khởi nghĩa thất bại.",
+  "words": 5
+ },
+ {
+  "id": 34,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 1,
+  "para_end": true,
+  "text": "Tương truyền, bà tự vẫn.",
+  "tts": "Tương truyền, bà tự vẫn.",
+  "words": 5
+ },
+ {
+  "id": 35,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng Giao Châu vẫn chưa yên.",
+  "tts": "Nhưng Giao Châu vẫn chưa yên.",
+  "words": 6
+ },
+ {
+  "id": 36,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 263, Toàn thư chép quan Đặng Tuân tự ý đưa ba mươi con công về Kiến Nghiệp.",
+  "tts": "Năm hai trăm sáu mươi ba, Toàn thư chép quan Đặng Tuân tự ý đưa ba mươi con công về Kiến Nghiệp.",
+  "words": 18
+ },
+ {
+  "id": 37,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 4,
+  "para_end": true,
+  "text": "Dân oán giận, nên nổi dậy.",
+  "tts": "Dân oán giận, nên nổi dậy.",
+  "words": 6
+ },
+ {
+  "id": 38,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 5,
+  "para_end": true,
+  "text": "Mùa hè năm ấy, viên lại Lã Hưng giết thái thú Tôn Tư và Đặng Tuân.",
+  "tts": "Mùa hè năm ấy, viên lại Lã Hưng giết thái thú Tôn Tư và Đặng Tuân.",
+  "words": 16
+ },
+ {
+  "id": 39,
+  "part": 6,
+  "part_title": "Kết cục và những năm sau",
+  "para": 6,
+  "para_end": true,
+  "text": "Năm 280, nhà Tấn diệt Đông Ngô.",
+  "tts": "Năm hai trăm tám mươi, nhà Tấn diệt Đông Ngô.",
+  "words": 7
+ },
+ {
+  "id": 40,
+  "part": 7,
+  "part_title": "Dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Dân gian cho rằng mộ bà ở núi Tùng, thuộc huyện Hậu Lộc, Thanh Hóa.",
+  "tts": "Dân gian cho rằng mộ bà ở núi Tùng, thuộc huyện Hậu Lộc, Thanh Hóa.",
+  "words": 15
+ },
+ {
+  "id": 41,
+  "part": 7,
+  "part_title": "Dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Vùng này có đền thờ bà, ngày nay là di tích quốc gia đặc biệt.",
+  "tts": "Vùng này có đền thờ bà, ngày nay là di tích quốc gia đặc biệt.",
+  "words": 15
+ },
+ {
+  "id": 42,
+  "part": 7,
+  "part_title": "Dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Lễ hội đền Bà Triệu cũng là di sản văn hóa phi vật thể quốc gia.",
+  "tts": "Lễ hội đền Bà Triệu cũng là di sản văn hóa phi vật thể quốc gia.",
+  "words": 16
+ },
+ {
+  "id": 43,
+  "part": 7,
+  "part_title": "Dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Hình ảnh người phụ nữ cưỡi voi ra trận vẫn được truyền lại qua nhiều đời.",
+  "tts": "Hình ảnh người phụ nữ cưỡi voi ra trận vẫn được truyền lại qua nhiều đời.",
+  "words": 16
+ },
+ {
+  "id": 44,
+  "part": 7,
+  "part_title": "Dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Khởi nghĩa Bà Triệu, ngọn lửa bùng lên từ Cửu Chân.",
+  "tts": "Khởi nghĩa Bà Triệu, ngọn lửa bùng lên từ Cửu Chân.",
+  "words": 11
+ }
+]
