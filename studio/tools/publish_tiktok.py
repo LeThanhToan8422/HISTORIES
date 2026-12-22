@@ -15,7 +15,7 @@ import requests
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 os.chdir(ROOT)
 STATE = 'publish/tiktok_state.json'
-REPO = 'LeThanhToan8422/VIDEOS'
+REPO = 'LeThanhToan8422/HISTORIES'
 TAG = 'tiktok-media'
 BUF = 'https://api.buffer.com'
 EXPECT = 'motphutsuvietnam'
