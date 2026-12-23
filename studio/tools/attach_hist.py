@@ -4,6 +4,7 @@ Cần: build/hintro, build/houtro đã có frames/, voice.wav, sfx.wav (render_e
 import subprocess, sys, os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 import imageio_ffmpeg
+PFX = os.environ.get('BRAND_PFX', 'h')  # 'h' = loạt trận đánh, 'f' = loạt nhân vật (fintro/foutro)
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 def clip(ep, out):
     fc = '[1:a]volume=1.0[v];[2:a]volume=0.55[s];[v][s]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95,aresample=48000[a]'
@@ -11,9 +12,9 @@ def clip(ep, out):
         '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ac', '1', '-shortest', out])
 if __name__ == '__main__':
     src, dst = sys.argv[2], sys.argv[3]
-    os.makedirs('build/hbrand', exist_ok=True)
-    clip('hintro', 'build/hbrand/intro.mp4'); clip('houtro', 'build/hbrand/outro.mp4')
+    os.makedirs(f'build/{PFX}brand', exist_ok=True)
+    clip(f'{PFX}intro', f'build/{PFX}brand/intro.mp4'); clip(f'{PFX}outro', f'build/{PFX}brand/outro.mp4')
     fc = ''.join(f'[{i}:v]fps=30,format=yuv420p[v{i}];[{i}:a]aresample=48000,aformat=channel_layouts=mono[a{i}];' for i in range(3)) + '[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]'
-    subprocess.check_call([FF, '-y', '-loglevel', 'error', '-i', 'build/hbrand/intro.mp4', '-i', src, '-i', 'build/hbrand/outro.mp4', '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
+    subprocess.check_call([FF, '-y', '-loglevel', 'error', '-i', f'build/{PFX}brand/intro.mp4', '-i', src, '-i', f'build/{PFX}brand/outro.mp4', '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
         '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', dst])
     print('ok', dst)

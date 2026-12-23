@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#t{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Segoe UI Black","Segoe UI",Arial,sans-serif;background:#000}
+#t>*{position:absolute}
+.stroke{-webkit-text-stroke:24px #0a0a0a;paint-order:stroke fill;font-weight:900;line-height:1;white-space:nowrap;letter-spacing:-2px;text-align:center}
+.sticker{filter:drop-shadow(9px 0 0 #fff) drop-shadow(-9px 0 0 #fff) drop-shadow(0 9px 0 #fff) drop-shadow(0 -9px 0 #fff) drop-shadow(6px 6px 0 #fff) drop-shadow(-6px -6px 0 #fff) drop-shadow(6px -6px 0 #fff) drop-shadow(-6px 6px 0 #fff) drop-shadow(0 22px 28px rgba(0,0,0,.75))}
+</style></head>
+<body><div id="t"></div>
+<script type="module">
+import { chibi2, CH2 } from '/studio/characters/chibi2.js';
+const EP = new URLSearchParams(location.search).get('ep');
+// loạt nhân vật: cast = nhân vật chính, name = tên (to), lines = tiêu đề phụ, hook = câu móc (hộp đỏ), pal = [nền tối, nền sáng, ánh sáng, màu nhấn]
+const T = {
+  fig01_lcu: { cast: 'lycongan', expr: 'determined', part: 'PHẦN 1', name: 'LÝ CÔNG UẨN', lines: ['CẬU BÉ CHÙA', 'CỔ PHÁP'], hook: 'THÀNH VUA THẾ NÀO?', pal: ['#1a0a08', '#7a1c18', '#ffb04a', '#ffd400'] },
+  fig01b_lcu: { cast: 'lycongan', expr: 'happy', talk: 0.6, part: 'PHẦN 2', name: 'LÝ CÔNG UẨN', lines: ['CHIẾU DỜI ĐÔ', '1010'], hook: 'RỒNG VÀNG HIỆN LÊN!', pal: ['#1a0a08', '#7a1c18', '#ffb04a', '#ffd400'] },
+  fig01c_lcu: { cast: 'lycongan', expr: 'proud', part: 'PHẦN 3', name: 'LÝ CÔNG UẨN', lines: ['ĐẾ NGHIỆP', 'THĂNG LONG'], hook: 'NỀN MÓNG NGHÌN NĂM!', pal: ['#1a0a08', '#7a1c18', '#ffb04a', '#ffd400'] },
+}[EP];
+const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
+const [C0, C1, GL, YC] = T.pal; const el = document.getElementById('t');
+let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const CX = 540, CY = 1050;
+const rays = Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, b = (i + .5) * Math.PI / 12; return `<path d="M${CX} ${CY} L${CX + 2800 * Math.cos(a)} ${CY + 2800 * Math.sin(a)} L${CX + 2800 * Math.cos(b)} ${CY + 2800 * Math.sin(b)}Z" fill="rgba(255,255,255,.08)"/>`; }).join('');
+const embers = Array.from({ length: 50 }, () => { const x = rnd() * 1080, y = 700 + rnd() * 1200, r = 2 + rnd() * 6; return `<circle cx="${x}" cy="${y}" r="${r}" fill="${rnd() > .5 ? '#ffd060' : '#ff7a3a'}" opacity="${.35 + rnd() * .55}"/>`; }).join('');
+const bg = document.createElement('div'); bg.style.cssText = 'left:0;top:0;width:1080px;height:1920px';
+bg.innerHTML = `<svg width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="g" cx="50%" cy="55%" r="75%"><stop offset="0" stop-color="${GL}"/><stop offset=".35" stop-color="${C1}"/><stop offset="1" stop-color="${C0}"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#g)"/>${rays}${embers}</svg>`; el.appendChild(bg);
+// nhân vật to (phong cách chibi mới)
+const ch = document.createElement('div'); ch.style.cssText = 'left:90px;top:640px;width:900px;height:1485px;z-index:2';
+ch.innerHTML = `<svg width="900" height="1485" viewBox="0 -90 600 990" style="overflow:visible">${chibi2(CH2[T.cast], { t: 0.3, expr: T.expr, pose: 'hips', talk: T.talk || 0, facing: 0.1, rim: '#ffd9a0', uid: 0 })}</svg>`; el.appendChild(ch);
+const mk = (txt, top, fs, col, W = 1000, sw = 24) => { const s = document.createElement('div'); s.className = 'stroke'; s.textContent = txt; s.style.cssText += `;left:0;top:${top}px;font-size:${fs}px;color:${col};-webkit-text-stroke:${sw}px #0a0a0a;z-index:4;text-shadow:0 10px 0 #000`; el.appendChild(s); let f = fs; while (s.offsetWidth > W && f > 50) { f -= 4; s.style.fontSize = f + 'px'; } s.style.left = (1080 - s.offsetWidth) / 2 + 'px'; return f; };
+let y = 150; y += mk(T.name, y, 170, YC) + 26;
+for (const l of T.lines) y += mk(l, y, 128, '#fff') + 22;
+// câu móc: hộp đỏ
+{ const s = document.createElement('div'); s.className = 'stroke'; s.textContent = T.hook; s.style.cssText += `;left:0;top:1720px;font-size:96px;color:#fff;-webkit-text-stroke:0;z-index:6`; el.appendChild(s); let f = 96; while (s.offsetWidth > 900 && f > 50) { f -= 4; s.style.fontSize = f + 'px'; } s.style.left = (1080 - s.offsetWidth) / 2 + 'px';
+  const bx = document.createElement('div'); bx.style.cssText = `left:${(1080 - s.offsetWidth) / 2 - 36}px;top:${1720 - 18}px;width:${s.offsetWidth + 72}px;height:${f + 40}px;background:linear-gradient(#e23a32,#a8211c);border:9px solid #0a0a0a;border-radius:16px;transform:skewX(-6deg);box-shadow:0 8px 0 #000;z-index:5`; el.appendChild(bx); }
+const pill = document.createElement('div'); pill.style.cssText = 'left:50%;transform:translateX(-50%);top:36px;white-space:nowrap;background:#0a0a0a;border:5px solid #f6c453;border-radius:60px;padding:6px 34px 6px 22px;color:#ffd400;font-size:42px;font-weight:900;display:flex;gap:14px;align-items:center;z-index:7';
+pill.innerHTML = `<svg width="54" height="42" viewBox="0 0 64 50"><path d="M4 2 V48" stroke="#8a6a3a" stroke-width="5"/><path d="M6 4 H56 L46 18 L56 32 H6Z" fill="#c8312b" stroke="#0a0a0a" stroke-width="3"/><circle cx="26" cy="18" r="7" fill="#f6c453"/></svg><span>MỘT PHÚT SỬ VIỆT</span>`; el.appendChild(pill);
+const badge = document.createElement('div'); badge.style.cssText = 'left:26px;top:1560px;background:#c8312b;color:#fff;border:7px solid #0a0a0a;border-radius:14px;padding:6px 26px;font-size:46px;font-weight:900;box-shadow:0 6px 0 #000;white-space:nowrap;transform:rotate(-6deg);z-index:7';
+badge.textContent = `NHÂN VẬT ${BR.epNo} · ${T.part}`; el.appendChild(badge);
+await document.fonts.ready; window.READY = true;
+</script></body></html>

@@ -234,3 +234,9 @@ Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không com
 - Vòng lặp nền có lúc tự dừng không báo lỗi (khoảng 08:21, giữa lúc ghép ep22): luôn kiểm tra còn tiến trình python/node rồi chạy lại `build_rerun.sh` nếu không còn.
 - ep04b và ep07b chỉ có 34 beat (giọng đọc) nhưng plan còn 35: đã bỏ cảnh nhấn beat 34 và chuyển thẻ `endcard2` sang beat 34; cảnh cuối hai phần này đơn giản hơn dự kiến, nên xem lại trước khi đăng.
 - Việc còn lại: chưa đăng các phần b/c của ep01–16 và cả ep17–25.
+
+### fig01 Lý Công Uẩn (3 phần) — loạt nhân vật, phong cách chibi mới
+- Mã: fig01_lcu (2:28), fig01b_lcu (2:30), fig01c_lcu (2:20). Nguồn/đã bỏ: `episodes/fig01_lcu/sources.md`.
+- Mới: `chibi2.js` + `fig2.js` (cảnh `fgs2`), `BRAND.full`, intro/outro `fintro`/`foutro` (`BRAND_PFX=f`), `thumb_fig.html`, `gen_plan.py` sinh plan theo đầu câu.
+- Bài học: cảnh thuyền/rồng phải đặt nhân vật `small` kẻo che; mũ `mien` vẽ tấm phẳng; render ~17 phút/phần (8 worker), file ~100 MB do grain; cần `npm i puppeteer-core`; đừng dùng Stop-Process theo CommandLine rộng.
+- Việc còn lại: P3 hơi ngắn (2:20), SFX còn đơn giản; câu UNESCO 2010 chỉ có en-wiki, nên đối chiếu thêm trước khi đăng.

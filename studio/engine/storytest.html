@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block}</style></head><body>
+<script type="module">
+import { story } from '/studio/engine/story.js';
+import { SAMPLES } from '/episodes/fig01_lcu/story_samples.js';
+const q = new URLSearchParams(location.search);
+window.draw = (i, lt) => { const S = SAMPLES[i], c = { t: 10 + lt, lt, d: S.dur, st: x => x, at: x => lt - (typeof x === 'number' ? x : 0) };
+  document.body.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${story(c, S.p)}</svg>`; return S.snap || 3; };
+const i = +(q.get('i') || 0), lt0 = q.get('t'); const sn = window.draw(i, 0); if (!q.get('clip')) window.draw(i, +(lt0 || sn));
+window.READY = true;
+</script></body></html>

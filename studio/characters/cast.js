@@ -222,6 +222,47 @@ export const CAST = {
     outfit: { type: 'uniform', coat: '#7a8060', accent: '#c9c19a' },
     body: { width: 1.04, belly: 2 }, leg: '#3a3e2a',
   },
+  // --- Lý Công Uẩn (loạt nhân vật): vua nhà Lý, và sư Vạn Hạnh ---
+  lycongan: {
+    name: 'Lý Công Uẩn', hat: { type: 'mien', color: '#d8b13a' }, hair: null, glasses: null, mustache: '#2a2220',
+    outfit: { type: 'armor', coat: '#a8261f', accent: '#f2c14e' },
+    body: { width: 1.0, belly: 2 }, leg: '#2a1a14',
+  },
+  lycongan_tre: {
+    name: 'Lý Công Uẩn', hat: { type: 'none' }, hair: '#14100e', glasses: null, mustache: null,
+    outfit: { type: 'armor', coat: '#5a4a34', accent: '#c9a24a' },
+    body: { width: 0.98, belly: 0 }, leg: '#2a1e14',
+  },
+  vanhanh: {
+    name: 'Sư Vạn Hạnh', hat: { type: 'none' }, hair: null, glasses: null, mustache: '#e8e8e8',
+    outfit: { type: 'armor', coat: '#b8761f', accent: '#7a4a14' },
+    body: { width: 1.0, belly: 0 }, leg: '#3a2a14',
+  },
+  lelongdinh: {
+    name: 'Lê Long Đĩnh', hat: { type: 'mien', color: '#6a5a2a' }, hair: null, glasses: null, mustache: '#1a1612',
+    outfit: { type: 'armor', coat: '#4a2a4a', accent: '#c9a24a' },
+    body: { width: 1.18, belly: 12 }, leg: '#201020',
+  },
+  daocammoc: {
+    name: 'Đào Cam Mộc', hat: { type: 'quanmu', color: '#2a2a3a' }, hair: null, glasses: null, mustache: '#cfcfcf',
+    outfit: { type: 'armor', coat: '#2f4a5a', accent: '#d8b45e' },
+    body: { width: 1.0, belly: 1 }, leg: '#1a2230',
+  },
+  lehoan: {
+    name: 'Lê Hoàn', hat: { type: 'vhelm', color: '#8a6a24' }, hair: null, glasses: null, mustache: '#2a2220',
+    outfit: { type: 'armor', coat: '#3a4a2a', accent: '#e8c25a' },
+    body: { width: 1.08, belly: 0 }, leg: '#1c2418',
+  },
+  lyphatma: {
+    name: 'Lý Phật Mã', hat: { type: 'mien', color: '#d8b13a' }, hair: null, glasses: null, mustache: null,
+    outfit: { type: 'armor', coat: '#7a2a8a', accent: '#f2c14e' },
+    body: { width: 0.98, belly: 0 }, leg: '#2a1a30',
+  },
+  lephunghieu: {
+    name: 'Lê Phụng Hiểu', hat: { type: 'vhelm', color: '#5a5a66' }, hair: null, glasses: null, mustache: '#2a2a2a',
+    outfit: { type: 'armor', coat: '#2a3a5a', accent: '#c9a24a' },
+    body: { width: 1.14, belly: 2 }, leg: '#1a2030',
+  },
   // --- Bà Triệu 248 / Dạ Trạch thế kỷ 6 / Ấp Bắc 1963 / Thành cổ Quảng Trị 1972 ---
   batrieu: {
     name: 'Bà Triệu', hat: { type: 'lacband', color: '#6f8f3a' }, hair: '#14100e', glasses: null, mustache: null,

@@ -9,7 +9,7 @@ const br = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chr
 for (const ep of process.argv.slice(2)) {
   const page = await br.newPage(); await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
   page.on('pageerror', e => console.log('pageerror', ep, e.message));
-  await page.goto(`http://127.0.0.1:${PORT}/studio/engine/thumb_h.html?ep=${ep}`); await page.waitForFunction('window.READY === true', { timeout: 20000 });
+  await page.goto(`http://127.0.0.1:${PORT}/studio/engine/${ep.startsWith('fig') ? 'thumb_fig' : 'thumb_h'}.html?ep=${ep}`); await page.waitForFunction('window.READY === true', { timeout: 20000 });
   fs.mkdirSync(path.join(mine, 'output', ep), { recursive: true });
   fs.writeFileSync(path.join(mine, 'output', ep, 'thumbnail_v.jpg'), await page.screenshot({ type: 'jpeg', quality: 92 })); await page.close(); console.log('OK', ep);
 }

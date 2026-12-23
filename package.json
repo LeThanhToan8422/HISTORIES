@@ -1,0 +1,26 @@
+{
+  "name": "histories",
+  "version": "1.0.0",
+  "description": "Kênh **Một Phút Sử Việt**, loạt \"Các trận đánh lịch sử Việt Nam\": mỗi trận một video reel 9:16 hoàn chỉnh (1080x1920, 30fps), tổng (intro + thân + outro) dưới 3 phút, không cắt shorts. Hoạt họa 2D SVG, nhân vật vẽ bằng code.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeThanhToan8422/HISTORIES.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LeThanhToan8422/HISTORIES/issues"
+  },
+  "homepage": "https://github.com/LeThanhToan8422/HISTORIES#readme",
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Kinh đô Thăng Long đã dựng xong.",
+  "tts": "Kinh đô Thăng Long đã dựng xong.",
+  "words": 7
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Giờ nhà vua phải giữ yên đất nước đang còn non trẻ.",
+  "tts": "Giờ nhà vua phải giữ yên đất nước đang còn non trẻ.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Gần hai mươi năm trị vì của Lý Công Uẩn được nhớ qua những việc thực tế.",
+  "tts": "Gần hai mươi năm trị vì của Lý Công Uẩn được nhớ qua những việc thực tế.",
+  "words": 17
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước hết là quan hệ với nhà Tống ở phương bắc.",
+  "tts": "Trước hết là quan hệ với nhà Tống ở phương bắc.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 1,
+  "para_end": true,
+  "text": "Năm 1010, nhà Tống phong ông làm Giao Chỉ quận vương.",
+  "tts": "Năm một nghìn không trăm mười, nhà Tống phong ông làm Giao Chỉ quận vương.",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông giữ hòa hiếu với Tống, để đất nước yên ổn mà xây dựng.",
+  "tts": "Ông giữ hòa hiếu với Tống, để đất nước yên ổn mà xây dựng.",
+  "words": 14
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong nước, ông đích thân đem quân dẹp loạn ở nhiều nơi.",
+  "tts": "Trong nước, ông đích thân đem quân dẹp loạn ở nhiều nơi.",
+  "words": 12
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 4,
+  "para_end": true,
+  "text": "Năm 1011 là Ái Châu, năm 1012 là Diễn Châu, năm 1013 là Vị Long.",
+  "tts": "Năm một nghìn không trăm mười một là Ái Châu, năm một nghìn không trăm mười hai là Diễn Châu, năm một nghìn không trăm mười ba là Vị Long.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 5,
+  "para_end": true,
+  "text": "Ông cũng chú ý đến đời sống của dân.",
+  "tts": "Ông cũng chú ý đến đời sống của dân.",
+  "words": 9
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 6,
+  "para_end": true,
+  "text": "Năm 1013, triều đình định lại các loại thuế.",
+  "tts": "Năm một nghìn không trăm mười ba, triều đình định lại các loại thuế.",
+  "words": 9
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 7,
+  "para_end": true,
+  "text": "Sau đó, nhà vua còn miễn thuế ruộng trong một số năm.",
+  "tts": "Sau đó, nhà vua còn miễn thuế ruộng trong một số năm.",
+  "words": 12
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Giữ yên đất nước",
+  "para": 8,
+  "para_end": true,
+  "text": "Phan Huy Chú nhận xét rằng vua kính trời, yêu dân, lấy nhẹ tô ruộng.",
+  "tts": "Phan Huy Chú nhận xét rằng vua kính trời, yêu dân, lấy nhẹ tô ruộng.",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhà vua nhiều lần cho dựng chùa, vì ông lớn lên bên cửa Phật.",
+  "tts": "Nhà vua nhiều lần cho dựng chùa, vì ông lớn lên bên cửa Phật.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông kính trọng các nhà sư, như Vạn Hạnh, người thầy đã đi cùng ông từ thuở nhỏ.",
+  "tts": "Ông kính trọng các nhà sư, như Vạn Hạnh, người thầy đã đi cùng ông từ thuở nhỏ.",
+  "words": 18
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 2,
+  "para_end": true,
+  "text": "Khoảng năm 1020 hoặc 1021, thái tử Lý Phật Mã đem quân đánh Chiêm Thành ở phía nam.",
+  "tts": "Khoảng năm một nghìn không trăm hai mươi hoặc một nghìn không trăm hai mươi mốt, thái tử Lý Phật Mã đem quân đánh Chiêm Thành ở phía nam.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 3,
+  "para_end": true,
+  "text": "Cuộc hành quân này cho thấy nhà Lý đã đủ vững để lo cả biên cương.",
+  "tts": "Cuộc hành quân này cho thấy nhà Lý đã đủ vững để lo cả biên cương.",
+  "words": 16
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 4,
+  "para_end": true,
+  "text": "Các sử gia xưa vừa khen vừa chê.",
+  "tts": "Các sử gia xưa vừa khen vừa chê.",
+  "words": 8
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ khen việc dời đô và lòng nhân hậu của ông.",
+  "tts": "Họ khen việc dời đô và lòng nhân hậu của ông.",
+  "words": 11
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chùa chiền và triều chính",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng họ cũng chê ông sùng Phật quá mức, chưa chăm lo việc khoa cử.",
+  "tts": "Nhưng họ cũng chê ông sùng Phật quá mức, chưa chăm lo việc khoa cử.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1028, vào tháng ba âm lịch, Lý Công Uẩn qua đời.",
+  "tts": "Năm một nghìn không trăm hai mươi tám, vào tháng ba âm lịch, Lý Công Uẩn qua đời.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử cũ, ông thọ năm mươi lăm tuổi, ở ngôi gần hai mươi năm.",
+  "tts": "Theo sử cũ, ông thọ năm mươi lăm tuổi, ở ngôi gần hai mươi năm.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông được dâng miếu hiệu là Thái Tổ.",
+  "tts": "Ông được dâng miếu hiệu là Thái Tổ.",
+  "words": 8
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngay sau đó, ba vương là Vũ Đức vương, Dực Thánh vương và Đông Chinh vương đem quân vây Cấm Thành.",
+  "tts": "Ngay sau đó, ba vương là Vũ Đức vương, Dực Thánh vương và Đông Chinh vương đem quân vây Cấm Thành.",
+  "words": 21
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ muốn tranh ngôi với thái tử Phật Mã.",
+  "tts": "Họ muốn tranh ngôi với thái tử Phật Mã.",
+  "words": 9
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 5,
+  "para_end": true,
+  "text": "Sử gọi đó là loạn ba vương.",
+  "tts": "Sử gọi đó là loạn ba vương.",
+  "words": 7
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 6,
+  "para_end": true,
+  "text": "Tướng Lê Phụng Hiểu cùng thái tử dẹp được cuộc loạn.",
+  "tts": "Tướng Lê Phụng Hiểu cùng thái tử dẹp được cuộc loạn.",
+  "words": 11
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 7,
+  "para_end": true,
+  "text": "Thái tử lên ngôi, tức Lý Thái Tông.",
+  "tts": "Thái tử lên ngôi, tức Lý Thái Tông.",
+  "words": 8
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Những ngày cuối",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhà Lý nhờ thế đứng vững, và tồn tại hơn hai trăm năm.",
+  "tts": "Nhà Lý nhờ thế đứng vững, và tồn tại hơn hai trăm năm.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 0,
+  "para_end": true,
+  "text": "Thăng Long trở thành kinh đô của nhiều triều đại, suốt nhiều thế kỷ.",
+  "tts": "Thăng Long trở thành kinh đô của nhiều triều đại, suốt nhiều thế kỷ.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 1,
+  "para_end": true,
+  "text": "Cái tên ấy còn sống mãi trong tên gọi của thủ đô.",
+  "tts": "Cái tên ấy còn sống mãi trong tên gọi của thủ đô.",
+  "words": 12
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 2010, Việt Nam kỷ niệm một nghìn năm Thăng Long, Hà Nội.",
+  "tts": "Năm hai nghìn không trăm mười, Việt Nam kỷ niệm một nghìn năm Thăng Long, Hà Nội.",
+  "words": 13
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 3,
+  "para_end": true,
+  "text": "Cũng năm đó, khu trung tâm Hoàng thành Thăng Long được UNESCO ghi vào danh sách Di sản thế giới.",
+  "tts": "Cũng năm đó, khu trung tâm Hoàng thành Thăng Long được UNESCO ghi vào danh sách Di sản thế giới.",
+  "words": 20
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 4,
+  "para_end": true,
+  "text": "Một quyết định trong tờ chiếu gần hai trăm chữ vẫn còn dấu vết đến hôm nay.",
+  "tts": "Một quyết định trong tờ chiếu gần hai trăm chữ vẫn còn dấu vết đến hôm nay.",
+  "words": 17
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Di sản",
+  "para": 5,
+  "para_end": true,
+  "text": "Cậu bé chùa Cổ Pháp đã dời đô, và đặt nền cho một kinh thành nghìn năm.",
+  "tts": "Cậu bé chùa Cổ Pháp đã dời đô, và đặt nền cho một kinh thành nghìn năm.",
+  "words": 17
+ }
+]

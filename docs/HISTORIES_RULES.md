@@ -41,6 +41,8 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 24 | Ấp Bắc 1963 — 3 phần: P1 trước ngày nổ súng (ep24b) · P2 trận đánh (ep24) · P3 một trận hai cách kể (ep24c) | Quân Giải phóng · cố vấn Mỹ (nguồn mỏng: Wikipedia + blog + virtualwall) | `episodes/ep24b_ab1963/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep24b 2:46 · ep24 2:37 · ep24c 2:48 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
 | 25 | Quảng Trị 1972 — 3 phần: P1 mùa xuân tiến công (ep25b) · P2 phản công Lam Sơn 72 (ep25c) · P3 Thành cổ 81 ngày đêm (ep25) | bộ đội Thành cổ · TQLC Sài Gòn | `episodes/ep25b_qt1972/` (+ các phần) | `output/<ep>/<ep>.mp4` | ep25b 2:42 · ep25c 2:42 · ep25 2:50 | xong, chưa đăng; các phần nối liền theo thứ tự thời gian, đã rà soát độc lập. |
 
+| 26 | LOẠT NHÂN VẬT — nhân vật 01: Lý Công Uẩn — 3 phần: P1 cậu bé chùa Cổ Pháp (fig01_lcu) · P2 chiếu dời đô (fig01b_lcu) · P3 đế nghiệp, Thăng Long (fig01c_lcu) | 974–1028 | Lý Công Uẩn · sư Vạn Hạnh | `episodes/fig01_lcu/` (+ b, c) | `output/<ep>/<ep>.mp4` | P1 2:28 · P2 2:30 · P3 2:20 | phong cách chibi mới (`chibi2.js`, `fig2.js`), intro/outro riêng `fintro`/`foutro`; chưa đăng |
+
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)
 
@@ -103,3 +105,34 @@ Thứ tự theo "mùa": mùa 1 (tập 01–05) đã xong (Nguyên Mông, Tống,
 - **Mọi bài đăng, ở mọi nền tảng (YouTube, Facebook, TikTok, ...), PHẢI có thumbnail/ảnh bìa** (`output/<ep>/thumbnail_v.jpg`); thumbnail là một phần thu hút người xem. Không đăng video thiếu thumbnail.
 - Buffer API không nhận ảnh bìa riêng cho Facebook và TikTok (`thumbnailUrl` bị từ chối; `thumbnailOffset` chỉ hỗ trợ Instagram/TikTok/Pinterest). Cách làm: chèn `thumbnail_v.jpg` làm 0,2 s đầu video (`publish_tiktok.bake`). `publish_facebook.py` (Reels lên fanpage Một Phút Sử Việt) dùng cách này và dừng nếu thiếu ảnh bìa.
 - Gói Buffer free: tối đa 10 bài chờ mỗi kênh.
+
+## 5. HƯỚNG MỚI (12/2026): loạt "Những con người làm nên lịch sử Việt Nam"
+
+Loạt "Các trận đánh" đã đóng (tập 01–25). Từ nay mỗi nhân vật = một tập (mã `figNN_<tên>`), chia phần như mục 0 (mỗi phần 2:30–2:55, mặc định 2–3 phần). Mọi quy tắc độ dài, kiểm chứng ≥2 nguồn, thumbnail, intro/outro giữ nguyên. Khác biệt:
+- **Người dẫn**: nhân vật chính + (tùy tập) một người đối thoại/đối trọng. Vẽ bằng code, không dùng lại nhân vật cũ.
+- **Cấu trúc phần**: P1 xuất thân – bối cảnh · P2 sự nghiệp, quyết định then chốt · P3 di sản, đánh giá của hậu thế (nêu cả tranh luận học thuật).
+- **Cẩn trọng**: năm sinh/mất, chức tước, thơ văn/lời nói trích dẫn phải có nguồn gốc rõ; giai thoại ghi "tương truyền"; không tô hồng hay bôi đen, không áp khái niệm hiện đại.
+- Thân phim đổi nhãn "TRẬN NN" thành "NHÂN VẬT NN", series "NHỮNG CON NGƯỜI LÀM NÊN LỊCH SỬ VIỆT NAM" (cần chỉnh `BRAND`/intro: hỏi người dùng trước khi dựng lại intro).
+
+### Lộ trình dự kiến (chọn tập kế tiếp cùng người dùng; mọi mốc phải kiểm lại)
+| Tập | Nhân vật | Gợi ý trục kể |
+|-----|----------|---------------|
+| fig01 | Lý Công Uẩn | từ cửa chùa đến Chiếu dời đô 1010 |
+| fig02 | Trần Thủ Độ | quyền thần dựng nhà Trần, các tranh luận |
+| fig03 | Nguyễn Trãi | Bình Ngô đại cáo, vụ án Lệ Chi Viên 1442 |
+| fig04 | Lê Thánh Tông | Bộ luật Hồng Đức, cải cách hành chính, mở cõi |
+| fig05 | Hồ Quý Ly | cải cách và thất bại |
+| fig06 | Chu Văn An | thầy giáo, "thất trảm sớ" (kiểm chứng) |
+| fig07 | Lương Thế Vinh | trạng Lường, toán học, Đại thành toán pháp |
+| fig08 | Hải Thượng Lãn Ông Lê Hữu Trác | thầy thuốc, Thượng kinh ký sự |
+| fig09 | Nguyễn Trường Tộ | những bản điều trần canh tân |
+| fig10 | Phan Bội Châu | Đông du, Duy Tân hội |
+| fig11 | Nguyễn Du | đời và Truyện Kiều |
+| fig12 | Lê Quý Đôn | học giả, Phủ biên tạp lục |
+
+Ưu tiên nhân vật có tư liệu dồi dào; nhân vật nguồn mỏng thì tìm thêm hoặc đổi.
+
+### Phong cách vẽ của loạt nhân vật (từ 12/2026, người dùng yêu cầu)
+Giữ quy trình HISTORIES (9:16, Kaggle voice, `build_part.py`) nhưng vẽ theo phong cách VIDEOS_2D_3D: nhân vật chibi đầu to tô cel (`studio/characters/chibi2.js`, bảng `CH2`), nền tranh nhiều lớp + bloom + grain (`studio/engine/fig2.js`, cảnh `fgs2`), `BRAND.full = true` (nhân vật to toàn màn hình, chữ mỏng phía trên, phụ đề phía dưới). Kế hoạch cảnh sinh bằng `episodes/fig01_lcu/gen_plan.py` (khớp theo đầu câu). Ảnh bìa: `studio/engine/thumb_fig.html` (tự chạy trong `build_part.py` cho mã `fig*`). Ghép intro/outro riêng: `BRAND_PFX=f python studio/tools/attach_hist.py ...`. Render cần `npm i puppeteer-core` ở gốc repo (node_modules không commit).
+
+> Quy tắc hình ảnh của loạt nhân vật (cảnh minh họa, cổng duyệt 9/10, log chấm điểm): xem `docs/FIGURE_DESIGN_RULES.md` và `docs/FIGURE_REVIEW_LOG.md`.

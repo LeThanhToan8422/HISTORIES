@@ -221,6 +221,15 @@ const HATS = {
     <path d="M104 150 Q100 80 190 74 Q300 74 296 130 Q290 156 200 150 Q150 148 104 150Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
     <circle cx="204" cy="72" r="9" fill="${shade(c, -0.3)}" stroke="${OUT}" stroke-width="4"/>
     <path d="M110 148 Q200 132 290 146" fill="none" stroke="#14100e" stroke-width="6" stroke-linecap="round"/>`,
+  // --- Lý Công Uẩn: mũ miện vua (vàng, rèm hạt hai bên, cánh chuồn hai bên) ---
+  mien: c => `
+    <path d="M128 150 Q128 96 200 88 Q272 96 272 150 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M210 90 Q268 100 272 150 L244 150 Q246 112 210 90Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M118 142 H282 V162 H118Z" fill="#c8312b" stroke="${OUT}" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M122 150 H278" stroke="#f2c14e" stroke-width="4"/>
+    <path d="M128 146 L84 112 Q76 106 74 116 Q78 138 126 156Z M272 146 L316 112 Q324 106 326 116 Q322 138 274 156Z" fill="${shade(c, 0.1)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="200" cy="118" r="11" fill="#c8312b" stroke="${OUT}" stroke-width="4"/>
+    <path d="M132 160 V196 M146 160 V204 M268 160 V196 M254 160 V204" stroke="#f2c14e" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/>`,
   none: () => '',
 };
 

@@ -1,0 +1,33 @@
+{
+ "cues": [
+  {
+   "type": "bed",
+   "from": 1,
+   "to": 34,
+   "chord": "hero",
+   "gain": 0.45
+  },
+  {
+   "type": "horn",
+   "beat": 1,
+   "t": 0.0,
+   "dur": 2.0
+  },
+  {
+   "type": "boom",
+   "beat": 34,
+   "t": 0.4
+  },
+  {
+   "type": "boom",
+   "beat": 19,
+   "t": 0.2
+  },
+  {
+   "type": "horn",
+   "beat": 22,
+   "t": 0.0,
+   "dur": 1.6
+  }
+ ]
+}

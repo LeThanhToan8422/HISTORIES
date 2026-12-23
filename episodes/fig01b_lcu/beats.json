@@ -1,0 +1,382 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở phần trước, cậu bé chùa Cổ Pháp đã trở thành vua.",
+  "tts": "Ở phần trước, cậu bé chùa Cổ Pháp đã trở thành vua.",
+  "words": 12
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Sang năm 1010, ông quyết định một việc mà các triều trước chưa dám làm: rời bỏ kinh đô Hoa Lư.",
+  "tts": "Sang năm một nghìn không trăm mười, ông quyết định một việc mà các triều trước chưa dám làm: rời bỏ kinh đô Hoa Lư.",
+  "words": 21
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Đó là chiếu dời đô, một văn bản chỉ khoảng hai trăm chữ.",
+  "tts": "Đó là chiếu dời đô, một văn bản chỉ khoảng hai trăm chữ.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 0,
+  "para_end": true,
+  "text": "Hoa Lư là kinh đô của nhà Đinh, từ thời Đinh Bộ Lĩnh dựng nước.",
+  "tts": "Hoa Lư là kinh đô của nhà Đinh, từ thời Đinh Bộ Lĩnh dựng nước.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau đó nhà Tiền Lê cũng đóng đô ở đây.",
+  "tts": "Sau đó nhà Tiền Lê cũng đóng đô ở đây.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 2,
+  "para_end": true,
+  "text": "Nơi ấy có núi đá hiểm trở, rất tiện để phòng thủ.",
+  "tts": "Nơi ấy có núi đá hiểm trở, rất tiện để phòng thủ.",
+  "words": 12
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng núi non cũng làm đất chật hẹp, khó mở mang thành một kinh thành lớn.",
+  "tts": "Nhưng núi non cũng làm đất chật hẹp, khó mở mang thành một kinh thành lớn.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhà vua nhìn về một vùng đồng bằng rộng hơn, bên dòng sông Hồng.",
+  "tts": "Nhà vua nhìn về một vùng đồng bằng rộng hơn, bên dòng sông Hồng.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó là thành Đại La.",
+  "tts": "Đó là thành Đại La.",
+  "words": 5
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Kinh đô Hoa Lư",
+  "para": 6,
+  "para_end": true,
+  "text": "Thành này do Cao Biền đắp rộng vào khoảng năm 866, từ thời Bắc thuộc.",
+  "tts": "Thành này do Cao Biền đắp rộng vào khoảng năm tám trăm sáu mươi sáu, từ thời Bắc thuộc.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 0,
+  "para_end": true,
+  "text": "Tờ chiếu dời đô được chép trong Đại Việt sử ký toàn thư.",
+  "tts": "Tờ chiếu dời đô được chép trong Đại Việt sử ký toàn thư.",
+  "words": 13
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 1,
+  "para_end": true,
+  "text": "Mở đầu, nhà vua nhắc chuyện xưa.",
+  "tts": "Mở đầu, nhà vua nhắc chuyện xưa.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhà Thương từng năm lần dời đô, nhà Chu cũng dời đô.",
+  "tts": "Nhà Thương từng năm lần dời đô, nhà Chu cũng dời đô.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ làm vậy để mưu nghiệp lớn, cho đời sau được lâu dài.",
+  "tts": "Họ làm vậy để mưu nghiệp lớn, cho đời sau được lâu dài.",
+  "words": 13
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 4,
+  "para_end": true,
+  "text": "Rồi ông nói đến hiện tại.",
+  "tts": "Rồi ông nói đến hiện tại.",
+  "words": 6
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhà Đinh, nhà Tiền Lê đóng đô ở Hoa Lư, nên vận nước ngắn ngủi, dân chúng hao tổn.",
+  "tts": "Nhà Đinh, nhà Tiền Lê đóng đô ở Hoa Lư, nên vận nước ngắn ngủi, dân chúng hao tổn.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 6,
+  "para_end": true,
+  "text": "Ông viết rằng thành Đại La từng là kinh đô cũ của Cao Vương.",
+  "tts": "Ông viết rằng thành Đại La từng là kinh đô cũ của Cao Vương.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 7,
+  "para_end": true,
+  "text": "Nơi ấy ở giữa trời đất, thế như rồng cuộn hổ ngồi.",
+  "tts": "Nơi ấy ở giữa trời đất, thế như rồng cuộn hổ ngồi.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 8,
+  "para_end": true,
+  "text": "Đất rộng mà bằng phẳng, lại có núi có sông, đủ chỗ cho dân cư đông đúc.",
+  "tts": "Đất rộng mà bằng phẳng, lại có núi có sông, đủ chỗ cho dân cư đông đúc.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 9,
+  "para_end": true,
+  "text": "Cuối chiếu, nhà vua không ra lệnh.",
+  "tts": "Cuối chiếu, nhà vua không ra lệnh.",
+  "words": 7
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Tờ chiếu",
+  "para": 10,
+  "para_end": true,
+  "text": "Ông hỏi các quan rằng ông muốn nhân địa lợi ấy mà định nơi ở, các khanh nghĩ thế nào.",
+  "tts": "Ông hỏi các quan rằng ông muốn nhân địa lợi ấy mà định nơi ở, các khanh nghĩ thế nào.",
+  "words": 20
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa thu năm 1010, tháng bảy âm lịch, nhà vua rời Hoa Lư.",
+  "tts": "Mùa thu năm một nghìn không trăm mười, tháng bảy âm lịch, nhà vua rời Hoa Lư.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo sử chép, đoàn thuyền ngự đi theo đường sông.",
+  "tts": "Theo sử chép, đoàn thuyền ngự đi theo đường sông.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 2,
+  "para_end": true,
+  "text": "Khi thuyền cập dưới thành Đại La, sử chép có rồng vàng hiện lên ở thuyền ngự.",
+  "tts": "Khi thuyền cập dưới thành Đại La, sử chép có rồng vàng hiện lên ở thuyền ngự.",
+  "words": 17
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 3,
+  "para_end": true,
+  "text": "Đây là chi tiết tương truyền, mang màu sắc điềm lành, chứ không phải điều có thể kiểm chứng.",
+  "tts": "Đây là chi tiết tương truyền, mang màu sắc điềm lành, chứ không phải điều có thể kiểm chứng.",
+  "words": 19
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng chính từ đó, nhà vua đổi tên thành là Thăng Long, nghĩa là rồng bay lên.",
+  "tts": "Nhưng chính từ đó, nhà vua đổi tên thành là Thăng Long, nghĩa là rồng bay lên.",
+  "words": 17
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 5,
+  "para_end": true,
+  "text": "Cái tên ấy đã đi cùng kinh đô suốt nhiều thế kỷ.",
+  "tts": "Cái tên ấy đã đi cùng kinh đô suốt nhiều thế kỷ.",
+  "words": 12
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Đoàn thuyền ra sông Hồng",
+  "para": 6,
+  "para_end": true,
+  "text": "Cho đến nay, người ta vẫn gọi Hà Nội bằng cái tên Thăng Long đầy tự hào.",
+  "tts": "Cho đến nay, người ta vẫn gọi Hà Nội bằng cái tên Thăng Long đầy tự hào.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 0,
+  "para_end": true,
+  "text": "Cung điện được xây từ mùa thu năm 1010, đến đầu năm 1011 thì hoàn thành.",
+  "tts": "Cung điện được xây từ mùa thu năm một nghìn không trăm mười, đến đầu năm một nghìn không trăm mười một thì hoàn thành.",
+  "words": 16
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 1,
+  "para_end": true,
+  "text": "Quê hương của nhà vua, châu Cổ Pháp, được nâng thành phủ Thiên Đức.",
+  "tts": "Quê hương của nhà vua, châu Cổ Pháp, được nâng thành phủ Thiên Đức.",
+  "words": 14
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 2,
+  "para_end": true,
+  "text": "Cùng năm ấy, nhiều ngôi chùa được dựng ở phủ này.",
+  "tts": "Cùng năm ấy, nhiều ngôi chùa được dựng ở phủ này.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 3,
+  "para_end": true,
+  "text": "Triều đình chia lại đất nước thành các lộ, các phủ để dễ cai quản.",
+  "tts": "Triều đình chia lại đất nước thành các lộ, các phủ để dễ cai quản.",
+  "words": 15
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 4,
+  "para_end": true,
+  "text": "Lúc này quốc hiệu vẫn là Đại Cồ Việt.",
+  "tts": "Lúc này quốc hiệu vẫn là Đại Cồ Việt.",
+  "words": 9
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 5,
+  "para_end": true,
+  "text": "Cái tên Đại Việt chỉ xuất hiện về sau.",
+  "tts": "Cái tên Đại Việt chỉ xuất hiện về sau.",
+  "words": 9
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 6,
+  "para_end": true,
+  "text": "Một kinh thành mới đã hình thành bên sông Hồng.",
+  "tts": "Một kinh thành mới đã hình thành bên sông Hồng.",
+  "words": 10
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 7,
+  "para_end": true,
+  "text": "Từ một tờ chiếu ngắn, cả vùng đất ấy bước vào một thời kỳ mới.",
+  "tts": "Từ một tờ chiếu ngắn, cả vùng đất ấy bước vào một thời kỳ mới.",
+  "words": 15
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 8,
+  "para_end": true,
+  "text": "Còn nhà vua phải chứng minh rằng quyết định táo bạo của mình là đúng.",
+  "tts": "Còn nhà vua phải chứng minh rằng quyết định táo bạo của mình là đúng.",
+  "words": 15
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Dựng kinh đô",
+  "para": 9,
+  "para_end": true,
+  "text": "Phần sau sẽ kể ông trị vì đất nước ra sao.",
+  "tts": "Phần sau sẽ kể ông trị vì đất nước ra sao.",
+  "words": 11
+ }
+]

@@ -1,6 +1,8 @@
 // Scene components for the history series (battles). Contract: (ctx, params) => SVG in a 1080 x 1000 stage.
 // ctx = { t, lt, d, u, n, step, at(i), st(i) }   at(i) = seconds since beat i began (-1 if not yet), st(i) = local start time of beat i
 import { C, T, P, R, G, wrap, clamp, lerp, eo3, eio, eob, prog, FONT } from './lib.js';
+import { fgs2 } from './fig2.js';
+import { story } from './story.js';
 import { drawCharacter } from '../characters/rig.js';
 import { CAST } from '../characters/cast.js';
 import { STYLE_HAN, H, rnd, cloud, flame, smoke, yuanShip, vietBoat, stake, hut, tree, soldier, flag, waves, drum, WI, wi } from './war.js';
@@ -734,7 +736,7 @@ export const SCENES_WAR = {
     const sw = prog(t, 1.7, 2.6); if (sw > 0 && sw < 1) { const sx = -300 + eio(sw) * 1700; s += `<g transform="translate(540 820)" mask="url(#lm)"><path d="M${sx - 540} -480 L${sx - 390} -480 L${sx - 630} 480 L${sx - 780} 480Z" fill="#fff6d0" opacity=".45" style="mix-blend-mode:screen"/></g>`; }
     s += brandEmbers(t);
     const fl = t > 0.45 && t < 0.95 ? (1 - (t - 0.45) / 0.5) * 0.55 : 0; if (fl) s += `<rect width="1080" height="1920" fill="#ffe9b0" opacity="${fl}"/>`;
-    s += tagline(t - 2.0, 1480);
+    s += tagline(t - 2.0, 1480, 1, p.tag);
     return s + brandVig();
   },
   histoutro(c, p) {
@@ -754,7 +756,7 @@ export const SCENES_WAR = {
     if (clicked && t < clickAt + 0.7) s += `<circle cx="${bx + bw / 2}" cy="${by + 70}" r="${60 + (t - clickAt) * 500}" fill="none" stroke="#fff" stroke-width="6" opacity="${1 - (t - clickAt) / 0.7}"/>`;
     const k3 = fade(t - (p.byeAt ?? 6.4), 0.6);
     s += `<g opacity="${k3}">${R(90, 1440, 900, 130, 30, 'rgba(10,8,20,.85)', { stroke: H.gold, sw: 5 })}${TX(540, 1522, 'HẸN GẶP LẠI Ở TRANG SỬ KẾ TIẾP', { size: 46, fill: H.gold, sw: 10 })}</g>`;
-    s += tagline(t - 1.6, 1700, 0.8);
+    s += tagline(t - 1.6, 1700, 0.8, p.tag);
     return s + brandVig();
   },
 
@@ -785,6 +787,11 @@ export const SCENES_WAR = {
   },
 };
 
+// kênh loạt "nhân vật": cùng intro/outro nhưng tagline mới
+const FIG_TAG = 'NHỮNG CON NGƯỜI LÀM NÊN LỊCH SỬ VIỆT NAM';
+SCENES_WAR.figintro = (c, p) => SCENES_WAR.histintro(c, { ...p, tag: FIG_TAG });
+SCENES_WAR.figoutro = (c, p) => SCENES_WAR.histoutro(c, { ...p, tag: FIG_TAG });
+
 // ---- brand helpers (used by histintro / histoutro)
 function brandBg(t, d, op) {
   const lsh = '<defs><radialGradient id="mg"><stop offset=".84" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="lm" maskUnits="userSpaceOnUse" x="-500" y="-500" width="1000" height="1000"><circle r="470" fill="url(#mg)"/></mask><radialGradient id="lsh"><stop offset=".0" stop-color="#0a0810" stop-opacity=".95"/><stop offset=".82" stop-color="#0a0810" stop-opacity=".9"/><stop offset="1" stop-color="#0a0810" stop-opacity="0"/></radialGradient></defs>';
@@ -797,9 +804,9 @@ function brandRays(t, cy, op) {
 function brandEmbers(t) {
   let s = ''; for (let i = 0; i < 34; i++) { const x = (i * 97 + Math.sin(t * 0.8 + i) * 50) % 1080, y = 1950 - ((i * 211 + t * (70 + (i % 5) * 22)) % 2050), r = 2 + (i % 4); s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#ffcf7a" opacity="${0.25 + 0.5 * ((i % 3) / 3)}"/>`; } return s;
 }
-function tagline(a, y, sc = 1) {
+function tagline(a, y, sc = 1, text = 'NGÀN NĂM SỬ VIỆT — HÀO HÙNG DÒNG CHẢY — RẠNG DANH DÂN TỘC') {
   const k = pop(a, 0.6); if (k <= 0) return '';
-  return `<g transform="translate(540 ${y}) scale(${sc * clamp(k)})" opacity="${clamp(k * 2)}"><rect x="-480" y="-52" width="960" height="104" rx="8" fill="#7a1a17" stroke="#c9962b" stroke-width="5"/><rect x="-466" y="-40" width="932" height="80" rx="4" fill="none" stroke="#c9962b" stroke-width="2" opacity=".7"/>${T(0, 12, 'NGÀN NĂM SỬ VIỆT — HÀO HÙNG DÒNG CHẢY — RẠNG DANH DÂN TỘC', { size: 23, fill: '#f6d27a', weight: 700, ls: 1.2 })}</g>`;
+  return `<g transform="translate(540 ${y}) scale(${sc * clamp(k)})" opacity="${clamp(k * 2)}"><rect x="-480" y="-52" width="960" height="104" rx="8" fill="#7a1a17" stroke="#c9962b" stroke-width="5"/><rect x="-466" y="-40" width="932" height="80" rx="4" fill="none" stroke="#c9962b" stroke-width="2" opacity=".7"/>${T(0, 12, text, { size: text.length > 40 ? 23 : 23, fill: '#f6d27a', weight: 700, ls: 1.2 })}</g>`;
 }
 function brandVig() { return `<defs><radialGradient id="hv"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#hv)"/>`; }
 
@@ -1563,3 +1570,168 @@ SCENES_WAR.qt_citadel = function (c, p) {
   if (end > 0) s += dbpFlag(540, WY - 280, t, { w: 150, h: 96, pole: 220 + (1 - end) * 150, bands: [[0, 0.3, '#f2c01e'], [0.3, 0.38, '#d4202b'], [0.38, 0.46, '#f2c01e'], [0.46, 0.54, '#d4202b'], [0.54, 0.62, '#f2c01e'], [0.62, 0.7, '#d4202b'], [0.7, 1, '#f2c01e']], star: false, op: clamp(end * 3) });
   return s + vign(0.5) + labels(c, p);
 };
+
+// ============ Loạt nhân vật: Lý Công Uẩn (tiền tố fg_) ============
+// mái đình/chùa cong nhiều tầng. x,y = giữa chân, w = rộng tầng dưới
+const fgRoof = (x, y, w, h, col, cap = '#d8b45e') => `<path d="M${x - w / 2 - 34} ${y + 6} Q${x - w / 2 + 8} ${y} ${x - w * 0.28} ${y - h * 0.55} L${x} ${y - h} L${x + w * 0.28} ${y - h * 0.55} Q${x + w / 2 - 8} ${y} ${x + w / 2 + 34} ${y + 6} Q${x + w / 2 - 20} ${y + 24} ${x} ${y + 18} Q${x - w / 2 + 20} ${y + 24} ${x - w / 2 - 34} ${y + 6}Z" fill="${col}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M${x - w * 0.28} ${y - h * 0.55} Q${x} ${y - h * 0.48} ${x + w * 0.28} ${y - h * 0.55}" fill="none" stroke="${cap}" stroke-width="5" opacity=".8"/><circle cx="${x}" cy="${y - h - 6}" r="9" fill="${cap}" stroke="${ink}" stroke-width="4"/>`;
+const fgPagoda = (x, y, s, tiers = 3, wall = '#b8553a', roof = '#6a2a2a', glow = 0) => {
+  let o = `<g transform="translate(${x} ${y}) scale(${s})">`; let cy = 0, w = 300;
+  for (let i = 0; i < tiers; i++) {
+    o += `<rect x="${-w / 2 + 20}" y="${cy - 110}" width="${w - 40}" height="110" fill="${wall}" stroke="${ink}" stroke-width="6"/>` + (i === 0 ? `<path d="M-34 0 V-70 Q0 -96 34 -70 V0Z" fill="#2a1710" stroke="${ink}" stroke-width="5"/>` : `<rect x="-26" y="${cy - 84}" width="52" height="56" rx="10" fill="#2a1710" stroke="${ink}" stroke-width="4"/>`);
+    if (glow) o += `<rect x="${-w / 2 + 20}" y="${cy - 110}" width="${w - 40}" height="110" fill="#ffcf7a" opacity="${0.18 * glow}"/>`;
+    o += fgRoof(0, cy - 100, w, 86, roof); cy -= 118; w *= 0.72;
+  }
+  return o + '</g>';
+};
+const fgKarst = (x, y, w, h, col, t = 0) => `<path d="M${x - w / 2} ${y} Q${x - w * 0.46} ${y - h * 0.6} ${x - w * 0.18} ${y - h * 0.92} Q${x} ${y - h * 1.04} ${x + w * 0.2} ${y - h * 0.9} Q${x + w * 0.46} ${y - h * 0.5} ${x + w / 2} ${y}Z" fill="${col}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M${x + w * 0.05} ${y - h * 0.95} Q${x + w * 0.3} ${y - h * 0.5} ${x + w * 0.36} ${y - 6}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="${w * 0.12}"/>`;
+const fgDragon = (x, y, s, t, k = 1) => {
+  const pts = []; for (let i = 0; i < 26; i++) { const u = i / 25; pts.push([x + Math.sin(u * 7 + t * 2.4) * 70 * s * (0.4 + u), y - u * 520 * s * k]); }
+  let d = `M${pts[0][0]} ${pts[0][1]}`; for (let i = 1; i < pts.length; i++) d += ` L${pts[i][0]} ${pts[i][1]}`;
+  const h = pts[pts.length - 1];
+  let o = `<g opacity="${clamp(k * 1.5)}"><path d="${d}" fill="none" stroke="${ink}" stroke-width="${70 * s}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#f2c14e" stroke-width="${54 * s}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#ffe9a6" stroke-width="${12 * s}" stroke-linecap="round" opacity=".7" transform="translate(${-10 * s} 0)"/>`;
+  for (let i = 3; i < 24; i += 3) o += `<path d="M${pts[i][0] - 14 * s} ${pts[i][1]} l${14 * s} ${-26 * s} l${14 * s} ${26 * s}" fill="#c8312b" stroke="${ink}" stroke-width="${3 * s}" stroke-linejoin="round"/>`;
+  o += `<g transform="translate(${h[0]} ${h[1] - 20 * s}) scale(${s})"><path d="M-46 8 Q-60 -34 -2 -48 Q56 -38 52 8 Q46 40 0 44 Q-40 40 -46 8Z" fill="#f2c14e" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-26 -42 Q-50 -84 -70 -92 Q-44 -70 -14 -46Z M18 -46 Q44 -84 70 -88 Q48 -64 28 -40Z" fill="#c8312b" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><circle cx="-16" cy="-8" r="9" fill="#fff" stroke="${ink}" stroke-width="4"/><circle cx="-14" cy="-8" r="4" fill="${ink}"/><circle cx="22" cy="-8" r="9" fill="#fff" stroke="${ink}" stroke-width="4"/><circle cx="24" cy="-8" r="4" fill="${ink}"/><path d="M-30 22 Q0 40 34 22" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/><path d="M-34 26 Q-70 40 -60 70 M34 26 Q64 40 56 70" fill="none" stroke="#ffe9a6" stroke-width="5" stroke-linecap="round"/></g></g>`;
+  return o;
+};
+const fgCast = (p, c, t, key = 'cast', x = 340, y = 250, w = 400, h = 800, face = 0.2) => p[key] ? `<g opacity="${clamp(pop(c.at(p[key + 'At'] ?? 0), 0.6))}">${charAt(CAST[p[key]], { t, expr: p[key + 'Expr'] || 'determined', pose: p[key + 'Pose'] || 'idle', facing: face }, x, y, w, h)}</g>` : '';
+
+// chùa Cổ Pháp, hoàng hôn. ph: 0 yên tĩnh, 1 sét đánh cây gạo (tương truyền), 2 đêm sao. cast / cast2 = nhân vật đứng trước chùa
+SCENES_WAR.fg_temple = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), flash = f > 0.9 && f < 1.5 ? Math.max(0, 1 - (f - 0.9) * 3) : 0, night = clamp(f - 1.5);
+  let s = sky('skft', night > 0.3 ? '#0a0c22' : '#2a1d4a', night > 0.3 ? '#2a2a54' : '#e8864c', 0, 700) + `<circle cx="760" cy="${380 + night * 40}" r="120" fill="${night > 0.3 ? '#f3ecc8' : '#ffd98a'}" opacity=".8"/>`;
+  if (night > 0.3) for (let i = 0; i < 36; i++) s += `<circle cx="${(i * 197) % 1080}" cy="${(i * 83) % 420}" r="${1.4 + (i % 3)}" fill="#fff" opacity="${0.4 + 0.4 * Math.abs(Math.sin(t * 1.4 + i))}"/>`;
+  s += hills(560, '#2a2236', 60, 4) + hills(620, '#1c1826', 36, 2);
+  s += `<rect y="700" width="1080" height="300" fill="#3a4a2a"/><path d="M0 700 H1080" stroke="${ink}" stroke-width="5"/><path d="M380 1000 Q520 800 560 700 L640 700 Q640 830 760 1000Z" fill="#a89060" opacity=".55"/>`;
+  s += fgPagoda(540, 720, 1.0, 3, '#b8553a', '#5a2a30', night > 0.3 ? 1 : 0.3);
+  for (const x of [120, 960]) s += tree(x, 700, 0.9, 'bamboo');
+  // cây gạo (hoa đỏ), sét đánh ở ph=1
+  const burnt = f >= 1.1;
+  s += `<path d="M196 720 Q186 560 200 420 L224 420 Q236 560 232 720Z" fill="${burnt ? '#2a1c14' : '#6a4a34'}" stroke="${ink}" stroke-width="6"/>`;
+  for (const [dx, dy, r] of [[0, -20, 90], [-70, 30, 66], [70, 20, 70], [-20, -90, 60], [40, -80, 56]]) s += `<circle cx="${212 + dx}" cy="${400 + dy}" r="${r}" fill="${burnt ? '#2a2a24' : '#3a6a2a'}" stroke="${ink}" stroke-width="5"/>`;
+  if (!burnt) for (let i = 0; i < 14; i++) s += `<circle cx="${150 + (i * 37) % 130}" cy="${330 + (i * 53) % 150}" r="9" fill="#e0402a" stroke="${ink}" stroke-width="3"/>`;
+  else s += flame(212, 330, 0.9, t, 3);
+  if (flash) s += `<path d="M300 -10 L252 170 L290 170 L216 400 L262 400 L210 520" fill="none" stroke="#fffbd0" stroke-width="16" stroke-linejoin="round" opacity="${flash}"/><rect width="1080" height="1000" fill="#fffbd0" opacity="${flash * 0.35}"/>`;
+  s += fgCast(p, c, t, 'cast', 560, 330, 330, 680, -0.25) + fgCast(p, c, t, 'cast2', 130, 380, 300, 620, 0.3);
+  return s + vign(0.5) + labels(c, p);
+};
+
+// điện triều. ph: 0 ngai trống, 1 vua ngồi trên ngai (cast), 2 đông đủ quan chầu + cờ
+SCENES_WAR.fg_hall = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0);
+  let s = `<rect width="1080" height="1000" fill="#2a0e14"/><defs><linearGradient id="fgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1018"/><stop offset="1" stop-color="#6a2420"/></linearGradient><radialGradient id="fgl" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="760" fill="url(#fgw)"/>`;
+  s += `<rect y="760" width="1080" height="240" fill="#3a2418"/><path d="M0 760 H1080" stroke="${ink}" stroke-width="6"/>`;
+  for (let i = 0; i < 6; i++) { const x = 60 + i * 192; s += `<rect x="${x - 26}" y="0" width="52" height="760" fill="#8a2a22" stroke="${ink}" stroke-width="6"/><rect x="${x - 34}" y="700" width="68" height="60" fill="#d8b45e" stroke="${ink}" stroke-width="5"/>`; }
+  for (const x of [200, 880]) s += `<path d="M${x} 0 V70" stroke="${ink}" stroke-width="4"/><ellipse cx="${x}" cy="110" rx="34" ry="46" fill="#c8312b" stroke="${ink}" stroke-width="5"/><ellipse cx="${x}" cy="110" rx="34" ry="46" fill="#ffcf7a" opacity="${0.25 + 0.1 * Math.sin(t * 3 + x)}"/>`;
+  s += `<rect width="1080" height="1000" fill="url(#fgl)"/><rect x="290" y="470" width="500" height="300" fill="#6a2420" stroke="${ink}" stroke-width="6"/><rect x="250" y="720" width="580" height="50" fill="#8a2a22" stroke="${ink}" stroke-width="6"/>`;
+  s += `<path d="M420 700 V460 Q420 380 540 380 Q660 380 660 460 V700Z" fill="#d8b45e" stroke="${ink}" stroke-width="7"/><path d="M450 700 V470 Q450 410 540 410 Q630 410 630 470 V700Z" fill="#a8261f" stroke="${ink}" stroke-width="5"/>`;
+  if (f >= 1 && !p.noKing) s += `<g opacity="${clamp(pop(c.at(0) - 0.0, 0.6))}">${charAt(CAST[p.cast || 'lycongan'], { t, expr: p.expr || 'determined', pose: p.pose || 'idle', facing: 0 }, 340, 230, 400, 800)}</g>`;
+  s += `<rect x="300" y="660" width="480" height="30" fill="#a8261f" stroke="${ink}" stroke-width="5"/>`;
+  if (f >= 2) for (let i = 0; i < 8; i++) { const l = i < 4, x = l ? 80 + i * 70 : 1000 - (i - 4) * 70, y = 830 + (i % 2) * 14; s += `<g transform="translate(${x} ${y}) scale(${l ? 1 : -1} 1)"><path d="M-26 0 Q-26 -70 0 -78 Q26 -70 26 0Z" fill="#1a0c10" stroke="${ink}" stroke-width="4"/><circle cy="-98" r="20" fill="#1a0c10"/><path d="M-30 -112 H30 V-102 H-30Z" fill="#1a0c10"/></g>`; }
+  if (f >= 2) s += flag(100, 840, t, { w: 100, h: 62, col: H.red, pole: 300 }) + flag(980, 840, t + 1, { w: 100, h: 62, col: H.red, pole: 300 });
+  return s + vign(0.5) + labels(c, p);
+};
+
+// địa thế. mode 'hoalu': núi đá vôi vây quanh thành nhỏ; mode 'daila': đồng bằng rộng, sông, thành. ph: 0 cảnh tĩnh, 1 chữ chú thích / mũi tên chuyển
+SCENES_WAR.fg_land = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), dai = p.mode === 'daila';
+  let s = sky('skfl', dai ? '#2d2250' : '#1d2a44', dai ? '#f2a35e' : '#c9b48a', 0, 560) + `<circle cx="${dai ? 540 : 800}" cy="${dai ? 420 : 300}" r="${dai ? 160 : 110}" fill="#ffe3a0" opacity=".85"/>`;
+  if (dai) {
+    for (let i = 0; i < 14; i++) { const a = (i / 14) * 6.283 + t * 0.1; s += `<path d="M540 420 L${540 + Math.cos(a - 0.06) * 900} ${420 + Math.sin(a - 0.06) * 900} L${540 + Math.cos(a + 0.06) * 900} ${420 + Math.sin(a + 0.06) * 900}Z" fill="#ffe3a0" opacity=".08"/>`; }
+    s += hills(560, '#3a2c3a', 30, 3) + `<rect y="560" width="1080" height="440" fill="#4a6a34"/><path d="M0 560 H1080" stroke="${ink}" stroke-width="5"/>`;
+    s += `<path d="M-40 700 Q300 640 540 720 T1120 700 V820 Q820 840 540 800 T-40 830Z" fill="#3f7a9a" stroke="${ink}" stroke-width="6"/>` + waves(740, t, { col: '#5ba0c0', amp: 5, h: 70 });
+    s += `<rect x="360" y="520" width="360" height="130" fill="#a8483a" stroke="${ink}" stroke-width="6"/>` + fgRoof(540, 520, 340, 110, '#6a2a2a') + `<path d="M500 650 V590 Q540 560 580 590 V650Z" fill="#2a1710" stroke="${ink}" stroke-width="5"/>` + flag(360, 530, t, { w: 80, h: 50, col: H.red, pole: 110 }) + flag(720, 530, t + 1, { w: 80, h: 50, col: H.red, pole: 110 });
+    for (let i = 0; i < 6; i++) s += tree(80 + i * 190, 880 + (i % 2) * 20, 0.9, 'palm');
+  } else {
+    s += `<rect y="640" width="1080" height="360" fill="#3a4a2a"/>`;
+    [[60, 120, 520], [210, 110, 430], [350, 130, 560], [760, 120, 500], [910, 110, 600], [1040, 100, 440]].forEach(([x, w, h], i) => { s += fgKarst(x, 660, w * 2.1, h * 0.8, ['#6a7a64', '#7f8f78', '#586a58'][i % 3], t); });
+    s += `<rect y="660" width="1080" height="340" fill="#3a4a2a"/><path d="M0 660 H1080" stroke="${ink}" stroke-width="5"/>`;
+    s += `<rect x="440" y="600" width="200" height="90" fill="#a8483a" stroke="${ink}" stroke-width="6"/>` + fgRoof(540, 600, 180, 70, '#5a2a30') + flag(440, 610, t, { w: 60, h: 40, col: H.red, pole: 90 });
+    for (let i = 0; i < 5; i++) s += tree(120 + i * 220, 840 + (i % 2) * 24, 0.8, 'bamboo');
+  }
+  const lab = p.tag; if (lab) { const k = pop(c.at(lab.at ?? 0), 0.5); s += `<g opacity="${clamp(k)}">${R(120, 140, 840, 130, 28, 'rgba(10,8,20,.78)', { stroke: H.gold, sw: 5 })}${TX(540, 232, lab.text, { size: lab.size || 70, fill: H.gold, sw: 12 })}</g>`; }
+  return s + vign(0.5) + labels(c, p);
+};
+
+// đoàn thuyền ngự ra sông Hồng. ph: 0 thuyền rời bến, 1 áp thành Đại La, 2 rồng vàng hiện, 3 rồng bay lên
+SCENES_WAR.fg_fleet = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 0), WY = 640;
+  let s = sky('skff', '#1c1233', '#e8864c', 0, 640) + `<circle cx="540" cy="520" r="${150 + Math.sin(t) * 5}" fill="#ffd98a" opacity=".8"/>` + hills(600, '#20161f', 40, 3);
+  s += `<rect y="${WY}" width="1080" height="360" fill="#102a3a"/>` + waves(WY + 6, t, { col: '#1b4660', amp: 6, h: 60 }) + waves(WY + 120, t, { col: '#153a50', amp: 8, len: 150, ph: 2, h: 260 });
+  if (f >= 0.8) { const k = clamp((f - 0.8) / 0.8); s += `<g opacity="${k}"><rect x="640" y="520" width="360" height="130" fill="#a8483a" stroke="${ink}" stroke-width="6"/>${fgRoof(820, 520, 330, 100, '#6a2a2a')}<path d="M780 650 V590 Q820 560 860 590 V650Z" fill="#2a1710" stroke="${ink}" stroke-width="5"/>${flag(660, 530, t, { w: 70, h: 44, col: H.red, pole: 100 })}</g>`; }
+  const mv = eio(clamp(f / 1.6));
+  for (let i = 0; i < 4; i++) s += vietBoat({ x: lerp(-220 - i * 160, 120 + i * 190, mv), y: 760 + (i % 2) * 70, s: i === 0 ? 0.62 : 0.5, t: t + i, flip: false, row: f < 1.4 ? 1 : 0.2, flag: true });
+  if (f >= 1.8) { const k = clamp((f - 1.8) / 1.2); s += `<circle cx="420" cy="700" r="${120 + k * 160}" fill="#ffe9a6" opacity="${0.35 * (1 - k * 0.4)}"/>` + fgDragon(420, 760, 1.0, t, k); }
+  return s + vign(0.5) + labels(c, p);
+};
+
+// kinh thành Thăng Long. ph tăng dần: 1 tường thành, 2 cung điện, 3 chùa, 4 cờ và dân (hoàn thiện)
+SCENES_WAR.fg_city = function (c, p) {
+  const t = c.t, f = keyed(c, p.ph, 4), B = 560;
+  let s = sky('skfc', '#2d2250', '#f2a35e', 0, 620) + `<circle cx="540" cy="430" r="${190 + Math.sin(t) * 6}" fill="#ffe3a0" opacity=".9"/>`;
+  for (let i = 0; i < 16; i++) { const a = (i / 16) * 6.283 + t * 0.1; s += `<path d="M540 430 L${540 + Math.cos(a - 0.05) * 900} ${430 + Math.sin(a - 0.05) * 900} L${540 + Math.cos(a + 0.05) * 900} ${430 + Math.sin(a + 0.05) * 900}Z" fill="#ffe3a0" opacity=".08"/>`; }
+  s += hills(560, '#3a2c3a', 30, 3) + `<rect y="${B}" width="1080" height="440" fill="#4a6a34"/><path d="M0 ${B} H1080" stroke="${ink}" stroke-width="5"/>`;
+  s += `<path d="M-40 840 Q300 800 540 850 T1120 830 V960 Q820 990 540 950 T-40 980Z" fill="#3f7a9a" stroke="${ink}" stroke-width="6"/>` + waves(880, t, { col: '#5ba0c0', amp: 5, h: 70 });
+  const sc = k => clamp(f - k);
+  if (sc(0) > 0) s += `<g opacity="${clamp(sc(0))}"><rect x="90" y="${B - 70}" width="900" height="80" fill="#9a7a58" stroke="${ink}" stroke-width="6"/>${Array.from({ length: 15 }, (_, i) => `<rect x="${100 + i * 60}" y="${B - 86}" width="34" height="18" fill="#9a7a58" stroke="${ink}" stroke-width="4"/>`).join('')}<path d="M480 ${B + 10} V${B - 40} Q540 ${B - 90} 600 ${B - 40} V${B + 10}Z" fill="#2a1710" stroke="${ink}" stroke-width="5"/></g>`;
+  if (sc(1) > 0) { const k = clamp(sc(1)); s += `<g opacity="${k}" transform="translate(0 ${(1 - k) * 40})"><rect x="380" y="${B - 220}" width="320" height="150" fill="#a8483a" stroke="${ink}" stroke-width="6"/>${fgRoof(540, B - 220, 320, 120, '#6a2a2a')}${fgRoof(540, B - 330, 220, 100, '#8a2a22')}<rect x="480" y="${B - 160}" width="120" height="90" fill="#d8b45e" stroke="${ink}" stroke-width="5"/></g>`; }
+  if (sc(2) > 0) { const k = clamp(sc(2)); s += `<g opacity="${k}">${fgPagoda(220, B - 70, 0.62, 3, '#c9a060', '#5a2a30', 0.3)}${fgPagoda(860, B - 70, 0.55, 4, '#c9a060', '#5a2a30', 0.3)}</g>`; }
+  if (sc(3) > 0) { const k = clamp(sc(3)); s += `<g opacity="${k}">${flag(120, B - 60, t, { w: 90, h: 56, col: H.red, pole: 250 })}${flag(960, B - 60, t + 1, { w: 90, h: 56, col: H.red, pole: 250 })}${flag(540, B - 460, t + 2, { w: 100, h: 62, col: H.gold, pole: 90 })}`;
+    for (let i = 0; i < 9; i++) s += `<g transform="translate(${130 + i * 100} ${B + 70 + (i % 3) * 12})"><path d="M-14 0 Q-14 -36 0 -40 Q14 -36 14 0Z" fill="${['#3a2a1a', '#6a4a2a', '#5a3a2a'][i % 3]}" stroke="${ink}" stroke-width="3"/><circle cy="-50" r="11" fill="#e0b080" stroke="${ink}" stroke-width="3"/></g>`; s += '</g>'; }
+  return s + vign(0.5) + labels(c, p);
+};
+
+// ============ Phong cách "toàn màn hình" (BRAND.full): mỗi nhịp là một cú máy 1080x1920 ============
+// p.bg: temple | hall | hoalu | daila | fleet | city | plain ; p.ph = giai đoạn của nền; p.chars = [{cast, expr, pose, at, side:'c'|'l'|'r', flip}] ; p.over = lớp chữ mỏng ở trên
+const FGS_TOP = { temple: '#2a1d4a', hall: '#2a0e14', hoalu: '#1d2a44', daila: '#2d2250', fleet: '#1c1233', city: '#2d2250', plain: '#1d1233' };
+const FGS_BOT = { temple: '#3a4a2a', hall: '#3a2418', hoalu: '#3a4a2a', daila: '#4a6a34', fleet: '#102a3a', city: '#4a6a34', plain: '#0e2230' };
+SCENES_WAR.fgs = function (c, p) {
+  const t = c.t, u = clamp(c.lt / Math.max(0.1, c.d)), bgk = p.bg || 'plain';
+  const f = keyed(c, p.ph, 0);
+  const ph2 = p.ph || [{ at: 0, v: 0 }];
+  let inner = '';
+  const sub = { ...p, cast: null, cast2: null, labels: [], noKing: true, tag: null, ph: ph2 };
+  if (bgk === 'temple') inner = SCENES_WAR.fg_temple(c, sub);
+  else if (bgk === 'hall') inner = SCENES_WAR.fg_hall(c, sub);
+  else if (bgk === 'hoalu' || bgk === 'daila') inner = SCENES_WAR.fg_land(c, { ...sub, mode: bgk });
+  else if (bgk === 'fleet') inner = SCENES_WAR.fg_fleet(c, sub);
+  else if (bgk === 'city') inner = SCENES_WAR.fg_city(c, sub);
+  else inner = sky('skpl', '#1d1233', '#d2693f', 0, 700) + `<circle cx="540" cy="500" r="${190 + Math.sin(t * 1.4) * 6}" fill="#ffcf7a" opacity=".6"/>` + hills(640, '#1b1420', 56, 5) + `<rect y="700" width="1080" height="300" fill="#0e2230"/>`;
+  inner = inner.replace(/<!--UI-->[\s\S]*?<!--\/UI-->/g, '');
+  const kb = 1 + 0.07 * u, drift = (p.drift ?? 1) * (u - 0.5) * 40;
+  let s = `<rect width="1080" height="1920" fill="${FGS_BOT[bgk]}"/><rect width="1080" height="470" fill="${FGS_TOP[bgk]}"/><defs><clipPath id="fgc"><rect width="1080" height="1920"/></clipPath></defs><g clip-path="url(#fgc)"><g transform="translate(540 1000) scale(${kb}) translate(${-540 + drift} -1000)"><g transform="translate(0 440)">${inner}</g>`;
+  // nhân vật to
+  const ch = p.chars || [];
+  const n = ch.length;
+  ch.forEach((o, i) => {
+    const a = c.at(o.at ?? 0); if (a < 0) return; const k = clamp(pop(a, 0.6));
+    const wide = n > 1, w = o.w || (wide ? 660 : 880), h = w * 2;
+    const x = o.x ?? (n === 1 ? 540 - w / 2 : (i === 0 ? -70 : 1080 - w + 70)), top = o.top ?? (wide ? 740 : 440);
+    const fx = n === 1 ? 0 : (i === 0 ? 70 : -70) * (1 - k);
+    s += `<g opacity="${k}" transform="translate(${fx} ${(1 - k) * 80})"><ellipse cx="${x + w / 2}" cy="${top + h - 20}" rx="${w * 0.32}" ry="26" fill="rgba(0,0,0,.35)"/>${charAt(CAST[o.cast], { t, expr: o.expr || 'determined', pose: o.pose || 'idle', facing: o.facing ?? (n === 1 ? 0.15 : (i === 0 ? 0.3 : -0.3)) }, x, top, w, h)}</g>`;
+  });
+  s += `</g></g><defs><linearGradient id="fgb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient></defs><rect y="1300" width="1080" height="620" fill="url(#fgb)"/>`;
+  // lớp chữ mỏng phía trên
+  const o = p.over;
+  if (o) {
+    const a = c.at(o.at ?? 0); if (a >= 0) {
+      const k = clamp(pop(a, 0.5)), red = !!o.red, edge = red ? H.red : H.gold, fill = red ? '#ff8f86' : H.gold;
+      if (o.quote) {
+        const q = o.quote, hh = 120 + q.length * 84;
+        s += `<g opacity="${k}" transform="translate(0 ${(1 - k) * -30})">${R(60, 230, 960, hh, 26, 'rgba(14,8,18,.8)', { stroke: edge, sw: 5 })}${o.title ? TX(540, 290, o.title, { size: 28, fill: C.ivory, sw: 8, ls: 3 }) : ''}`;
+        q.forEach((ln, i) => { const ka = clamp((a - 0.3 - i * 0.7) / 0.5); s += `<g opacity="${ka}">${TX(540, 360 + i * 84, ln, { size: o.size || 58, fill: fill, sw: 12 })}</g>`; });
+        s += '</g>';
+      } else if (o.year) {
+        s += `<g opacity="${k}" transform="translate(0 ${(1 - k) * -30})">${R(60, 230, 960, o.text ? 250 : 200, 26, 'rgba(14,8,18,.78)', { stroke: edge, sw: 5 })}${TX(540, 360, o.year, { size: o.ysize || 130, fill: fill, sw: 18 })}${o.text ? P(540, 424, o.text, { size: o.size || 34, fill: C.ivory, stroke: ink, sw: 8, max: 38, lh: 1.1 }) : ''}</g>`;
+      } else {
+        s += `<g opacity="${k}" transform="translate(0 ${(1 - k) * -30})">${R(60, 230, 960, 210, 26, 'rgba(14,8,18,.78)', { stroke: edge, sw: 5 })}${TX(540, 316, o.l1 || '', { size: o.s1 || 54, fill: fill, sw: 12, max: 22 })}${P(540, 388, o.l2 || '', { size: o.s2 || 36, fill: C.ivory, stroke: ink, sw: 8, max: 38, lh: 1.1 })}</g>`;
+      }
+    }
+  }
+  // tên nhân vật (nhãn nhỏ ở trên đầu chỉ khi có)
+  if (p.name) { const a = c.at(p.nameAt ?? 0); if (a >= 0) { const k = clamp(pop(a - 0.2, 0.5)); s += `<g opacity="${k}">${R(140, 1330, 800, 110, 26, 'rgba(10,8,20,.82)', { stroke: H.gold, sw: 5 })}${TX(540, 1400, p.name, { size: 64, fill: H.gold, sw: 12 })}</g>`; } }
+  return s + vign(0.4).replace('height="1000"', 'height="1920"');
+};
+
+SCENES_WAR.fgs2 = fgs2;
+
+SCENES_WAR.story = story;

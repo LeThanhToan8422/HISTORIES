@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#3a2a2a}svg{display:block}</style></head><body>
+<script type="module">
+import { chibi2, CH2 } from '/studio/characters/chibi2.js';
+const q = new URLSearchParams(location.search); const names = (q.get('c') || 'lycongan,vanhanh,lelongdinh,daocammoc').split(','); const ex = (q.get('e') || 'neutral,happy,sad,determined').split(','); const poses = (q.get('p') || 'idle,point,hips,cheer').split(',');
+let s = `<svg xmlns="http://www.w3.org/2000/svg" width="${names.length * 300}" height="${ex.length * 495}" viewBox="0 0 ${names.length * 600} ${ex.length * 990}"><rect width="100%" height="100%" fill="#6a4a3a"/>`;
+names.forEach((n, i) => ex.forEach((e, j) => { s += `<g transform="translate(${i * 600} ${j * 990 + 90})">${chibi2(CH2[n], { t: 0.5 + j, expr: e, pose: poses[j % poses.length], talk: j === 1 ? 0.7 : 0, rim: '#ffd9a0' })}</g>`; }));
+document.body.innerHTML = s + '</svg>'; window.READY = true;
+</script></body></html>
