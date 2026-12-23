@@ -4,7 +4,8 @@
   "2": "2026-12-19",
   "3": "2026-12-20",
   "4": "2026-12-21",
-  "5": "2026-12-22"
+  "5": "2026-12-22",
+  "6": "2026-12-23"
  },
  "ep01_bd1288": {
   "youtube": {
@@ -349,6 +350,75 @@
    "state": "queued",
    "post": "6b2a23b5b73269c5662deb03",
    "dueAt": "2026-12-22T12:30:00.000Z"
+  }
+ },
+ "ep06_hbt40": {
+  "youtube": {
+   "state": "uploaded",
+   "id": "wHJRS1KhE4w",
+   "url": "https://youtu.be/wHJRS1KhE4w",
+   "thumb": true
+  },
+  "tiktok": {
+   "state": "queued",
+   "post": "6b2b6f2ca7f3c17585c5c302",
+   "dueAt": "2026-12-23T12:00:00.000Z"
+  },
+  "facebook": {
+   "state": "queued",
+   "post": "6b2b6f2ee4cc67a486f1e390",
+   "dueAt": "2026-12-23T12:00:00.000Z"
+  },
+  "instagram": {
+   "state": "queued",
+   "post": "6b2b6f2fa30292cd8355624c",
+   "dueAt": "2026-12-23T12:00:00.000Z"
+  }
+ },
+ "ep06b_hbt40": {
+  "youtube": {
+   "state": "uploaded",
+   "id": "uvuZizmvnQA",
+   "url": "https://youtu.be/uvuZizmvnQA",
+   "thumb": true
+  },
+  "tiktok": {
+   "state": "queued",
+   "post": "6b2b6f39e4cc67a486f1f425",
+   "dueAt": "2026-12-23T12:15:00.000Z"
+  },
+  "facebook": {
+   "state": "queued",
+   "post": "6b2b6f3ba30292cd835565de",
+   "dueAt": "2026-12-23T12:15:00.000Z"
+  },
+  "instagram": {
+   "state": "queued",
+   "post": "6b2b6f3da7f3c17585c5cb38",
+   "dueAt": "2026-12-23T12:15:00.000Z"
+  }
+ },
+ "ep06c_hbt40": {
+  "youtube": {
+   "state": "uploaded",
+   "id": "kXxjb1codTU",
+   "url": "https://youtu.be/kXxjb1codTU",
+   "thumb": true
+  },
+  "tiktok": {
+   "state": "queued",
+   "post": "6b2b6f460e2d6912ecdcc99d",
+   "dueAt": "2026-12-23T12:30:00.000Z"
+  },
+  "facebook": {
+   "state": "queued",
+   "post": "6b2b6f47a30292cd83556a8e",
+   "dueAt": "2026-12-23T12:30:00.000Z"
+  },
+  "instagram": {
+   "state": "queued",
+   "post": "6b2b6f49e4cc67a486f1f8f1",
+   "dueAt": "2026-12-23T12:30:00.000Z"
   }
  }
 }
